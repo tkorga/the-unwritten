@@ -224,6 +224,30 @@ nav.links a:hover { color: var(--ink); background: var(--visa-soft); }
 .empty { padding: 30px; text-align: center; color: var(--ink-soft); border: 1.5px dashed var(--line); border-radius: var(--radius); }
 .dir-note { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); }
 
+/* Sponsorship guide */
+.sp-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 760px) { .sp-steps { grid-template-columns: minmax(0, 1fr); } }
+.sp-step { background: var(--page); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.sp-n { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--visa); color: var(--visa); display: grid; place-items: center; font-family: var(--font-mono); font-weight: 600; }
+.sp-step h3 { font-size: 1.25rem; font-weight: 700; }
+.sp-step p { color: var(--ink-soft); }
+.sp-cols { margin: 0; display: grid; gap: 8px; }
+.sp-cols div { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 12px; font-size: 0.9rem; padding-top: 8px; border-top: 1px dashed var(--line); }
+@media (max-width: 480px) { .sp-cols div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+.sp-cols dt { font-family: var(--font-mono); font-weight: 600; font-size: 0.82rem; color: var(--visa); }
+.sp-cols dd { margin: 0; color: var(--ink-soft); }
+.sp-read, .sp-flags { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; color: var(--ink-soft); font-size: 0.95rem; }
+.sp-read b { color: var(--ink); }
+.sp-step .go { margin-top: auto; font-weight: 600; text-decoration: none; }
+.sp-step .go:hover { text-decoration: underline; }
+.sp-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+@media (max-width: 760px) { .sp-pair { grid-template-columns: minmax(0, 1fr); } }
+.sp-card { background: var(--page); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; gap: 12px; align-content: start; }
+.sp-card.warn { border-color: var(--stamp); }
+.sp-card.warn .eyebrow { color: var(--stamp); }
+.script-light { font-family: var(--font-mono); font-size: 0.92rem; line-height: 1.6; background: var(--visa-soft); border-left: 3px solid var(--visa); padding: 14px 16px; border-radius: 0 10px 10px 0; }
+.sp-small { font-size: 0.88rem; color: var(--ink-soft); }
+
 /* Tips band */
 .band { background: var(--band); color: var(--band-ink); }
 .band .eyebrow { color: var(--seal); }
@@ -296,12 +320,12 @@ footer a { color: var(--band-ink); }
     <a class="brand" href="#top" aria-label="the unwritten, home"><span class="wordmark">the unwritten</span><span class="wm-dot" aria-hidden="true"></span></a>
     <nav class="links" aria-label="Sections">
       <a href="#path">Work rules</a>
-      <a href="#cpt">CPT checklist</a>
+      <a href="#cpt">CPT</a>
       <a href="#opt">OPT dates</a>
-      <a href="#timing">When to apply</a>
+      <a href="#timing">Timing</a>
       <a href="#directory">Where to look</a>
+      <a href="#sponsor">Sponsorship</a>
       <a href="#tips">Tips</a>
-      <a href="#glossary">Glossary</a>
       <a href="#faq">FAQ</a>
       <a href="#about">About</a>
     </nav>
@@ -444,6 +468,66 @@ footer a { color: var(--band-ink); }
       </div>
       <div class="grid" id="grid"></div>
       <p class="dir-note" id="count"></p>
+    </div>
+  </section>
+
+  <section id="sponsor" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Sponsorship research</p>
+        <h2>Will this company sponsor you later?</h2>
+        <p class="lede">Before you put hours into an application, check the employer’s H-1B history. It takes a few minutes with public data.</p>
+      </div>
+      <ol class="sp-steps">
+        <li class="sp-step">
+          <span class="sp-n">1</span>
+          <h3>Search the USCIS Data Hub</h3>
+          <p>Search by employer name and fiscal year. It covers fiscal years 2009 to 2026 and is updated about every quarter.</p>
+          <dl class="sp-cols">
+            <div><dt>New Employment</dt><dd>new H-1B workers, including students moving from F-1</dd></div>
+            <div><dt>Continuation</dt><dd>extensions for people already there</dd></div>
+            <div><dt>Change of Employer</dt><dd>H-1B workers transferring in</dd></div>
+          </dl>
+          <a class="go" href="https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub" target="_blank" rel="noopener">Open the USCIS Data Hub ↗</a>
+        </li>
+        <li class="sp-step">
+          <span class="sp-n">2</span>
+          <h3>Cross-check on H1BGrader</h3>
+          <p>See the same company’s filing history together with the salaries it reported for each job title. Useful for spotting which teams sponsor and for knowing a fair salary before you negotiate.</p>
+          <a class="go" href="https://h1bgrader.com" target="_blank" rel="noopener">Open H1BGrader ↗</a>
+        </li>
+        <li class="sp-step">
+          <span class="sp-n">3</span>
+          <h3>Read the numbers</h3>
+          <ul class="sp-read">
+            <li><b>Many new approvals every year:</b> the company sponsors routinely.</li>
+            <li><b>A handful:</b> possible, often decided team by team. Ask.</li>
+            <li><b>None:</b> not always a no, especially at small or young companies. Ask directly.</li>
+            <li><b>Search name variations:</b> large employers file under several legal names and addresses.</li>
+          </ul>
+        </li>
+        <li class="sp-step">
+          <span class="sp-n">4</span>
+          <h3>Remember cap-exempt employers</h3>
+          <p>Universities, nonprofits affiliated with universities, and nonprofit or government research organizations can file H-1B petitions at any time of year, without the lottery.</p>
+        </li>
+      </ol>
+      <div class="sp-pair">
+        <div class="sp-card">
+          <p class="eyebrow">How to ask in an interview</p>
+          <p class="script-light">“I’m on an F-1 visa, so I can work on OPT after graduation, and up to three years in total if the role qualifies for STEM OPT. Does your company sponsor H-1B visas for people in this role?”</p>
+          <p class="sp-small">Ask once, calmly, usually with a recruiter rather than in a technical interview. It is a normal question.</p>
+        </div>
+        <div class="sp-card warn">
+          <p class="eyebrow">Red flags</p>
+          <ul class="sp-flags">
+            <li>An employer asks you to pay for your H-1B. The law requires employers to pay certain fees themselves, such as the ACWIA training fee.</li>
+            <li>You are asked to start work before your CPT start date or before your EAD arrives.</li>
+            <li>An H-1B job that would leave you unpaid between projects. H-1B workers must be paid the required wage even when there is no project.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer"><b>ABOUT THE DATA</b><span>The USCIS hub counts USCIS’s first decision on each petition and lists the employer’s mailing address, which may not be where you would work. H-1B fees and lottery rules change, so check <a href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" target="_blank" rel="noopener">USCIS: H-1B specialty occupations</a> for the current process.</span></p>
     </div>
   </section>
 
@@ -795,6 +879,7 @@ footer a { color: var(--band-ink); }
     { c: "boards", name: "GoinGlobal", org: "Career guides & H-1B employer lists", note: "Country guides and lists of employers that filed H-1B petitions; often free through your career center.", url: "https://www.goinglobal.com", kw: "h1b employer lists guides" },
     { c: "boards", name: "LinkedIn Jobs", org: "LinkedIn", note: "Search “visa sponsorship” or “OPT” in the keywords and message alumni from your country.", url: "https://www.linkedin.com/jobs", kw: "networking alumni jobs" },
     { c: "sponsor", name: "H-1B Employer Data Hub", org: "USCIS", note: "Official data on which employers filed H-1B petitions, by year, state and city.", url: "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub", kw: "h1b sponsor data official" },
+    { c: "sponsor", name: "H1BGrader", org: "H-1B data site", note: "Look up a company’s H-1B filing history and the salaries it reported for each job title.", url: "https://h1bgrader.com", kw: "h1b sponsor salary employer grade" },
     { c: "sponsor", name: "MyVisaJobs", org: "Visa data site", note: "Sponsorship history and salary data built from public filings.", url: "https://www.myvisajobs.com", kw: "h1b green card salary sponsor" },
     { c: "sponsor", name: "Cap-exempt employers", org: "Universities & research institutes", note: "Universities and affiliated research organizations can sponsor H-1B outside the lottery.", url: "", kw: "university research lottery cap exempt" },
     { c: "official", name: "Study in the States", org: "U.S. Department of Homeland Security", note: "Official guidance on F-1 status, CPT, OPT and STEM OPT.", url: "https://studyinthestates.dhs.gov", kw: "official sevp f1 rules" },
