@@ -190,9 +190,18 @@ details p { padding-bottom: 16px; color: var(--ink-soft); }
 .contribute { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 32px; }
 @media (max-width: 760px) { .contribute { grid-template-columns: minmax(0, 1fr); } }
 .contribute h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 750; }
-.copyrow { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-.copyrow code { font-family: var(--font-mono); background: var(--paper); border: 1px solid var(--line); padding: 10px 14px; border-radius: 10px; user-select: all; }
-.copied { font-size: 0.85rem; color: var(--visa); min-height: 1.4em; }
+.suggest { display: grid; gap: 14px; min-width: 0; }
+.suggest .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 520px) { .suggest .row2 { grid-template-columns: minmax(0, 1fr); } }
+.suggest label { display: grid; gap: 6px; font-size: 0.86rem; font-weight: 600; color: var(--ink); min-width: 0; }
+.suggest input, .suggest select, .suggest textarea { font: inherit; font-weight: 400; font-size: 0.95rem; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; min-width: 0; }
+.suggest textarea { resize: vertical; }
+.suggest input:focus, .suggest select:focus, .suggest textarea:focus { outline: none; border-color: var(--visa); }
+.suggest .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-foot { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.form-status { font-size: 0.9rem; color: var(--ink-soft); }
+.form-status.ok { color: var(--visa); font-weight: 600; }
+.form-status.err { color: var(--stamp); }
 
 footer { background: var(--band); color: var(--band-soft); padding-block: 40px; }
 footer .wrap { display: grid; gap: 14px; }
@@ -373,10 +382,23 @@ footer a { color: var(--band-ink); }
           <h2>Know a program that welcomed you?</h2>
           <p class="lede" style="margin-top:10px;">Send the program name, the link, and whether it accepted F-1 students. Every addition helps the next student find an open door faster.</p>
         </div>
-        <div style="display:grid; gap:10px;">
-          <div class="copyrow"><code id="email">[your-email@example.com]</code><button class="btn" id="copyBtn" type="button">Copy email</button></div>
-          <p class="copied" id="copied" role="status"></p>
-        </div>
+        <form class="suggest" id="suggestForm" novalidate>
+          <input type="hidden" name="_subject" value="the unwritten. – new opportunity">
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="row2">
+            <label for="sf-program">Program or company<input id="sf-program" name="program" type="text" required placeholder="e.g. Summer research program"></label>
+            <label for="sf-link">Link<input id="sf-link" name="link" type="url" placeholder="https://"></label>
+          </div>
+          <label for="sf-f1">Did it accept F-1 students?
+            <select id="sf-f1" name="accepts_f1"><option>Yes, I was accepted or confirmed it</option><option>I think so</option><option>Not sure</option></select>
+          </label>
+          <label for="sf-notes">Anything else? (deadline, CPT, tips)<textarea id="sf-notes" name="notes" rows="3"></textarea></label>
+          <div class="row2">
+            <label for="sf-name">Your name (optional)<input id="sf-name" name="name" type="text" autocomplete="name"></label>
+            <label for="sf-email">Your email (optional)<input id="sf-email" name="email" type="email" autocomplete="email" placeholder="So we can follow up"></label>
+          </div>
+          <div class="form-foot"><button class="btn primary" type="submit" id="sf-send">Send suggestion</button><p class="form-status" id="sf-status" role="status"></p></div>
+        </form>
       </div>
     </div>
   </section>
@@ -567,14 +589,22 @@ footer a { color: var(--band-ink); }
   ];
   document.getElementById('faqList').innerHTML = faqs.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
-  // Copy email
-  const copyBtn = document.getElementById('copyBtn'), copied = document.getElementById('copied'), email = document.getElementById('email');
-  copyBtn.addEventListener('click', () => {
-    const text = email.textContent;
-    const fallback = () => { const r = document.createRange(); r.selectNodeContents(email); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copied.textContent = 'Selected. Press Ctrl+C or ⌘C to copy.'; };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => { copied.textContent = 'Copied to clipboard.'; }, fallback);
-    } else fallback();
+  // Suggestion form (Formspree)
+  const form = document.getElementById('suggestForm'), statusEl = document.getElementById('sf-status'), sendBtn = document.getElementById('sf-send');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const program = document.getElementById('sf-program');
+    if (!program.value.trim()) { statusEl.className = 'form-status err'; statusEl.textContent = 'Add the program or company name.'; program.focus(); return; }
+    const emailIn = document.getElementById('sf-email');
+    if (emailIn.value && !emailIn.checkValidity()) { statusEl.className = 'form-status err'; statusEl.textContent = 'Check your email address, or leave it empty.'; emailIn.focus(); return; }
+    sendBtn.disabled = true; statusEl.className = 'form-status'; statusEl.textContent = 'Sending…';
+    try {
+      const res = await fetch('https://formspree.io/f/xzerlbyv', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) });
+      if (!res.ok) throw new Error('bad status');
+      form.reset(); statusEl.className = 'form-status ok'; statusEl.textContent = 'Thank you! Your suggestion was sent.';
+    } catch (err) {
+      statusEl.className = 'form-status err'; statusEl.textContent = 'It didn’t send. Check your connection and try again.';
+    } finally { sendBtn.disabled = false; }
   });
 })();
 </script>
