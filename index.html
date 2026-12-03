@@ -138,6 +138,29 @@ nav.links a:hover { color: var(--ink); background: var(--visa-soft); }
 .disclaimer { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 10px; align-items: flex-start; }
 .disclaimer b { color: var(--stamp); font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; border: 1.5px solid var(--stamp); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
 
+/* CPT checklist */
+.cpt { background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 28px; display: grid; gap: 24px; }
+.cpt-bar { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.cpt-count { font-family: var(--font-mono); font-weight: 600; font-variant-numeric: tabular-nums; min-width: 9ch; }
+.cpt-meter { flex: 1 1 200px; height: 10px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); overflow: hidden; }
+.cpt-meter span { display: block; height: 100%; width: 0; background: var(--visa); transition: width 300ms ease; }
+@media (prefers-reduced-motion: reduce) { .cpt-meter span { transition: none; } }
+.phase { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 8px 32px; padding-block: 20px; border-top: 1px solid var(--line); }
+@media (max-width: 760px) { .phase { grid-template-columns: minmax(0, 1fr); } }
+.phase-head { display: grid; gap: 4px; align-content: start; }
+.phase-head .n { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; color: var(--ink-soft); }
+.phase-head h3 { font-size: 1.25rem; font-weight: 700; }
+.phase-head .done-stamp { justify-self: start; margin-top: 6px; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; color: var(--visa); border: 2px solid var(--visa); border-radius: 6px; padding: 2px 8px; transform: rotate(-4deg); }
+.items { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.item label { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; align-items: start; padding: 10px 12px; border-radius: 10px; cursor: pointer; }
+.item label:hover { background: var(--paper); }
+.item input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--visa); }
+.item .t { font-weight: 500; }
+.item .d { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 2px; }
+.item input:checked + span .t { text-decoration: line-through; text-decoration-color: var(--visa); color: var(--ink-soft); }
+.cpt-warn { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1.5px solid var(--stamp); border-radius: 12px; font-size: 0.92rem; }
+.cpt-warn b { color: var(--stamp); font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; white-space: nowrap; padding-top: 2px; }
+
 /* OPT calculator */
 .calc { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 32px; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
 @media (max-width: 820px) { .calc { grid-template-columns: minmax(0, 1fr); } }
@@ -273,6 +296,7 @@ footer a { color: var(--band-ink); }
     <a class="brand" href="#top" aria-label="the unwritten, home"><span class="wordmark">the unwritten</span><span class="wm-dot" aria-hidden="true"></span></a>
     <nav class="links" aria-label="Sections">
       <a href="#path">Work rules</a>
+      <a href="#cpt">CPT checklist</a>
       <a href="#opt">OPT dates</a>
       <a href="#timing">When to apply</a>
       <a href="#directory">Where to look</a>
@@ -328,6 +352,26 @@ footer a { color: var(--band-ink); }
       <div class="steps" role="tablist" aria-label="Work authorization stages" id="steps"></div>
       <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
       <p class="disclaimer"><b>NOT LEGAL ADVICE</b><span>Rules change and every case is different. Confirm with your DSO and the official sources: <a href="https://studyinthestates.dhs.gov" target="_blank" rel="noopener">Study in the States (DHS)</a> and <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">USCIS: OPT for F-1 students</a>.</span></p>
+    </div>
+  </section>
+
+  <section id="cpt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">CPT checklist</p>
+        <h2>Got an internship offer? Do these before day one</h2>
+        <p class="lede">Curricular Practical Training lets you work off campus during your degree, but only after your school approves it. Tick each step as you go. Your progress stays in this browser.</p>
+      </div>
+      <div class="cpt">
+        <div class="cpt-bar">
+          <p class="cpt-count" id="cpt-count" aria-live="polite"></p>
+          <div class="cpt-meter" aria-hidden="true"><span id="cpt-fill"></span></div>
+          <button class="btn" type="button" id="cpt-reset">Start over</button>
+        </div>
+        <div id="cpt-list"></div>
+        <p class="cpt-warn"><b>OPT WARNING</b><span>Twelve months or more of full-time CPT (more than 20 hours a week) ends your OPT eligibility at that degree level. Part-time CPT does not count against OPT.</span></p>
+      </div>
+      <p class="disclaimer"><b>YOUR SCHOOL DECIDES</b><span>Every school runs CPT its own way: forms, course credit, deadlines and processing time differ. Follow your international office’s instructions where they differ from this list.</span></p>
     </div>
   </section>
 
@@ -620,6 +664,57 @@ footer a { color: var(--band-ink); }
   });
   let start = 1; try { const v = parseInt(localStorage.getItem('poe-stage'), 10); if (v >= 0 && v < stages.length) start = v; } catch (e) {}
   showStage(start);
+
+  // CPT checklist
+  (() => {
+    const phases = [
+      { title: 'Before you accept', items: [
+        ['eligible', 'I have finished one full academic year in F-1 status', 'Some graduate programs that require an internship allow CPT from the first semester. Ask if yours does.'],
+        ['asked', 'I asked my international office how CPT works at my school', 'Ask which forms they need and how long approval usually takes.'],
+        ['employer', 'I told the employer I will use CPT and set a start date that allows time for approval', 'Employers who hire interns usually know CPT. A clear start date avoids last-minute stress.'] ] },
+      { title: 'Gather your documents', items: [
+        ['letter', 'An offer letter with the job title, duties, work address or remote location, start and end dates, and hours per week', 'Your DSO copies these details onto your I-20, so they must be exact.'],
+        ['course', 'I enrolled in the internship course or credit my school uses for CPT', 'CPT must be part of your curriculum. Many schools use a 0- or 1-credit internship course.'],
+        ['advisor', 'My faculty advisor or department approved the internship, if my school requires it', ''] ] },
+      { title: 'Get authorized', items: [
+        ['submitted', 'I submitted my CPT request to my DSO with all documents', ''],
+        ['i20', 'I received my updated I-20 showing the employer, the dates, and part-time or full-time CPT', 'The CPT authorization is on page 2 of the I-20.'],
+        ['match', 'I checked that the I-20 matches my offer letter exactly', 'Employer name, location and dates. Ask your DSO to fix any mistake before you start.'] ] },
+      { title: 'Before your first day', items: [
+        ['ssn', 'I applied for a Social Security number, if I don’t have one', 'Bring your passport, I-94 and the I-20 showing CPT to a Social Security office.'],
+        ['i9', 'I completed Form I-9 with my employer', 'Your passport, I-94 and CPT I-20 together prove you can work.'],
+        ['date', 'My first day is on or after the CPT start date on my I-20', 'Working even one day before the start date is unauthorized employment.'] ] },
+      { title: 'During the internship', items: [
+        ['changes', 'I tell my DSO before any change to employer, dates, hours or location', 'Extensions and changes need a new or updated authorization.'],
+        ['hours', 'I stay within my approved hours', 'Part-time CPT is 20 hours a week or less. Full-time is more than 20.'],
+        ['copies', 'I keep copies of my I-20, offer letter and pay stubs', 'You will need them for OPT, H-1B and green card applications later.'],
+        ['report', 'I completed the course requirements after the internship', 'Often a short report or a supervisor evaluation.'] ] }
+    ];
+    const total = phases.reduce((n, p) => n + p.items.length, 0);
+    let done = {};
+    try { done = JSON.parse(localStorage.getItem('ue-cpt') || '{}') || {}; } catch (e) { done = {}; }
+    const listEl = document.getElementById('cpt-list'), countEl = document.getElementById('cpt-count'), fillEl = document.getElementById('cpt-fill');
+    listEl.innerHTML = phases.map((p, i) => `
+      <div class="phase" data-phase="${i}">
+        <div class="phase-head"><span class="n">STEP ${i + 1} OF ${phases.length}</span><h3>${p.title}</h3><span class="done-stamp" hidden>DONE</span></div>
+        <ul class="items">${p.items.map(([id, t, d]) => `
+          <li class="item"><label for="cpt-${id}"><input type="checkbox" id="cpt-${id}" data-id="${id}"><span><span class="t">${t}</span>${d ? `<span class="d">${d}</span>` : ''}</span></label></li>`).join('')}
+        </ul>
+      </div>`).join('');
+    const boxes = [...listEl.querySelectorAll('input[type="checkbox"]')];
+    function update() {
+      const n = boxes.filter(b => b.checked).length;
+      countEl.textContent = n === total ? `All ${total} done` : `${n} of ${total} done`;
+      fillEl.style.width = (n / total * 100) + '%';
+      listEl.querySelectorAll('.phase').forEach(ph => { const bs = [...ph.querySelectorAll('input')]; ph.querySelector('.done-stamp').hidden = !bs.every(b => b.checked); });
+    }
+    boxes.forEach(b => {
+      b.checked = !!done[b.dataset.id];
+      b.addEventListener('change', () => { done[b.dataset.id] = b.checked; try { localStorage.setItem('ue-cpt', JSON.stringify(done)); } catch (e) {} update(); });
+    });
+    document.getElementById('cpt-reset').addEventListener('click', () => { done = {}; boxes.forEach(b => { b.checked = false; }); try { localStorage.removeItem('ue-cpt'); } catch (e) {} update(); });
+    update();
+  })();
 
   // OPT date calculator
   (() => {
