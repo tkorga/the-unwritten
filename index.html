@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A free guide for F-1 international students: work rules from CPT to H-1B, when to apply, where to look, and how to talk about sponsorship.">
+<title>the unwritten.</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: a passport "visa page" world — guilloche security print, entry stamps, MRZ code lines; one centered 1120px column, bands span full width. */
+:root {
+  --paper: #F2F5F8;
+  --page: #FFFFFF;
+  --ink: #13213A;
+  --ink-soft: #4A5870;
+  --line: #D6DEE8;
+  --visa: #0B7A78;
+  --visa-soft: #DDF1EF;
+  --stamp: #B8322A;
+  --seal: #B0841E;
+  --band: #13213A;
+  --band-ink: #E9EEF5;
+  --band-soft: #A9B6C8;
+  --font-display: 'Bricolage Grotesque', 'Inter', 'Segoe UI', Arial, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+  --radius: 14px;
+  --leaf: #5E8240;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0C1524; --page: #132036; --ink: #E7ECF3; --ink-soft: #A3B1C4; --line: #263652;
+    --visa: #43C6C0; --visa-soft: #133A40; --stamp: #FF7C70; --seal: #E2B14D;
+    --band: #08101C; --band-ink: #E7ECF3; --band-soft: #93A3B8; --leaf: #8DB56A; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0C1524; --page: #132036; --ink: #E7ECF3; --ink-soft: #A3B1C4; --line: #263652;
+  --visa: #43C6C0; --visa-soft: #133A40; --stamp: #FF7C70; --seal: #E2B14D;
+  --band: #08101C; --band-ink: #E7ECF3; --band-soft: #93A3B8; --leaf: #8DB56A; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--page); }
+a { color: var(--visa); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--visa); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.1; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--visa); }
+.lede { color: var(--ink-soft); font-size: 1.08rem; max-width: 62ch; }
+section { padding-block: 72px; }
+.sec-head { display: grid; gap: 12px; margin-bottom: 36px; }
+.sec-head h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 750; letter-spacing: -0.02em; }
+
+/* Header */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--page); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 20px; padding-block: 12px; }
+.brand { display: flex; align-items: baseline; gap: 6px; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-weight: 750; font-size: 1.15rem; }
+.wordmark { font-family: 'Plus Jakarta Sans', var(--font-display); font-weight: 800; font-size: 1.3rem; letter-spacing: -0.035em; color: var(--ink); line-height: 1; }
+.wm-dot { width: 0.42rem; height: 0.42rem; background: var(--leaf); align-self: flex-end; margin-bottom: 0.18rem; margin-left: -6px; }
+.brand-mark { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--stamp); color: var(--stamp); display: grid; place-items: center; font-family: var(--font-mono); font-size: 0.62rem; font-weight: 600; letter-spacing: 0.04em; transform: rotate(-12deg); }
+nav.links { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+nav.links a { color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; font-weight: 500; padding: 6px 10px; border-radius: 8px; }
+nav.links a:hover { color: var(--ink); background: var(--visa-soft); }
+@media (max-width: 760px) { nav.links { display: none; } }
+
+/* Hero */
+.hero { padding-block: 56px 72px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; }
+@media (max-width: 900px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } }
+.greet { font-family: var(--font-mono); font-size: 0.95rem; color: var(--ink-soft); display: flex; gap: 10px; align-items: baseline; min-height: 1.6em; }
+.greet b { color: var(--stamp); font-weight: 600; transition: opacity 300ms ease; }
+.greet .lang { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.1rem); font-weight: 780; letter-spacing: -0.03em; margin-top: 18px; }
+.hero h1 em { font-style: normal; color: var(--visa); }
+.hero .lede { margin-top: 20px; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 0.98rem; text-decoration: none; border: 1.5px solid var(--ink); color: var(--ink); background: transparent; cursor: pointer; font-family: var(--font-body); }
+.btn.primary { background: var(--ink); color: var(--page); }
+.btn:hover { transform: translateY(-1px); }
+.hero-note { margin-top: 22px; font-size: 0.88rem; color: var(--ink-soft); }
+
+/* Visa page card */
+.visa { position: relative; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 26px; overflow: hidden; box-shadow: 0 30px 60px -40px rgba(19,33,58,0.45); }
+.visa canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.55; pointer-events: none; }
+.visa > *:not(canvas) { position: relative; }
+.visa-top { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.12em; color: var(--ink-soft); text-transform: uppercase; }
+.visa-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 750; margin-top: 14px; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; margin-top: 18px; }
+.field small { display: block; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+.field span { font-family: var(--font-mono); font-weight: 600; font-size: 0.95rem; }
+.stamps { position: relative; height: 150px; margin-top: 14px; }
+.stamp { position: absolute; border: 2.5px solid var(--stamp); color: var(--stamp); border-radius: 10px; padding: 8px 14px; font-family: var(--font-mono); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; line-height: 1.3; text-align: center; background: color-mix(in srgb, var(--page) 70%, transparent); animation: thunk 520ms cubic-bezier(.2,1.4,.4,1) both; }
+.stamp small { display: block; font-size: 0.62rem; letter-spacing: 0.1em; opacity: 0.85; }
+.stamp.round { border-radius: 50%; width: 112px; height: 112px; display: grid; place-content: center; padding: 6px; }
+.stamp.teal { border-color: var(--visa); color: var(--visa); }
+.stamp.gold { border-color: var(--seal); color: var(--seal); }
+@keyframes thunk { from { opacity: 0; transform: var(--r) scale(1.5); } to { opacity: 1; transform: var(--r) scale(1); } }
+.stamp { transform: var(--r); }
+@media (prefers-reduced-motion: reduce) { .stamp { animation: none; } .greet b { transition: none; } }
+.mrz { margin-top: 16px; padding-top: 12px; border-top: 1px dashed var(--line); font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.18em; color: var(--ink-soft); overflow-wrap: anywhere; line-height: 1.5; }
+
+/* Path / timeline */
+.path { background: var(--page); border-block: 1px solid var(--line); }
+.steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+.step { text-align: left; background: var(--paper); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 16px; cursor: pointer; font-family: var(--font-body); color: var(--ink); display: grid; gap: 6px; }
+.step .n { font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-soft); letter-spacing: 0.1em; }
+.step strong { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+.step .when { font-size: 0.85rem; color: var(--ink-soft); }
+.step[aria-selected="true"] { border-color: var(--visa); background: var(--visa-soft); }
+.detail { margin-top: 18px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 32px; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+@media (max-width: 760px) { .detail { grid-template-columns: minmax(0, 1fr); } }
+.detail h3 { font-size: 1.7rem; font-weight: 750; }
+.detail .sum { color: var(--ink-soft); margin-top: 10px; }
+.detail ul { margin: 0; padding-left: 1.1em; display: grid; gap: 10px; }
+.detail .who { margin-top: 16px; display: inline-block; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em; padding: 5px 10px; border-radius: 8px; background: var(--page); border: 1px solid var(--line); }
+.disclaimer { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 10px; align-items: flex-start; }
+.disclaimer b { color: var(--stamp); font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; border: 1.5px solid var(--stamp); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
+
+/* Calendar strip */
+.season { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; margin-top: 8px; }
+.month { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-soft); text-align: center; letter-spacing: 0.06em; }
+.bar { grid-row: auto; height: 34px; border-radius: 8px; display: flex; align-items: center; padding: 0 10px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar.a { background: var(--visa); color: var(--page); }
+.bar.b { background: var(--visa-soft); color: var(--ink); border: 1px solid var(--visa); }
+.bar.c { background: transparent; color: var(--stamp); border: 1.5px dashed var(--stamp); }
+.season-wrap { overflow-x: auto; }
+.season-inner { min-width: 640px; }
+.season-legend { margin-top: 14px; color: var(--ink-soft); font-size: 0.9rem; }
+
+/* Directory */
+.tools { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 22px; }
+.search { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; background: var(--page); border: 1.5px solid var(--line); border-radius: 999px; padding: 10px 16px; }
+.search input { border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; width: 100%; }
+.search:focus-within { border-color: var(--visa); }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { font: inherit; font-size: 0.88rem; font-weight: 500; padding: 7px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--page); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.card { background: var(--page); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.card h3 { font-size: 1.12rem; font-weight: 700; }
+.card .org { font-size: 0.88rem; color: var(--ink-soft); }
+.card p { font-size: 0.93rem; color: var(--ink-soft); }
+.tag { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; border: 1.5px solid currentColor; white-space: nowrap; transform: rotate(-3deg); }
+.tag.tech { color: var(--visa); } .tag.finance { color: var(--seal); } .tag.research { color: var(--stamp); }
+.tag.boards { color: var(--ink-soft); } .tag.sponsor { color: var(--visa); } .tag.official { color: var(--stamp); }
+.card a.go { margin-top: auto; font-weight: 600; font-size: 0.92rem; text-decoration: none; }
+.card a.go:hover { text-decoration: underline; }
+.empty { padding: 30px; text-align: center; color: var(--ink-soft); border: 1.5px dashed var(--line); border-radius: var(--radius); }
+.dir-note { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); }
+
+/* Tips band */
+.band { background: var(--band); color: var(--band-ink); }
+.band .eyebrow { color: var(--seal); }
+.band .lede { color: var(--band-soft); }
+.tips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
+@media (max-width: 760px) { .tips { grid-template-columns: minmax(0, 1fr); } }
+.tip h3 { font-size: 1.3rem; font-weight: 700; display: flex; gap: 12px; align-items: baseline; }
+.tip h3 span { font-family: var(--font-mono); font-size: 0.8rem; color: var(--seal); }
+.tip p { color: var(--band-soft); margin-top: 8px; }
+.script { margin-top: 12px; font-family: var(--font-mono); font-size: 0.86rem; line-height: 1.55; background: color-mix(in srgb, var(--band-ink) 8%, transparent); border-left: 3px solid var(--seal); padding: 12px 14px; border-radius: 0 10px 10px 0; color: var(--band-ink); }
+
+/* Glossary */
+.gloss { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.term { padding: 18px 16px 18px 0; border-bottom: 1px solid var(--line); display: grid; gap: 4px; }
+.term dt { font-family: var(--font-mono); font-weight: 600; color: var(--visa); letter-spacing: 0.04em; }
+.term dd { margin: 0; font-size: 0.93rem; color: var(--ink-soft); }
+
+/* FAQ */
+.faq { display: grid; gap: 10px; max-width: 820px; }
+details { background: var(--page); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 20px; }
+summary { cursor: pointer; font-weight: 600; padding: 14px 0; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-family: var(--font-mono); color: var(--visa); font-size: 1.2rem; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { padding-bottom: 16px; color: var(--ink-soft); }
+
+/* Contribute */
+.contribute { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 32px; }
+@media (max-width: 760px) { .contribute { grid-template-columns: minmax(0, 1fr); } }
+.contribute h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 750; }
+.copyrow { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.copyrow code { font-family: var(--font-mono); background: var(--paper); border: 1px solid var(--line); padding: 10px 14px; border-radius: 10px; user-select: all; }
+.copied { font-size: 0.85rem; color: var(--visa); min-height: 1.4em; }
+
+footer { background: var(--band); color: var(--band-soft); padding-block: 40px; }
+footer .wrap { display: grid; gap: 14px; }
+footer .mrz { color: var(--band-soft); border-top-color: color-mix(in srgb, var(--band-soft) 30%, transparent); margin-top: 0; padding-top: 0; border-top: 0; }
+footer p { font-size: 0.88rem; max-width: 80ch; }
+footer a { color: var(--band-ink); }
+</style>
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} [hidden]{display:none!important} img{max-width:100%}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="the unwritten, home"><span class="wordmark">the unwritten</span><span class="wm-dot" aria-hidden="true"></span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#path">Work rules</a>
+      <a href="#timing">When to apply</a>
+      <a href="#directory">Where to look</a>
+      <a href="#tips">Tips</a>
+      <a href="#glossary">Glossary</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
+        <h1>Internships and jobs for students on an <em>F-1 visa</em>.</h1>
+        <p class="lede">A free guide for international students in the U.S.: the work rules that come with your visa, when to apply, where the open doors are, and how to talk about sponsorship with confidence.</p>
+        <div class="ctas">
+          <a class="btn primary" href="#directory">Find where to look →</a>
+          <a class="btn" href="#path">Know your work rules</a>
+        </div>
+        <p class="hero-note">Made by international students, for international students. Not legal advice: your school’s DSO has the final word.</p>
+      </div>
+
+      <div class="visa" aria-label="Illustration of a visa page with entry stamps">
+        <canvas id="guilloche" aria-hidden="true"></canvas>
+        <div class="visa-top"><span>United States · Student</span><span>Page 07</span></div>
+        <p class="visa-title">Work authorization</p>
+        <div class="fields">
+          <div class="field"><small>Status</small><span>F-1 STUDENT</span></div>
+          <div class="field"><small>On campus</small><span>≤ 20 HRS / WEEK</span></div>
+          <div class="field"><small>Internships</small><span>CPT</span></div>
+          <div class="field"><small>After graduation</small><span>OPT → STEM OPT</span></div>
+        </div>
+        <div class="stamps" aria-hidden="true">
+          <div class="stamp" style="--r: rotate(-9deg); left: 2%; top: 14px; animation-delay: 250ms;">CPT approved<small>Internship · Summer</small></div>
+          <div class="stamp round teal" style="--r: rotate(8deg); left: 40%; top: 6px; animation-delay: 520ms;">OPT<small>12 months</small></div>
+          <div class="stamp gold" style="--r: rotate(-4deg); right: 2%; top: 64px; animation-delay: 780ms;">STEM OPT<small>+24 months</small></div>
+        </div>
+        <p class="mrz">F1&lt;STUDENT&lt;&lt;INTERNSHIPS&lt;&lt;CPT&lt;OPT&lt;&lt;&lt;&lt;<br>OPEN&lt;DOORS&lt;&lt;ARE&lt;FOUND&lt;NOT&lt;GIVEN&lt;&lt;&lt;&lt;</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="path" id="path">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Your work-authorization path</p>
+        <h2>Five stages, from your first campus job to a work visa</h2>
+        <p class="lede">Each stage has its own rules and paperwork. Choose one to see what it allows and what to ask your Designated School Official (DSO).</p>
+      </div>
+      <div class="steps" role="tablist" aria-label="Work authorization stages" id="steps"></div>
+      <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
+      <p class="disclaimer"><b>NOT LEGAL ADVICE</b><span>Rules change and every case is different. Confirm with your DSO and the official sources: <a href="https://studyinthestates.dhs.gov" target="_blank" rel="noopener">Study in the States (DHS)</a> and <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">USCIS: OPT for F-1 students</a>.</span></p>
+    </div>
+  </section>
+
+  <section id="timing">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">When to apply</p>
+        <h2>Summer internships are decided in the fall</h2>
+        <p class="lede">Many of the companies that hire international interns recruit early. A typical year looks like this; individual programs vary.</p>
+      </div>
+      <div class="season-wrap">
+        <div class="season-inner">
+          <div class="season" aria-hidden="true">
+            <span class="month">AUG</span><span class="month">SEP</span><span class="month">OCT</span><span class="month">NOV</span><span class="month">DEC</span><span class="month">JAN</span><span class="month">FEB</span><span class="month">MAR</span><span class="month">APR</span><span class="month">MAY</span><span class="month">JUN</span><span class="month">JUL</span>
+          </div>
+          <div class="season" style="margin-top:10px;">
+            <div class="bar a" style="grid-column: 1 / span 4;">Big tech &amp; finance internships open</div>
+            <div class="bar b" style="grid-column: 4 / span 4;">Summer research deadlines</div>
+            <div class="bar c" style="grid-column: 8 / span 3;">Late openings</div>
+            <div class="bar a" style="grid-column: 10 / span 3;">Internship (CPT)</div>
+          </div>
+          <div class="season" style="margin-top:6px;">
+            <div class="bar b" style="grid-column: 2 / span 3;">Ask your DSO about CPT</div>
+            <div class="bar c" style="grid-column: 7 / span 4;">Graduating? OPT filing window opens 90 days before</div>
+          </div>
+        </div>
+      </div>
+      <p class="season-legend">Start your résumé in the summer, apply from August, and talk to your international office before you accept an offer, so CPT is approved before your start date.</p>
+    </div>
+  </section>
+
+  <section id="directory" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Where to look</p>
+        <h2>Places that work for international students</h2>
+        <p class="lede">Employers that regularly hire F-1 interns, tools that filter by citizenship or sponsorship, and the official sources. Always confirm eligibility on the posting itself.</p>
+      </div>
+      <div class="tools">
+        <label class="search" for="q"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Search by name, field or keyword" autocomplete="off"></label>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="dir-note" id="count"></p>
+    </div>
+  </section>
+
+  <section class="band" id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Application tips</p>
+        <h2>What international applicants should do differently</h2>
+        <p class="lede">The basics apply to everyone. These are the parts that change when you are on an F-1.</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <h3><span>01</span>Answer the sponsorship question honestly</h3>
+          <p>Most applications ask whether you need sponsorship now or in the future. Answer truthfully, then make it easy for the employer by explaining what you already have.</p>
+          <p class="script">“I’m on an F-1 visa. For this internship I’d use CPT, which my school authorizes at no cost to you. After graduation I’m eligible for OPT, and STEM OPT if the role qualifies.”</p>
+        </div>
+        <div class="tip">
+          <h3><span>02</span>Translate your experience</h3>
+          <p>Recruiters may not know your school, your national exams or your grading scale. Name what an organization does in a few words, convert grades or explain them, and lead with results anyone can read.</p>
+        </div>
+        <div class="tip">
+          <h3><span>03</span>Use the U.S. résumé format</h3>
+          <p>One page, no photo, no date of birth, no marital status. Put your U.S. phone number and email first. Your visa status does not belong on the résumé.</p>
+        </div>
+        <div class="tip">
+          <h3><span>04</span>Turn your background into a strength</h3>
+          <p>Languages, adapting to a new country, and work across cultures are real skills. Name them with specific examples instead of calling yourself “adaptable.”</p>
+        </div>
+        <div class="tip">
+          <h3><span>05</span>Ask recommenders early</h3>
+          <p>Give them at least three weeks, your résumé, the program description and one paragraph on what you want them to highlight. Send a short reminder a week before the deadline.</p>
+        </div>
+        <div class="tip">
+          <h3><span>06</span>Get CPT approved before you start</h3>
+          <p>An offer is not permission to work. Ask your DSO how long CPT takes at your school, share the timeline with your manager, and do not begin until your updated I-20 shows the approval.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="glossary">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Glossary</p>
+        <h2>Terms you will see in every email from your international office</h2>
+      </div>
+      <dl class="gloss" id="gloss"></dl>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Questions students ask</p>
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="contribute">
+        <div>
+          <p class="eyebrow">Add to the list</p>
+          <h2>Know a program that welcomed you?</h2>
+          <p class="lede" style="margin-top:10px;">Send the program name, the link, and whether it accepted F-1 students. Every addition helps the next student find an open door faster.</p>
+        </div>
+        <div style="display:grid; gap:10px;">
+          <div class="copyrow"><code id="email">[your-email@example.com]</code><button class="btn" id="copyBtn" type="button">Copy email</button></div>
+          <p class="copied" id="copied" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="mrz">P&lt;F1&lt;THE&lt;UNWRITTEN&lt;&lt;FOR&lt;INTERNATIONAL&lt;STUDENTS&lt;&lt;&lt;&lt;&lt;&lt;<br>NOT&lt;LEGAL&lt;ADVICE&lt;&lt;ASK&lt;YOUR&lt;DSO&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</p>
+    <p>the unwritten. is an independent student project. It is not affiliated with any university, employer or government agency. Information here is general guidance; confirm every decision with your Designated School Official and the official sources linked above.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // Greetings carousel
+  const greetings = [
+    ["Welcome", "English"], ["እንኳን ደህና መጡ", "Amharic"], ["Karibu", "Swahili"], ["Bienvenue", "French"],
+    ["欢迎", "Chinese"], ["स्वागत है", "Hindi"], ["أهلاً وسهلاً", "Arabic"], ["Bienvenido", "Spanish"],
+    ["Akwaaba", "Twi"], ["환영합니다", "Korean"], ["Bem-vindo", "Portuguese"], ["Selamat datang", "Malay"]
+  ];
+  const gw = document.getElementById('greetWord'), gl = document.getElementById('greetLang');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let gi = 0;
+  setInterval(() => {
+    gi = (gi + 1) % greetings.length;
+    if (reduce) { gw.textContent = greetings[gi][0]; gl.textContent = greetings[gi][1]; return; }
+    gw.style.opacity = 0;
+    setTimeout(() => { gw.textContent = greetings[gi][0]; gl.textContent = greetings[gi][1]; gw.style.opacity = 1; }, 300);
+  }, 2600);
+
+  // Guilloche security print
+  const cv = document.getElementById('guilloche');
+  function drawGuilloche() {
+    const r = cv.getBoundingClientRect(); if (!r.width) return;
+    const dpr = window.devicePixelRatio || 1;
+    cv.width = r.width * dpr; cv.height = r.height * dpr;
+    const c = cv.getContext('2d'); c.scale(dpr, dpr);
+    const css = getComputedStyle(document.documentElement);
+    const col = css.getPropertyValue('--visa').trim() || '#0B7A78';
+    const col2 = css.getPropertyValue('--seal').trim() || '#B0841E';
+    const cx = r.width * 0.82, cy = r.height * 0.2;
+    [[col, 120, 47, 60, 0.22], [col2, 90, 31, 44, 0.18], [col, 160, 61, 90, 0.12]].forEach(([color, R, rr, d, a]) => {
+      c.strokeStyle = color; c.globalAlpha = a; c.lineWidth = 0.8; c.beginPath();
+      for (let t = 0; t <= Math.PI * 2 * rr; t += 0.02) {
+        const x = cx + (R - rr) * Math.cos(t) + d * Math.cos(((R - rr) / rr) * t);
+        const y = cy + (R - rr) * Math.sin(t) - d * Math.sin(((R - rr) / rr) * t);
+        t === 0 ? c.moveTo(x, y) : c.lineTo(x, y);
+      }
+      c.stroke();
+    });
+    c.globalAlpha = 0.10; c.strokeStyle = col; c.lineWidth = 0.6;
+    for (let k = 0; k < 14; k++) {
+      c.beginPath();
+      for (let x = 0; x <= r.width; x += 4) {
+        const y = r.height * 0.62 + k * 7 + Math.sin(x / 26 + k * 0.6) * 9;
+        x === 0 ? c.moveTo(x, y) : c.lineTo(x, y);
+      }
+      c.stroke();
+    }
+  }
+  drawGuilloche();
+  window.addEventListener('resize', drawGuilloche);
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', drawGuilloche);
+  new MutationObserver(drawGuilloche).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  if (document.fonts) document.fonts.ready.then(drawGuilloche);
+
+  // Work authorization stages
+  const stages = [
+    { name: "On campus", when: "From day one", title: "On-campus jobs",
+      sum: "Work for your school, such as library, dining, IT help desk or a professor’s lab, without any application to the government.",
+      points: ["Up to 20 hours a week while classes are in session.", "Full-time during official school breaks and summer vacation.", "You can apply for a Social Security number once you have a job offer and a letter from your school.", "Paid research assistant roles in your department usually count as on-campus work."],
+      who: "Authorized by: your F-1 status" },
+    { name: "CPT", when: "During your degree", title: "Curricular Practical Training",
+      sum: "Off-campus internships and co-ops that are part of your degree program, approved by your DSO.",
+      points: ["Usually available after one full academic year of study; some graduate programs allow it sooner.", "Must be tied to your curriculum, often through a course or credit.", "Approved for a specific employer and dates, printed on your updated I-20.", "Part-time or full-time. Twelve months or more of full-time CPT removes your OPT eligibility; part-time CPT does not."],
+      who: "Authorized by: your DSO" },
+    { name: "OPT", when: "Usually after graduation", title: "Optional Practical Training",
+      sum: "Up to 12 months of work in your field of study, most often used right after you finish your degree.",
+      points: ["File Form I-765 with USCIS as early as 90 days before your program end date and no later than 60 days after.", "You need the EAD card in hand before your first day of work.", "The job must relate to your major. It does not have to be the same employer each time.", "You may have up to 90 days of unemployment in total during OPT."],
+      who: "Authorized by: USCIS (after DSO recommendation)" },
+    { name: "STEM OPT", when: "After OPT", title: "STEM OPT extension",
+      sum: "Twenty-four more months of work for graduates of degrees on the STEM Designated Degree Program List.",
+      points: ["Your employer must use E-Verify.", "You and your employer complete a Form I-983 training plan.", "Apply before your current OPT ends.", "The total unemployment allowance grows to 150 days across OPT and STEM OPT."],
+      who: "Authorized by: USCIS" },
+    { name: "H-1B", when: "Longer term", title: "H-1B specialty occupation",
+      sum: "A work visa your employer sponsors for a role that needs at least a bachelor’s degree in a specific field.",
+      points: ["Most employers enter an annual lottery, with registration each March.", "Universities and some affiliated nonprofit and research organizations are cap-exempt and can file at any time of year.", "If your employer files on time, the cap-gap rule can keep your OPT valid while the H-1B petition is pending.", "Search which companies have sponsored before with the USCIS H-1B Employer Data Hub."],
+      who: "Sponsored by: your employer" }
+  ];
+  const stepsEl = document.getElementById('steps'), detailEl = document.getElementById('detail');
+  function showStage(i) {
+    [...stepsEl.children].forEach((b, j) => { b.setAttribute('aria-selected', String(i === j)); b.tabIndex = i === j ? 0 : -1; });
+    const s = stages[i];
+    detailEl.innerHTML = `<div><p class="eyebrow">Stage ${i + 1} of 5</p><h3 style="margin-top:8px;">${s.title}</h3><p class="sum">${s.sum}</p><span class="who">${s.who}</span></div><ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>`;
+    try { localStorage.setItem('poe-stage', i); } catch (e) {}
+  }
+  stages.forEach((s, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'step'; b.setAttribute('role', 'tab'); b.id = 'stage-' + i;
+    b.innerHTML = `<span class="n">STAGE ${String(i + 1).padStart(2, '0')}</span><strong>${s.name}</strong><span class="when">${s.when}</span>`;
+    b.addEventListener('click', () => showStage(i));
+    b.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        const n = (i + (e.key === 'ArrowRight' ? 1 : stages.length - 1)) % stages.length;
+        showStage(n); stepsEl.children[n].focus();
+      }
+    });
+    stepsEl.appendChild(b);
+  });
+  let start = 1; try { const v = parseInt(localStorage.getItem('poe-stage'), 10); if (v >= 0 && v < stages.length) start = v; } catch (e) {}
+  showStage(start);
+
+  // Directory
+  const cats = { all: "All", tech: "Tech internships", finance: "Finance & business", research: "Research", boards: "Job boards & tools", sponsor: "Sponsorship research", official: "Official guidance" };
+  const items = [
+    { c: "tech", name: "Software engineering & STEP internships", org: "Google", note: "STEP is for first- and second-year undergraduates; SWE internships for later years.", url: "https://careers.google.com", kw: "software engineering students" },
+    { c: "tech", name: "Explore & software engineering internships", org: "Microsoft", note: "Explore is a rotational program for early undergraduates.", url: "https://careers.microsoft.com", kw: "software program manager" },
+    { c: "tech", name: "Software development engineer internships", org: "Amazon", note: "Also posts data, product and operations internships.", url: "https://www.amazon.jobs", kw: "sde data product" },
+    { c: "tech", name: "Software engineering internships", org: "Meta", note: "Engineering, data science and research internships.", url: "https://www.metacareers.com", kw: "software data science research" },
+    { c: "tech", name: "Engineering & machine learning internships", org: "Apple", note: "Hardware, software and AI/ML internship listings.", url: "https://jobs.apple.com", kw: "hardware software ai ml machine learning" },
+    { c: "finance", name: "Software & analytics internships", org: "Bloomberg", note: "Engineering and analytics roles in financial technology.", url: "https://www.bloomberg.com/careers", kw: "finance data engineering" },
+    { c: "finance", name: "Trading, research & software internships", org: "Jane Street", note: "Quantitative trading and software roles; no finance background required.", url: "https://www.janestreet.com/join-jane-street/", kw: "quant trading software" },
+    { c: "finance", name: "Quantitative & developer internships", org: "Akuna Capital", note: "Options trading firm hiring developers and quants.", url: "https://akunacapital.com/careers", kw: "quant developer trading" },
+    { c: "research", name: "Research in your own department", org: "Your college", note: "Paid lab positions at your school count as on-campus work. Ask professors directly and early.", url: "", kw: "lab assistant on campus stem" },
+    { c: "research", name: "Pathways to Science", org: "Institute for Broadening Participation", note: "Large database of research programs with a filter for programs open to non-U.S. citizens.", url: "https://www.pathwaystoscience.org", kw: "summer research reu stem health" },
+    { c: "boards", name: "Handshake", org: "Career platform", note: "Most U.S. colleges use it. Filter postings by work authorization.", url: "https://joinhandshake.com", kw: "jobs internships career fair" },
+    { c: "boards", name: "Simplify internship lists", org: "SimplifyJobs on GitHub", note: "Crowd-updated tech internship lists that flag roles that don’t sponsor.", url: "https://github.com/SimplifyJobs", kw: "tech software github list" },
+    { c: "boards", name: "Interstride", org: "Career platform for international students", note: "Job search, visa insights and employer sponsorship history; many schools provide free access.", url: "https://www.interstride.com", kw: "international visa jobs" },
+    { c: "boards", name: "GoinGlobal", org: "Career guides & H-1B employer lists", note: "Country guides and lists of employers that filed H-1B petitions; often free through your career center.", url: "https://www.goinglobal.com", kw: "h1b employer lists guides" },
+    { c: "boards", name: "LinkedIn Jobs", org: "LinkedIn", note: "Search “visa sponsorship” or “OPT” in the keywords and message alumni from your country.", url: "https://www.linkedin.com/jobs", kw: "networking alumni jobs" },
+    { c: "sponsor", name: "H-1B Employer Data Hub", org: "USCIS", note: "Official data on which employers filed H-1B petitions, by year, state and city.", url: "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub", kw: "h1b sponsor data official" },
+    { c: "sponsor", name: "MyVisaJobs", org: "Visa data site", note: "Sponsorship history and salary data built from public filings.", url: "https://www.myvisajobs.com", kw: "h1b green card salary sponsor" },
+    { c: "sponsor", name: "Cap-exempt employers", org: "Universities & research institutes", note: "Universities and affiliated research organizations can sponsor H-1B outside the lottery.", url: "", kw: "university research lottery cap exempt" },
+    { c: "official", name: "Study in the States", org: "U.S. Department of Homeland Security", note: "Official guidance on F-1 status, CPT, OPT and STEM OPT.", url: "https://studyinthestates.dhs.gov", kw: "official sevp f1 rules" },
+    { c: "official", name: "OPT for F-1 students", org: "USCIS", note: "Eligibility, filing windows and Form I-765 instructions.", url: "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students", kw: "official opt i-765 ead" },
+    { c: "official", name: "Your international student office", org: "Your DSO", note: "The only person who can authorize CPT and recommend OPT. Visit before you accept an offer.", url: "", kw: "dso cpt opt advice" }
+  ];
+  const chipsEl = document.getElementById('chips'), gridEl = document.getElementById('grid'), qEl = document.getElementById('q'), countEl = document.getElementById('count');
+  let cat = 'all';
+  try { const v = localStorage.getItem('poe-cat'); if (v && cats[v]) cat = v; } catch (e) {}
+  Object.entries(cats).forEach(([k, label]) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = label; b.dataset.k = k;
+    b.addEventListener('click', () => { cat = k; try { localStorage.setItem('poe-cat', k); } catch (e) {} render(); });
+    chipsEl.appendChild(b);
+  });
+  const esc = s => s.replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+  function render() {
+    [...chipsEl.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === cat)));
+    const q = qEl.value.trim().toLowerCase();
+    const list = items.filter(it => (cat === 'all' || it.c === cat) && (!q || (it.name + ' ' + it.org + ' ' + it.note + ' ' + it.kw).toLowerCase().includes(q)));
+    gridEl.innerHTML = list.length ? list.map(it => `
+      <article class="card">
+        <div class="card-top"><div><h3>${esc(it.name)}</h3><p class="org">${esc(it.org)}</p></div><span class="tag ${it.c}">${esc(cats[it.c].split(' ')[0])}</span></div>
+        <p>${esc(it.note)}</p>
+        ${it.url ? `<a class="go" href="${it.url}" target="_blank" rel="noopener">Visit ${esc(new URL(it.url).hostname.replace('www.', ''))} ↗</a>` : `<span class="go" style="color:var(--ink-soft); font-size:0.88rem;">Ask in person</span>`}
+      </article>`).join('') : `<p class="empty">Nothing matches “${esc(qEl.value)}”. Try a broader word, such as “data” or “research”.</p>`;
+    countEl.textContent = `Showing ${list.length} of ${items.length}. Eligibility changes every year, so confirm F-1 eligibility on each posting before you apply.`;
+  }
+  qEl.addEventListener('input', render);
+  render();
+
+  // Glossary
+  const terms = [
+    ["DSO", "Designated School Official. The person at your international office who manages your SEVIS record and authorizes CPT."],
+    ["I-20", "Your Certificate of Eligibility. CPT approvals and OPT recommendations are printed on it."],
+    ["SEVIS", "The government database that tracks your F-1 status, address and employment."],
+    ["CPT", "Curricular Practical Training: off-campus work that is part of your degree, approved by your DSO."],
+    ["OPT", "Optional Practical Training: up to 12 months of work in your field, approved by USCIS."],
+    ["STEM OPT", "A 24-month OPT extension for graduates of STEM-designated degree programs."],
+    ["EAD", "Employment Authorization Document: the card that proves your OPT is approved. Don’t start work without it."],
+    ["I-765", "The USCIS form you file to apply for OPT and STEM OPT."],
+    ["I-983", "The training plan you and your employer sign for STEM OPT."],
+    ["E-Verify", "A federal system employers use to confirm work eligibility. Required for STEM OPT employers."],
+    ["Cap-gap", "A rule that can keep your OPT valid while your employer’s H-1B petition is pending."],
+    ["SSN", "Social Security number. You need it for payroll; apply once you have a job offer."]
+  ];
+  document.getElementById('gloss').innerHTML = terms.map(([t, d]) => `<div class="term"><dt>${t}</dt><dd>${d}</dd></div>`).join('');
+
+  // FAQ
+  const faqs = [
+    ["Can I do an unpaid internship off campus?", "Unpaid does not mean unauthorized. Most schools treat an off-campus internship related to your field as requiring CPT, paid or not. Ask your DSO before you agree to start."],
+    ["When can I start CPT?", "Many schools require one full academic year in status first. Some graduate programs with required internships allow CPT from the first semester. Your school sets the process and timeline."],
+    ["Does CPT use up my OPT?", "Part-time CPT does not affect OPT. Twelve months or more of full-time CPT makes you ineligible for OPT at that degree level."],
+    ["Can I start working while my OPT application is pending?", "No. You can begin only after the EAD is approved and the start date on it has arrived."],
+    ["Should I mention my visa on my résumé?", "No. Leave it off the résumé and answer the sponsorship question on the application honestly. Many students mention CPT or OPT eligibility in the cover letter or interview."],
+    ["How do I find employers that sponsor?", "Search the USCIS H-1B Employer Data Hub for past sponsors, check whether an employer is cap-exempt, and ask alumni from your country where they work."]
+  ];
+  document.getElementById('faqList').innerHTML = faqs.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+  // Copy email
+  const copyBtn = document.getElementById('copyBtn'), copied = document.getElementById('copied'), email = document.getElementById('email');
+  copyBtn.addEventListener('click', () => {
+    const text = email.textContent;
+    const fallback = () => { const r = document.createRange(); r.selectNodeContents(email); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copied.textContent = 'Selected. Press Ctrl+C or ⌘C to copy.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => { copied.textContent = 'Copied to clipboard.'; }, fallback);
+    } else fallback();
+  });
+})();
+</script>
+</body>
+</html>
