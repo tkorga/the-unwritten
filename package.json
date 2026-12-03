@@ -1,0 +1,9 @@
+{
+  "name": "the-unwritten-careers",
+  "private": true,
+  "type": "module",
+  "description": "Static site for The Unwritten Careers, served by GitHub Pages. No build step.",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}

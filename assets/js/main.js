@@ -1,0 +1,30 @@
+// Entry point: starts each feature. Each module owns one section of the page.
+import * as menu from './menu.js';
+import * as welcome from './welcome.js';
+import * as guilloche from './guilloche.js';
+import * as stages from './stages.js';
+import * as cpt from './cpt.js';
+import * as opt from './opt.js';
+import * as opportunities from './opportunities.js';
+import * as directory from './directory.js';
+import * as glossary from './glossary.js';
+import * as faq from './faq.js';
+import * as suggest from './suggest.js';
+
+// One failing feature should not stop the others.
+function start(name, fn) {
+  try { fn(); } catch (err) { console.error(`[${name}] failed to start`, err); }
+}
+
+[['menu', menu], ['welcome', welcome], ['guilloche', guilloche], ['stages', stages], ['cpt', cpt], ['opt', opt],
+ ['directory', directory], ['glossary', glossary], ['faq', faq], ['suggest', suggest]]
+  .forEach(([name, mod]) => start(name, () => mod.init()));
+
+fetch('data/opportunities.json')
+  .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); })
+  .then(data => start('opportunities', () => opportunities.init(data)))
+  .catch(err => {
+    console.error('[opportunities] could not load data', err);
+    const list = document.getElementById('olist');
+    if (list) list.innerHTML = '<li class="orow"><p class="ometa">The opportunity list could not load. Refresh the page to try again.</p></li>';
+  });
