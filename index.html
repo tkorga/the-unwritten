@@ -78,10 +78,21 @@ header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; 
 .wordmark { font-family: 'Plus Jakarta Sans', var(--font-display); font-weight: 800; font-size: 1.3rem; letter-spacing: -0.035em; color: var(--ink); line-height: 1; }
 .wm-dot { width: 0.42rem; height: 0.42rem; background: var(--leaf); align-self: flex-end; margin-bottom: 0.18rem; margin-left: -6px; }
 .brand-mark { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--stamp); color: var(--stamp); display: grid; place-items: center; font-family: var(--font-mono); font-size: 0.62rem; font-weight: 600; letter-spacing: 0.04em; transform: rotate(-12deg); }
-nav.links { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
-nav.links a { color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; font-weight: 500; padding: 6px 10px; border-radius: 8px; }
-nav.links a:hover { color: var(--ink); background: var(--visa-soft); }
-@media (max-width: 760px) { nav.links { display: none; } }
+.menu-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 10px; font: inherit; font-weight: 600; font-size: 0.95rem; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.menu-btn:hover, .menu-btn[aria-expanded="true"] { border-color: var(--ink); }
+.menu-icon { display: grid; gap: 4px; width: 16px; }
+.menu-icon span { display: block; height: 2px; background: currentColor; border-radius: 2px; transition: transform 200ms ease, opacity 200ms ease; }
+.menu-btn[aria-expanded="true"] .menu-icon span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] .menu-icon span:nth-child(2) { opacity: 0; }
+.menu-btn[aria-expanded="true"] .menu-icon span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+@media (prefers-reduced-motion: reduce) { .menu-icon span { transition: none; } }
+.menu-panel { border-top: 1px solid var(--line); background: var(--page); box-shadow: 0 24px 40px -30px rgba(19,33,58,0.45); max-height: calc(100vh - 70px); overflow-y: auto; }
+.top .menu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 24px 40px; padding-block: 24px 28px; }
+@media (max-width: 760px) { .top .menu-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; } }
+.menu-group { display: grid; gap: 2px; align-content: start; }
+.menu-h { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--visa); margin-bottom: 6px; }
+.menu-group a { color: var(--ink); text-decoration: none; font-weight: 500; padding: 8px 10px; margin-inline: -10px; border-radius: 8px; }
+.menu-group a:hover { background: var(--visa-soft); }
 
 /* Hero */
 .hero { padding-block: 56px 72px; }
@@ -329,19 +340,36 @@ footer a { color: var(--band-ink); }
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="the unwritten, home"><span class="wordmark">the unwritten</span><span class="wm-dot" aria-hidden="true"></span></a>
-    <nav class="links" aria-label="Sections">
-      <a href="#path">Work rules</a>
-      <a href="#cpt">CPT</a>
-      <a href="#opt">OPT dates</a>
-      <a href="#timing">Timing</a>
-      <a href="#opportunities">Opportunities</a>
-      <a href="#directory">Where to look</a>
-      <a href="#sponsor">Sponsorship</a>
-      <a href="#tips">Tips</a>
-      <a href="#faq">FAQ</a>
-      <a href="#about">About</a>
-    </nav>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">
+      <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu
+    </button>
   </div>
+  <nav class="menu-panel" id="menuPanel" aria-label="Site menu" hidden>
+    <div class="wrap menu-grid">
+      <div class="menu-group">
+        <p class="menu-h">Your work rules</p>
+        <a href="#path">Work rules, CPT to H-1B</a>
+        <a href="#cpt">CPT checklist</a>
+        <a href="#opt">OPT date calculator</a>
+        <a href="#timing">When to apply</a>
+      </div>
+      <div class="menu-group">
+        <p class="menu-h">Find opportunities</p>
+        <a href="#opportunities">Opportunities (175)</a>
+        <a href="#directory">Where to look</a>
+        <a href="#sponsor">Sponsorship research</a>
+      </div>
+      <div class="menu-group">
+        <p class="menu-h">Help</p>
+        <a href="#tips">Application tips</a>
+        <a href="#glossary">Glossary</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contribute">Suggest an opportunity</a>
+        <a href="#about">About</a>
+      </div>
+    </div>
+  </nav>
+
 </header>
 
 <main id="top">
@@ -633,7 +661,7 @@ footer a { color: var(--band-ink); }
     </div>
   </section>
 
-  <section style="padding-top:0;">
+  <section id="contribute" style="padding-top:0;">
     <div class="wrap">
       <div class="contribute">
         <div>
@@ -672,6 +700,16 @@ footer a { color: var(--band-ink); }
 
 <script>
 (() => {
+  // Menu
+  (() => {
+    const btn = document.getElementById('menuBtn'), panel = document.getElementById('menuPanel');
+    const set = open => { btn.setAttribute('aria-expanded', String(open)); panel.hidden = !open; };
+    btn.addEventListener('click', () => { const open = panel.hidden; set(open); if (open) panel.querySelector('a').focus(); });
+    panel.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { set(false); btn.focus(); } });
+    document.addEventListener('click', e => { if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) set(false); });
+  })();
+
   // Greetings carousel
   const greetings = [
     ["Welcome", "English"], ["እንኳን ደህና መጡ", "Amharic"], ["Karibu", "Swahili"], ["Bienvenue", "French"],
