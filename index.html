@@ -138,6 +138,36 @@ nav.links a:hover { color: var(--ink); background: var(--visa-soft); }
 .disclaimer { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 10px; align-items: flex-start; }
 .disclaimer b { color: var(--stamp); font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; border: 1.5px solid var(--stamp); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
 
+/* OPT calculator */
+.calc { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 32px; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+@media (max-width: 820px) { .calc { grid-template-columns: minmax(0, 1fr); } }
+.calc-in { display: grid; gap: 16px; align-content: start; }
+.calc-in label { display: grid; gap: 6px; font-size: 0.88rem; font-weight: 600; }
+.calc-in input[type="date"] { font: inherit; font-weight: 400; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; }
+.calc-in input[type="date"]:focus { outline: none; border-color: var(--visa); }
+.calc-in .check { display: flex; gap: 10px; align-items: center; font-weight: 500; }
+.calc-in .check input { width: 18px; height: 18px; accent-color: var(--visa); }
+.opt-hint { font-weight: 400; color: var(--ink-soft); }
+.calc-note { font-size: 0.85rem; color: var(--ink-soft); }
+.calc-out { min-width: 0; display: grid; gap: 18px; align-content: start; }
+.calc-status { font-weight: 600; padding: 12px 16px; border-radius: 12px; background: var(--visa-soft); border: 1px solid var(--visa); }
+.calc-status.warn { background: transparent; border-color: var(--stamp); color: var(--stamp); }
+.track { position: relative; height: 14px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); overflow: hidden; }
+.track span { position: absolute; top: 0; bottom: 0; }
+.track .t-file { background: var(--visa-soft); }
+.track .t-start { background: var(--seal); opacity: 0.55; }
+.track .t-opt { background: var(--visa); }
+.track .t-stem { background: var(--visa); opacity: 0.45; }
+.track .t-today { width: 2px; background: var(--stamp); }
+.dates { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.dates li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.dates .what { font-weight: 600; }
+.dates .when { font-family: var(--font-mono); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dates .why { grid-column: 1 / -1; font-size: 0.88rem; color: var(--ink-soft); }
+.dates li.key .when { color: var(--visa); }
+.dates li.err .why { color: var(--stamp); }
+@media (max-width: 480px) { .dates li { grid-template-columns: minmax(0, 1fr); } .dates .when { white-space: normal; } }
+
 /* Calendar strip */
 .season { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; margin-top: 8px; }
 .month { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-soft); text-align: center; letter-spacing: 0.06em; }
@@ -243,6 +273,7 @@ footer a { color: var(--band-ink); }
     <a class="brand" href="#top" aria-label="the unwritten, home"><span class="wordmark">the unwritten</span><span class="wm-dot" aria-hidden="true"></span></a>
     <nav class="links" aria-label="Sections">
       <a href="#path">Work rules</a>
+      <a href="#opt">OPT dates</a>
       <a href="#timing">When to apply</a>
       <a href="#directory">Where to look</a>
       <a href="#tips">Tips</a>
@@ -297,6 +328,34 @@ footer a { color: var(--band-ink); }
       <div class="steps" role="tablist" aria-label="Work authorization stages" id="steps"></div>
       <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
       <p class="disclaimer"><b>NOT LEGAL ADVICE</b><span>Rules change and every case is different. Confirm with your DSO and the official sources: <a href="https://studyinthestates.dhs.gov" target="_blank" rel="noopener">Study in the States (DHS)</a> and <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">USCIS: OPT for F-1 students</a>.</span></p>
+    </div>
+  </section>
+
+  <section id="opt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">OPT date calculator</p>
+        <h2>Find your OPT deadlines</h2>
+        <p class="lede">Enter the program end date on your I-20. The calculator works out when you can file, when you can start, and when your OPT and STEM OPT would end.</p>
+      </div>
+      <div class="calc">
+        <form class="calc-in" id="optForm" novalidate>
+          <label for="opt-end">Program end date (on your I-20)
+            <input id="opt-end" type="date" required>
+          </label>
+          <label for="opt-start"><span>Requested OPT start date <span class="opt-hint">(optional)</span></span>
+            <input id="opt-start" type="date">
+          </label>
+          <label class="check" for="opt-stem"><input id="opt-stem" type="checkbox" checked> My degree is on the STEM list</label>
+          <p class="calc-note" id="opt-example">Filled in with an example date. Change it to yours.</p>
+        </form>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-status" id="opt-status"></p>
+          <div class="track" id="opt-track" aria-hidden="true"></div>
+          <ol class="dates" id="opt-dates"></ol>
+        </div>
+      </div>
+      <p class="disclaimer"><b>CHECK WITH YOUR DSO</b><span>Your DSO must recommend OPT in SEVIS first, and you must file Form I-765 within 30 days of that recommendation. Dates are calculated from the rules on <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">USCIS: OPT for F-1 students</a>. USCIS sets your actual dates on your EAD card.</span></p>
     </div>
   </section>
 
@@ -561,6 +620,66 @@ footer a { color: var(--band-ink); }
   });
   let start = 1; try { const v = parseInt(localStorage.getItem('poe-stage'), 10); if (v >= 0 && v < stages.length) start = v; } catch (e) {}
   showStage(start);
+
+  // OPT date calculator
+  (() => {
+    const DAY = 86400000;
+    const endIn = document.getElementById('opt-end'), startIn = document.getElementById('opt-start'), stemIn = document.getElementById('opt-stem');
+    const statusEl = document.getElementById('opt-status'), datesEl = document.getElementById('opt-dates'), trackEl = document.getElementById('opt-track'), exampleEl = document.getElementById('opt-example');
+    const parse = v => { if (!v) return null; const [y, m, d] = v.split('-').map(Number); return (y && m && d) ? Date.UTC(y, m - 1, d) : null; };
+    const iso = t => new Date(t).toISOString().slice(0, 10);
+    const add = (t, n) => t + n * DAY;
+    const addMonths = (t, n) => { const d = new Date(t), day = d.getUTCDate(); let r = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + n, day); if (new Date(r).getUTCDate() !== day) r = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + n + 1, 0); return r; };
+    const fmt = t => new Date(t).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+    const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    const days = (a, b) => Math.round((a - b) / DAY);
+    const plural = n => n === 1 ? '1 day' : n + ' days';
+    // example: the next May 15 at least 30 days away
+    let ex = Date.UTC(now.getFullYear(), 4, 15); if (ex < add(today, 30)) ex = Date.UTC(now.getFullYear() + 1, 4, 15);
+    endIn.value = iso(ex);
+    let touched = false;
+    const row = (what, when, why, cls = '') => `<li class="${cls}"><span class="what">${what}</span><span class="when">${when}</span><span class="why">${why}</span></li>`;
+    function render() {
+      const end = parse(endIn.value);
+      if (end === null) { statusEl.className = 'calc-status warn'; statusEl.textContent = 'Enter your program end date to see your dates.'; datesEl.innerHTML = ''; trackEl.innerHTML = ''; return; }
+      const open = add(end, -90), last = add(end, 60), startMin = add(end, 1);
+      let start = parse(startIn.value), startErr = '';
+      if (start === null) start = startMin;
+      else if (start < startMin || start > last) { startErr = `Your start date must be between ${fmt(startMin)} and ${fmt(last)}. Showing dates for ${fmt(startMin)} instead.`; start = startMin; }
+      const optEnd = add(addMonths(start, 12), -1);
+      const unemp90 = add(start, 89);
+      const stem = stemIn.checked;
+      const stemOpen = add(optEnd, -90), stemStart = add(optEnd, 1), stemEnd = add(addMonths(stemStart, 24), -1);
+
+      if (today < open) { statusEl.className = 'calc-status'; statusEl.textContent = `Your OPT filing window opens in ${plural(days(open, today))}, on ${fmt(open)}.`; }
+      else if (today <= last) { statusEl.className = 'calc-status'; statusEl.textContent = `Your OPT filing window is open now. You have ${plural(days(last, today))} left to file, until ${fmt(last)}.`; }
+      else { statusEl.className = 'calc-status warn'; statusEl.textContent = 'The OPT filing window for this program end date has closed. Talk to your DSO about your options.'; }
+
+      let html = '';
+      html += row('1. Filing window opens', fmt(open), 'The earliest you can file Form I-765, 90 days before your program end date.', 'key');
+      html += row('2. Program end date', fmt(end), 'From your I-20. Your 60-day grace period starts the next day.');
+      html += row('3. Last day to file', fmt(last), 'USCIS must receive your application within 60 days after your program end date.', 'key');
+      html += row('4. OPT start date', fmt(start), startErr || 'You choose a start date within the 60 days after your program end date. You cannot work until your EAD card is approved and this date has arrived.', startErr ? 'err' : '');
+      html += row('5. OPT ends', fmt(optEnd), 'Up to 12 months of OPT from your start date.');
+      html += row('6. 90-day unemployment limit', fmt(unemp90), 'You may be unemployed for up to 90 days in total during OPT. With no job from your start date, you would reach the limit on this date.');
+      if (stem) {
+        html += row('7. STEM OPT filing window', `${fmt(stemOpen)} to ${fmt(optEnd)}`, 'File for the 24-month STEM OPT extension in the 90 days before your OPT ends. Your employer must use E-Verify, and you both sign a Form I-983 training plan.', 'key');
+        html += row('8. STEM OPT ends', fmt(stemEnd), '24 more months. Your total unemployment allowance becomes 150 days across OPT and STEM OPT.');
+      }
+      datesEl.innerHTML = html;
+
+      const t0 = open, t1 = stem ? stemEnd : optEnd, span = t1 - t0;
+      const seg = (cls, a, b) => `<span class="${cls}" style="left:${((a - t0) / span * 100).toFixed(2)}%; width:${(Math.max(b - a, DAY) / span * 100).toFixed(2)}%"></span>`;
+      trackEl.innerHTML = seg('t-file', open, last) + seg('t-start', startMin, last) + seg('t-opt', start, optEnd) + (stem ? seg('t-stem', stemStart, stemEnd) : '') + (today >= t0 && today <= t1 ? seg('t-today', today, today) : '');
+      exampleEl.hidden = touched;
+      try { localStorage.setItem('ue-opt', JSON.stringify({ end: endIn.value, start: startIn.value, stem, touched })); } catch (e) {}
+    }
+    try { const sv = JSON.parse(localStorage.getItem('ue-opt') || 'null'); if (sv && sv.touched) { endIn.value = sv.end || endIn.value; startIn.value = sv.start || ''; stemIn.checked = sv.stem !== false; touched = true; } } catch (e) {}
+    [endIn, startIn, stemIn].forEach(el => el.addEventListener('input', () => { touched = true; render(); }));
+    stemIn.addEventListener('change', () => { touched = true; render(); });
+    document.getElementById('optForm').addEventListener('submit', e => e.preventDefault());
+    render();
+  })();
 
   // Directory
   const cats = { all: "All", tech: "Tech internships", finance: "Finance & business", research: "Research", boards: "Job boards & tools", sponsor: "Sponsorship research", official: "Official guidance" };
