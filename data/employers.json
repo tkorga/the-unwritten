@@ -1,0 +1,1792 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-03",
+ "items": [
+  {
+   "id": "accenture-llp",
+   "name": "Accenture LLP",
+   "industry": "Management Consulting",
+   "careersUrl": "https://www.accenture.com/us-en/careers",
+   "careerFields": [
+    "Consulting",
+    "Operations",
+    "Tech",
+    "Cyber Security",
+    "Sales",
+    "AI",
+    "Strategy"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "adobe-inc",
+   "name": "Adobe Inc.",
+   "industry": "Computer Software",
+   "careersUrl": "https://www.adobe.com/careers.html",
+   "careerFields": [
+    "Research",
+    "Design",
+    "Sales",
+    "Marketing",
+    "Finance",
+    "Legal",
+    "Engineering",
+    "Tech"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "amazon-web-services-inc",
+   "name": "Amazon Web Services Inc.",
+   "industry": "Computing Services",
+   "careersUrl": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services",
+   "careerFields": [
+    "Software Development",
+    "Business",
+    "Security",
+    "Sales",
+    "Marketing",
+    "Solutions"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://www.amazon.jobs/content/en/teams/amazon-web-services"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "amazon-com-inc",
+   "name": "Amazon.com, Inc.",
+   "industry": "Merchandising and Service",
+   "careersUrl": "https://www.amazon.jobs/",
+   "careerFields": [
+    "Customer Service",
+    "Supply Chain",
+    "Tech",
+    "Management"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok",
+    "originalUrl": "https://www.amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category_type=Fulfillment-center&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=California%2C+United+States&base_query=&city=&country=USA&region=California&county=&query_options=",
+    "note": "Replaced a filtered search link (fulfillment jobs in California) with Amazon's main careers site."
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "apple-inc",
+   "name": "Apple Inc.",
+   "industry": "Technology",
+   "careersUrl": "https://www.apple.com/careers/us/",
+   "careerFields": [
+    "Hardware",
+    "AI",
+    "Marketing",
+    "Software"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "applied-materials-inc",
+   "name": "Applied Materials Inc.",
+   "industry": "Equipment Manufacture",
+   "careersUrl": "https://www.appliedmaterials.com/us/en/careers.html",
+   "careerFields": [
+    "Engineering",
+    "Supply Chain",
+    "IT",
+    "Manufacturing",
+    "Sales",
+    "Business"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "at-t-services-inc",
+   "name": "AT&T Services Inc.",
+   "industry": "Telecommunications",
+   "careersUrl": "https://www.att.jobs/",
+   "careerFields": [
+    "Marketing",
+    "Finance",
+    "Public Relations",
+    "Supply Chain",
+    "Legal"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "bloomberg-l-p",
+   "name": "Bloomberg L.P.",
+   "industry": "Financial, Software and Media",
+   "careersUrl": "https://careers.bloomberg.com/job/search",
+   "careerFields": [
+    "Research",
+    "Finance",
+    "Sales",
+    "Software Engineering",
+    "Data",
+    "Analytics",
+    "Supply Chain"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "capgemini-america-inc",
+   "name": "Capgemini America Inc.",
+   "industry": "Consulting, Technology and Digital Transformation",
+   "careersUrl": "https://www.capgemini.com/us-en/careers/",
+   "careerFields": [
+    "Developer",
+    "Analyst",
+    "Engineer",
+    "Service"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "capital-one-services-llc",
+   "name": "Capital One Services LLC",
+   "industry": "Financial Services",
+   "careersUrl": "https://www.capitalonecareers.com/",
+   "careerFields": [
+    "Finance",
+    "Software Engineering",
+    "Business",
+    "Tech",
+    "AI",
+    "Data Science"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "citibank-n-a",
+   "name": "Citibank, N.A.",
+   "industry": "Financial Services",
+   "careersUrl": "https://jobs.citi.com/location/united-states-jobs/287/6252001/2",
+   "careerFields": [
+    "Accounting",
+    "Finance",
+    "Banking",
+    "Data Science",
+    "Research",
+    "Software Engineering",
+    "Tech"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "cognizant-technology-solutions-u-s-corp",
+   "name": "Cognizant Technology Solutions U.S. Corp",
+   "industry": "IT Services",
+   "careersUrl": "https://careers.cognizant.com/global-en/",
+   "careerFields": [
+    "Engineer",
+    "Consultant",
+    "IT",
+    "Business Analyst"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "compunnel-software-group-inc",
+   "name": "Compunnel Software Group Inc.",
+   "industry": "IT Consulting",
+   "careersUrl": "https://www.compunnel.com/job-search/",
+   "careerFields": [
+    "Technician",
+    "Developer",
+    "Analyst",
+    "Engineer",
+    "Data Scientist",
+    "Design"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "cvs-pharmacy-inc",
+   "name": "CVS Pharmacy Inc.",
+   "industry": "Pharmacy Retail",
+   "careersUrl": "https://jobs.cvshealth.com/us/en/home",
+   "careerFields": [
+    "Accounting",
+    "Administration",
+    "Marketing",
+    "IT",
+    "Retail",
+    "Merchandising",
+    "Health"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://jobs.cvshealth.com/corporate/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "deloitte-consulting-llp",
+   "name": "Deloitte Consulting LLP",
+   "industry": "Consulting",
+   "careersUrl": "https://apply.deloitte.com/en_US/careers/SearchJobs?3_5_3=477%2C478%2C480%3Ficid%3Dtop_",
+   "careerFields": [
+    "Legal",
+    "Tax",
+    "Management",
+    "Tech",
+    "Business",
+    "Finance"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://apply.deloitte.com/careers/SearchJobs?3_5_3=477%2C478%2C480?icid=top_"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "elevance-health-inc",
+   "name": "Elevance Health Inc.",
+   "industry": "Health Insurance",
+   "careersUrl": "https://careers.elevancehealth.com/",
+   "careerFields": [
+    "Medicine",
+    "Clinical",
+    "Tech",
+    "Finance",
+    "Sales"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://careers.elevancehealth.com/en/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "ernst-young-u-s-llp",
+   "name": "Ernst & Young U.S. LLP",
+   "industry": "Business Strategy",
+   "careersUrl": "https://www.ey.com/en_us/careers",
+   "careerFields": [
+    "Assurance",
+    "Consulting",
+    "Tax",
+    "Strategy",
+    "Finance",
+    "Business",
+    "Tech"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "fidelity-investments",
+   "name": "Fidelity Investments",
+   "industry": "Financial Planning and Advice",
+   "careersUrl": "https://jobs.fidelity.com/",
+   "careerFields": [
+    "Legal",
+    "Business",
+    "Finance",
+    "Tech",
+    "Asset Management",
+    "Customer Service"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "fiserv-solutions-llc",
+   "name": "Fiserv Solutions LLC",
+   "industry": "Software Solutions",
+   "careersUrl": "https://careers.fiserv.com/us/en",
+   "careerFields": [
+    "Software",
+    "Finance",
+    "Accounting",
+    "Sales",
+    "Tech",
+    "Engineering"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://www.careers.fiserv.com/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "ford-motor-company",
+   "name": "Ford Motor Company",
+   "industry": "Automobile Manufacturing",
+   "careersUrl": "https://corporate.ford.com/careers.html",
+   "careerFields": [
+    "Research and Development",
+    "Engineering",
+    "Tech",
+    "Manufacturing",
+    "Marketing",
+    "Sales"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "google-llc",
+   "name": "Google LLC",
+   "industry": "Technology",
+   "careersUrl": "https://www.google.com/about/careers/applications/jobs/results?has_remote=true",
+   "careerFields": [
+    "Software Engineering",
+    "Cyber Security",
+    "Data"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "hcl-america-inc",
+   "name": "HCL America Inc.",
+   "industry": "Global Technology",
+   "careersUrl": "https://www.hcltech.com/careers/explore-hcl-america",
+   "careerFields": [
+    "Engineer",
+    "Developer",
+    "Finance",
+    "Analyst",
+    "Automation"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "ibm-corporation",
+   "name": "IBM Corporation",
+   "industry": "Global Technology",
+   "careersUrl": "https://www.ibm.com/careers",
+   "careerFields": [
+    "Software Engineering",
+    "Sales",
+    "Consulting",
+    "Research",
+    "Tech",
+    "Security",
+    "Product Management"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "infosys-limited",
+   "name": "Infosys Limited",
+   "industry": "Digital Service and Consulting",
+   "careersUrl": "https://digitalcareers.infosys.com/infosys/global-careers?location=USA",
+   "careerFields": [
+    "App Development",
+    "Tech",
+    "Consulting",
+    "Data Analysis"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "innova-solutions-inc",
+   "name": "Innova Solutions Inc.",
+   "industry": "Digital Product Engineering",
+   "careersUrl": "https://www.innovasolutions.com/careers-usa/search.php#/jobs",
+   "careerFields": [
+    "IT",
+    "Research",
+    "Consulting",
+    "Finance",
+    "Sales",
+    "Retail",
+    "Manufacturing"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 404,
+    "result": "broken"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "intel-corporation",
+   "name": "Intel Corporation",
+   "industry": "Technology and Digital Solutions",
+   "careersUrl": "https://jobs.intel.com/en",
+   "careerFields": [
+    "Software Engineering",
+    "Hardware",
+    "Manufacturing",
+    "IT",
+    "AI",
+    "Sales",
+    "Construction"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "intellect-inc",
+   "name": "Intellect Inc.",
+   "industry": "Engineering, IT and Consulting",
+   "careersUrl": "https://intellect.com/company/careers/",
+   "careerFields": [
+    "Engineering",
+    "IT",
+    "Consulting"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "jpmorgan-chase-co",
+   "name": "JPMorgan Chase Co.",
+   "industry": "Finance",
+   "careersUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?keyword=",
+   "careerFields": [
+    "Banking",
+    "Business",
+    "Analyst",
+    "Operations",
+    "Software Engineering"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 500,
+    "result": "error"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "leland-stanford-jr-university-stanford-university",
+   "name": "Leland Stanford Jr University (Stanford University)",
+   "industry": "Education",
+   "careersUrl": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/",
+   "careerFields": [
+    "Lecturing",
+    "Research",
+    "Administration",
+    "Marketing",
+    "Finance",
+    "Athletics",
+    "Health",
+    "IT"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://careersearch.stanford.edu/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "linkedin-corporation",
+   "name": "LinkedIn Corporation",
+   "industry": "Social Media",
+   "careersUrl": "https://careers.linkedin.com/",
+   "careerFields": [
+    "Engineering",
+    "Marketing",
+    "Sales",
+    "Legal",
+    "Finance",
+    "Talent Management"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "ltimindtree-limited",
+   "name": "LTIMindtree Limited",
+   "industry": "Technology Consulting and Digital Solutions",
+   "careersUrl": "https://www.ltm.com/us-careers",
+   "careerFields": [
+    "Insurance",
+    "Banking",
+    "Media",
+    "Entertainment",
+    "Manufacturing",
+    "Automotive"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://www.ltimindtree.com/us-careers/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "mayo-clinic",
+   "name": "Mayo Clinic",
+   "industry": "Medical Services",
+   "careersUrl": "https://jobs.mayoclinic.org/?ss=paid",
+   "careerFields": [
+    "Science",
+    "Physician",
+    "Nurse",
+    "Health Professionals",
+    "Business",
+    "Education",
+    "Finance",
+    "Tech"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "mckinsey-company-inc-united-states",
+   "name": "McKinsey Company Inc. United States",
+   "industry": "Global Management Consulting",
+   "careersUrl": "https://www.mckinsey.com/careers/home",
+   "careerFields": [
+    "Legal",
+    "Consulting",
+    "Analyst",
+    "Finance",
+    "Communications",
+    "Tech",
+    "Research"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 0,
+    "result": "broken"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "meta-platforms-inc",
+   "name": "Meta Platforms, Inc.",
+   "industry": "Technology",
+   "careersUrl": "https://www.metacareers.com/jobs",
+   "careerFields": [
+    "AI",
+    "Business",
+    "Data",
+    "Engineering",
+    "Tech",
+    "Sales",
+    "Security"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 400,
+    "result": "error"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "microsoft-corporation",
+   "name": "Microsoft Corporation",
+   "industry": "Technology and Software",
+   "careersUrl": "https://careers.microsoft.com/v2/global/en/home.html",
+   "careerFields": [
+    "Software Engineering",
+    "Tech",
+    "Accounting"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "mphasis-corporation",
+   "name": "Mphasis Corporation",
+   "industry": "Applied Technology",
+   "careersUrl": "https://careers.mphasis.com/home.html",
+   "careerFields": [
+    "IT",
+    "Infrastructure",
+    "Business",
+    "Sales",
+    "Analyst"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "oracle-america-inc",
+   "name": "Oracle America Inc.",
+   "industry": "Computer Technology",
+   "careersUrl": "https://www.oracle.com/careers/",
+   "careerFields": [
+    "Sales",
+    "Engineering and Development",
+    "Consulting",
+    "Security",
+    "Support"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "pwc-advisory-services-llc",
+   "name": "PWC Advisory Services LLC",
+   "industry": "Business Advisory",
+   "careersUrl": "https://www.pwc.com/us/en/careers.html",
+   "careerFields": [
+    "Accounting",
+    "Finance",
+    "Computer Science",
+    "Analytics",
+    "Economics",
+    "Physics",
+    "Tax",
+    "Software Development"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "salesforce-inc",
+   "name": "Salesforce Inc.",
+   "industry": "Software",
+   "careersUrl": "https://www.salesforce.com/company/careers/",
+   "careerFields": [
+    "Finance",
+    "Legal",
+    "Marketing",
+    "Tech",
+    "Sales",
+    "Business"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://careers.salesforce.com/en/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "t-mobile-usa",
+   "name": "T Mobile USA",
+   "industry": "Telecommunications",
+   "careersUrl": "https://careers.t-mobile.com/",
+   "careerFields": [
+    "Retail",
+    "Technology",
+    "Business",
+    "Data Science"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "tata-consultancy-svcs-ltd",
+   "name": "Tata Consultancy SVCS Ltd",
+   "industry": "IT Services, Consulting and Business Solutions",
+   "careersUrl": "https://www.tcs.com/careers/united-states",
+   "careerFields": [
+    "Development",
+    "Consulting",
+    "Engineering",
+    "Architect"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "tesla-inc",
+   "name": "Tesla Inc.",
+   "industry": "Automotive and Clean Energy",
+   "careersUrl": "https://www.tesla.com/careers",
+   "careerFields": [
+    "Manufacturing",
+    "Engineering",
+    "AI",
+    "Design",
+    "Finance",
+    "Legal",
+    "Supply Management",
+    "Sales",
+    "Construction"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 403,
+    "result": "blocked"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "tiktok-inc",
+   "name": "TikTok Inc.",
+   "industry": "Social Media",
+   "careersUrl": "https://lifeattiktok.com/",
+   "careerFields": [
+    "Research and Development",
+    "Marketing",
+    "Sales",
+    "Product",
+    "Sales"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://careers.tiktok.com/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "uber-technologies-inc",
+   "name": "Uber Technologies Inc.",
+   "industry": "Transportation",
+   "careersUrl": "https://www.uber.com/us/en/careers/",
+   "careerFields": [
+    "Data Science",
+    "Design",
+    "Communications",
+    "Engineering",
+    "Legal",
+    "Finance",
+    "Marketing",
+    "Public Policy",
+    "Security"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 406,
+    "result": "error"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "university-of-michigan",
+   "name": "University of Michigan",
+   "industry": "Education",
+   "careersUrl": "https://careers.umich.edu/search-jobs",
+   "careerFields": [
+    "Lecturing",
+    "Research",
+    "Administration",
+    "Nursing",
+    "Finance",
+    "Pharmacy",
+    "Radiology",
+    "Athletics"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "walmart-inc",
+   "name": "Walmart Inc.",
+   "industry": "Retail Service",
+   "careersUrl": "https://careers.walmart.com/us/en/home/careers-areas/corporate",
+   "careerFields": [
+    "Accounting",
+    "Finance",
+    "Business",
+    "Data",
+    "Management",
+    "Merchandising",
+    "Management"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://careers.walmart.com//corporate"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "washington-university-in-sr-louis",
+   "name": "Washington University in Sr. Louis",
+   "industry": "Education",
+   "careersUrl": "https://jobs.washu.edu/",
+   "careerFields": [
+    "Lecturing",
+    "Research",
+    "Administration",
+    "Library",
+    "Finance",
+    "Athletics",
+    "Clinical",
+    "IT"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "redirected",
+    "originalUrl": "https://jobs.wustl.edu/"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  },
+  {
+   "id": "wirpo-limited",
+   "name": "Wirpo Limited",
+   "industry": "Technology and IT Consulting",
+   "careersUrl": "https://careers.wipro.com/careers-home/",
+   "careerFields": [
+    "Consulting",
+    "Sales",
+    "Tech",
+    "IT"
+   ],
+   "sponsorship": {
+    "summary": "Has sponsored H-1B workers before",
+    "source": "USCIS H-1B Employer Data Hub",
+    "via": "F-1 Internships (Kutemwa Masafwa)",
+    "year": null,
+    "verified": false,
+    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+   },
+   "internationalHiring": null,
+   "linkCheck": {
+    "checked": "2026-12-03",
+    "httpStatus": 200,
+    "result": "ok"
+   },
+   "lastVerified": null,
+   "source": {
+    "name": "F-1 Internships (Kutemwa Masafwa)",
+    "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
+    "collected": "2026-12-03",
+    "pages": [
+     "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
+    ]
+   }
+  }
+ ]
+}

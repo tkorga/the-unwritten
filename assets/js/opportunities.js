@@ -1,69 +1,133 @@
-// Opportunities list: type filter, field filter, search, "show more".
-// Employers are listed separately (employers.js).
-import { TYPE_LABELS, listingType, isEmployer, esc, safeUrl } from './lib/listings.js';
+// Opportunities directory: type and field chips, more filters, sorting, search,
+// compact cards with an expandable details panel. Data: data/opportunities.json (schema v1).
+import { TYPE_LABELS, TYPE_SINGULAR, STATUS, ELIGIBILITY, LEVEL_LABELS, FIELD_LABELS, isActive, esc, safeUrl, nextOccurrence, relevance, formatDate } from './lib/listings.js';
 import { onFilter } from './filter-bus.js';
 
-const FIELDS = { all: 'All fields', stem: 'STEM research', cs: 'Computer science', health: 'Pre-health', business: 'Business and non-STEM', grad: 'Graduate' };
-const FIELD_SHORT = { stem: 'STEM', cs: 'CS', health: 'Health', business: 'Business', grad: 'Graduate' };
-const PAGE = 30;
+const PAGE = 24;
 
-export function init(all) {
-  const OPPS = all.filter(o => !isEmployer(o)).map(o => ({ ...o, _type: listingType(o) }));
-  const q = document.getElementById('oq'), typeRow = document.getElementById('otypes'), chips = document.getElementById('ochips');
-  const list = document.getElementById('olist'), more = document.getElementById('omore'), count = document.getElementById('ocount');
-  let type = 'all', field = 'all', shown = PAGE;
-  try {
-    const t = localStorage.getItem('ue-otype'); if (t && TYPE_LABELS[t]) type = t;
-    const f = localStorage.getItem('ue-ofield'); if (f && FIELDS[f]) field = f;
-  } catch (e) {}
+export function init(items) {
+  const ALL = items;
+  const $ = id => document.getElementById(id);
+  const q = $('oq'), typeRow = $('otypes'), chips = $('ochips'), list = $('olist'), more = $('omore'), count = $('ocount');
+  const selStatus = $('ostatus'), selLevel = $('olevel'), selElig = $('oelig'), selSort = $('osort'), clearBtn = $('oclearall');
+  const state = { type: 'all', field: 'all', status: 'current', level: 'all', elig: 'all', sort: 'relevance', shown: PAGE };
+  try { Object.assign(state, JSON.parse(localStorage.getItem('ue-ofilters') || '{}'), { shown: PAGE }); } catch (e) {}
+  const save = () => { try { const { shown, ...rest } = state; localStorage.setItem('ue-ofilters', JSON.stringify(rest)); } catch (e) {} };
+  const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
 
-  const save = () => { try { localStorage.setItem('ue-otype', type); localStorage.setItem('ue-ofield', field); } catch (e) {} };
-  const makeChip = (group, key, label, n) => {
+  // chips with counts (current listings only, so the numbers match the default view)
+  const current = ALL.filter(isActive);
+  const chip = (group, key, label, n) => {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'chip'; b.dataset.k = key;
     b.innerHTML = `${esc(label)}<span class="n">${n}</span>`;
-    b.addEventListener('click', () => { if (group === 'type') type = key; else field = key; shown = PAGE; save(); render(); });
+    b.addEventListener('click', () => { state[group] = key; state.shown = PAGE; save(); render(); });
     return b;
   };
-  Object.entries(TYPE_LABELS).forEach(([k, label]) => typeRow.appendChild(makeChip('type', k, label, k === 'all' ? OPPS.length : OPPS.filter(o => o._type === k).length)));
-  Object.entries(FIELDS).forEach(([k, label]) => chips.appendChild(makeChip('field', k, label, k === 'all' ? OPPS.length : OPPS.filter(o => o.categories.includes(k)).length)));
+  Object.entries(TYPE_LABELS).forEach(([k, label]) => typeRow.appendChild(chip('type', k, label, k === 'all' ? current.length : current.filter(o => o.type === k).length)));
+  chips.appendChild(chip('field', 'all', 'All fields', current.length));
+  Object.entries(FIELD_LABELS).forEach(([k, label]) => chips.appendChild(chip('field', k, label, current.filter(o => o.sourceCategories.includes(k)).length)));
+  const archivedN = ALL.length - current.length;
+  selStatus.querySelector('option[value="archived"]').textContent = `Archived (${archivedN})`;
 
-  function row(o) {
-    const url = safeUrl(o.url);
-    const meta = [o.organization, o.location, o.duration].filter(Boolean).map(esc).join(' · ');
-    const title = url ? `<a class="oname" href="${esc(url)}" target="_blank" rel="noopener">${esc(o.title)} ↗</a>` : `<span class="oname">${esc(o.title)}</span>`;
-    const tags = o.categories.map(c => `<span class="otag ${c}">${FIELD_SHORT[c] || c}</span>`).join('');
-    const deadline = o.lastListedDeadline ? `<span class="odl">Last listed deadline: ${esc(o.lastListedDeadline)}</span>` : '';
-    return `<li class="orow"><div><span class="otype">${esc(TYPE_LABELS[o._type] || '')}</span><div>${title}</div>${meta ? `<p class="ometa">${meta}</p>` : ''}${o.fields ? `<p class="okw">${esc(o.fields)}</p>` : ''}</div><div class="oside"><div class="otags">${tags}</div>${deadline}</div></li>`;
+  for (const [sel, key] of [[selStatus, 'status'], [selLevel, 'level'], [selElig, 'elig'], [selSort, 'sort']]) {
+    sel.value = state[key];
+    if (sel.value !== state[key]) state[key] = sel.options[0].value;
+    sel.addEventListener('change', () => { state[key] = sel.value; state.shown = PAGE; save(); render(); });
+  }
+  clearBtn.addEventListener('click', () => clearAll());
+
+  function clearAll() {
+    Object.assign(state, { type: 'all', field: 'all', status: 'current', level: 'all', elig: 'all', sort: 'relevance', shown: PAGE });
+    q.value = ''; selStatus.value = 'current'; selLevel.value = 'all'; selElig.value = 'all'; selSort.value = 'relevance';
+    save(); render(); q.focus();
+  }
+
+  function badge(text, tone, title = '') { return `<span class="badge ${tone}"${title ? ` title="${esc(title)}"` : ''}>${esc(text)}</span>`; }
+
+  function card(o) {
+    const url = safeUrl(o.applicationUrl);
+    const st = STATUS[o.status] || STATUS.unverified;
+    const el = ELIGIBILITY[o.eligibility?.status] || ELIGIBILITY.unverified;
+    const meta = [TYPE_SINGULAR[o.type], o.location, (o.degreeLevel || []).map(l => LEVEL_LABELS[l]).join(' and '), o.duration].filter(Boolean).map(esc).join(' · ');
+    const dl = o.deadline?.confirmed && o.deadline.date ? `<span class="kv"><b>Deadline</b> ${esc(formatDate(o.deadline.date))}</span>`
+      : o.deadline?.lastListed ? `<span class="kv"><b>Last listed deadline</b> ${esc(o.deadline.lastListed)} <i>(past cycle)</i></span>` : '';
+    const verified = o.lastVerified ? `Verified ${formatDate(o.lastVerified)}` : 'Not yet verified';
+    const link = o.linkCheck ? ({ ok: 'link works', redirected: 'link works', blocked: 'site blocks automatic checks', broken: 'link broken', error: 'link returned an error', 'redirected-to-login': 'link leads to a login page' }[o.linkCheck.result] || '') : '';
+    const linkNote = o.linkCheck?.checked ? `Link checked ${formatDate(o.linkCheck.checked)}${link ? `: ${link}` : ''}` : '';
+    const details = `
+      <dl class="ocard-details">
+        ${o.majors?.length ? `<div><dt>Fields</dt><dd>${esc(o.majors.join(', '))}</dd></div>` : ''}
+        <div><dt>Status</dt><dd>${esc(o.statusNote || st.label)}</dd></div>
+        <div><dt>International eligibility</dt><dd>${esc(el.label)}. ${esc(o.eligibility?.evidence || el.help)}${o.eligibility?.checked ? ` Checked ${esc(formatDate(o.eligibility.checked))}.` : ''}</dd></div>
+        ${o.deadline?.note ? `<div><dt>Deadline</dt><dd>${esc(o.deadline.note)}</dd></div>` : ''}
+        ${o.compensation ? `<div><dt>Pay</dt><dd>${esc(o.compensation)}</dd></div>` : ''}
+        <div><dt>Source</dt><dd>${o.source?.pages?.[0] ? `<a href="${esc(o.source.pages[0])}" target="_blank" rel="noopener">${esc(o.source.name)}</a>` : esc(o.source?.name || '')}${linkNote ? `. ${esc(linkNote)}.` : ''}</dd></div>
+      </dl>`;
+    return `<li class="ocard${o.status === 'archived' ? ' is-archived' : ''}">
+      <div class="ocard-main">
+        <p class="ocard-org">${esc(o.organization)}</p>
+        <h3 class="ocard-title">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(o.title)}</a>` : esc(o.title)}</h3>
+        <p class="ocard-meta">${meta}</p>
+        <div class="ocard-badges">${badge(el.label, el.tone, el.help)}${badge(st.label, st.tone)}</div>
+        <p class="ocard-foot">${dl}<span class="kv">${esc(verified)}</span></p>
+      </div>
+      <div class="ocard-actions">
+        ${url ? `<a class="btn small primary" href="${esc(url)}" target="_blank" rel="noopener">${o.status === 'archived' ? 'Visit page' : 'Apply'} <span aria-hidden="true">↗</span><span class="visually-hidden">(opens a new tab)</span></a>` : ''}
+        <details class="ocard-more"><summary>Details</summary>${details}</details>
+      </div>
+    </li>`;
+  }
+
+  function matches(o, term) {
+    if (state.status === 'current' && !isActive(o)) return false;
+    if (state.status === 'archived' && isActive(o)) return false;
+    if (state.status !== 'current' && state.status !== 'archived' && state.status !== 'any' && o.status !== state.status) return false;
+    if (state.type !== 'all' && o.type !== state.type) return false;
+    if (state.field !== 'all' && !o.sourceCategories.includes(state.field)) return false;
+    if (state.level !== 'all' && !(o.degreeLevel || []).includes(state.level)) return false;
+    if (state.elig !== 'all' && o.eligibility?.status !== state.elig) return false;
+    if (term && relevance(o, term) === 0) return false;
+    return true;
+  }
+
+  function sorted(hits, term) {
+    const byTitle = (a, b) => a.title.localeCompare(b.title);
+    if (state.sort === 'deadline') {
+      const k = o => nextOccurrence(o.deadline?.confirmed ? null : o.deadline?.lastListed, today) ?? Infinity;
+      return hits.sort((a, b) => k(a) - k(b) || byTitle(a, b));
+    }
+    if (state.sort === 'newest') return hits.sort((a, b) => (b.addedOn || '').localeCompare(a.addedOn || '') || byTitle(a, b));
+    if (state.sort === 'verified') return hits.sort((a, b) => (b.lastVerified || '').localeCompare(a.lastVerified || '') || byTitle(a, b));
+    if (term) return hits.sort((a, b) => relevance(b, term) - relevance(a, term) || byTitle(a, b));
+    return hits.sort(byTitle);
   }
 
   function emptyState(term) {
-    if (type === 'fulltime') return `<li class="o-empty">No verified full-time openings are listed yet. Browse <a href="#employers">employers that have sponsored H-1B workers</a> and check their current openings.</li>`;
-    const reset = `<button class="btn" type="button" id="oclear">Clear all filters</button>`;
-    return `<li class="o-empty"><p>${term ? `Nothing matches “${esc(term)}”` : 'Nothing matches these filters'}. Try a broader word, such as “biology” or “software”.</p><p style="margin-top:12px">${reset}</p></li>`;
+    if (state.type === 'fulltime' && state.status !== 'archived') return `<li class="o-empty">No verified full-time openings are listed yet. Browse <a href="#employers">employers that have sponsored H-1B workers</a> and check their current openings.</li>`;
+    return `<li class="o-empty"><p>${term ? `Nothing matches “${esc(term)}” with these filters` : 'Nothing matches these filters'}. Try a broader word, such as “biology” or “software”, or clear the filters.</p><p style="margin-top:12px"><button class="btn" type="button" data-clear>Clear all filters</button></p></li>`;
   }
 
   function render() {
-    [...typeRow.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === type)));
-    [...chips.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === field)));
-    const term = q.value.trim().toLowerCase();
-    const hits = OPPS.filter(o => (type === 'all' || o._type === type)
-      && (field === 'all' || o.categories.includes(field))
-      && (!term || [o.title, o.organization, o.location, o.fields].join(' ').toLowerCase().includes(term)));
-    count.textContent = hits.length ? `Showing ${Math.min(shown, hits.length)} of ${hits.length}` : '';
-    list.innerHTML = hits.length ? hits.slice(0, shown).map(row).join('') : emptyState(q.value.trim());
-    const clear = document.getElementById('oclear');
-    if (clear) clear.addEventListener('click', () => { type = 'all'; field = 'all'; q.value = ''; shown = PAGE; save(); render(); q.focus(); });
-    more.hidden = hits.length <= shown;
-    more.textContent = `Show ${Math.min(PAGE, hits.length - shown)} more`;
+    [...typeRow.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === state.type)));
+    [...chips.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === state.field)));
+    const term = q.value.trim();
+    const hits = sorted(ALL.filter(o => matches(o, term)), term);
+    const filtered = state.type !== 'all' || state.field !== 'all' || state.status !== 'current' || state.level !== 'all' || state.elig !== 'all' || term;
+    clearBtn.hidden = !filtered;
+    count.textContent = hits.length ? `Showing ${Math.min(state.shown, hits.length)} of ${hits.length}${state.status === 'archived' ? ' archived' : ''}` : '';
+    list.innerHTML = hits.length ? hits.slice(0, state.shown).map(card).join('') : emptyState(term);
+    list.querySelector('[data-clear]')?.addEventListener('click', clearAll);
+    more.hidden = hits.length <= state.shown;
+    more.textContent = `Show ${Math.min(PAGE, hits.length - state.shown)} more`;
   }
 
-  q.addEventListener('input', () => { shown = PAGE; render(); });
-  more.addEventListener('click', () => { shown += PAGE; render(); });
+  q.addEventListener('input', () => { state.shown = PAGE; render(); });
+  more.addEventListener('click', () => { state.shown += PAGE; render(); });
   onFilter(f => {
-    if (f.type && (TYPE_LABELS[f.type])) { type = f.type; field = 'all'; }
+    if (f.type && TYPE_LABELS[f.type]) { state.type = f.type; state.field = 'all'; state.status = 'current'; selStatus.value = 'current'; }
     if (typeof f.q === 'string') q.value = f.q;
-    shown = PAGE; save(); render();
+    state.shown = PAGE; save(); render();
   });
   render();
 }

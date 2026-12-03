@@ -1,26 +1,33 @@
-// Counts strip under the hero, calculated from the listings data (never typed by hand).
-import { listingType } from './lib/listings.js';
+// Counts strip under the hero, calculated from the data files (never typed by hand).
+// Archived listings are left out of every count.
+import { isActive } from './lib/listings.js';
 
-export function countListings(all) {
-  const c = { opportunities: 0, internship: 0, research: 0, fellowship: 0, employer: 0 };
-  for (const o of all) {
-    const t = listingType(o);
-    if (t === 'employer') c.employer++;
-    else { c.opportunities++; if (t in c) c[t]++; }
-  }
-  return c;
+export function countListings(opportunities, employers) {
+  const current = opportunities.filter(isActive);
+  const by = t => current.filter(o => o.type === t).length;
+  return {
+    current: current.length,
+    research: by('research'),
+    internship: by('internship'),
+    fellowship: by('fellowship'),
+    employers: employers.length,
+    archived: opportunities.length - current.length,
+    confirmed: current.filter(o => o.eligibility?.status === 'confirmed').length,
+  };
 }
 
-export function init(all) {
+export function init(opportunities, employers) {
   const row = document.getElementById('statRow');
   if (!row) return;
-  const c = countListings(all);
+  const c = countListings(opportunities, employers);
   const items = [
-    ['Opportunities listed', c.opportunities],
+    ['Programs listed', c.current],
     ['Research programs', c.research],
     ['Internships', c.internship],
     ['Fellowships', c.fellowship],
-    ['Employers with H-1B history', c.employer],
+    ['Employers with H-1B history', c.employers],
   ];
   row.innerHTML = items.map(([label, n]) => `<div><dt>${label}</dt><dd>${n}</dd></div>`).join('');
+  const note = document.querySelector('.stat-note');
+  if (note) note.textContent = `Counted from the listings below, without ${c.archived} archived ones. ${c.confirmed ? `${c.confirmed} are confirmed for this cycle; the rest` : 'None are confirmed for this cycle yet. They'} are recurring programs or past-cycle listings, so check each program’s page for this year’s dates and eligibility.`;
 }

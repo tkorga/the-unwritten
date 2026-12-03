@@ -14,7 +14,9 @@ assets/css/site.css     all styles (design tokens at the top)
 assets/js/main.js       entry point; starts each feature
 assets/js/*.js          one module per feature (menu, cpt, opt, opportunities, ...)
 assets/js/lib/          pure logic with no DOM access (OPT date math)
-data/opportunities.json opportunity listings
+data/opportunities.json internships, research programs, fellowships
+data/employers.json     employer career pages (not job openings)
+scripts/                maintenance tools (link checker)
 tests/                  Node tests for the pure logic
 docs/                   audit reports and data notes
 ```
@@ -37,6 +39,9 @@ npm test
 Requires Node 18 or newer. There is nothing to install.
 
 ## Data and attribution
+
+The data format, eligibility labels and the steps for adding a listing are in `docs/data-schema.md`. Check all links with `node scripts/check-links.mjs`.
+
 
 Many listings were first collected by Kutemwa Masafwa on F-1 Internships. Deadlines from past cycles are labeled as such; confirm eligibility and dates on each program's own page.
 

@@ -23,15 +23,16 @@ function start(name, fn) {
  ['directory', directory], ['glossary', glossary], ['faq', faq], ['suggest', suggest]]
   .forEach(([name, mod]) => start(name, () => mod.init()));
 
-fetch('data/opportunities.json')
-  .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); })
-  .then(data => {
-    start('opportunities', () => opportunities.init(data));
-    start('employers', () => employers.init(data));
-    start('stats', () => stats.init(data));
+const load = path => fetch(path).then(res => { if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`); return res.json(); });
+
+Promise.all([load('data/opportunities.json'), load('data/employers.json')])
+  .then(([opps, emps]) => {
+    start('opportunities', () => opportunities.init(opps.items));
+    start('employers', () => employers.init(emps.items));
+    start('stats', () => stats.init(opps.items, emps.items));
   })
   .catch(err => {
-    console.error('[opportunities] could not load data', err);
+    console.error('[data] could not load listings', err);
     for (const id of ['olist', 'elist']) {
       const list = document.getElementById(id);
       if (list) list.innerHTML = '<li class="o-empty">The list could not load. Refresh the page to try again.</li>';

@@ -172,10 +172,35 @@
         <label class="search" for="oq"><span aria-hidden="true">⌕</span><input id="oq" type="search" placeholder="Search programs, organizations, places or fields" autocomplete="off"></label>
         <div class="chips" id="ochips" role="group" aria-label="Filter by field"></div>
       </div>
+      <div class="filters" role="group" aria-label="More filters">
+        <label for="ostatus">Status
+          <select id="ostatus"><option value="current">Current listings</option><option value="recurring">Recurring programs</option><option value="open">Open now</option><option value="archived">Archived</option><option value="any">Everything</option></select>
+        </label>
+        <label for="olevel">Level
+          <select id="olevel"><option value="all">Any level</option><option value="undergraduate">Undergraduate</option><option value="graduate">Graduate</option></select>
+        </label>
+        <label for="oelig">International eligibility
+          <select id="oelig"><option value="all">Any</option><option value="confirmed">Confirmed eligible</option><option value="previously-eligible">Previously eligible</option><option value="unverified">Unverified</option><option value="not-eligible">Not eligible</option></select>
+        </label>
+        <label for="osort">Sort
+          <select id="osort"><option value="relevance">Best match, then A to Z</option><option value="deadline">Usual deadline month</option><option value="newest">Recently added</option><option value="verified">Recently verified</option></select>
+        </label>
+        <button class="btn small" type="button" id="oclearall" hidden>Clear all filters</button>
+      </div>
+      <details class="legend">
+        <summary>What the labels mean</summary>
+        <dl>
+          <div><dt><span class="badge good">Confirmed eligible</span></dt><dd>Current official information says international students in this category can apply. We link the evidence and the date we checked.</dd></div>
+          <div><dt><span class="badge prev">Previously eligible</span></dt><dd>International students could apply in a past cycle. Not yet confirmed for this cycle.</dd></div>
+          <div><dt><span class="badge muted">Eligibility unverified</span></dt><dd>There is not enough information to say.</dd></div>
+          <div><dt><span class="badge bad">Not eligible</span></dt><dd>Official information limits applicants by citizenship, permanent residency or another rule.</dd></div>
+        </dl>
+        <p>A program accepting international students does not mean every student qualifies for CPT or OPT. Check your own work authorization with your DSO.</p>
+      </details>
       <p class="o-count" id="ocount" aria-live="polite"></p>
-      <ul class="olist" id="olist"></ul>
+      <ul class="ocards" id="olist"></ul>
       <div class="o-more"><button class="btn" type="button" id="omore">Show more</button></div>
-      <p class="dir-note">Listings first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>. Types are provisional until each listing is reviewed. Deadlines shown are from past cycles; confirm F-1 eligibility and this year’s dates on each program’s page.</p>
+      <p class="dir-note">Listings first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>. Listing types are provisional until each listing is reviewed. Deadlines marked “past cycle” are not this year’s dates. Links were checked on Dec 3, 2026; see the <a href="https://github.com/tkorga/the-unwritten/blob/main/docs/data-cleanup-2026-12.md" target="_blank" rel="noopener">data cleanup report</a>.</p>
     </div>
   </section>
 
@@ -188,9 +213,10 @@
       </div>
       <div class="tools">
         <label class="search" for="eq"><span aria-hidden="true">⌕</span><input id="eq" type="search" placeholder="Search companies or fields" autocomplete="off"></label>
+        <div class="filters"><label for="eindustry">Industry <select id="eindustry"></select></label></div>
       </div>
       <p class="o-count" id="ecount" aria-live="polite"></p>
-      <ul class="olist" id="elist"></ul>
+      <ul class="ocards" id="elist"></ul>
       <div class="o-more"><button class="btn" type="button" id="emore">Show more</button></div>
       <p class="dir-note">Before you apply, check the company’s record yourself with the <a href="#sponsor">sponsorship research guide</a>. Employer list first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>.</p>
     </div>
