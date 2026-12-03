@@ -186,8 +186,23 @@ summary::after { content: "+"; font-family: var(--font-mono); color: var(--visa)
 details[open] summary::after { content: "−"; }
 details p { padding-bottom: 16px; color: var(--ink-soft); }
 
+/* About */
+.about { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 48px; align-items: start; }
+@media (max-width: 760px) { .about { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+.about-photo { margin: 0; position: relative; max-width: 300px; }
+.about-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); }
+.about-photo figcaption { position: absolute; right: -10px; bottom: 18px; }
+.stamp-sm { display: inline-block; transform: rotate(-6deg); border: 2px solid var(--stamp); color: var(--stamp); background: var(--page); border-radius: 8px; padding: 5px 10px; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.about-text { display: grid; gap: 16px; min-width: 0; max-width: 66ch; }
+.about-text h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 750; letter-spacing: -0.02em; }
+.about-text p { color: var(--ink-soft); }
+.about-text .pull { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; line-height: 1.35; color: var(--ink); border-left: 3px solid var(--leaf); padding-left: 16px; }
+.about-links { list-style: none; margin: 4px 0 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; }
+.about-links a { font-weight: 600; text-decoration: none; }
+.about-links a:hover { text-decoration: underline; }
+
 /* Contribute */
-.contribute { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 32px; }
+.contribute { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 32px; }
 @media (max-width: 760px) { .contribute { grid-template-columns: minmax(0, 1fr); } }
 .contribute h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 750; }
 .suggest { display: grid; gap: 14px; min-width: 0; }
@@ -222,6 +237,7 @@ footer a { color: var(--band-ink); }
       <a href="#tips">Tips</a>
       <a href="#glossary">Glossary</a>
       <a href="#faq">FAQ</a>
+      <a href="#about">About</a>
     </nav>
   </div>
 </header>
@@ -371,6 +387,30 @@ footer a { color: var(--band-ink); }
         <h2>FAQ</h2>
       </div>
       <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:0;">
+    <div class="wrap">
+      <div class="about">
+        <figure class="about-photo">
+          <img src="tigistu.jpg" alt="Portrait of Tigistu Korga" width="480" height="480">
+          <figcaption><span class="stamp-sm">From Ethiopia</span></figcaption>
+        </figure>
+        <div class="about-text">
+          <p class="eyebrow">About</p>
+          <h2>Built by an international student</h2>
+          <p class="pull">“Fifty miles for an internet connection. Thousands of miles for an education.”</p>
+          <p>I’m Tigistu Korga, a computer science student at Whitman College. I grew up in rural Ethiopia and came to the United States on an F-1 visa to study.</p>
+          <p>Every F-1 internship search starts with the same questions: Can I take this job? When do I need CPT? Who sponsors? I built the unwritten. to put the answers, the timing and the places to look on one page, so the next student spends less time searching and more time applying.</p>
+          <p>I also build technology for communities. <a href="https://relieflens.streamlit.app/" target="_blank" rel="noopener">ReliefLens</a> maps historical displacement data across Ethiopia, and from 2016 to 2022 I served as President of the Ethiopian Children’s Parliament, Southern Region Chapter.</p>
+          <ul class="about-links">
+            <li><a href="https://tkorga.github.io/" target="_blank" rel="noopener">Portfolio ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/tigistu/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/tkorga" target="_blank" rel="noopener">GitHub ↗</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
