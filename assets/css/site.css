@@ -274,7 +274,7 @@ main > section:not(.path):not(.band) + section:not(.path):not(.band) { padding-t
 .card .org { font-size: 0.88rem; color: var(--ink-soft); }
 .card p { font-size: 0.93rem; color: var(--ink-soft); }
 .tag { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; border: 1.5px solid currentColor; white-space: nowrap; transform: rotate(-3deg); }
-.tag.tech { color: var(--visa); } .tag.finance { color: var(--seal); } .tag.research { color: var(--mark); }
+.tag.tech { color: var(--visa); } .tag.finance { color: var(--seal); } .tag.research { color: var(--visa); }
 .tag.boards { color: var(--ink-soft); } .tag.sponsor { color: var(--visa); } .tag.official { color: var(--seal); }
 .card a.go { margin-top: auto; font-weight: 600; font-size: 0.92rem; text-decoration: none; }
 .card a.go:hover { text-decoration: underline; }
@@ -319,7 +319,7 @@ main > section:not(.path):not(.band) + section:not(.path):not(.band) { padding-t
 @media (max-width: 600px) { .orow .oside { align-items: flex-start; flex-direction: row; flex-wrap: wrap; } }
 .otags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .otag { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 7px; border-radius: 6px; border: 1.5px solid currentColor; white-space: nowrap; }
-.otag.stem, .otag.health { color: var(--mark); } .otag.cs { color: var(--visa); } .otag.business { color: var(--seal); } .otag.grad { color: var(--ink-soft); } .otag.fulltime { color: var(--visa); }
+.otag.stem, .otag.health { color: var(--visa); } .otag.cs { color: var(--visa); } .otag.business { color: var(--seal); } .otag.grad { color: var(--ink-soft); } .otag.fulltime { color: var(--visa); }
 .odl { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; }
 .o-more { display: flex; justify-content: center; margin-top: 16px; }
 
@@ -524,3 +524,9 @@ footer .foot-nav a:hover { color: var(--band-ink); text-decoration: underline; }
 .foot-notes { display: grid; gap: 10px; border-top: 1px solid color-mix(in srgb, var(--band-soft) 25%, transparent); padding-top: 18px; }
 .foot-notes b { color: var(--band-ink); }
 .foot-copy { font-size: 0.8rem; }
+
+/* Accessibility fixes from the Phase 5 audit */
+.band .eyebrow, .tip h3 span { color: var(--teal); }  /* the band is always dark, so it uses the bright teal (8:1) */
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--page); padding: 10px 16px; border-radius: 10px; font-weight: 600; text-decoration: none; }
+.skip-link:focus { top: calc(env(safe-area-inset-top, 0px) + 10px); }
+@media (max-width: 340px) { .saved-link { display: none; } }

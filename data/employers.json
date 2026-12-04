@@ -893,7 +893,7 @@
    "id": "innova-solutions-inc",
    "name": "Innova Solutions Inc.",
    "industry": "Digital Product Engineering",
-   "careersUrl": "https://www.innovasolutions.com/careers-usa/search.php#/jobs",
+   "careersUrl": "https://innovasolutions.com/careers/",
    "careerFields": [
     "IT",
     "Research",
@@ -913,9 +913,11 @@
    },
    "internationalHiring": null,
    "linkCheck": {
-    "checked": "2026-12-03",
-    "httpStatus": 404,
-    "result": "broken"
+    "checked": "2026-12-04",
+    "httpStatus": 200,
+    "result": "ok",
+    "originalUrl": "https://www.innovasolutions.com/careers-usa/search.php#/jobs",
+    "note": "The old jobs-search page returned 404; replaced with the company's careers page."
    },
    "lastVerified": null,
    "source": {
