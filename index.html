@@ -513,15 +513,24 @@
 
   <section id="about">
     <div class="wrap">
-      <div class="about-text">
-        <p class="eyebrow">About</p>
-        <h2>Built by an international student</h2>
-        <p>Every F-1 internship search starts with the same questions: Can I take this job? When do I need CPT? Who sponsors? I built the unwritten. to put the answers, the timing and the places to look on one page, so the next student spends less time searching and more time applying.</p>
-        <ul class="about-links">
-          <li><a href="https://tkorga.github.io/" target="_blank" rel="noopener">Portfolio ↗</a></li>
-          <li><a href="https://www.linkedin.com/in/tigistu/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-          <li><a href="https://github.com/tkorga" target="_blank" rel="noopener">GitHub ↗</a></li>
-        </ul>
+      <div class="about">
+        <div class="about-text">
+          <p class="eyebrow">About the founder</p>
+          <h2>Where your story begins should never determine how it ends.</h2>
+          <blockquote class="founding">
+            <p>Growing up in southern Ethiopia, I learned early that talent and access are two very different things. Sometimes, finding an opportunity meant traveling miles just to connect to the internet.</p>
+            <p>My journey eventually took me thousands of miles from home, but it also made me realize how many capable people never discover the opportunities available to them.</p>
+            <p>The Unwritten exists to change that. Because where your story starts should never determine how it ends.</p>
+          </blockquote>
+          <p>I’m Tigistu Korga, an international student from Wolaita Sodo in southern Ethiopia, studying Computer Science at Whitman College. Growing up with limited access to technology and information, I saw how often geography and resources decided which opportunities people even heard about.</p>
+          <p>Becoming an international student brought a new set of questions: which internships accept international students, how work authorization works, and which employers sponsor. The Unwritten Careers puts those answers, and the places to look, in one place for the next student.</p>
+          <p class="signature">Tigistu Korga, founder</p>
+          <ul class="about-links">
+            <li><a href="https://tkorga.github.io/" target="_blank" rel="noopener">Portfolio ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/tigistu/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/tkorga" target="_blank" rel="noopener">GitHub ↗</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -530,26 +539,35 @@
     <div class="wrap">
       <div class="contribute">
         <div>
-          <p class="eyebrow">Add to the list</p>
-          <h2>Know a program that welcomed you?</h2>
-          <p class="lede" style="margin-top:10px;">Send the program name, the link, and whether it accepted F-1 students. Every addition helps the next student find an open door faster.</p>
+          <p class="eyebrow">Suggest an opportunity</p>
+          <h2>Know a program that welcomes international students?</h2>
+          <p class="lede" style="margin-top:10px;">Send it in. Every suggestion is reviewed before it’s listed, and it starts as <b>eligibility unverified</b> until we can check the program’s own page.</p>
+          <p class="sf-help">The most useful thing you can send is the sentence on the official page that says who can apply, or a link to it.</p>
         </div>
         <form class="suggest" id="suggestForm" novalidate>
-          <input type="hidden" name="_subject" value="the unwritten. – new opportunity">
+          <input type="hidden" name="_subject" value="The Unwritten Careers – new opportunity">
           <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="row2">
             <label for="sf-program">Program or company<input id="sf-program" name="program" type="text" required placeholder="e.g. Summer research program"></label>
-            <label for="sf-link">Link<input id="sf-link" name="link" type="url" placeholder="https://"></label>
+            <label for="sf-link">Official link<input id="sf-link" name="link" type="url" placeholder="https://"></label>
           </div>
-          <label for="sf-f1">Did it accept F-1 students?
-            <select id="sf-f1" name="accepts_f1"><option>Yes, I was accepted or confirmed it</option><option>I think so</option><option>Not sure</option></select>
+          <div class="row2">
+            <label for="sf-type">Type
+              <select id="sf-type" name="type"><option>Internship</option><option>Research program</option><option>Fellowship</option><option>Full-time job</option><option>Other</option></select>
+            </label>
+            <label for="sf-deadline">Application deadline (if known)<input id="sf-deadline" name="deadline" type="date"></label>
+          </div>
+          <label for="sf-f1">Can international students apply?
+            <select id="sf-f1" name="international_eligibility"><option selected>Not sure</option><option>Yes, the official page says so</option><option>Yes, I or someone I know was accepted</option><option>No, it’s limited to citizens or permanent residents</option></select>
           </label>
-          <label for="sf-notes">Anything else? (deadline, CPT, tips)<textarea id="sf-notes" name="notes" rows="3"></textarea></label>
+          <label for="sf-evidence">Source or evidence (optional)<input id="sf-evidence" name="evidence" type="text" placeholder="A link or the sentence that says who can apply"></label>
+          <label for="sf-notes">Anything else? (CPT, pay, tips)<textarea id="sf-notes" name="notes" rows="3"></textarea></label>
           <div class="row2">
             <label for="sf-name">Your name (optional)<input id="sf-name" name="name" type="text" autocomplete="name"></label>
-            <label for="sf-email">Your email (optional)<input id="sf-email" name="email" type="email" autocomplete="email" placeholder="So we can follow up"></label>
+            <label for="sf-email">Your email (optional)<input id="sf-email" name="email" type="email" autocomplete="email" placeholder="Only to follow up"></label>
           </div>
           <div class="form-foot"><button class="btn primary" type="submit" id="sf-send">Send suggestion</button><p class="form-status" id="sf-status" role="status"></p></div>
+          <p class="sf-privacy">Sent with Formspree to the site’s inbox. Your name and email are optional and are used only to follow up.</p>
         </form>
       </div>
     </div>
@@ -560,8 +578,27 @@
 
 <footer>
   <div class="wrap">
-    <p class="mrz">P&lt;THE&lt;UNWRITTEN&lt;&lt;CAREERS&lt;&lt;FOR&lt;INTERNATIONAL&lt;STUDENTS&lt;&lt;&lt;&lt;&lt;&lt;<br>NOT&lt;LEGAL&lt;ADVICE&lt;&lt;ASK&lt;YOUR&lt;DSO&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</p>
-    <p>The Unwritten Careers is an initiative by The Unwritten, making education and career opportunities accessible regardless of where your journey begins. It is an independent student project. It is not affiliated with any university, employer or government agency. Information here is general guidance; confirm every decision with your Designated School Official and the official sources linked above.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand foot-logo" href="#top" aria-label="The Unwritten Careers, back to top"><span class="wordmark">the unwritten</span><span class="wm-dot" aria-hidden="true"></span><span class="wm-sub">careers</span></a>
+        <p class="foot-slogan">The future is yours to write.</p>
+        <p>The Unwritten Careers is an initiative by The Unwritten, making education and career opportunities accessible regardless of where your journey begins.</p>
+        <p>Founded by Tigistu Korga, an international student at Whitman College.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <div><p class="foot-h">Opportunities</p><a href="#opportunities" data-otype="internship">Internships</a><a href="#opportunities" data-otype="research">Research programs</a><a href="#opportunities" data-otype="fellowship">Fellowships</a><a href="#employers">Employers</a><a href="#saved">Saved and applications</a></div>
+        <div><p class="foot-h">Career tools</p><a href="#cpt">CPT checklist</a><a href="#opt">OPT calculator</a><a href="#timing">Application timeline</a><a href="#sponsor">Sponsorship research</a></div>
+        <div><p class="foot-h">Resources</p><a href="#path">Work authorization guide</a><a href="#directory">Job boards and tools</a><a href="#tips">Application tips</a><a href="#glossary">Glossary</a><a href="#faq">FAQ</a></div>
+        <div><p class="foot-h">The Unwritten</p><a href="#about">About the founder</a><a href="#contribute">Suggest an opportunity</a><a href="https://github.com/tkorga/the-unwritten" target="_blank" rel="noopener">Source code ↗</a><a href="https://www.linkedin.com/in/tigistu/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </nav>
+    </div>
+    <div class="foot-notes">
+      <p><b>Privacy.</b> No accounts and no tracking. Saved opportunities, your tracker and tool progress stay in this browser and are never sent to us. Suggestions you choose to send go through Formspree. Fonts load from Google Fonts.</p>
+      <p><b>Not legal advice.</b> This site is general guidance, not legal or immigration advice, and it does not decide anyone’s status or eligibility. Confirm decisions with your Designated School Official (DSO) and the official sources. It is an independent student project, not affiliated with any university, employer or government agency.</p>
+      <p><b>Sources.</b> Many listings were first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>. Rules come from <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">USCIS</a> and <a href="https://studyinthestates.dhs.gov/" target="_blank" rel="noopener">DHS Study in the States</a>. Employer sponsorship history refers to the <a href="https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub" target="_blank" rel="noopener">USCIS H-1B Employer Data Hub</a>.</p>
+    </div>
+    <p class="mrz">P&lt;THE&lt;UNWRITTEN&lt;&lt;CAREERS&lt;&lt;&lt;&lt;&lt;&lt;<br>THE&lt;FUTURE&lt;IS&lt;YOURS&lt;TO&lt;WRITE&lt;&lt;&lt;&lt;</p>
+    <p class="foot-copy">© 2026 The Unwritten</p>
   </div>
 </footer>
 </body>

@@ -377,7 +377,7 @@ main > section:not(.path):not(.band) + section:not(.path):not(.band) { padding-t
 .form-status.err { color: var(--stamp); }
 
 footer { background: var(--band); color: var(--band-soft); padding-block: 40px; }
-footer .wrap { display: grid; gap: 14px; }
+footer .wrap { display: grid; gap: 22px; }
 footer .mrz { color: var(--band-soft); border-top-color: color-mix(in srgb, var(--band-soft) 30%, transparent); margin-top: 0; padding-top: 0; border-top: 0; }
 footer p { font-size: 0.88rem; max-width: 80ch; }
 footer a { color: var(--band-ink); }
@@ -495,3 +495,32 @@ footer a { color: var(--band-ink); }
 .filters label { min-width: 0; max-width: 100%; }
 .filters select { width: 100%; text-overflow: ellipsis; }
 @media (max-width: 640px) { .tools .filters { flex: 1 1 100%; } }
+
+/* About the founder */
+.about { display: grid; }
+.founding { margin: 4px 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--leaf); display: grid; gap: 10px; }
+.founding p { font-family: var(--font-display); font-size: 1.12rem; font-weight: 600; line-height: 1.5; color: var(--ink); }
+.signature { font-family: var(--font-mono); font-size: 0.82rem; letter-spacing: 0.06em; color: var(--ink-soft); }
+
+/* Suggestion form additions */
+.sf-help { margin-top: 12px; font-size: 0.92rem; color: var(--ink-soft); }
+.sf-privacy { font-size: 0.8rem; color: var(--ink-soft); }
+
+/* Footer */
+.foot-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 32px; }
+@media (max-width: 860px) { .foot-grid { grid-template-columns: minmax(0, 1fr); } }
+.foot-brand { display: grid; gap: 10px; align-content: start; }
+.foot-logo { text-decoration: none; }
+footer .foot-logo .wordmark { color: var(--band-ink); }
+footer .foot-logo .wm-sub { color: var(--teal); }
+footer .foot-logo .wm-dot { background: var(--forest); }
+.foot-slogan { font-family: var(--font-display); font-weight: 700; color: var(--band-ink); font-size: 1rem; }
+.foot-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 640px) { .foot-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.foot-nav div { display: grid; gap: 6px; align-content: start; }
+.foot-h { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--light-green); margin-bottom: 4px; }
+footer .foot-nav a { color: var(--band-soft); text-decoration: none; font-size: 0.9rem; }
+footer .foot-nav a:hover { color: var(--band-ink); text-decoration: underline; }
+.foot-notes { display: grid; gap: 10px; border-top: 1px solid color-mix(in srgb, var(--band-soft) 25%, transparent); padding-top: 18px; }
+.foot-notes b { color: var(--band-ink); }
+.foot-copy { font-size: 0.8rem; }
