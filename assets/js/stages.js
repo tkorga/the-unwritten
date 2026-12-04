@@ -7,7 +7,7 @@ const stages = [
     who: "Authorized by: your F-1 status" },
   { name: "CPT", when: "During your degree", title: "Curricular Practical Training",
     sum: "Off-campus internships and co-ops that are part of your degree program, approved by your DSO.",
-    points: ["Usually available after one full academic year of study; some graduate programs allow it sooner.", "Must be tied to your curriculum, often through a course or credit.", "Approved for a specific employer and dates, printed on your updated I-20.", "Part-time or full-time. Twelve months or more of full-time CPT removes your OPT eligibility; part-time CPT does not."],
+    points: ["Usually available after one full academic year of study; some graduate programs allow it sooner.", "Must be tied to your curriculum, often through a course or credit.", "Approved for a specific employer and dates, printed on your updated I-20.", "Part-time or full-time. One year or more of full-time CPT removes your OPT eligibility; part-time CPT does not."],
     who: "Authorized by: your DSO" },
   { name: "OPT", when: "Usually after graduation", title: "Optional Practical Training",
     sum: "Up to 12 months of work in your field of study, most often used right after you finish your degree.",

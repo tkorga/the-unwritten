@@ -201,8 +201,9 @@ main > section:not(.path):not(.band) + section:not(.path):not(.band) { padding-t
 .cpt-meter { flex: 1 1 200px; height: 10px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); overflow: hidden; }
 .cpt-meter span { display: block; height: 100%; width: 0; background: var(--visa); transition: width 300ms ease; }
 @media (prefers-reduced-motion: reduce) { .cpt-meter span { transition: none; } }
-.phase { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 8px 32px; padding-block: 20px; border-top: 1px solid var(--line); }
-@media (max-width: 760px) { .phase { grid-template-columns: minmax(0, 1fr); } }
+.phase { display: block; padding-block: 16px; border-top: 1px solid var(--line); }
+.phase > .phase-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding-bottom: 8px; }
+.phase .items { margin-top: 4px; }
 .phase-head { display: grid; gap: 4px; align-content: start; }
 .phase-head .n { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; color: var(--ink-soft); }
 .phase-head h3 { font-size: 1.25rem; font-weight: 700; }
@@ -427,3 +428,70 @@ footer a { color: var(--band-ink); }
 .legend dd { margin: 0; color: var(--ink-soft); }
 .legend p { color: var(--ink-soft); }
 .tools .filters { flex: 0 0 auto; margin: 0; }
+
+/* OPT calculator additions */
+.calc-group { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 14px; margin: 0; display: grid; gap: 10px; }
+.calc-group legend { font-size: 0.88rem; font-weight: 600; padding: 0 4px; }
+.calc-group label { display: grid; gap: 6px; font-size: 0.85rem; font-weight: 500; }
+.calc-in input[type="date"][aria-invalid="true"] { border-color: var(--stamp); }
+.calc-issues { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.calc-issues li { font-size: 0.9rem; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--line); }
+.calc-issues li.error { border-color: var(--stamp); color: var(--stamp); }
+.calc-issues li.warn { border-color: var(--seal); color: var(--ink); }
+.dates .tag { display: inline-block; margin-left: 8px; font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 1px 6px; border-radius: 5px; border: 1.5px solid currentColor; vertical-align: 2px; }
+.dates .tag.est { color: var(--ink-soft); } .dates .tag.act { color: var(--visa); } .dates .tag.dl { color: var(--seal); } .dates .tag.chk { color: var(--stamp); }
+.calc-foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; margin-top: 16px; font-size: 0.9rem; color: var(--ink-soft); }
+@media (max-width: 760px) { .calc-foot { grid-template-columns: minmax(0, 1fr); } }
+.calc-foot-h { font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.calc-foot ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+
+/* CPT checklist: collapsible stages and printing */
+.phase > summary { list-style: none; cursor: pointer; }
+.phase > summary::-webkit-details-marker { display: none; }
+.phase-head .phase-count { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-soft); }
+.phase-head h3::after { content: " ▾"; font-size: 0.8em; color: var(--ink-soft); }
+.phase:not([open]) .phase-head h3::after { content: " ▸"; }
+.phase:not([open]) { padding-bottom: 12px; }
+.cpt-bar .btn.small { white-space: nowrap; }
+@media print {
+  body.print-cpt * { visibility: hidden; }
+  body.print-cpt #cpt, body.print-cpt #cpt * { visibility: visible; }
+  body.print-cpt #cpt { position: absolute; left: 0; top: 0; width: 100%; }
+  body.print-cpt #cpt button, body.print-cpt .cpt-meter { display: none; }
+  body.print-cpt .cpt, body.print-cpt .phase { border: 0; box-shadow: none; background: none; }
+  body.print-cpt { background: #fff; color: #000; }
+}
+
+/* Saved opportunities and tracker */
+.save-btn .save-on { display: none; }
+.save-btn[aria-pressed="true"] { background: var(--visa-soft); border-color: var(--visa); color: var(--visa); }
+.save-btn[aria-pressed="true"] .save-on { display: inline; } .save-btn[aria-pressed="true"] .save-off { display: none; }
+.saved-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; font-weight: 600; color: var(--ink); text-decoration: none; padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--line); }
+.saved-link:hover { border-color: var(--ink); }
+.saved-count { font-family: var(--font-mono); font-size: 0.75rem; background: var(--visa); color: var(--page); border-radius: 999px; padding: 0 7px; min-width: 20px; text-align: center; }
+@media (max-width: 520px) { .saved-link { padding: 7px 9px; font-size: 0; gap: 4px; } .saved-link svg { width: 18px; height: 18px; } .saved-count { font-size: 0.72rem; } }
+.track-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+@media (max-width: 760px) { .track-card { grid-template-columns: minmax(0, 1fr); } }
+.track-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 12px; align-content: start; }
+.track-fields label { display: grid; gap: 4px; font-size: 0.78rem; font-weight: 600; color: var(--ink-soft); }
+.track-fields select, .track-fields input, .track-fields textarea { font: inherit; font-size: 0.9rem; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 10px; padding: 7px 10px; width: 100%; min-width: 0; }
+.track-fields textarea { resize: vertical; }
+.track-fields :focus { outline: none; border-color: var(--visa); }
+.track-notes { grid-column: 1 / -1; }
+.track-actions { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.track-meta { font-size: 0.8rem; color: var(--ink-soft); }
+.saved-empty { border: 1.5px dashed var(--line); border-radius: 12px; }
+
+.track-card .ocard-main { align-content: start; }
+.ocard-badges { align-items: flex-start; }
+@media (max-width: 520px) {
+  .top .top-bar { gap: 10px; }
+  .top-actions { gap: 6px; }
+  .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .menu-btn { width: 38px; height: 38px; padding: 0; justify-content: center; }
+  .icon-btn { width: 36px; height: 36px; }
+}
+.tools .filters { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.filters label { min-width: 0; max-width: 100%; }
+.filters select { width: 100%; text-overflow: ellipsis; }
+@media (max-width: 640px) { .tools .filters { flex: 1 1 100%; } }

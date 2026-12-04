@@ -29,23 +29,36 @@ export function init() {
   try { done = JSON.parse(localStorage.getItem('ue-cpt') || '{}') || {}; } catch (e) { done = {}; }
   const listEl = document.getElementById('cpt-list'), countEl = document.getElementById('cpt-count'), fillEl = document.getElementById('cpt-fill');
   listEl.innerHTML = phases.map((p, i) => `
-    <div class="phase" data-phase="${i}">
-      <div class="phase-head"><span class="n">STEP ${i + 1} OF ${phases.length}</span><h3>${p.title}</h3><span class="done-stamp" hidden>DONE</span></div>
+    <details class="phase" data-phase="${i}" open>
+      <summary class="phase-head"><span class="n">STEP ${i + 1} OF ${phases.length}</span><h3>${p.title}</h3><span class="phase-count" data-count></span><span class="done-stamp" hidden>DONE</span></summary>
       <ul class="items">${p.items.map(([id, t, d]) => `
         <li class="item"><label for="cpt-${id}"><input type="checkbox" id="cpt-${id}" data-id="${id}"><span><span class="t">${t}</span>${d ? `<span class="d">${d}</span>` : ''}</span></label></li>`).join('')}
       </ul>
-    </div>`).join('');
+    </details>`).join('');
   const boxes = [...listEl.querySelectorAll('input[type="checkbox"]')];
   function update() {
     const n = boxes.filter(b => b.checked).length;
     countEl.textContent = n === total ? `All ${total} done` : `${n} of ${total} done`;
     fillEl.style.width = (n / total * 100) + '%';
-    listEl.querySelectorAll('.phase').forEach(ph => { const bs = [...ph.querySelectorAll('input')]; ph.querySelector('.done-stamp').hidden = !bs.every(b => b.checked); });
+    listEl.querySelectorAll('.phase').forEach(ph => { const bs = [...ph.querySelectorAll('input')], k = bs.filter(b => b.checked).length; ph.querySelector('.done-stamp').hidden = k < bs.length; ph.querySelector('[data-count]').textContent = `${k} of ${bs.length}`; ph.classList.toggle('is-done', k === bs.length); });
   }
   boxes.forEach(b => {
     b.checked = !!done[b.dataset.id];
     b.addEventListener('change', () => { done[b.dataset.id] = b.checked; try { localStorage.setItem('ue-cpt', JSON.stringify(done)); } catch (e) {} update(); });
   });
   document.getElementById('cpt-reset').addEventListener('click', () => { done = {}; boxes.forEach(b => { b.checked = false; }); try { localStorage.removeItem('ue-cpt'); } catch (e) {} update(); });
+  // stages already finished start collapsed
+  listEl.querySelectorAll('.phase').forEach(ph => { if ([...ph.querySelectorAll('input')].every(b => b.checked)) ph.open = false; });
   update();
+
+  // Print only the checklist, with every stage open
+  document.getElementById('cpt-print').addEventListener('click', () => {
+    const phasesEls = [...listEl.querySelectorAll('.phase')];
+    const wasOpen = phasesEls.map(ph => ph.open);
+    phasesEls.forEach(ph => { ph.open = true; });
+    document.body.classList.add('print-cpt');
+    const restore = () => { document.body.classList.remove('print-cpt'); phasesEls.forEach((ph, i) => { ph.open = wasOpen[i]; }); window.removeEventListener('afterprint', restore); };
+    window.addEventListener('afterprint', restore);
+    window.print();
+  });
 }

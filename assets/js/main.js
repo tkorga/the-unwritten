@@ -9,6 +9,7 @@ import * as opt from './opt.js';
 import * as opportunities from './opportunities.js';
 import * as employers from './employers.js';
 import * as stats from './stats.js';
+import * as saved from './saved.js';
 import * as directory from './directory.js';
 import * as glossary from './glossary.js';
 import * as faq from './faq.js';
@@ -30,6 +31,7 @@ Promise.all([load('data/opportunities.json'), load('data/employers.json')])
     start('opportunities', () => opportunities.init(opps.items));
     start('employers', () => employers.init(emps.items));
     start('stats', () => stats.init(opps.items, emps.items));
+    start('saved', () => saved.init(opps.items));
   })
   .catch(err => {
     console.error('[data] could not load listings', err);

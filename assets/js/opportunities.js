@@ -2,6 +2,7 @@
 // compact cards with an expandable details panel. Data: data/opportunities.json (schema v1).
 import { TYPE_LABELS, TYPE_SINGULAR, STATUS, ELIGIBILITY, LEVEL_LABELS, FIELD_LABELS, isActive, esc, safeUrl, nextOccurrence, relevance, formatDate } from './lib/listings.js';
 import { onFilter } from './filter-bus.js';
+import { store, isSaved } from './lib/saved.js';
 
 const PAGE = 24;
 
@@ -73,6 +74,7 @@ export function init(items) {
         <p class="ocard-foot">${dl}<span class="kv">${esc(verified)}</span></p>
       </div>
       <div class="ocard-actions">
+        <button type="button" class="btn small save-btn" data-save="${esc(o.id)}" aria-pressed="${isSaved(store.get(), o.id)}"><span class="save-on">Saved</span><span class="save-off">Save</span><span class="visually-hidden"> ${esc(o.title)}</span></button>
         ${url ? `<a class="btn small primary" href="${esc(url)}" target="_blank" rel="noopener">${o.status === 'archived' ? 'Visit page' : 'Apply'} <span aria-hidden="true">↗</span><span class="visually-hidden">(opens a new tab)</span></a>` : ''}
         <details class="ocard-more"><summary>Details</summary>${details}</details>
       </div>
@@ -122,6 +124,8 @@ export function init(items) {
     more.textContent = `Show ${Math.min(PAGE, hits.length - state.shown)} more`;
   }
 
+  list.addEventListener('click', e => { const b = e.target.closest('[data-save]'); if (b) store.toggle(b.dataset.save); });
+  store.subscribe(st => list.querySelectorAll('[data-save]').forEach(b => b.setAttribute('aria-pressed', String(isSaved(st, b.dataset.save)))));
   q.addEventListener('input', () => { state.shown = PAGE; render(); });
   more.addEventListener('click', () => { state.shown += PAGE; render(); });
   onFilter(f => {

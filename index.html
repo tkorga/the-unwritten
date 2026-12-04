@@ -68,12 +68,13 @@
       </ul>
     </nav>
     <div class="top-actions">
+      <a class="saved-link" href="#saved"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Saved<span class="saved-count" data-saved-count hidden>0</span></a>
       <button class="icon-btn" type="button" id="themeBtn" aria-label="Switch to dark mode" title="Switch theme">
         <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
       <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">
-        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label">Menu</span>
       </button>
     </div>
   </div>
@@ -86,6 +87,7 @@
         <a href="#opportunities" data-otype="research">Research programs</a>
         <a href="#opportunities" data-otype="fellowship">Fellowships</a>
         <a href="#employers">Employers</a>
+        <a href="#saved">Saved and applications</a>
       </div>
       <div class="menu-group">
         <p class="menu-h">Career tools</p>
@@ -222,6 +224,27 @@
     </div>
   </section>
 
+  <section id="saved">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Saved and applications</p>
+        <h2>Your shortlist</h2>
+        <p class="lede">Save opportunities as you browse, then track where each application stands. Everything stays in this browser. Nothing is sent to us or anyone else.</p>
+      </div>
+      <p class="calc-issues" id="sstorage" hidden><span class="error" style="display:block;padding:8px 12px;border:1.5px solid var(--stamp);border-radius:10px">This browser is blocking storage, so saved items will disappear when you leave the page.</span></p>
+      <div class="tools">
+        <div class="chips" id="sfilter" role="group" aria-label="Filter by application status"></div>
+        <div class="filters"><label for="ssort">Sort <select id="ssort"><option value="deadline">My deadline, soonest first</option><option value="saved">Recently saved</option></select></label></div>
+      </div>
+      <p class="o-count" id="scount" aria-live="polite"></p>
+      <div class="o-empty saved-empty" id="sempty">
+        <p>Nothing saved yet. Press <b>Save</b> on any opportunity above to start your shortlist.</p>
+      </div>
+      <ul class="ocards" id="slist"></ul>
+      <p class="dir-note">Saved items live in this browser only. They don’t sync to your phone or other browsers, and clearing your browsing data removes them. Keep notes practical: don’t store passport numbers, SEVIS IDs or other immigration documents here.</p>
+    </div>
+  </section>
+
   <section id="cpt">
     <div class="wrap">
       <div class="sec-head">
@@ -233,10 +256,27 @@
         <div class="cpt-bar">
           <p class="cpt-count" id="cpt-count" aria-live="polite"></p>
           <div class="cpt-meter" aria-hidden="true"><span id="cpt-fill"></span></div>
-          <button class="btn" type="button" id="cpt-reset">Start over</button>
+          <button class="btn small" type="button" id="cpt-print">Print checklist</button>
+          <button class="btn small" type="button" id="cpt-reset">Start over</button>
         </div>
         <div id="cpt-list"></div>
-        <p class="cpt-warn"><b>OPT WARNING</b><span>Twelve months or more of full-time CPT (more than 20 hours a week) ends your OPT eligibility at that degree level. Part-time CPT does not count against OPT.</span></p>
+        <p class="cpt-warn"><b>OPT WARNING</b><span>One year or more of full-time CPT (more than 20 hours a week) makes you ineligible for post-completion OPT at that degree level. Part-time CPT does not count against OPT.</span></p>
+      </div>
+      <div class="calc-foot">
+        <div>
+          <p class="calc-foot-h">Official guidance</p>
+          <ul>
+            <li><a href="https://studyinthestates.dhs.gov/students/training-opportunities-in-the-united-states" target="_blank" rel="noopener">DHS Study in the States: Training opportunities in the United States</a> (CPT and OPT for F-1 students)</li>
+            <li><a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2" target="_blank" rel="noopener">8 CFR 214.2(f)(10)</a>, the regulation for practical training</li>
+          </ul>
+        </div>
+        <div>
+          <p class="calc-foot-h">What this checklist is not</p>
+          <ul>
+            <li>Ticking every box does not authorize you to work. Only your DSO’s CPT authorization in SEVIS, printed on your I-20, does.</li>
+            <li>Progress is saved in this browser only. Nothing is sent anywhere.</li>
+          </ul>
+        </div>
       </div>
       <p class="disclaimer"><b>YOUR SCHOOL DECIDES</b><span>Every school runs CPT its own way: forms, course credit, deadlines and processing time differ. Follow your international office’s instructions where they differ from this list.</span></p>
     </div>
@@ -247,26 +287,53 @@
       <div class="sec-head">
         <p class="eyebrow">OPT date calculator</p>
         <h2>Find your OPT deadlines</h2>
-        <p class="lede">Enter the program end date on your I-20. The calculator works out when you can file, when you can start, and when your OPT and STEM OPT would end.</p>
+        <p class="lede">Enter the program end date on your I-20. Add your DSO’s recommendation date and your EAD dates when you have them, and the estimates become your real dates.</p>
       </div>
       <div class="calc">
         <form class="calc-in" id="optForm" novalidate>
           <label for="opt-end">Program end date (on your I-20)
-            <input id="opt-end" type="date" required>
+            <input id="opt-end" type="date" required aria-describedby="opt-example">
+          </label>
+          <p class="calc-note" id="opt-example">Filled in with an example date. Change it to yours.</p>
+          <label for="opt-dso"><span>Date your DSO recommended OPT <span class="opt-hint">(optional)</span></span>
+            <input id="opt-dso" type="date">
           </label>
           <label for="opt-start"><span>Requested OPT start date <span class="opt-hint">(optional)</span></span>
             <input id="opt-start" type="date">
           </label>
+          <fieldset class="calc-group">
+            <legend>Your EAD card, once approved <span class="opt-hint">(optional)</span></legend>
+            <label for="opt-ead-start">Valid from <input id="opt-ead-start" type="date"></label>
+            <label for="opt-ead-end">Card expires <input id="opt-ead-end" type="date"></label>
+          </fieldset>
           <label class="check" for="opt-stem"><input id="opt-stem" type="checkbox" checked> My degree is on the STEM list</label>
-          <p class="calc-note" id="opt-example">Filled in with an example date. Change it to yours.</p>
+          <label for="opt-stem-dso" id="opt-stem-dso-wrap"><span>Date your DSO recommended STEM OPT <span class="opt-hint">(optional)</span></span>
+            <input id="opt-stem-dso" type="date">
+          </label>
+          <button class="btn small" type="button" id="opt-reset">Clear and start over</button>
         </form>
         <div class="calc-out" aria-live="polite">
           <p class="calc-status" id="opt-status"></p>
+          <ul class="calc-issues" id="opt-issues"></ul>
           <div class="track" id="opt-track" aria-hidden="true"></div>
           <ol class="dates" id="opt-dates"></ol>
         </div>
       </div>
-      <p class="disclaimer"><b>CHECK WITH YOUR DSO</b><span>Your DSO must recommend OPT in SEVIS first, and you must file Form I-765 within 30 days of that recommendation. Dates are calculated from the rules on <a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">USCIS: OPT for F-1 students</a>. USCIS sets your actual dates on your EAD card.</span></p>
+      <div class="calc-foot">
+        <div>
+          <p class="calc-foot-h">Ask your DSO to confirm</p>
+          <ul>
+            <li>Your start date must fall within the 60 days after your program end date. This comes from the federal regulations, not the USCIS OPT page.</li>
+            <li>A 60-day grace period follows the end of OPT, also from the regulations. You can’t file for STEM OPT during it.</li>
+            <li>Anything about your own case: pre-completion OPT, a change of program end date, travel, or unemployment days already used.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="calc-foot-h">Sources, rules reviewed <span id="opt-reviewed"></span></p>
+          <ul id="opt-sources"></ul>
+        </div>
+      </div>
+      <p class="disclaimer"><b>NOT LEGAL ADVICE</b><span>These are calculated estimates. They do not decide your immigration status. USCIS sets your actual OPT dates on your EAD card, and your DSO is the right person for questions about your case.</span></p>
     </div>
   </section>
 
