@@ -34,12 +34,12 @@
    },
    "applicationUrl": "https://lifeattiktok.com/earlycareers/ams",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "TikTok’s general early-careers FAQ says U.S. internships have historically accepted students on CPT or STEM OPT, but this role isn’t currently posted and the statement isn’t specific to it.",
+    "sourceUrl": "https://lifeattiktok.com/earlycareers/ams",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -48,7 +48,7 @@
     "result": "redirected",
     "originalUrl": "https://careers.tiktok.com/campus/project/ams"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -191,22 +191,22 @@
    ],
    "location": "Hershey, PA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$6,000 (prior to taxes) for the summer",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-15",
+    "confirmed": true,
     "lastListed": "Feb 15",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://med.psu.edu/education/certificate-and-undergraduate/aha-usf",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The program FAQ says F-1 students enrolled at a U.S. college can apply, with CPT eligibility verified by their school.",
+    "sourceUrl": "https://med.psu.edu/education/certificate-and-undergraduate/aha-usf",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -215,7 +215,7 @@
     "result": "redirected",
     "originalUrl": "https://med.psu.edu/aha-usf"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -247,22 +247,22 @@
    ],
    "location": "Cambridge, MA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "A weekly stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-30",
+    "confirmed": true,
     "lastListed": "Jan 30",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://biology.mit.edu/program-details-bsg-msrp-bio/",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "MIT says F-1 international students who are full-time undergraduates at a U.S. school and meet the other criteria are eligible.",
+    "sourceUrl": "https://biology.mit.edu/program-details-bsg-msrp-bio/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -270,7 +270,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -314,7 +314,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/business",
     "checked": null
    },
@@ -359,22 +359,22 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a stipend of $6,500.00",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.rockefeller.edu/education-and-training/surf/",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Rockefeller's SURF page explicitly says international students can apply.",
+    "sourceUrl": "https://www.rockefeller.edu/education-and-training/surf/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -382,7 +382,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -415,31 +415,31 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a stipend of $6,500 for the summer",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/chemical-biology-summer-program-chbsp",
+   "applicationUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/eligibility-faq",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "MSK’s shared eligibility FAQ accepts F-1 students at U.S. schools, but this program’s own page says “domestic” undergraduates. The two conflict.",
+    "sourceUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/eligibility-faq",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected",
-    "originalUrl": "https://www.mskcc.org/education-training/high-school-college/chemical-biology-summer-program-chbsp"
+    "originalUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/chemical-biology-summer-program-chbsp"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -483,7 +483,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
     "checked": null
    },
@@ -534,12 +534,12 @@
    },
    "applicationUrl": "https://careers.freddiemac.com/us/en/students",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "status": "not-eligible",
+    "evidence": "Freddie Mac's student careers page says it will not hire students on F-1, J-1, or M-1 visas for these openings and requires unrestricted U.S. work authorization.",
+    "sourceUrl": "https://careers.freddiemac.com/us/en/students",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -547,7 +547,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -586,7 +586,7 @@
    ],
    "location": "Houston, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a stipend of up to $7,200 for the full 10-week program",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -596,12 +596,12 @@
    },
    "applicationUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "MD Anderson says international students can apply if their visa is valid for the whole program.",
+    "sourceUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -610,7 +610,7 @@
     "result": "redirected",
     "originalUrl": "https://www.mdanderson.org/education-training/degrees-programs/summer-research-programs/cprit-cure.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -655,12 +655,12 @@
    },
    "applicationUrl": "https://lifeattiktok.com/earlycareers/ams",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "TikTok’s general early-careers FAQ says U.S. internships have historically accepted students on CPT or STEM OPT, but this role isn’t currently posted and the statement isn’t specific to it.",
+    "sourceUrl": "https://lifeattiktok.com/earlycareers/ams",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -669,7 +669,7 @@
     "result": "redirected",
     "originalUrl": "https://careers.tiktok.com/campus/project/ams"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -699,22 +699,22 @@
    ],
    "location": "Pittsburgh, PA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$500",
    "duration": "2 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-03-08",
+    "confirmed": true,
     "lastListed": null,
-    "note": null
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.cmu.edu/mcs/academics/undergrad/dasie",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "CMU says there is no citizenship requirement and students on student visas at U.S. schools are encouraged to apply, though CMU will not sponsor visas.",
+    "sourceUrl": "https://www.cmu.edu/mcs/academics/undergrad/dasie",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -723,7 +723,7 @@
     "result": "redirected",
     "originalUrl": "https://www.cmu.edu/mcs/undergrad/programs/dasie/index.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -820,12 +820,12 @@
    },
    "applicationUrl": "https://www.chick-fil-a.com/careers/corporate/earlytalent",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.chick-fil-a.com/careers/corporate/earlytalent",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -833,7 +833,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -863,7 +863,7 @@
    ],
    "location": "Durham, NC",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a competitive stipend",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -871,22 +871,23 @@
     "lastListed": "Feb 10",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://gradschool.duke.edu/about/diversity-equity-inclusion/duke-summer-research-opportunity-program/",
+   "applicationUrl": "https://gradschool.duke.edu/events/duke-summer-research-opportunity-program/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://gradschool.duke.edu/events/duke-summer-research-opportunity-program/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://gradschool.duke.edu/about/diversity-equity-inclusion/duke-summer-research-opportunity-program/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -987,7 +988,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself. Search results suggest participants must be U.S. citizens or permanent residents; the official page could not be loaded to confirm.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -1030,22 +1031,22 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$6,500, plus housing accommodations",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/engineering-imaging-summer-program",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "MSK's engineering program accepts non-U.S. citizens at accredited colleges on F-1 or J-1 visas, who must show U.S. work eligibility (OPT/CPT) themselves.",
+    "sourceUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/engineering-imaging-summer-program",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1054,7 +1055,7 @@
     "result": "redirected",
     "originalUrl": "https://www.mskcc.org/education-training/high-school-college/engineering-summer-program"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1089,7 +1090,7 @@
    ],
    "location": "South Bend, IN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Some of the REU positions may also have a stipend",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -1099,12 +1100,12 @@
    },
    "applicationUrl": "https://academicweb.nd.edu/~skumar5/resources/Summer-Reu-Page/SummerEngineeringREU.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The page says US citizens, permanent residents and international students can apply; international students must already be enrolled at a US university on an F-1 or J-1 visa. The page still describes Summer 2026.",
+    "sourceUrl": "https://academicweb.nd.edu/~skumar5/resources/Summer-Reu-Page/SummerEngineeringREU.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1113,7 +1114,7 @@
     "result": "redirected",
     "originalUrl": "https://www3.nd.edu/~skumar5/resources/Summer-Reu-Page/SummerEngineeringREU.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1156,12 +1157,12 @@
    },
    "applicationUrl": "https://careers.microsoft.com/v2/global/en/exploremicrosoft",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://careers.microsoft.com/v2/global/en/exploremicrosoft",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1170,7 +1171,7 @@
     "result": "redirected",
     "originalUrl": "https://careers.microsoft.com/students/us/en/usexploremicrosoftprogram"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1217,7 +1218,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
     "checked": null
    },
@@ -1274,7 +1275,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -1326,8 +1327,8 @@
     "note": null
    },
    "applicationUrl": "https://www.chick-fil-a.com/careers",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "The 2026 posting was removed and no 2027 posting was found (Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -1341,7 +1342,7 @@
     "result": "redirected",
     "originalUrl": "https://www.chick-fil-a.com/en/careers"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1373,22 +1374,22 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a modest stipend",
    "duration": "12 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-25",
+    "confirmed": true,
     "lastListed": "Jan 16",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/gems",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/gems",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1396,7 +1397,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1440,7 +1441,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
     "checked": null
    },
@@ -1491,8 +1492,8 @@
     "note": null
    },
    "applicationUrl": "https://luddy.iu.edu/",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "No official Indiana University page for a program by this name could be found (Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -1506,7 +1507,7 @@
     "result": "redirected",
     "originalUrl": "https://luddy.indiana.edu/research/student-research/fellowship.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1547,22 +1548,23 @@
     "lastListed": null,
     "note": null
    },
-   "applicationUrl": "https://education.ornl.gov/GRO/",
+   "applicationUrl": "https://www.ornl.gov/graduate-students/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.ornl.gov/graduate-students/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 403,
-    "result": "blocked"
+    "result": "blocked",
+    "originalUrl": "https://education.ornl.gov/GRO/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1592,7 +1594,7 @@
    ],
    "location": "Multiple sites",
    "workMode": null,
-   "compensation": null,
+   "compensation": "approximately $15,000 (before taxes)",
    "duration": "12 weeks",
    "deadline": {
     "date": null,
@@ -1600,22 +1602,23 @@
     "lastListed": "Dec 4",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://www.rand.org/jobs/summer-associates.html#eligibility-",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.rand.org/jobs/summer-associates.html",
+   "status": "closed",
+   "statusNote": "Closed for this cycle, according to the official page (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "RAND explicitly allows international students who will live in the U.S. during summer 2027, and says citizenship is needed only for certain project work.",
+    "sourceUrl": "https://www.rand.org/jobs/summer-associates.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.rand.org/jobs/summer-associates.html#eligibility-"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1659,7 +1662,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
     "checked": null
    },
@@ -1704,22 +1707,22 @@
    ],
    "location": "New Haven, CT",
    "workMode": null,
-   "compensation": null,
+   "compensation": "paid, full-time, 10- to 12-week positions",
    "duration": "12 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2026-12-31",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://your.yale.edu/working-at-yale/careers/internships/it-summer-college-internship-program",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "The page mentions international applicants but only says they need U.S. work authorization for the summer; it doesn’t say outright that they may apply.",
+    "sourceUrl": "https://your.yale.edu/working-at-yale/careers/internships/it-summer-college-internship-program",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1728,7 +1731,7 @@
     "result": "redirected",
     "originalUrl": "https://your.yale.edu/work-yale/careers/internships/its-summer-college-internship-program"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1774,7 +1777,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -1832,22 +1835,22 @@
    ],
    "location": "Menlo Park, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "paid 10-week summer internship",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-25",
+    "confirmed": true,
     "lastListed": "Feb 9",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://lcls.slac.stanford.edu/internships",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://lcls.slac.stanford.edu/internships",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1855,7 +1858,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -1905,7 +1908,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -1947,7 +1950,7 @@
    ],
    "location": "Atlanta, GA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "A stipend ($5500 per tax)",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -1957,12 +1960,12 @@
    },
    "applicationUrl": "https://gs.emory.edu/belonging/programming/lgs-soar/index.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The official page explicitly welcomes international scholars, though its FAQ says funding is reserved for citizens/permanent residents and is limited for international students. Funding is reserved for U.S. citizens and permanent residents and limited for international students. The page still shows the 2026 cycle.",
+    "sourceUrl": "https://gs.emory.edu/belonging/programming/lgs-soar/index.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -1971,7 +1974,7 @@
     "result": "redirected",
     "originalUrl": "https://gs.emory.edu/diversity/programming/lgs-soar/index.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2013,8 +2016,8 @@
     "note": null
    },
    "applicationUrl": "https://jobs.apple.com/en-us/details/200554363/machine-learning-ai-internships",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "Apple’s posting says the role no longer exists (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -2027,7 +2030,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2061,22 +2064,22 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a stipend of $6,500 and housing accommodations",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/mechanistic-biology-summer-program",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "MSK explicitly accepts non-U.S. citizens enrolled at a U.S. accredited school who hold F-1 or J-1 visas with OPT/CPT; MSK does not sponsor visas.",
+    "sourceUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/mechanistic-biology-summer-program",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -2085,7 +2088,7 @@
     "result": "redirected",
     "originalUrl": "https://www.mskcc.org/education-training/high-school-college/mechanistic-biology-summer-program"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2116,7 +2119,7 @@
    ],
    "location": "Bloomington, Indiana",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Competitive stipend",
    "duration": "8 weeks",
    "deadline": {
     "date": null,
@@ -2126,12 +2129,12 @@
    },
    "applicationUrl": "https://medicine.iu.edu/research-centers/neurosciences/education/summer-research",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The official page explicitly allows applicants holding a current F-1 visa.",
+    "sourceUrl": "https://medicine.iu.edu/research-centers/neurosciences/education/summer-research",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -2139,7 +2142,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2180,8 +2183,8 @@
     "note": null
    },
    "applicationUrl": "https://www.metacareers.com/careerprograms/pathways/metauniversity",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "The program page returns 404 and no current official page was found (Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -2194,7 +2197,7 @@
     "httpStatus": 400,
     "result": "error"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2226,30 +2229,31 @@
    ],
    "location": "Cambridge, MA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Weekly stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-19",
+    "confirmed": true,
     "lastListed": "Oct 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://oge.mit.edu/msrp/msrp-overview/",
+   "applicationUrl": "https://oge.mit.edu/msrp/application/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "MIT explicitly says F-1 international students enrolled at U.S. institutions are eligible, but they must obtain CPT or OPT work authorization.",
+    "sourceUrl": "https://oge.mit.edu/msrp/application/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://oge.mit.edu/msrp/msrp-overview/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2391,7 +2395,7 @@
    ],
    "location": "Batavia, IL",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a stipend of $1,200 per week",
    "duration": "12 weeks",
    "deadline": {
     "date": null,
@@ -2399,22 +2403,23 @@
     "lastListed": "Jan 1",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://internships.fnal.gov/NSF-Mathematical-Sciences-Graduate-internship/",
+   "applicationUrl": "https://orise.orau.gov/nsf-msgi/index2.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "status": "unverified",
+    "evidence": "The program administrator (ORISE) says citizenship isn’t required overall but some placements may require it; its page is out of date and said the program would not run in 2024.",
+    "sourceUrl": "https://orise.orau.gov/nsf-msgi/index2.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 403,
-    "result": "blocked"
+    "result": "blocked",
+    "originalUrl": "https://internships.fnal.gov/NSF-Mathematical-Sciences-Graduate-internship/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2444,22 +2449,22 @@
    ],
    "location": "Minneapolis, MN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "You receive a stipend of $9,747",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 3",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://cse.umn.edu/chem/nsf-reulandocsp-program",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The page has a section for foreign fellows and excludes only students outside the U.S., but it doesn’t say whether NSF-funded spots require citizenship.",
+    "sourceUrl": "https://cse.umn.edu/chem/nsf-reulandocsp-program",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -2467,7 +2472,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2508,8 +2513,8 @@
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
    "applicationUrl": "https://www.apple.com/careers/us/work-at-apple/students.html",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "No official Apple page for this program could be found (Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -2523,7 +2528,7 @@
     "result": "redirected",
     "originalUrl": "https://www.apple.com/careers/us/students.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2559,30 +2564,31 @@
    ],
    "location": "Oak Ridge, TN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$750 weekly stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-29",
+    "confirmed": true,
     "lastListed": null,
-    "note": null
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://education.ornl.gov/pcip/#:~:text=The%20Pathways%20to%20Computing%20Internship,%2C%20computational%20science%2C%20and%20mathematics",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.ornl.gov/internships/pcip/",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "ORNL's PCIP page explicitly lists no citizenship requirement for enrolled undergraduates.",
+    "sourceUrl": "https://www.ornl.gov/internships/pcip/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 403,
-    "result": "blocked"
+    "result": "blocked",
+    "originalUrl": "https://education.ornl.gov/pcip/#:~:text=The%20Pathways%20to%20Computing%20Internship,%2C%20computational%20science%2C%20and%20mathematics"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2615,30 +2621,31 @@
    ],
    "location": "San Antonio, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$4,600",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-18",
+    "confirmed": true,
     "lastListed": "Mar 8",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://uthscsa.edu/biomedical-sciences/programs/summer#MaysCancerCenterSummerResearchMentorshipProgram",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://uthscsa.edu/biomedical-sciences/programs/summer",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The Pharmacology SURF section explicitly allows foreign students enrolled at U.S. undergraduate programs with an active F-1 visa.",
+    "sourceUrl": "https://uthscsa.edu/biomedical-sciences/programs/summer",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://uthscsa.edu/biomedical-sciences/programs/summer#MaysCancerCenterSummerResearchMentorshipProgram"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2679,12 +2686,12 @@
    },
    "applicationUrl": "https://lifeattiktok.com/earlycareers/ams",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "evidence": "TikTok’s general early-careers FAQ says U.S. internships have historically accepted students on CPT or STEM OPT, but this role isn’t currently posted and the statement isn’t specific to it.",
+    "sourceUrl": "https://lifeattiktok.com/earlycareers/ams",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -2693,7 +2700,7 @@
     "result": "redirected",
     "originalUrl": "https://careers.tiktok.com/campus/project/ams"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2724,22 +2731,22 @@
    ],
    "location": "Cambridge, MA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a modest research stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 14",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.hbs.edu/doctoral/research-opportunities/primo",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/business",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "HBS explicitly says international students enrolled at U.S. institutions can apply to PRIMO.",
+    "sourceUrl": "https://www.hbs.edu/doctoral/research-opportunities/primo",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -2748,7 +2755,7 @@
     "result": "redirected",
     "originalUrl": "https://www.hbs.edu/doctoral/primo/Pages/program-details.aspx"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2836,7 +2843,7 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "a stipend of $6,375",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -2845,13 +2852,13 @@
     "note": null
    },
    "applicationUrl": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -2859,7 +2866,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -2907,7 +2914,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -3003,30 +3010,31 @@
    ],
    "location": "Cambridge, MA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "typically from $6,000-7,000",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://seas.harvard.edu/office-education-outreach-community-programs/research-experience-undergraduates-reu",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://seas.harvard.edu/office-education-outreach-community-programs/research-experience-undergraduates-reu/faq",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "not-eligible",
+    "evidence": "The Harvard SEAS REU FAQ limits applicants to U.S. citizens, nationals and permanent residents and says it cannot host F-1 or J-1 students.",
+    "sourceUrl": "https://seas.harvard.edu/office-education-outreach-community-programs/research-experience-undergraduates-reu/faq",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://seas.harvard.edu/office-education-outreach-community-programs/research-experience-undergraduates-reu"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3058,7 +3066,7 @@
    ],
    "location": "Amherst, MA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$600/week",
    "duration": "9 weeks",
    "deadline": {
     "date": null,
@@ -3068,12 +3076,12 @@
    },
    "applicationUrl": "https://www.energytransitionumass.org/reu",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.energytransitionumass.org/reu",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3081,7 +3089,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3113,7 +3121,7 @@
    ],
    "location": "Columbus, OH",
    "workMode": null,
-   "compensation": null,
+   "compensation": "A $5,500 stipend",
    "duration": "8 weeks",
    "deadline": {
     "date": null,
@@ -3123,12 +3131,12 @@
    },
    "applicationUrl": "https://ohioseagrant.osu.edu/research/reu",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The Ohio Sea Grant (Stone Lab) REU accepts international students enrolled at a U.S. university.",
+    "sourceUrl": "https://ohioseagrant.osu.edu/research/reu",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3136,7 +3144,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3176,8 +3184,8 @@
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
    "applicationUrl": "https://london.ucdavis.edu/~zieve/REU/reu.html",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "The program page says it ran from summer 2004 through 2025 and is no longer running.",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -3190,7 +3198,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3279,22 +3287,22 @@
    ],
    "location": "New Brunswick, NJ",
    "workMode": null,
-   "compensation": null,
+   "compensation": "generous stipend $6,000-$7,000",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-15",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://aresty.rutgers.edu/programs-funding/the-research-intensive-summer-experience",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://aresty.rutgers.edu/programs-funding/the-research-intensive-summer-experience",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3303,7 +3311,7 @@
     "result": "redirected",
     "originalUrl": "https://grad.rutgers.edu/diversity-and-outreach/undergraduate-resources-and-summer-program/rise-rutgers"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3338,22 +3346,22 @@
    ],
    "location": "Multiple sites",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$7,000 stipend",
    "duration": "8 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://rosettacommons.org/education/reu/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "International students enrolled in a U.S. bachelor's program are encouraged to apply if they can get work authorization (e.g., CPT); students studying abroad are not eligible.",
+    "sourceUrl": "https://rosettacommons.org/education/reu/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3362,7 +3370,7 @@
     "result": "redirected",
     "originalUrl": "https://www.rosettacommons.org/about/intern"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3397,22 +3405,22 @@
    ],
    "location": "La Jiolla, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Unpaid; done for school credit or transcript notation",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-03-30",
+    "confirmed": true,
     "lastListed": "Mar 31",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.scripps.edu/science/translational-institute/education-training/student-research-internship-program/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "International students enrolled in a U.S. biomedical-related program (typically F-1 or J-1) can participate with CPT or AT authorization.",
+    "sourceUrl": "https://www.scripps.edu/science/translational-institute/education-training/student-research-internship-program/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3421,7 +3429,7 @@
     "result": "redirected",
     "originalUrl": "https://www.scripps.edu/science-and-medicine/translational-institute/education-and-training/student-research-internship/index.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3454,7 +3462,7 @@
    ],
    "location": "Santa Fe, NM",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$7,000 stipend",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -3462,22 +3470,23 @@
     "lastListed": null,
     "note": null
    },
-   "applicationUrl": "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research",
+   "applicationUrl": "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research/applying",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "SFI UCR accepts anyone eligible to work in the U.S., including F-1 students using CPT, and can sponsor J-1 visas for students enrolled abroad.",
+    "sourceUrl": "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research/applying",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3566,7 +3575,7 @@
    ],
    "location": "Seattle, WA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$109,395 USD",
    "duration": null,
    "deadline": {
     "date": null,
@@ -3574,23 +3583,23 @@
     "lastListed": null,
     "note": null
    },
-   "applicationUrl": "https://atoz.amazon/en-us/jobs/career-programs/university/internships",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected",
-    "originalUrl": "https://amazon.jobs/content/en/career-programs/student-programs/internships-for-students"
+    "originalUrl": "https://atoz.amazon/en-us/jobs/career-programs/university/internships"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3634,12 +3643,12 @@
    },
    "applicationUrl": "https://www.apple.com/careers/us/work-at-apple/students.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.apple.com/careers/us/work-at-apple/students.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3648,7 +3657,7 @@
     "result": "redirected",
     "originalUrl": "https://www.apple.com/careers/us/students.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3679,22 +3688,22 @@
    ],
    "location": "Stanford, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "competitive stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2026-12-18",
+    "confirmed": true,
     "lastListed": "Jan 31",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://med.stanford.edu/cvi/education/cvi-summer-research-program.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Undergraduate foreign nationals on student visas such as F-1 are eligible if they are entering at least their third year after the program.",
+    "sourceUrl": "https://med.stanford.edu/cvi/education/cvi-summer-research-program.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3702,7 +3711,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3734,7 +3743,7 @@
    ],
    "location": "Stanford, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "stipend funded by Sarafan ChEM-H",
    "duration": "Fall, Winter and Summer",
    "deadline": {
     "date": null,
@@ -3742,23 +3751,24 @@
     "lastListed": null,
     "note": null
    },
-   "applicationUrl": "https://chemh.stanford.edu/training-education/undergraduate-programs/undergraduate-scholars-program",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://chemh.stanford.edu/programs/undergraduate-programs/research/information-prospective-applicants",
+   "status": "closed",
+   "statusNote": "Closed for this cycle, according to the official page (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships. The application page requires a Stanford login, so this program appears to be for Stanford students.",
+    "sourceUrl": "https://chemh.stanford.edu/programs/undergraduate-programs/research/information-prospective-applicants",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected-to-login",
-    "finalUrl": "https://chemh.stanford.edu/user/login?destination=/undergraduate-scholars-program"
+    "finalUrl": "https://chemh.stanford.edu/user/login?destination=/undergraduate-scholars-program",
+    "originalUrl": "https://chemh.stanford.edu/training-education/undergraduate-programs/undergraduate-scholars-program"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3802,7 +3812,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
     "checked": null
    },
@@ -3845,22 +3855,22 @@
    ],
    "location": "Kansas City, MO",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$5000 salary",
    "duration": "8 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-16",
+    "confirmed": true,
     "lastListed": "Feb 2",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.stowers.org/gradschool/summer-scholars",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Stowers Summer Scholars is open to domestic and international undergraduates, and the institute's immigration services help admitted international students with visas.",
+    "sourceUrl": "https://www.stowers.org/gradschool/summer-scholars",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -3868,7 +3878,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3899,7 +3909,7 @@
    ],
    "location": "Pasadena, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$5,000–6,000 stipend",
    "duration": null,
    "deadline": {
     "date": null,
@@ -3907,22 +3917,23 @@
     "lastListed": "Feb 4",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://strobe.colorado.edu/education-outreach/undergraduate/surs/application/",
+   "applicationUrl": "https://strobe.colorado.edu/education-outreach/undergraduate/surs/faqs/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "STROBE SURS accepts non-citizen undergraduates but expects only a few spots for applicants who are not citizens or permanent residents. Only a few spots are expected for applicants who aren’t U.S. citizens.",
+    "sourceUrl": "https://strobe.colorado.edu/education-outreach/undergraduate/surs/faqs/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://strobe.colorado.edu/education-outreach/undergraduate/surs/application/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -3954,7 +3965,7 @@
    ],
    "location": "Rochester, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "stipend of $3,000 for the 10-week program",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -3962,23 +3973,23 @@
     "lastListed": "Feb 10",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://www.urmc.rochester.edu/pediatrics/research/summer-training-program",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.urmc.rochester.edu/pediatrics/research/summer-training-program/eligibility",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The eligibility page lists U.S. citizens, permanent residents, or international students studying in the U.S. who are eligible for U.S. employment.",
+    "sourceUrl": "https://www.urmc.rochester.edu/pediatrics/research/summer-training-program/eligibility",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected",
-    "originalUrl": "https://www.urmc.rochester.edu/pediatrics/research/summer-training-program.aspx"
+    "originalUrl": "https://www.urmc.rochester.edu/pediatrics/research/summer-training-program"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4011,22 +4022,22 @@
    ],
    "location": "Houston, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "stipend of up to $7,200 (pre-tax)",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-13",
+    "confirmed": true,
     "lastListed": "Jan 21",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-imaging-research-program.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "unverified",
+    "evidence": "MD Anderson says eligibility for international students varies by program, and this listing covers many programs.",
+    "sourceUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-imaging-research-program.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -4034,7 +4045,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4078,7 +4089,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
     "checked": null
    },
@@ -4133,7 +4144,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
     "checked": null
    },
@@ -4191,7 +4202,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -4242,12 +4253,12 @@
    },
    "applicationUrl": "https://lifeattiktok.com/earlycareers/ams",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://lifeattiktok.com/earlycareers/ams",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -4256,7 +4267,7 @@
     "result": "redirected",
     "originalUrl": "https://careers.tiktok.com/campus/project/ams"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4349,22 +4360,22 @@
    ],
    "location": "Milwaukee, WI",
    "workMode": null,
-   "compensation": null,
+   "compensation": "The stipend for 2027 is $4,500.00",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.mcw.edu/education/graduate-school/prospective-students/summer-program-for-undergraduate-research",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The SPUR page explicitly states international undergraduates at U.S. institutions on F-1 visas are eligible.",
+    "sourceUrl": "https://www.mcw.edu/education/graduate-school/prospective-students/summer-program-for-undergraduate-research",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -4372,7 +4383,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4417,7 +4428,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -4459,22 +4470,22 @@
    ],
    "location": "Houston, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "up to $7,200 (pre-tax) in support over the 10-week training period",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-13",
+    "confirmed": true,
     "lastListed": null,
-    "note": null
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-program-in-cancer-research.html",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "unverified",
+    "evidence": "MD Anderson says eligibility for international students varies by program, and this listing covers many programs.",
+    "sourceUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-program-in-cancer-research.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -4482,7 +4493,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4529,7 +4540,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/business",
     "checked": null
    },
@@ -4572,30 +4583,31 @@
    ],
    "location": "Bryan, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$4,000 stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://medicine.tamu.edu/research/summer-research.html#tab-panel-1",
+   "applicationUrl": "https://medicine.tamu.edu/research/summer-research.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "not-eligible",
+    "evidence": "Only Texas A&M University undergraduates may apply (international students at Texas A&M included).",
+    "sourceUrl": "https://medicine.tamu.edu/research/summer-research.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://medicine.tamu.edu/research/summer-research.html#tab-panel-1"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4626,7 +4638,7 @@
    ],
    "location": "Rochester, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "program stipend of $6,192",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -4634,23 +4646,23 @@
     "lastListed": "Feb 28",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://www.urmc.rochester.edu/education/graduate/summer-scholars",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.urmc.rochester.edu/education/graduate/summer-scholars/eligibility-requirements",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The eligibility page explicitly includes current F-1 visa holders at U.S. colleges alongside citizens, permanent residents, and DACA students.",
+    "sourceUrl": "https://www.urmc.rochester.edu/education/graduate/summer-scholars/eligibility-requirements",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected",
-    "originalUrl": "https://www.urmc.rochester.edu/education/graduate/summer-scholars.aspx"
+    "originalUrl": "https://www.urmc.rochester.edu/education/graduate/summer-scholars"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4682,22 +4694,22 @@
    ],
    "location": "Winston-Salem, NC",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$6,000 stipend for the 10-week period",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2026-12-15",
+    "confirmed": true,
     "lastListed": "Mar 15",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://school.wakehealth.edu/research/institutes-and-centers/wake-forest-institute-for-regenerative-medicine/education-and-training/summer-scholars-program",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The page says citizens, permanent residents, and international students on F-1 or J-1 visas already attending U.S. schools may apply.",
+    "sourceUrl": "https://school.wakehealth.edu/research/institutes-and-centers/wake-forest-institute-for-regenerative-medicine/education-and-training/summer-scholars-program",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -4705,7 +4717,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4793,30 +4805,31 @@
    ],
    "location": "St. Augusta, GA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "stipend of $4,500 (before taxes)",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-05",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://www.augusta.edu/gradschool/star/index",
+   "applicationUrl": "https://www.augusta.edu/gradschool/star/admission-requirements.php",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Admission requirements explicitly allow international undergraduates enrolled at U.S. institutions on student visas. Requires a Social Security number.",
+    "sourceUrl": "https://www.augusta.edu/gradschool/star/admission-requirements.php",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.augusta.edu/gradschool/star/index"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4849,7 +4862,7 @@
    ],
    "location": "Berkeley, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$6000 stipend",
    "duration": "9 weeks",
    "deadline": {
     "date": null,
@@ -4858,13 +4871,13 @@
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
    "applicationUrl": "https://chemistry.berkeley.edu/dei/programs/surd",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://chemistry.berkeley.edu/dei/programs/surd",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -4872,7 +4885,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4906,7 +4919,7 @@
    ],
    "location": "Pasadena, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$8,354 award for the ten-week period",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -4914,22 +4927,23 @@
     "lastListed": "Feb 22",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+   "applicationUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "International students can do SURF on Caltech’s campus. JPL placements are limited to U.S. citizens and permanent residents.",
+    "sourceUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -4964,30 +4978,31 @@
    ],
    "location": "Rochester, MN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$7,000 for 10 weeks",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-03",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/",
+   "applicationUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "International students enrolled full-time at a U.S. college can apply, but they must get their own CPT/OPT authorization.",
+    "sourceUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5018,22 +5033,22 @@
    ],
    "location": "West Lafayette, IN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "base stipend of $6,500",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-15",
+    "confirmed": true,
     "lastListed": "Feb 15",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Students from Purdue, other U.S. schools and international schools can apply, and the FAQ explains how F-1 students at other U.S. schools get authorization.",
+    "sourceUrl": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5041,7 +5056,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5072,22 +5087,22 @@
    ],
    "location": "Stanford, CA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$6,000 stipend upon successful completion of the program",
    "duration": "8 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://engineering.stanford.edu/SURF",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "International students enrolled full-time at a U.S. school who have CPT or pre-completion OPT can apply, but students at schools outside the U.S. cannot.",
+    "sourceUrl": "https://engineering.stanford.edu/SURF",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5096,7 +5111,7 @@
     "result": "redirected",
     "originalUrl": "https://engineering.stanford.edu/students-academics/equity-and-inclusion-initiatives/prospective-graduate-programs/summer"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5141,7 +5156,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
     "checked": null
    },
@@ -5183,31 +5198,31 @@
    ],
    "location": "Dallas, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "The stipend for the 10-week program is $5,000.",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 15",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://gsbs.utsouthwestern.edu/research-opportunities/",
+   "applicationUrl": "https://gsbs.utsouthwestern.edu/research-opportunities/surf/index.html",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The program is open to U.S. citizens and F-1 visa holders.",
+    "sourceUrl": "https://gsbs.utsouthwestern.edu/research-opportunities/surf/index.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected",
-    "originalUrl": "https://www.utsouthwestern.edu/education/graduate-school/research-opportunities/surf/"
+    "originalUrl": "https://gsbs.utsouthwestern.edu/research-opportunities/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5240,7 +5255,7 @@
    ],
    "location": "Ann Arbor, MI",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$15 per hour (pre-tax)",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -5248,22 +5263,23 @@
     "lastListed": "Jan 29",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://sites.google.com/site/cvcsummerfellowship/home",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://sites.google.com/site/cvcsummerfellowship/Applicant-Info",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Students enrolled at U.S. schools can apply if they are legally able to work in the U.S., which includes international students with work authorization such as CPT.",
+    "sourceUrl": "https://sites.google.com/site/cvcsummerfellowship/Applicant-Info",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://sites.google.com/site/cvcsummerfellowship/home"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5295,7 +5311,7 @@
    ],
    "location": "Rockville, MD",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$4,000 stipend, up to $1,300 in travel reimbursement",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -5305,12 +5321,12 @@
    },
    "applicationUrl": "https://www.physiology.org/surf?SSO=Y",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "APS states that the fellowship has no citizenship requirement.",
+    "sourceUrl": "https://www.physiology.org/surf?SSO=Y",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5319,7 +5335,7 @@
     "result": "redirected",
     "originalUrl": "https://www.physiology.org/ugsrf?SSO=Y"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5350,7 +5366,7 @@
    ],
    "location": "Philadelphia, PA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "SURF fellows earn a stipend of $3,000",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -5359,13 +5375,13 @@
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
    "applicationUrl": "https://drexel.edu/medicine/Research/Student-Research/Summer-Undergraduate-Research-Fellowship/",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "closed",
+   "statusNote": "Closed for this cycle, according to the official page (checked Dec 4, 2026).",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships. Not running for Summer 2027, according to the program page.",
+    "sourceUrl": "https://drexel.edu/medicine/Research/Student-Research/Summer-Undergraduate-Research-Fellowship/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5373,7 +5389,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5405,22 +5421,22 @@
    ],
    "location": "Hershey, PA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Interns will receive at least $5,500.",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://med.psu.edu/education/certificate-and-undergraduate/summer-undergrad-internship-surip",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "F-1 students enrolled at U.S. colleges can apply, but they need approved CPT before starting.",
+    "sourceUrl": "https://med.psu.edu/education/certificate-and-undergraduate/summer-undergrad-internship-surip",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5429,7 +5445,7 @@
     "result": "redirected",
     "originalUrl": "https://med.psu.edu/surip"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5459,7 +5475,7 @@
    ],
    "location": "Athens, GA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$5000 stipend",
    "duration": "9 weeks",
    "deadline": {
     "date": null,
@@ -5467,22 +5483,23 @@
     "lastListed": "Mar 1",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://www.suro-uga-chem.org/",
+   "applicationUrl": "https://chem.uga.edu/undergraduate-research-summer",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official chemistry department page welcomes students at U.S. and international universities, but it still shows 2022 dates, so the program may not be running.",
+    "sourceUrl": "https://chem.uga.edu/undergraduate-research-summer",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.suro-uga-chem.org/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5514,30 +5531,31 @@
    ],
    "location": "Houston, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$7,200 stipend",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-13",
+    "confirmed": true,
     "lastListed": "Feb 3",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs.html",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/how-to-apply.html",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/computer-science-1",
-    "checked": null
+    "status": "unverified",
+    "evidence": "MD Anderson says eligibility for international students varies by program, and this listing covers many programs.",
+    "sourceUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/how-to-apply.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5632,8 +5650,8 @@
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
    "applicationUrl": "https://www.mskcc.org/apply",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "Replaced by MSK’s Mechanistic Biology Summer Program, which is listed separately.",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -5647,7 +5665,7 @@
     "result": "redirected",
     "originalUrl": "https://www.sloankettering.edu/gerstner/summer-undergraduate-research/apply"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5678,22 +5696,22 @@
    ],
    "location": "Pittsburgh, PA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "A stipend of at least $4,000",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-15",
+    "confirmed": true,
     "lastListed": "Mar 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://somgrad.pitt.edu/prospective-students/summer-undergraduate-research-program-surp",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "International students enrolled full-time at a U.S. college can apply, but they must show valid CPT or pre-completion OPT before arriving.",
+    "sourceUrl": "https://somgrad.pitt.edu/prospective-students/summer-undergraduate-research-program-surp",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5701,7 +5719,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5733,22 +5751,22 @@
    ],
    "location": "New York, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$5,000 stipend plus housing allowance",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-15",
+    "confirmed": true,
     "lastListed": "Jan 15",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://icahn.mssm.edu/education/non-degree/surp4us",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://icahn.mssm.edu/education/non-degree/surp4us",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5756,7 +5774,7 @@
     "httpStatus": 403,
     "result": "blocked"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5790,30 +5808,31 @@
    ],
    "location": "Norman, OK",
    "workMode": null,
-   "compensation": null,
+   "compensation": "generous stipends",
    "duration": "9 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-24",
+    "confirmed": true,
     "lastListed": "Jan 22",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://graduate.ouhsc.edu/Faculty-Research/SURP#972485878-how-to-apply",
+   "applicationUrl": "https://graduate.ouhsc.edu/Faculty-Research/SURP",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://graduate.ouhsc.edu/Faculty-Research/SURP",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://graduate.ouhsc.edu/Faculty-Research/SURP#972485878-how-to-apply"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5846,7 +5865,7 @@
    ],
    "location": "Houston, TX",
    "workMode": null,
-   "compensation": null,
+   "compensation": "compensation package of approximately $6,000 for nine weeks",
    "duration": "9 weeks",
    "deadline": {
     "date": null,
@@ -5854,23 +5873,23 @@
     "lastListed": "Jan 13",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/degree-programs-and-certificates/smart-program",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/degree-programs-and-certificates/smart-program/frequently-asked-questions",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The SMART FAQ says international students enrolled at a U.S. institution who are employable (work-authorized) may apply.",
+    "sourceUrl": "https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/degree-programs-and-certificates/smart-program/frequently-asked-questions",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
     "result": "redirected",
-    "originalUrl": "https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/programs/diversity/smart-program"
+    "originalUrl": "https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/degree-programs-and-certificates/smart-program"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5914,12 +5933,12 @@
    },
    "applicationUrl": "https://lifeattiktok.com/earlycareers/ams",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "TikTok’s general early-careers FAQ says U.S. internships have historically accepted students on CPT or STEM OPT, but this role isn’t currently posted and the statement isn’t specific to it.",
+    "sourceUrl": "https://lifeattiktok.com/earlycareers/ams",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5928,7 +5947,7 @@
     "result": "redirected",
     "originalUrl": "https://careers.tiktok.com/campus/project/ams"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -5960,7 +5979,7 @@
    ],
    "location": "Multiple sites",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Potential to participate in paid summer experience",
    "duration": null,
    "deadline": {
     "date": null,
@@ -5970,12 +5989,12 @@
    },
    "applicationUrl": "https://shinstitute.org/sustainable-research-pathways/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://shinstitute.org/sustainable-research-pathways/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -5983,7 +6002,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6016,30 +6035,31 @@
    ],
    "location": "Lansing, MI",
    "workMode": null,
-   "compensation": null,
+   "compensation": "student stipend of $4,600",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://www.aspet.org/aspet/education-careers/aspet-programs/summer-undergraduate-research-fellow-surf-awards#:~:text=The%20ASPET%20Summer%20Undergraduate%20Research,and%20related%20health%20care%20disciplines.",
+   "applicationUrl": "https://www.aspet.org/aspet/education-careers/aspet-programs/summer-undergraduate-research-fellow-surf-awards/summer-undergraduate-research-fellow-surf-individual-awards",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/pre-medicine-1",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships.",
+    "sourceUrl": "https://www.aspet.org/aspet/education-careers/aspet-programs/summer-undergraduate-research-fellow-surf-awards/summer-undergraduate-research-fellow-surf-individual-awards",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.aspet.org/aspet/education-careers/aspet-programs/summer-undergraduate-research-fellow-surf-awards#:~:text=The%20ASPET%20Summer%20Undergraduate%20Research,and%20related%20health%20care%20disciplines."
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6074,7 +6094,7 @@
    ],
    "location": null,
    "workMode": null,
-   "compensation": null,
+   "compensation": "competitive hourly salary",
    "duration": null,
    "deadline": {
     "date": null,
@@ -6084,12 +6104,12 @@
    },
    "applicationUrl": "https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, but it doesn’t say whether applications are open.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The World Bank Group's internship program (now branded WBG Pioneers) is open to citizens of any WBG member country, not only U.S. citizens. Now called WBG Pioneers. Open to citizens of any World Bank Group member country.",
+    "sourceUrl": "https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -6098,7 +6118,7 @@
     "result": "redirected",
     "originalUrl": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6138,8 +6158,8 @@
     "note": null
    },
    "applicationUrl": "https://internshipprogram.splashthat.com/",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "No current official program page exists; only archived 2018–2022 material was found.",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -6152,7 +6172,7 @@
     "httpStatus": 403,
     "result": "blocked"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6238,30 +6258,31 @@
    ],
    "location": "Philadelphia, PA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "competitive stipend",
    "duration": "9 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-08",
+    "confirmed": true,
     "lastListed": "Feb 1",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://www.ucspinfo.org/about.html",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.ucspinfo.org/application.html",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The UCSP application page welcomes international students whose visa allows paid work in the U.S.",
+    "sourceUrl": "https://www.ucspinfo.org/application.html",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.ucspinfo.org/about.html"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6292,30 +6313,31 @@
    ],
    "location": "South Bend, IN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "The fellowship payment is $6,500.",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-10",
+    "confirmed": true,
     "lastListed": "Feb 7",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://nano.nd.edu/opportunities/ndnano-undergraduate-research-fellowships-nurf/",
+   "applicationUrl": "https://nano.nd.edu/opportunities/ndnano-undergraduate-research-fellowships-nurf/nurf-frequently-asked-questions/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The NURF FAQ explicitly welcomes international students, including those at universities in the U.S. or abroad.",
+    "sourceUrl": "https://nano.nd.edu/opportunities/ndnano-undergraduate-research-fellowships-nurf/nurf-frequently-asked-questions/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://nano.nd.edu/opportunities/ndnano-undergraduate-research-fellowships-nurf/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6348,7 +6370,7 @@
    ],
    "location": "Cold Spring Harbor, NY",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Students receive a stipend of $7,000.",
    "duration": "10 weeks",
    "deadline": {
     "date": null,
@@ -6356,22 +6378,23 @@
     "lastListed": "Jan 15",
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
-   "applicationUrl": "https://www.cshl.edu/education/undergraduate-research-program/#applying",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "applicationUrl": "https://www.cshl.edu/education/undergraduate-research-program/",
+   "status": "open",
+   "statusNote": "The official page says applications for Summer 2027 are open (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "Open to all nationalities. Spots funded by NSF require U.S. citizenship or permanent residency.",
+    "sourceUrl": "https://www.cshl.edu/education/undergraduate-research-program/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://www.cshl.edu/education/undergraduate-research-program/#applying"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6403,22 +6426,22 @@
    ],
    "location": "Storrs, CT",
    "workMode": null,
-   "compensation": null,
+   "compensation": "$4,000",
    "duration": "8 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-02-01",
+    "confirmed": true,
     "lastListed": null,
-    "note": null
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://health.uconn.edu/graduate-school/academics/programs/summer/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "UConn Health's summer program explicitly accepts F-1 international students along with citizens and permanent residents.",
+    "sourceUrl": "https://health.uconn.edu/graduate-school/academics/programs/summer/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -6426,7 +6449,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6460,22 +6483,22 @@
    ],
    "location": "Cambridge, MA",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Pay is competitive with local internship wages",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2026-12-07",
+    "confirmed": true,
     "lastListed": "Nov 25",
-    "note": "Month and day from a past cycle, as listed by F-1 Internships."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.novartis.com/careers/early-careers/us-biomedical-research-internship-programs",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships. The separate PRISM postbac track is for U.S. citizens and green card holders only.",
+    "sourceUrl": "https://www.novartis.com/careers/early-careers/us-biomedical-research-internship-programs",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
@@ -6483,7 +6506,7 @@
     "httpStatus": 200,
     "result": "ok"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6525,8 +6548,8 @@
     "note": "Month and day from a past cycle, as listed by F-1 Internships."
    },
    "applicationUrl": "https://www.vanderbilt.edu/undergraduate-research/vusrp/",
-   "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "status": "archived",
+   "statusNote": "Duplicate of the VUSE listing. Its link pointed to VUSRP, a separate program for Vanderbilt students.",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
@@ -6540,7 +6563,7 @@
     "result": "redirected",
     "originalUrl": "https://www.vanderbilt.edu/immersion/vusrp/"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6578,30 +6601,31 @@
    ],
    "location": "Nashville, TN",
    "workMode": null,
-   "compensation": null,
+   "compensation": "Students will receive $8,000 to aid with the cost of housing and living expenses",
    "duration": "10 weeks",
    "deadline": {
-    "date": null,
-    "confirmed": false,
+    "date": "2027-01-24",
+    "confirmed": true,
     "lastListed": "Feb 9",
-    "note": "Sources listed different dates: Feb 5, Feb 9."
+    "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
-   "applicationUrl": "https://engineering.vanderbilt.edu/research/undergraduate-summer-research/#h2-program-faqs",
+   "applicationUrl": "https://engineering.vanderbilt.edu/research/undergraduate-summer-research/",
    "status": "recurring",
-   "statusNote": "Recurring program. This year's cycle has not been checked.",
+   "statusNote": "Applications for the next cycle haven’t opened yet (checked Dec 4, 2026).",
    "eligibility": {
-    "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
-    "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/stem-research",
-    "checked": null
+    "status": "confirmed",
+    "evidence": "The Vanderbilt School of Engineering summer research FAQ says international students studying at U.S. universities may apply.",
+    "sourceUrl": "https://engineering.vanderbilt.edu/research/undergraduate-summer-research/",
+    "checked": "2026-12-04"
    },
    "sponsorship": null,
    "linkCheck": {
     "checked": "2026-12-03",
     "httpStatus": 200,
-    "result": "ok"
+    "result": "ok",
+    "originalUrl": "https://engineering.vanderbilt.edu/research/undergraduate-summer-research/#h2-program-faqs"
    },
-   "lastVerified": null,
+   "lastVerified": "2026-12-04",
    "source": {
     "name": "F-1 Internships (Kutemwa Masafwa)",
     "url": "https://kutemwamasafwa16.wixsite.com/lb1607628579276",
@@ -6647,7 +6671,7 @@
    "statusNote": "Recurring program. This year's cycle has not been checked.",
    "eligibility": {
     "status": "previously-eligible",
-    "evidence": "Listed as open to F-1 students on F-1 Internships. Not yet confirmed for the current cycle.",
+    "evidence": "The official page couldn’t be read automatically on Dec 4, 2026. Listed as open to F-1 students by F-1 Internships; check the page yourself.",
     "sourceUrl": "https://kutemwamasafwa16.wixsite.com/lb1607628579276/graduates",
     "checked": null
    },

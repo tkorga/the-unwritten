@@ -5,6 +5,8 @@ import { onFilter } from './filter-bus.js';
 import { store, isSaved } from './lib/saved.js';
 
 const PAGE = 24;
+// Default order: confirmed first, restricted last.
+const ELIG_RANK = { confirmed: 0, 'previously-eligible': 1, unverified: 2, 'not-eligible': 3 };
 
 export function init(items) {
   const ALL = items;
@@ -60,7 +62,7 @@ export function init(items) {
       <dl class="ocard-details">
         ${o.majors?.length ? `<div><dt>Fields</dt><dd>${esc(o.majors.join(', '))}</dd></div>` : ''}
         <div><dt>Status</dt><dd>${esc(o.statusNote || st.label)}</dd></div>
-        <div><dt>International eligibility</dt><dd>${esc(el.label)}. ${esc(o.eligibility?.evidence || el.help)}${o.eligibility?.checked ? ` Checked ${esc(formatDate(o.eligibility.checked))}.` : ''}</dd></div>
+        <div><dt>International eligibility</dt><dd>${esc(el.label)}. ${esc(o.eligibility?.evidence || el.help)}${o.eligibility?.checked ? ` Checked ${esc(formatDate(o.eligibility.checked))}.` : ''}${safeUrl(o.eligibility?.sourceUrl) && o.eligibility?.checked ? ` <a href="${esc(o.eligibility.sourceUrl)}" target="_blank" rel="noopener">Official page ↗</a>` : ''}</dd></div>
         ${o.deadline?.note ? `<div><dt>Deadline</dt><dd>${esc(o.deadline.note)}</dd></div>` : ''}
         ${o.compensation ? `<div><dt>Pay</dt><dd>${esc(o.compensation)}</dd></div>` : ''}
         <div><dt>Source</dt><dd>${o.source?.pages?.[0] ? `<a href="${esc(o.source.pages[0])}" target="_blank" rel="noopener">${esc(o.source.name)}</a>` : esc(o.source?.name || '')}${linkNote ? `. ${esc(linkNote)}.` : ''}</dd></div>
@@ -96,13 +98,15 @@ export function init(items) {
   function sorted(hits, term) {
     const byTitle = (a, b) => a.title.localeCompare(b.title);
     if (state.sort === 'deadline') {
-      const k = o => nextOccurrence(o.deadline?.confirmed ? null : o.deadline?.lastListed, today) ?? Infinity;
+      // confirmed dates first (by date), then past-cycle month/day as a rough guide, then none
+      const k = o => o.deadline?.confirmed && o.deadline.date ? Date.parse(o.deadline.date + 'T00:00:00Z') : (nextOccurrence(o.deadline?.lastListed, today) ?? Infinity) + 1e13;
       return hits.sort((a, b) => k(a) - k(b) || byTitle(a, b));
     }
     if (state.sort === 'newest') return hits.sort((a, b) => (b.addedOn || '').localeCompare(a.addedOn || '') || byTitle(a, b));
     if (state.sort === 'verified') return hits.sort((a, b) => (b.lastVerified || '').localeCompare(a.lastVerified || '') || byTitle(a, b));
-    if (term) return hits.sort((a, b) => relevance(b, term) - relevance(a, term) || byTitle(a, b));
-    return hits.sort(byTitle);
+    const rank = x => ELIG_RANK[x.eligibility?.status] ?? 2;
+    if (term) return hits.sort((a, b) => relevance(b, term) - relevance(a, term) || rank(a) - rank(b) || byTitle(a, b));
+    return hits.sort((a, b) => rank(a) - rank(b) || (a.status === 'open' ? 0 : 1) - (b.status === 'open' ? 0 : 1) || byTitle(a, b));
   }
 
   function emptyState(term) {

@@ -13,6 +13,8 @@ export function countListings(opportunities, employers) {
     employers: employers.length,
     archived: opportunities.length - current.length,
     confirmed: current.filter(o => o.eligibility?.status === 'confirmed').length,
+    open: current.filter(o => o.status === 'open').length,
+    notEligible: current.filter(o => o.eligibility?.status === 'not-eligible').length,
   };
 }
 
@@ -22,12 +24,12 @@ export function init(opportunities, employers) {
   const c = countListings(opportunities, employers);
   const items = [
     ['Programs listed', c.current],
+    ['Confirmed eligible', c.confirmed],
+    ['Open now', c.open],
     ['Research programs', c.research],
-    ['Internships', c.internship],
-    ['Fellowships', c.fellowship],
     ['Employers with H-1B history', c.employers],
   ];
   row.innerHTML = items.map(([label, n]) => `<div><dt>${label}</dt><dd>${n}</dd></div>`).join('');
   const note = document.querySelector('.stat-note');
-  if (note) note.textContent = `Counted from the listings below, without ${c.archived} archived ones. ${c.confirmed ? `${c.confirmed} are confirmed for this cycle; the rest` : 'None are confirmed for this cycle yet. They'} are recurring programs or past-cycle listings, so check each program’s page for this year’s dates and eligibility.`;
+  if (note) note.textContent = `Counted from the listings below, without ${c.archived} archived ones. “Confirmed” means the program’s own page says international students can apply, checked on the date shown on each listing. ${c.notEligible ? `${c.notEligible} listed programs turned out to be restricted and are labeled “Not eligible”.` : ''}`;
 }
