@@ -155,14 +155,19 @@ test('unverified funding text never appears on any page', () => {
   for (const { out, html } of built) for (const t of texts) assert.ok(!html.includes(t), `${out} shows unverified funding: ${t}`);
 });
 
-test('community links are never guessed', () => {
+test('community: Telegram actions only with the official links, hidden until then', () => {
   const site = JSON.parse(readFileSync(join(ROOT, 'src/site.json'), 'utf8')).community;
   const home = built.find(b => b.out === 'index.html').html;
+  assert.match(home, /id="community"/);
+  assert.doesNotMatch(home, /link needed|is-pending/);
   for (const key of ['telegramChannel', 'telegramGroup']) {
-    if (site[key]) assert.ok(home.includes(site[key]));
+    if (site[key]) assert.ok(home.includes(site[key]), key);
   }
-  if (!site.telegramChannel || !site.telegramGroup) assert.match(home, /link needed/);
-  if (!site.telegramChannel && !site.telegramGroup) assert.doesNotMatch(home, /t\.me\//);
+  if (!site.telegramChannel && !site.telegramGroup) {
+    assert.doesNotMatch(home, /community-ctas/);
+    assert.doesNotMatch(home, /t\.me\//);
+  }
+  assert.doesNotMatch(home, /students-celebrating\.jpg|hero-students\.jpg/, 'no stock photography on the home page');
 });
 
 test('no text symbols that some devices render as empty boxes (use lib/icons.js)', () => {

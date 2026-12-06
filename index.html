@@ -70,22 +70,28 @@
 </header>
 <main id="main" tabindex="-1">
   <section class="home-hero">
-    <div class="wrap home-hero-grid">
-      <div class="home-hero-text">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
         <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
-        <h1>Opportunities open to international students.</h1>
-        <p class="lede">Internships, research programs and fellowships in the U.S., each checked for whether international students can apply, with the source and the date.</p>
+        <h1>Your next chapter is still <span class="unwritten">unwritten</span>.</h1>
+        <p class="lede">Find internships, research programs and fellowships in the U.S. that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
         <form class="search-lg" role="search" action="./opportunities/" method="get">
           <label class="visually-hidden" for="hq">Search opportunities</label>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="icon icon-search" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           <input id="hq" name="q" type="search" placeholder="Search by field, program, organization or place" autocomplete="off">
           <button class="btn primary" type="submit">Search</button>
         </form>
-        <p class="hero-facts"><span><b>96</b> current listings</span><span><b>43</b> confirmed eligible</span><span>Updated Dec 3, 2026</span></p>
+        <p class="hero-quick"><a href="./opportunities/?type=internship">Internships</a><a href="./opportunities/?type=research">Research programs</a><a href="./opportunities/?type=fellowship">Fellowships</a><a href="./employers/">Employers</a></p>
       </div>
-      <figure class="home-hero-photo">
-        <img src="./assets/img/hero-students.jpg" width="1920" height="1080" alt="Students walking arm in arm toward a stone archway on a college campus." loading="eager">
-      </figure>
+      <aside class="closing-panel" aria-labelledby="closing-title">
+        <div class="closing-head">
+          <h2 id="closing-title">Closing soon</h2>
+          <p>Confirmed eligible · deadlines from the official pages</p>
+        </div>
+        <ol class="closing-list" id="closingList" aria-live="polite"></ol>
+        <p class="closing-empty" id="closingEmpty" hidden>No confirmed deadlines are coming up right now. <a href="./opportunities/?elig=confirmed">Browse confirmed programs</a>.</p>
+        <a class="link-arrow closing-all" id="closingAll" href="./opportunities/?elig=confirmed&amp;sort=deadline">See all by deadline <svg class="icon icon-arrowRight" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </aside>
     </div>
   </section>
 
@@ -127,20 +133,12 @@
   </section>
 
   <section class="home-community" id="community" aria-labelledby="community-title">
-    <div class="wrap">
-      <div class="community-grid">
+    <div class="wrap community-inner">
+      <p class="community-size"><span class="community-number">1,000+</span><span class="community-unit">members on Telegram</span></p>
       <div class="community-text">
-        <p class="eyebrow">Community</p>
+        <p class="eyebrow">The Unwritten community</p>
         <h2 id="community-title" class="section-title">You don’t have to figure this out alone</h2>
-        <p>Join 1,000+ members of The Unwritten community on Telegram. Share opportunities you find, ask questions about applications and work authorization, and hear about new listings and deadlines as they come up.</p>
-        <div class="community-ctas">
-          <span class="btn is-pending" aria-disabled="true"><svg class="icon icon-telegram" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M21 4 3 11l6 2.2M21 4l-3 16-6.5-5M21 4 9 13.2v5.3l2.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Join the channel: link needed</span>
-          <span class="btn is-pending" aria-disabled="true"><svg class="icon icon-telegram" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M21 4 3 11l6 2.2M21 4l-3 16-6.5-5M21 4 9 13.2v5.3l2.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Join the group chat: link needed</span>
-        </div>
-      </div>
-      <figure class="community-photo">
-        <img src="./assets/img/students-celebrating.jpg" width="1280" height="720" alt="A group of students jumping in celebration at the top of a flight of yellow stairs." loading="lazy">
-      </figure>
+        <p>Applying from another country often means working things out on your own. The community is where students share the opportunities they find, ask the questions that are hard to search for, and remind each other before deadlines pass.</p>
       </div>
     </div>
   </section>

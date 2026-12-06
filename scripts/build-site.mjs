@@ -40,11 +40,11 @@ export function counts(items, employers) {
   };
 }
 
+// Telegram actions appear only once the official links are set in src/site.json; until then nothing is shown.
 function communityLinks(c) {
-  const link = (url, label) => url
-    ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')} ${label}<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`
-    : `<span class="btn is-pending" aria-disabled="true">${icon('telegram')} ${label}: link needed</span>`;
-  return `${link(c.telegramChannel, 'Join the channel')}\n          ${link(c.telegramGroup, 'Join the group chat')}`;
+  const links = [[c.telegramChannel, 'Join the channel', 'primary'], [c.telegramGroup, 'Join the group chat', '']].filter(([url]) => url);
+  if (!links.length) return '';
+  return `        <div class="community-ctas">\n${links.map(([url, label, cls]) => `          <a class="btn${cls ? ` ${cls}` : ''}" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')} ${label}<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`).join('\n')}\n        </div>`;
 }
 
 // Review builds swap partials (e.g. home-hero -> home-hero-a) without touching the real pages.
@@ -76,7 +76,7 @@ export function buildSite({ extraPages = [], overrides = {} } = {}) {
   const dataVars = html => html
     .replace(/\{\{count:([a-z]+)\}\}/g, (m, k) => (k in n ? String(n[k]) : m))
     .replace(/\{\{updated\}\}/g, formatDate(opps.updated))
-    .replace(/\{\{community\}\}/g, communityLinks(site.community))
+    .replace(/\{\{community\}\}\n?/g, (m) => { const html = communityLinks(site.community); return html ? html + '\n' : ''; })
     .replace(/\{\{members\}\}/g, esc(site.community.members));
   const detailPages = opps.items.map(o => ({ out: `${detailPath(o.id)}index.html`, page: 'explore', ...detailMeta(o), content: detailContent(o, asOf) }));
   const pages = [...PAGES, ...detailPages, ...extraPages].map(p => {

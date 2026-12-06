@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { metaLine, deadlineSummary, monogram, detailPath, verifiedPicks, eligibilityOf } from '../assets/js/lib/present.js';
+import { metaLine, deadlineSummary, monogram, detailPath, verifiedPicks, eligibilityOf, closingPicks, ORG_SHORT } from '../assets/js/lib/present.js';
 import { parseDay } from '../assets/js/lib/deadlines.js';
 
 const today = parseDay('2026-12-06');
@@ -28,11 +28,29 @@ test('deadline summary covers every case', () => {
   assert.equal(deadlineSummary(L({ status: 'archived', deadline: { date: '2027-01-01', confirmed: true } }), today).tone, 'muted');
 });
 
-test('monogram', () => {
-  assert.equal(monogram('Massachusetts Institute of Technology'), 'MI');
-  assert.equal(monogram('The University of Texas MD Anderson Cancer Center'), 'UT');
-  assert.equal(monogram('TikTok'), 'TI');
+test('organization marks use known abbreviations, then acronyms, then initials', () => {
+  assert.equal(monogram('Massachusetts Institute of Technology'), 'MIT');
+  assert.equal(monogram('The University of Texas MD Anderson Cancer Center'), 'MDA');
+  assert.equal(monogram('Wake Forest Institute for Regenerative Medicine (WFIRM)'), 'WFIRM');
+  assert.equal(monogram('Gerstner Sloan Kettering (GSK) Graduate School of Biomedical Sciences'), 'GSK');
+  assert.equal(monogram('PIMCO'), 'PIMCO');
+  assert.equal(monogram('TikTok'), 'T');
+  assert.equal(monogram('Purdue University'), 'PU');
   assert.equal(monogram(''), '·');
+  for (const v of Object.values(ORG_SHORT)) assert.ok(v.length <= 5, v);
+});
+
+test('closing soon: confirmed eligible, verified, upcoming confirmed deadline only', () => {
+  const items = [
+    L({ id: 'b', title: 'B', deadline: { date: '2026-12-20', confirmed: true } }),
+    L({ id: 'a', title: 'A', deadline: { date: '2026-12-10', confirmed: true } }),
+    L({ id: 'open', status: 'open' }),
+    L({ id: 'past', deadline: { date: '2026-12-01', confirmed: true } }),
+    L({ id: 'prev', eligibility: { status: 'previously-eligible' }, deadline: { date: '2026-12-12', confirmed: true } }),
+    L({ id: 'unverified', lastVerified: null, deadline: { date: '2026-12-12', confirmed: true } }),
+    L({ id: 'lastlisted', deadline: { date: null, confirmed: false, lastListed: 'Dec 15' } }),
+  ];
+  assert.deepEqual(closingPicks(items, today).map(o => o.id), ['a', 'b']);
 });
 
 test('detail path and eligibility fallback', () => {

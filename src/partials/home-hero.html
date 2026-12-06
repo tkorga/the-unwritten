@@ -1,19 +1,25 @@
   <section class="home-hero">
-    <div class="wrap home-hero-grid">
-      <div class="home-hero-text">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
         <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
-        <h1>Opportunities open to international students.</h1>
-        <p class="lede">Internships, research programs and fellowships in the U.S., each checked for whether international students can apply, with the source and the date.</p>
+        <h1>Your next chapter is still <span class="unwritten">unwritten</span>.</h1>
+        <p class="lede">Find internships, research programs and fellowships in the U.S. that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
         <form class="search-lg" role="search" action="{{root}}opportunities/" method="get">
           <label class="visually-hidden" for="hq">Search opportunities</label>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          {{icon:search}}
           <input id="hq" name="q" type="search" placeholder="Search by field, program, organization or place" autocomplete="off">
           <button class="btn primary" type="submit">Search</button>
         </form>
-        <p class="hero-facts"><span><b>{{count:current}}</b> current listings</span><span><b>{{count:confirmed}}</b> confirmed eligible</span><span>Updated {{updated}}</span></p>
+        <p class="hero-quick"><a href="{{root}}opportunities/?type=internship">Internships</a><a href="{{root}}opportunities/?type=research">Research programs</a><a href="{{root}}opportunities/?type=fellowship">Fellowships</a><a href="{{root}}employers/">Employers</a></p>
       </div>
-      <figure class="home-hero-photo">
-        <img src="{{root}}assets/img/hero-students.jpg" width="1920" height="1080" alt="Students walking arm in arm toward a stone archway on a college campus." loading="eager">
-      </figure>
+      <aside class="closing-panel" aria-labelledby="closing-title">
+        <div class="closing-head">
+          <h2 id="closing-title">Closing soon</h2>
+          <p>Confirmed eligible · deadlines from the official pages</p>
+        </div>
+        <ol class="closing-list" id="closingList" aria-live="polite"></ol>
+        <p class="closing-empty" id="closingEmpty" hidden>No confirmed deadlines are coming up right now. <a href="{{root}}opportunities/?elig=confirmed">Browse confirmed programs</a>.</p>
+        <a class="link-arrow closing-all" id="closingAll" href="{{root}}opportunities/?elig=confirmed&amp;sort=deadline">See all by deadline {{icon:arrowRight}}</a>
+      </aside>
     </div>
   </section>

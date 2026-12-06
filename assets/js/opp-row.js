@@ -11,7 +11,7 @@ export function orgMark(o, cls = 'omark') {
   const file = logoFile(o);
   return file
     ? `<img class="${cls} omark-img" src="${esc(new URL(`assets/logos/${file}`, ROOT).href)}" alt="" width="40" height="40" loading="lazy">`
-    : `<span class="${cls}" aria-hidden="true">${esc(monogram(o.organization))}</span>`;
+    : (m => `<span class="${cls}" data-len="${m.length}" aria-hidden="true">${esc(m)}</span>`)(monogram(o.organization));
 }
 
 const BOOKMARK = icon('bookmark', 18);

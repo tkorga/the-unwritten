@@ -175,7 +175,6 @@
 .btn.primary { background: var(--ink); border-color: var(--ink); color: var(--page); }
 .btn.primary:hover { background: color-mix(in srgb, var(--ink) 86%, var(--forest)); }
 .btn.small { padding: 6px 12px; font-size: 0.86rem; }
-.btn.is-pending { border-style: dashed; color: var(--ink-soft); background: transparent; cursor: not-allowed; font-weight: 500; }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 
 .section-title { font-family: var(--font-display); font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem); font-weight: 700; letter-spacing: -0.02em; }
@@ -244,3 +243,8 @@ a.ext { white-space: nowrap; }
 /* Organization logos: only files listed in the data with their permission source (docs/data-verification-plan.md).
    Without one, the initials mark is shown. */
 .omark-img { background: #fff; padding: 5px; object-fit: contain; border: 1px solid var(--line); }
+
+/* Organization marks: abbreviations of 3 to 5 letters get a smaller size so they fit */
+.omark[data-len="3"] { font-size: 0.72rem; } .omark[data-len="4"] { font-size: 0.64rem; } .omark[data-len="5"] { font-size: 0.56rem; letter-spacing: 0; }
+.omark-lg[data-len="3"] { font-size: 0.92rem; } .omark-lg[data-len="4"] { font-size: 0.82rem; } .omark-lg[data-len="5"] { font-size: 0.72rem; }
+.omark-sm[data-len="3"] { font-size: 0.6rem; } .omark-sm[data-len="4"] { font-size: 0.54rem; } .omark-sm[data-len="5"] { font-size: 0.48rem; letter-spacing: 0; }
