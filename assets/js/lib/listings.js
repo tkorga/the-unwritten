@@ -74,3 +74,10 @@ export function fundingLabel(o) {
   const f = o?.funding;
   return f && f.verified === true && typeof f.text === 'string' && f.text.trim() ? f.text.trim() : 'Funding not verified';
 }
+
+// Standard employer industries (data/employers.json "industry"). The company's own description is kept in
+// "industryOriginal". Add a category here before using it in the data.
+export const INDUSTRIES = [
+  'Software and internet', 'Hardware and semiconductors', 'IT services', 'Consulting and professional services', 'Finance',
+  'Healthcare', 'Retail and e-commerce', 'Telecommunications', 'Automotive and transportation', 'Higher education',
+];

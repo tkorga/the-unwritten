@@ -21,7 +21,7 @@ Both files look like `{ "schemaVersion": 1, "updated": "YYYY-MM-DD", "items": [ 
 | `sourceCategories` | Which F-1 Internships list it came from: `stem`, `cs`, `health`, `business`, `grad`. |
 | `degreeLevel` | List: `undergraduate`, `graduate`. |
 | `location`, `workMode`, `duration` | As stated by the program, or `null`. `workMode` is `on-site`, `hybrid` or `remote`. |
-| `compensation` | Funding text as copied from the original directory. **Not verified and never displayed.** Kept for the funding verification workstream (`docs/data-audit-plan.md`). |
+| `compensation` | Funding text as copied from the original directory. **Not verified and never displayed.** Kept for the funding verification workstream (`docs/data-verification-plan.md`). |
 | `funding` | Optional. `{ "text": "$6,500 stipend for 10 weeks", "verified": true, "sourceUrl": "https://…", "checked": "YYYY-MM-DD" }`, filled only after checking the official program page. The site shows `text` only when `verified` is `true`; otherwise it shows "Funding not verified". |
 | `deadline` | `{ date, confirmed, lastListed, note }`. `date` is set **only** when `confirmed` is `true` for the current cycle. `lastListed` keeps a past-cycle month and day such as `"Feb 15"`. |
 | `applicationUrl` | Official page, `https`, without tracking parameters. |
@@ -48,6 +48,11 @@ Program eligibility is not the same as a student's own work authorization. A pro
 ## Employer fields
 
 `id`, `name`, `industry`, `careersUrl`, `careerFields`, `sponsorship`, `internationalHiring` (`null` until verified), `linkCheck`, `lastVerified`, `source`.
+
+`industry` is one of the standard categories in `INDUSTRIES` (`assets/js/lib/listings.js`): Software and internet,
+Hardware and semiconductors, IT services, Consulting and professional services, Finance, Healthcare, Retail and
+e-commerce, Telecommunications, Automotive and transportation, Higher education. `industryOriginal` keeps the
+company's own description. A test fails if an employer uses any other value.
 
 `sponsorship` holds official counts from the USCIS H-1B Employer Data Hub:
 

@@ -5,7 +5,7 @@
   {
    "id": "accenture-llp",
    "name": "Accenture LLP",
-   "industry": "Management Consulting",
+   "industry": "Consulting and professional services",
    "careersUrl": "https://www.accenture.com/us-en/careers",
    "careerFields": [
     "Consulting",
@@ -70,12 +70,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Management Consulting"
   },
   {
    "id": "adobe-inc",
    "name": "Adobe Inc.",
-   "industry": "Computer Software",
+   "industry": "Software and internet",
    "careersUrl": "https://www.adobe.com/careers.html",
    "careerFields": [
     "Research",
@@ -141,12 +142,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Computer Software"
   },
   {
    "id": "amazon-web-services-inc",
    "name": "Amazon Web Services Inc.",
-   "industry": "Computing Services",
+   "industry": "Software and internet",
    "careersUrl": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services",
    "careerFields": [
     "Software Development",
@@ -211,12 +213,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Computing Services"
   },
   {
    "id": "amazon-com-inc",
    "name": "Amazon.com, Inc.",
-   "industry": "Merchandising and Service",
+   "industry": "Retail and e-commerce",
    "careersUrl": "https://www.amazon.jobs/",
    "careerFields": [
     "Customer Service",
@@ -285,12 +288,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Merchandising and Service"
   },
   {
    "id": "apple-inc",
    "name": "Apple Inc.",
-   "industry": "Technology",
+   "industry": "Hardware and semiconductors",
    "careersUrl": "https://www.apple.com/careers/us/",
    "careerFields": [
     "Hardware",
@@ -352,12 +356,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology"
   },
   {
    "id": "applied-materials-inc",
    "name": "Applied Materials Inc.",
-   "industry": "Equipment Manufacture",
+   "industry": "Hardware and semiconductors",
    "careersUrl": "https://www.appliedmaterials.com/us/en/careers.html",
    "careerFields": [
     "Engineering",
@@ -421,7 +426,8 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Equipment Manufacture"
   },
   {
    "id": "at-t-services-inc",
@@ -489,12 +495,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Telecommunications"
   },
   {
    "id": "bloomberg-l-p",
    "name": "Bloomberg L.P.",
-   "industry": "Financial, Software and Media",
+   "industry": "Finance",
    "careersUrl": "https://careers.bloomberg.com/job/search",
    "careerFields": [
     "Research",
@@ -559,12 +566,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Financial, Software and Media"
   },
   {
    "id": "capgemini-america-inc",
    "name": "Capgemini America Inc.",
-   "industry": "Consulting, Technology and Digital Transformation",
+   "industry": "IT services",
    "careersUrl": "https://www.capgemini.com/us-en/careers/",
    "careerFields": [
     "Developer",
@@ -626,12 +634,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Consulting, Technology and Digital Transformation"
   },
   {
    "id": "capital-one-services-llc",
    "name": "Capital One Services LLC",
-   "industry": "Financial Services",
+   "industry": "Finance",
    "careersUrl": "https://www.capitalonecareers.com/",
    "careerFields": [
     "Finance",
@@ -696,12 +705,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Financial Services"
   },
   {
    "id": "citibank-n-a",
    "name": "Citibank, N.A.",
-   "industry": "Financial Services",
+   "industry": "Finance",
    "careersUrl": "https://jobs.citi.com/location/united-states-jobs/287/6252001/2",
    "careerFields": [
     "Accounting",
@@ -767,12 +777,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Financial Services"
   },
   {
    "id": "cognizant-technology-solutions-u-s-corp",
    "name": "Cognizant Technology Solutions U.S. Corp",
-   "industry": "IT Services",
+   "industry": "IT services",
    "careersUrl": "https://careers.cognizant.com/global-en/",
    "careerFields": [
     "Engineer",
@@ -835,12 +846,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "IT Services"
   },
   {
    "id": "compunnel-software-group-inc",
    "name": "Compunnel Software Group Inc.",
-   "industry": "IT Consulting",
+   "industry": "IT services",
    "careersUrl": "https://www.compunnel.com/job-search/",
    "careerFields": [
     "Technician",
@@ -904,12 +916,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "IT Consulting"
   },
   {
    "id": "cvs-pharmacy-inc",
    "name": "CVS Pharmacy Inc.",
-   "industry": "Pharmacy Retail",
+   "industry": "Healthcare",
    "careersUrl": "https://jobs.cvshealth.com/us/en/home",
    "careerFields": [
     "Accounting",
@@ -977,12 +990,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Pharmacy Retail"
   },
   {
    "id": "deloitte-consulting-llp",
    "name": "Deloitte Consulting LLP",
-   "industry": "Consulting",
+   "industry": "Consulting and professional services",
    "careersUrl": "https://apply.deloitte.com/en_US/careers/SearchJobs?3_5_3=477%2C478%2C480%3Ficid%3Dtop_",
    "careerFields": [
     "Legal",
@@ -1047,12 +1061,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Consulting"
   },
   {
    "id": "elevance-health-inc",
    "name": "Elevance Health Inc.",
-   "industry": "Health Insurance",
+   "industry": "Healthcare",
    "careersUrl": "https://careers.elevancehealth.com/",
    "careerFields": [
     "Medicine",
@@ -1117,12 +1132,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Health Insurance"
   },
   {
    "id": "ernst-young-u-s-llp",
    "name": "Ernst & Young U.S. LLP",
-   "industry": "Business Strategy",
+   "industry": "Consulting and professional services",
    "careersUrl": "https://www.ey.com/en_us/careers",
    "careerFields": [
     "Assurance",
@@ -1189,12 +1205,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Business Strategy"
   },
   {
    "id": "fidelity-investments",
    "name": "Fidelity Investments",
-   "industry": "Financial Planning and Advice",
+   "industry": "Finance",
    "careersUrl": "https://jobs.fidelity.com/",
    "careerFields": [
     "Legal",
@@ -1260,12 +1277,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Financial Planning and Advice"
   },
   {
    "id": "fiserv-solutions-llc",
    "name": "Fiserv Solutions LLC",
-   "industry": "Software Solutions",
+   "industry": "Finance",
    "careersUrl": "https://careers.fiserv.com/us/en",
    "careerFields": [
     "Software",
@@ -1330,12 +1348,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Software Solutions"
   },
   {
    "id": "ford-motor-company",
    "name": "Ford Motor Company",
-   "industry": "Automobile Manufacturing",
+   "industry": "Automotive and transportation",
    "careersUrl": "https://corporate.ford.com/careers.html",
    "careerFields": [
     "Research and Development",
@@ -1399,12 +1418,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Automobile Manufacturing"
   },
   {
    "id": "google-llc",
    "name": "Google LLC",
-   "industry": "Technology",
+   "industry": "Software and internet",
    "careersUrl": "https://www.google.com/about/careers/applications/jobs/results?has_remote=true",
    "careerFields": [
     "Software Engineering",
@@ -1465,12 +1485,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology"
   },
   {
    "id": "hcl-america-inc",
    "name": "HCL America Inc.",
-   "industry": "Global Technology",
+   "industry": "IT services",
    "careersUrl": "https://www.hcltech.com/careers/explore-hcl-america",
    "careerFields": [
     "Engineer",
@@ -1534,12 +1555,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Global Technology"
   },
   {
    "id": "ibm-corporation",
    "name": "IBM Corporation",
-   "industry": "Global Technology",
+   "industry": "IT services",
    "careersUrl": "https://www.ibm.com/careers",
    "careerFields": [
     "Software Engineering",
@@ -1604,12 +1626,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Global Technology"
   },
   {
    "id": "infosys-limited",
    "name": "Infosys Limited",
-   "industry": "Digital Service and Consulting",
+   "industry": "IT services",
    "careersUrl": "https://digitalcareers.infosys.com/infosys/global-careers?location=USA",
    "careerFields": [
     "App Development",
@@ -1671,12 +1694,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Digital Service and Consulting"
   },
   {
    "id": "innova-solutions-inc",
    "name": "Innova Solutions Inc.",
-   "industry": "Digital Product Engineering",
+   "industry": "IT services",
    "careersUrl": "https://innovasolutions.com/careers/",
    "careerFields": [
     "IT",
@@ -1743,12 +1767,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Digital Product Engineering"
   },
   {
    "id": "intel-corporation",
    "name": "Intel Corporation",
-   "industry": "Technology and Digital Solutions",
+   "industry": "Hardware and semiconductors",
    "careersUrl": "https://jobs.intel.com/en",
    "careerFields": [
     "Software Engineering",
@@ -1814,12 +1839,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology and Digital Solutions"
   },
   {
    "id": "intellect-inc",
    "name": "Intellect Inc.",
-   "industry": "Engineering, IT and Consulting",
+   "industry": "IT services",
    "careersUrl": "https://intellect.com/company/careers/",
    "careerFields": [
     "Engineering",
@@ -1853,7 +1879,8 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Engineering, IT and Consulting"
   },
   {
    "id": "jpmorgan-chase-co",
@@ -1922,12 +1949,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Finance"
   },
   {
    "id": "leland-stanford-jr-university-stanford-university",
    "name": "Leland Stanford Jr University (Stanford University)",
-   "industry": "Education",
+   "industry": "Higher education",
    "careersUrl": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/",
    "careerFields": [
     "Lecturing",
@@ -1994,12 +2022,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Education"
   },
   {
    "id": "linkedin-corporation",
    "name": "LinkedIn Corporation",
-   "industry": "Social Media",
+   "industry": "Software and internet",
    "careersUrl": "https://careers.linkedin.com/",
    "careerFields": [
     "Engineering",
@@ -2063,12 +2092,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Social Media"
   },
   {
    "id": "ltimindtree-limited",
    "name": "LTIMindtree Limited",
-   "industry": "Technology Consulting and Digital Solutions",
+   "industry": "IT services",
    "careersUrl": "https://www.ltm.com/us-careers",
    "careerFields": [
     "Insurance",
@@ -2136,12 +2166,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology Consulting and Digital Solutions"
   },
   {
    "id": "mayo-clinic",
    "name": "Mayo Clinic",
-   "industry": "Medical Services",
+   "industry": "Healthcare",
    "careersUrl": "https://jobs.mayoclinic.org/?ss=paid",
    "careerFields": [
     "Science",
@@ -2207,12 +2238,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Medical Services"
   },
   {
    "id": "mckinsey-company-inc-united-states",
    "name": "McKinsey Company Inc. United States",
-   "industry": "Global Management Consulting",
+   "industry": "Consulting and professional services",
    "careersUrl": "https://www.mckinsey.com/careers/home",
    "careerFields": [
     "Legal",
@@ -2277,12 +2309,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Global Management Consulting"
   },
   {
    "id": "meta-platforms-inc",
    "name": "Meta Platforms, Inc.",
-   "industry": "Technology",
+   "industry": "Software and internet",
    "careersUrl": "https://www.metacareers.com/jobs",
    "careerFields": [
     "AI",
@@ -2348,12 +2381,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology"
   },
   {
    "id": "microsoft-corporation",
    "name": "Microsoft Corporation",
-   "industry": "Technology and Software",
+   "industry": "Software and internet",
    "careersUrl": "https://careers.microsoft.com/v2/global/en/home.html",
    "careerFields": [
     "Software Engineering",
@@ -2415,12 +2449,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology and Software"
   },
   {
    "id": "mphasis-corporation",
    "name": "Mphasis Corporation",
-   "industry": "Applied Technology",
+   "industry": "IT services",
    "careersUrl": "https://careers.mphasis.com/home.html",
    "careerFields": [
     "IT",
@@ -2483,12 +2518,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Applied Technology"
   },
   {
    "id": "oracle-america-inc",
    "name": "Oracle America Inc.",
-   "industry": "Computer Technology",
+   "industry": "Software and internet",
    "careersUrl": "https://www.oracle.com/careers/",
    "careerFields": [
     "Sales",
@@ -2551,12 +2587,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Computer Technology"
   },
   {
    "id": "pwc-advisory-services-llc",
    "name": "PWC Advisory Services LLC",
-   "industry": "Business Advisory",
+   "industry": "Consulting and professional services",
    "careersUrl": "https://www.pwc.com/us/en/careers.html",
    "careerFields": [
     "Accounting",
@@ -2624,12 +2661,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Business Advisory"
   },
   {
    "id": "salesforce-inc",
    "name": "Salesforce Inc.",
-   "industry": "Software",
+   "industry": "Software and internet",
    "careersUrl": "https://www.salesforce.com/company/careers/",
    "careerFields": [
     "Finance",
@@ -2695,7 +2733,8 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Software"
   },
   {
    "id": "t-mobile-usa",
@@ -2762,12 +2801,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Telecommunications"
   },
   {
    "id": "tata-consultancy-svcs-ltd",
    "name": "Tata Consultancy SVCS Ltd",
-   "industry": "IT Services, Consulting and Business Solutions",
+   "industry": "IT services",
    "careersUrl": "https://www.tcs.com/careers/united-states",
    "careerFields": [
     "Development",
@@ -2830,12 +2870,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "IT Services, Consulting and Business Solutions"
   },
   {
    "id": "tesla-inc",
    "name": "Tesla Inc.",
-   "industry": "Automotive and Clean Energy",
+   "industry": "Automotive and transportation",
    "careersUrl": "https://www.tesla.com/careers",
    "careerFields": [
     "Manufacturing",
@@ -2902,12 +2943,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Automotive and Clean Energy"
   },
   {
    "id": "tiktok-inc",
    "name": "TikTok Inc.",
-   "industry": "Social Media",
+   "industry": "Software and internet",
    "careersUrl": "https://lifeattiktok.com/",
    "careerFields": [
     "Research and Development",
@@ -2971,12 +3013,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Social Media"
   },
   {
    "id": "uber-technologies-inc",
    "name": "Uber Technologies Inc.",
-   "industry": "Transportation",
+   "industry": "Automotive and transportation",
    "careersUrl": "https://www.uber.com/us/en/careers/",
    "careerFields": [
     "Data Science",
@@ -3043,12 +3086,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Transportation"
   },
   {
    "id": "university-of-michigan",
    "name": "University of Michigan",
-   "industry": "Education",
+   "industry": "Higher education",
    "careersUrl": "https://careers.umich.edu/search-jobs",
    "careerFields": [
     "Lecturing",
@@ -3114,12 +3158,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Education"
   },
   {
    "id": "walmart-inc",
    "name": "Walmart Inc.",
-   "industry": "Retail Service",
+   "industry": "Retail and e-commerce",
    "careersUrl": "https://careers.walmart.com/us/en/home/careers-areas/corporate",
    "careerFields": [
     "Accounting",
@@ -3186,12 +3231,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Retail Service"
   },
   {
    "id": "washington-university-in-sr-louis",
    "name": "Washington University in St. Louis",
-   "industry": "Education",
+   "industry": "Higher education",
    "careersUrl": "https://jobs.washu.edu/",
    "careerFields": [
     "Lecturing",
@@ -3258,12 +3304,13 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Education"
   },
   {
    "id": "wirpo-limited",
    "name": "Wipro Limited",
-   "industry": "Technology and IT Consulting",
+   "industry": "IT services",
    "careersUrl": "https://careers.wipro.com/careers-home/",
    "careerFields": [
     "Consulting",
@@ -3325,7 +3372,8 @@
     "pages": [
      "https://kutemwamasafwa16.wixsite.com/lb1607628579276/full-time-opportunities"
     ]
-   }
+   },
+   "industryOriginal": "Technology and IT Consulting"
   }
  ]
 }

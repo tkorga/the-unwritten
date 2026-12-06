@@ -91,3 +91,13 @@ test('safeUrl and esc block unsafe values', () => {
   assert.equal(safeUrl('javascript:alert(1)'), '');
   assert.equal(esc('<b>"x"&</b>'), '&lt;b&gt;&quot;x&quot;&amp;&lt;/b&gt;');
 });
+
+test('every employer uses a standard industry category', async () => {
+  const { INDUSTRIES } = await import('../assets/js/lib/listings.js');
+  const { readFileSync } = await import('node:fs');
+  const emps = JSON.parse(readFileSync(new URL('../data/employers.json', import.meta.url))).items;
+  for (const e of emps) {
+    assert.ok(INDUSTRIES.includes(e.industry), `${e.id}: ${e.industry}`);
+    assert.ok(e.industryOriginal, `${e.id}: original description kept`);
+  }
+});
