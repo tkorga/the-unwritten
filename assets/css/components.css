@@ -231,3 +231,12 @@
 }
 #opportunities { padding-top: 40px; }
 .of-search { border-radius: 10px; border-width: 1px; }
+
+/* Inline SVG icons (lib/icons.js) */
+.icon { display: inline-block; flex: none; vertical-align: -0.16em; }
+.btn .icon, .link-arrow .icon { vertical-align: -0.2em; }
+.search .icon { color: var(--ink-soft); }
+a.ext { white-space: nowrap; }
+.link-arrow .icon { transition: transform 150ms ease; }
+.link-arrow:hover .icon { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .link-arrow .icon { transition: none; } }

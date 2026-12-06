@@ -2,6 +2,7 @@
 // (USCIS H-1B Employer Data Hub). Data: data/employers.json (schema v1). These are not job openings.
 import { esc, safeUrl, formatDate } from './lib/listings.js';
 import { latestYear, trendYears, sortEmployers, approvalsLabel } from './lib/h1b.js';
+import { icon } from './lib/icons.js';
 
 const TOP = 6; // shown before "See more"
 const fmt = n => Number(n).toLocaleString('en-US');
@@ -51,7 +52,7 @@ export function init(items) {
         ${e.careerFields?.length ? `<p class="ocard-meta">${esc(e.careerFields.join(', '))}</p>` : ''}
         <div class="ocard-badges">${sp.capExempt ? `<span class="badge good" title="Universities can file H-1B petitions at any time of year, outside the lottery.">University: no H-1B lottery</span>` : ''}${y ? `<span class="badge info">${esc(approvalsLabel(y))}</span>` : ''}<span class="badge muted">Careers page, not a job opening</span></div>
       </div>
-      <div class="ocard-actions">${trend(e)}${url ? `<a class="btn small" href="${esc(url)}" target="_blank" rel="noopener">Careers page <span aria-hidden="true">↗</span><span class="visually-hidden">(opens a new tab)</span></a>` : ''}${details}</div>
+      <div class="ocard-actions">${trend(e)}${url ? `<a class="btn small" href="${esc(url)}" target="_blank" rel="noopener">Careers page ${icon('external', 14)}<span class="visually-hidden"> (opens a new tab)</span></a>` : ''}${details}</div>
     </li>`;
   }
 
@@ -63,7 +64,7 @@ export function init(items) {
     list.innerHTML = hits.length ? hits.slice(0, shown).map(card).join('') : `<li class="o-empty">No employer matches these filters. Try a field such as “finance” or “engineering”.</li>`;
     more.hidden = hits.length <= TOP;
     more.setAttribute('aria-expanded', String(expanded));
-    more.innerHTML = expanded ? 'Show fewer <span aria-hidden="true">▴</span>' : `See ${hits.length - TOP} more <span aria-hidden="true">▾</span>`;
+    more.innerHTML = expanded ? `Show fewer ${icon('chevronUp')}` : `See ${hits.length - TOP} more ${icon('chevronDown')}`;
   }
   [q].forEach(el => el.addEventListener('input', () => { expanded = false; render(); }));
   [sel, sortSel, uniOnly].forEach(el => el.addEventListener('change', () => { expanded = false; render(); }));

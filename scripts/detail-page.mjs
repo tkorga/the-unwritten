@@ -3,10 +3,11 @@
 import { TYPE_LABELS, TYPE_SINGULAR, LEVEL_LABELS, esc, safeUrl, formatDate, fundingLabel } from '../assets/js/lib/listings.js';
 import { metaLine, deadlineSummary, eligibilityOf, statusOf, monogram } from '../assets/js/lib/present.js';
 import { confirmedDeadline } from '../assets/js/lib/deadlines.js';
+import { icon } from '../assets/js/lib/icons.js';
 
 const LINK_RESULT = { ok: 'the link works', redirected: 'the link works (it redirects)', blocked: 'the site blocks automatic checks, so check it in your browser', broken: 'the link was broken', error: 'the site returned an error', 'redirected-to-login': 'the link leads to a login page' };
-const ext = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${text}<span class="visually-hidden"> (opens a new tab)</span></a>`;
-const BOOKMARK = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.4-6 4.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+const ext = (url, text) => `<a class="ext" href="${esc(url)}" target="_blank" rel="noopener">${text} ${icon('external', 14)}<span class="visually-hidden"> (opens a new tab)</span></a>`;
+const BOOKMARK = icon('bookmark');
 
 export function detailMeta(o) {
   const el = eligibilityOf(o);
@@ -51,7 +52,7 @@ ${o.status === 'archived' ? `      <p class="notice">This listing is archived. I
         </div>
       </header>
       <div class="detail-actions">
-        ${apply ? `<a class="btn primary" href="${esc(apply)}" target="_blank" rel="noopener">${o.status === 'archived' ? 'Visit the official page' : 'Apply on the official site'} <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens a new tab)</span></a>` : ''}
+        ${apply ? `<a class="btn primary" href="${esc(apply)}" target="_blank" rel="noopener">${o.status === 'archived' ? 'Visit the official page' : 'Apply on the official site'} ${icon('external')}<span class="visually-hidden"> (opens a new tab)</span></a>` : ''}
         <button type="button" class="btn save-toggle" data-save="${esc(o.id)}" aria-pressed="false">${BOOKMARK}<span class="save-text">Save</span><span class="visually-hidden"> ${esc(o.title)}</span></button>
         ${cd !== null && o.status !== 'archived' ? `<button type="button" class="btn" data-ics="${esc(o.id)}"><span class="cal-label">Add deadline to calendar</span></button>` : ''}
       </div>
@@ -62,7 +63,7 @@ ${o.status === 'archived' ? `      <p class="notice">This listing is archived. I
             <p><span class="elig elig-${el.tone}">${esc(el.label)}</span></p>
             <p>${esc(el.help)}</p>
             ${evidence ? `<blockquote class="evidence"><p>${esc(evidence)}</p></blockquote>` : ''}
-            <p class="src">${elSrc ? `Source: ${ext(elSrc, 'official page ↗')}` : 'No official source yet'}${o.eligibility?.checked ? ` · Checked ${esc(formatDate(o.eligibility.checked))}` : ''}</p>
+            <p class="src">${elSrc ? `Source: ${ext(elSrc, 'official page')}` : 'No official source yet'}${o.eligibility?.checked ? ` · Checked ${esc(formatDate(o.eligibility.checked))}` : ''}</p>
             <p class="aside-note">A program that accepts international students does not mean every student qualifies for CPT or OPT. Check your own work authorization with your DSO.</p>
           </section>
           <section aria-labelledby="h-status">
@@ -75,7 +76,7 @@ ${o.majors?.length ? `          <section aria-labelledby="h-fields">
             <ul class="tags">${o.majors.map(m => `<li>${esc(m)}</li>`).join('')}</ul>
           </section>\n` : ''}          <section aria-labelledby="h-funding">
             <h2 id="h-funding">Funding</h2>
-            <p>${esc(fundingLabel(o))}.${o.funding?.verified ? (safeUrl(o.funding.sourceUrl) ? ` Source: ${ext(o.funding.sourceUrl, 'official page ↗')}${o.funding.checked ? ` · Checked ${esc(formatDate(o.funding.checked))}` : ''}` : '') : ' We show funding only after checking it on the official program page.'}</p>
+            <p>${esc(fundingLabel(o))}.${o.funding?.verified ? (safeUrl(o.funding.sourceUrl) ? ` Source: ${ext(o.funding.sourceUrl, 'official page')}${o.funding.checked ? ` · Checked ${esc(formatDate(o.funding.checked))}` : ''}` : '') : ' We show funding only after checking it on the official program page.'}</p>
           </section>
           <section aria-labelledby="h-source">
             <h2 id="h-source">Where this listing comes from</h2>

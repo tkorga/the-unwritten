@@ -1,4 +1,5 @@
 // Resource directory (job boards, tools, official sources).
+import { icon } from './lib/icons.js';
 export function init() {
 const cats = { all: "All", tech: "Tech internships", finance: "Finance & business", research: "Research", boards: "Job boards & tools", sponsor: "Sponsorship research", official: "Official guidance" };
 const items = [
@@ -43,7 +44,7 @@ function render() {
     <article class="card">
       <div class="card-top"><div><h3>${esc(it.name)}</h3><p class="org">${esc(it.org)}</p></div><span class="tag ${it.c}">${esc(cats[it.c].split(' ')[0])}</span></div>
       <p>${esc(it.note)}</p>
-      ${it.url ? `<a class="go" href="${it.url}" target="_blank" rel="noopener">Visit ${esc(new URL(it.url).hostname.replace('www.', ''))} ↗</a>` : `<span class="go" style="color:var(--ink-soft); font-size:0.88rem;">Ask in person</span>`}
+      ${it.url ? `<a class="go" href="${it.url}" target="_blank" rel="noopener">Visit ${esc(new URL(it.url).hostname.replace('www.', ''))} ${icon('external', 14)}<span class="visually-hidden"> (opens a new tab)</span></a>` : `<span class="go" style="color:var(--ink-soft); font-size:0.88rem;">Ask in person</span>`}
     </article>`).join('') : `<p class="empty">Nothing matches “${esc(qEl.value)}”. Try a broader word, such as “data” or “research”.</p>`;
   countEl.textContent = `Showing ${list.length} of ${items.length}. Eligibility changes every year, so confirm F-1 eligibility on each posting before you apply.`;
 }

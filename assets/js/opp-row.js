@@ -2,11 +2,12 @@
 // The whole row opens the listing's detail page; the bookmark saves it. Apply lives on the detail page.
 import { esc } from './lib/listings.js';
 import { metaLine, deadlineSummary, eligibilityOf, monogram, detailPath } from './lib/present.js';
+import { icon } from './lib/icons.js';
 
 const ROOT = new URL('../../', import.meta.url);
 export const detailUrl = id => new URL(detailPath(id), ROOT).href;
 
-const BOOKMARK = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.4-6 4.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+const BOOKMARK = icon('bookmark', 18);
 
 export function bookmarkButton(o, saved) {
   return `<button type="button" class="bookmark" data-save="${esc(o.id)}" aria-pressed="${saved}" aria-label="Save ${esc(o.title)}" title="Save">${BOOKMARK}</button>`;

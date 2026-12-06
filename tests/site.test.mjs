@@ -164,3 +164,12 @@ test('community links are never guessed', () => {
   if (!site.telegramChannel || !site.telegramGroup) assert.match(home, /link needed/);
   if (!site.telegramChannel && !site.telegramGroup) assert.doesNotMatch(home, /t\.me\//);
 });
+
+test('no text symbols that some devices render as empty boxes (use lib/icons.js)', () => {
+  const BAD = /[↗↘⌕✕▾▴▸]/;
+  for (const { out, html } of built) assert.doesNotMatch(html, BAD, out);
+  for (const f of ['opp-row', 'employers', 'directory', 'saved', 'opportunities', 'closing', 'home', 'detail']) {
+    assert.doesNotMatch(readFileSync(join(ROOT, 'assets/js', `${f}.js`), 'utf8'), BAD, `${f}.js`);
+  }
+  assert.doesNotMatch(readFileSync(join(ROOT, 'assets/css/pages.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, ''), BAD, 'pages.css');
+});

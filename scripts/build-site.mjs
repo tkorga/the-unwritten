@@ -18,6 +18,7 @@ import { isActive, formatDate, esc } from '../assets/js/lib/listings.js';
 import { parseDay } from '../assets/js/lib/deadlines.js';
 import { detailPath } from '../assets/js/lib/present.js';
 import { detailContent, detailMeta } from './detail-page.mjs';
+import { icon } from '../assets/js/lib/icons.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => readFileSync(join(ROOT, p), 'utf8');
@@ -41,13 +42,14 @@ export function counts(items, employers) {
 
 function communityLinks(c) {
   const link = (url, label) => url
-    ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${label} <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`
+    ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')}${label}<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`
     : `<span class="btn is-pending" aria-disabled="true">${label}: link needed</span>`;
   return `${link(c.telegramChannel, 'Join the Telegram channel')}\n          ${link(c.telegramGroup, 'Join the discussion group')}`;
 }
 
 function fill(template, vars, page) {
   let html = template.replace(/\{\{partial:([a-z-]+)\}\}/g, (_, name) => read(`src/partials/${name}.html`).replace(/\n$/, ''));
+  html = html.replace(/\{\{icon:([a-zA-Z]+)\}\}/g, (_, name) => icon(name));
   html = html.replace(/\{\{current:([a-z]+)\}\}/g, (_, key) => (key === page ? ' aria-current="page"' : ''));
   return html.replace(/\{\{([a-zA-Z]+)\}\}/g, (m, key) => (key in vars ? vars[key] : m));
 }
