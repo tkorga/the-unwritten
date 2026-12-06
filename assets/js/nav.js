@@ -1,43 +1,8 @@
-// Site navigation: desktop dropdowns, the phone menu panel, the theme toggle,
-// and links that jump to the opportunities list with a type filter (data-otype).
-import { requestFilter } from './filter-bus.js';
+// Site navigation: the phone menu panel and the theme toggle.
 
 export function init() {
-  initDropdowns();
   initPhoneMenu();
   initTheme();
-  initFilterLinks();
-}
-
-function initDropdowns() {
-  const buttons = [...document.querySelectorAll('.mainnav .has-sub > button')];
-  const close = (except) => buttons.forEach(b => { if (b !== except) { b.setAttribute('aria-expanded', 'false'); document.getElementById(b.getAttribute('aria-controls')).hidden = true; } });
-  buttons.forEach(btn => {
-    const sub = document.getElementById(btn.getAttribute('aria-controls'));
-    btn.addEventListener('click', () => {
-      const open = btn.getAttribute('aria-expanded') !== 'true';
-      close(btn);
-      btn.setAttribute('aria-expanded', String(open));
-      sub.hidden = !open;
-    });
-    btn.addEventListener('keydown', e => {
-      if (e.key === 'ArrowDown') { e.preventDefault(); btn.setAttribute('aria-expanded', 'true'); sub.hidden = false; sub.querySelector('a').focus(); }
-    });
-    sub.addEventListener('keydown', e => {
-      const links = [...sub.querySelectorAll('a')], i = links.indexOf(document.activeElement);
-      if (e.key === 'ArrowDown') { e.preventDefault(); links[(i + 1) % links.length].focus(); }
-      if (e.key === 'ArrowUp') { e.preventDefault(); links[(i - 1 + links.length) % links.length].focus(); }
-    });
-    sub.addEventListener('click', e => { if (e.target.closest('a')) close(); });
-  });
-  document.addEventListener('click', e => { if (!e.target.closest('.mainnav .has-sub')) close(); });
-  document.addEventListener('keydown', e => {
-    if (e.key !== 'Escape') return;
-    const open = buttons.find(b => b.getAttribute('aria-expanded') === 'true');
-    if (open) { close(); open.focus(); }
-  });
-  // close a dropdown when focus leaves it
-  document.querySelectorAll('.mainnav .has-sub').forEach(li => li.addEventListener('focusout', e => { if (!li.contains(e.relatedTarget)) close(); }));
 }
 
 function initPhoneMenu() {
@@ -66,11 +31,4 @@ function initTheme() {
   });
   media.addEventListener('change', label);
   label();
-}
-
-function initFilterLinks() {
-  document.addEventListener('click', e => {
-    const a = e.target.closest('a[data-otype]');
-    if (a) requestFilter({ type: a.dataset.otype });
-  });
 }

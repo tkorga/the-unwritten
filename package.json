@@ -2,8 +2,9 @@
   "name": "the-unwritten-careers",
   "private": true,
   "type": "module",
-  "description": "Static site for The Unwritten Careers, served by GitHub Pages. No build step.",
+  "description": "Static site for The Unwritten Careers, served by GitHub Pages. Pages are generated from src/ by scripts/build-site.mjs (no framework, no dependencies).",
   "scripts": {
+    "build": "node scripts/build-site.mjs",
     "test": "node --test tests/"
   }
 }

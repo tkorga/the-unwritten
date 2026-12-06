@@ -1,0 +1,61 @@
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-main">
+        <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
+        <h1>Your future is still unwritten.</h1>
+        <p class="lede">Discover internships, research programs, fellowships and employers that welcome international talent.</p>
+        <form class="hero-search" id="heroSearch" role="search" action="{{root}}opportunities/" method="get">
+          <label class="visually-hidden" for="hq">Search opportunities</label>
+          <input id="hq" name="q" type="search" placeholder="Search by field, program, company or place" autocomplete="off">
+          <button class="btn primary" type="submit">Search</button>
+        </form>
+        <div class="quick" role="group" aria-label="Quick filters">
+          <a class="chip" href="{{root}}opportunities/?type=internship">Internships</a>
+          <a class="chip" href="{{root}}opportunities/?type=research">Research programs</a>
+          <a class="chip" href="{{root}}opportunities/?type=fellowship">Fellowships</a>
+          <a class="chip" href="{{root}}employers/">Employers</a>
+        </div>
+        <div class="ctas">
+          <a class="btn primary" href="{{root}}opportunities/">Explore opportunities</a>
+          <a class="btn" href="{{root}}resources/#path">Understand your work authorization</a>
+        </div>
+        <p class="hero-note">Built by an international student, for international students.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats" id="stats" aria-label="What is listed">
+    <div class="wrap">
+      <dl class="stat-row" id="statRow">
+        <div><dt>Opportunities listed</dt><dd>…</dd></div>
+      </dl>
+      <p class="stat-note">Counted from the listings in Explore. Most are recurring programs or listings from past cycles, so check each program’s page for this year’s status.</p>
+    </div>
+  </div>
+
+  <section id="closing" class="closing" hidden>
+    <div class="wrap">
+      <div class="closing-head">
+        <div>
+          <p class="eyebrow">Closing soon</p>
+          <h2>Deadlines in the next 30 days</h2>
+        </div>
+        <a class="btn small" href="{{root}}opportunities/?sort=deadline" id="call">See all by deadline</a>
+      </div>
+      <ul class="ccards" id="clist"></ul>
+      <p class="dir-note" id="cnote"></p>
+      <p class="dir-note">Only deadlines stated on each program’s official page are shown. Calendar files include reminders a week and a day before. Check the time zone on the program page.</p>
+    </div>
+  </section>
+
+  <section class="photo-band" id="future" aria-labelledby="future-title">
+    <div class="wrap">
+      <p class="eyebrow">The Unwritten</p>
+      <h2 id="future-title">The future is yours to write.</h2>
+      <p class="lede">Start with the programs that say they welcome international students, save the ones you like and track every application in one place.</p>
+      <div class="photo-band-ctas">
+        <a class="btn primary" href="{{root}}opportunities/">Find your opportunity</a>
+        <a class="btn" href="{{root}}about/#contribute">Suggest a program</a>
+      </div>
+    </div>
+  </section>

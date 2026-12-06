@@ -67,3 +67,10 @@ export function formatDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   return `${MONTHS[m - 1]} ${d}, ${y}`;
 }
+
+// Funding is shown only after it has been checked on the official program page (o.funding, verified: true).
+// o.compensation keeps the text copied from the original directory for future verification; it is never displayed.
+export function fundingLabel(o) {
+  const f = o?.funding;
+  return f && f.verified === true && typeof f.text === 'string' && f.text.trim() ? f.text.trim() : 'Funding not verified';
+}

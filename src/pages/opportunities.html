@@ -1,0 +1,60 @@
+  <section id="opportunities">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Opportunities</p>
+        <h1>Internships, research programs and fellowships</h1>
+        <p class="lede">Programs listed as open to international students. Search or filter, then open each one to confirm this year’s eligibility and deadline.</p>
+      </div>
+      <div class="opp-layout">
+        <aside class="opp-filters collapsed" id="ofilters" aria-label="Filters">
+          <div class="of-head">
+            <h3>Filters</h3>
+            <button class="of-clear" type="button" id="oclearall" hidden>Clear all</button>
+          </div>
+          <label class="search of-search" for="oq"><span aria-hidden="true">⌕</span><input id="oq" type="search" placeholder="Search programs" autocomplete="off"></label>
+          <div class="of-group">
+            <p class="of-label" id="otypes-label">Type</p>
+            <div class="of-options" id="otypes" role="group" aria-labelledby="otypes-label"></div>
+          </div>
+          <div class="of-group">
+            <p class="of-label" id="ochips-label">Field</p>
+            <div class="of-options" id="ochips" role="group" aria-labelledby="ochips-label"></div>
+          </div>
+          <div class="of-group of-selects">
+            <label for="oelig">International eligibility
+              <select id="oelig"><option value="all">Any</option><option value="confirmed">Confirmed eligible</option><option value="previously-eligible">Previously eligible</option><option value="unverified">Unverified</option><option value="not-eligible">Not eligible</option></select>
+            </label>
+            <label for="ostatus">Status
+              <select id="ostatus"><option value="current">Current listings</option><option value="recurring">Recurring programs</option><option value="open">Open now</option><option value="archived">Archived</option><option value="any">Everything</option></select>
+            </label>
+            <label for="olevel">Level
+              <select id="olevel"><option value="all">Any level</option><option value="undergraduate">Undergraduate</option><option value="graduate">Graduate</option></select>
+            </label>
+          </div>
+          <details class="legend">
+        <summary>What the labels mean</summary>
+        <dl>
+          <div><dt><span class="badge good">Confirmed eligible</span></dt><dd>Current official information says international students in this category can apply. We link the evidence and the date we checked.</dd></div>
+          <div><dt><span class="badge prev">Previously eligible</span></dt><dd>International students could apply in a past cycle. Not yet confirmed for this cycle.</dd></div>
+          <div><dt><span class="badge muted">Eligibility unverified</span></dt><dd>There is not enough information to say.</dd></div>
+          <div><dt><span class="badge bad">Not eligible</span></dt><dd>Official information limits applicants by citizenship, permanent residency or another rule.</dd></div>
+        </dl>
+        <p>A program accepting international students does not mean every student qualifies for CPT or OPT. Check your own work authorization with your DSO.</p>
+      </details>
+          <button class="btn small of-done" type="button" id="ofilterDone">Show results</button>
+        </aside>
+        <div class="opp-results">
+          <div class="or-bar">
+            <button class="btn small of-toggle" type="button" id="ofilterBtn" aria-expanded="false" aria-controls="ofilters">Filters<span class="of-count" id="ofilterCount" hidden></span></button>
+            <p class="o-count" id="ocount" aria-live="polite"></p>
+            <label class="or-sort" for="osort">Sort
+              <select id="osort"><option value="relevance">Best match: confirmed eligible first</option><option value="deadline">Deadline, soonest first</option><option value="newest">Recently added</option><option value="verified">Recently verified</option></select>
+            </label>
+          </div>
+          <ul class="ocards" id="olist"></ul>
+          <div class="o-more"><button class="btn" type="button" id="omore">Show more</button></div>
+          <p class="dir-note">Listings first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>. Listing types are provisional until each listing is reviewed. Deadlines marked “past cycle” are not this year’s dates. Links were checked on Dec 3, 2026; see the <a href="https://github.com/tkorga/the-unwritten/blob/main/docs/data-cleanup-2026-12.md" target="_blank" rel="noopener">data cleanup report</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>

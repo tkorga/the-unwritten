@@ -7,16 +7,6 @@
 .hero-search .btn { padding: 10px 18px; }
 .quick { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 .quick .chip { text-decoration: none; }
-.hero .visa { max-width: 380px; justify-self: end; padding: 22px; }
-.hero .visa .visa-title { font-size: 1.25rem; }
-.hero .visa .stamps { height: 112px; }
-.hero .visa .stamp { font-size: 0.68rem; padding: 6px 10px; }
-.hero .visa .stamp small { font-size: 0.56rem; }
-.hero .visa .stamp.round { width: 92px; height: 92px; }
-.hero .visa .mrz { font-size: 0.72rem; letter-spacing: 0.14em; }
-@media (max-width: 900px) { .hero .visa { justify-self: start; max-width: 420px; } }
-@media (max-width: 520px) { .hero .visa { display: none; } }
-
 /* Counts strip */
 .stats { border-block: 1px solid var(--line); background: var(--page); }
 .stats .wrap { padding-block: 18px; display: grid; gap: 8px; }
@@ -354,9 +344,7 @@ footer a { color: var(--band-ink); }
 .hero h1 { text-shadow: 0 2px 24px rgba(0,0,0,0.35); }
 .hero .hero-search { background: rgba(22,33,29,0.82); border-color: rgba(243,241,233,0.28); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .hero .quick .chip { background: rgba(22,33,29,0.6); border-color: rgba(243,241,233,0.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-.hero .visa { background: rgba(22,33,29,0.72); border-color: rgba(243,241,233,0.2); backdrop-filter: blur(14px) saturate(1.1); -webkit-backdrop-filter: blur(14px) saturate(1.1); box-shadow: 0 30px 70px -30px rgba(0,0,0,0.7); }
-@media (prefers-reduced-transparency: reduce) { .hero .hero-search, .hero .quick .chip, .hero .visa { backdrop-filter: none; -webkit-backdrop-filter: none; background: #16211D; } }
-
+@media (prefers-reduced-transparency: reduce) { .hero .hero-search, .hero .quick .chip { backdrop-filter: none; -webkit-backdrop-filter: none; background: #16211D; } }
 /* Photo band: students celebrating, after the founder story */
 .photo-band {
   --ink: #F3F1E9; --ink-soft: #DCE3DE; --line: rgba(243,241,233,0.35); --page: #16211D; --visa: #A5DBA9; color-scheme: dark;
@@ -378,11 +366,25 @@ footer a { color: var(--band-ink); }
 .photo-band-ctas .btn:not(.primary) { background: rgba(22,33,29,0.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 @media (max-width: 640px) { .photo-band::before { background-position: 55% 20%; } .photo-band .wrap { min-height: 520px; } }
 
-/* On-demand sections: hidden from the first view, opened from the top bar (see on-demand.js) */
-.on-demand:not(.is-open) { display: none !important; }
-.on-demand.is-open { padding-block: 64px !important; margin-bottom: 64px; scroll-margin-top: 61px; border-block: 1px solid var(--line); }
-.on-demand.is-open:not(.path):not(.band) { background: var(--page); }
-.on-demand:focus { outline: none; }
-.od-close { float: right; margin: 0 0 12px 16px; position: relative; z-index: 1; }
-.band .od-close { color: var(--band-ink); border-color: var(--band-soft); }
-@media (max-width: 640px) { .od-close { float: none; margin: 0 0 16px; } }
+/* Page headings: each page's own title is an h1 inside the usual section head */
+.sec-head h1 { font-size: clamp(1.8rem, 3.4vw, 2.4rem); font-weight: 800; letter-spacing: -0.02em; }
+.page-head + section { padding-top: 0; }
+.page-index { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 4px; border-top: 1px solid var(--line); padding-block: 16px 0; }
+.page-index a { font-weight: 600; text-decoration: none; }
+.page-index a:hover { text-decoration: underline; }
+[id] { scroll-margin-top: 72px; }
+
+/* Career tools hub: the tool list beside the passport illustration */
+.tools-hub-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.9fr); gap: 56px; align-items: start; }
+@media (max-width: 900px) { .tools-hub-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; } }
+.tool-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.tool-list li { border-bottom: 1px solid var(--line); }
+.tool-list a { display: grid; gap: 4px; padding: 18px 28px 18px 0; text-decoration: none; color: var(--ink); position: relative; }
+.tool-list a::after { content: "→"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); color: var(--visa); transition: transform 150ms ease; }
+.tool-list a:hover::after { transform: translate(4px, -50%); }
+.tool-name { font-family: var(--font-display); font-weight: 700; font-size: 1.12rem; }
+.tool-desc { color: var(--ink-soft); font-size: 0.95rem; }
+.tools-note { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); }
+.tools-hub .visa { max-width: 400px; justify-self: end; }
+@media (max-width: 900px) { .tools-hub .visa { justify-self: start; } }
+@media (prefers-reduced-motion: reduce) { .tool-list a::after { transition: none; } }

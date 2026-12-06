@@ -1,11 +1,12 @@
 // Opportunities directory: type and field chips, more filters, sorting, search,
 // compact cards with an expandable details panel. Data: data/opportunities.json (schema v1).
-import { TYPE_LABELS, TYPE_SINGULAR, STATUS, ELIGIBILITY, LEVEL_LABELS, FIELD_LABELS, isActive, esc, safeUrl, nextOccurrence, relevance, formatDate } from './lib/listings.js';
-import { onFilter } from './filter-bus.js';
+import { TYPE_LABELS, TYPE_SINGULAR, STATUS, ELIGIBILITY, LEVEL_LABELS, FIELD_LABELS, isActive, esc, safeUrl, nextOccurrence, relevance, formatDate, fundingLabel } from './lib/listings.js';
+import { readFilters, writeFilters } from './lib/routes.js';
 import { store, isSaved } from './lib/saved.js';
 import { confirmedDeadline, localToday, daysLeft, daysLeftLabel } from './lib/deadlines.js';
 
 const PAGE = 24;
+const EMPLOYERS_URL = new URL('../../employers/', import.meta.url).href;
 // Default order: confirmed first, restricted last.
 const ELIG_RANK = { confirmed: 0, 'previously-eligible': 1, unverified: 2, 'not-eligible': 3 };
 
@@ -15,8 +16,15 @@ export function init(items) {
   const q = $('oq'), typeRow = $('otypes'), chips = $('ochips'), list = $('olist'), more = $('omore'), count = $('ocount');
   const selStatus = $('ostatus'), selLevel = $('olevel'), selElig = $('oelig'), selSort = $('osort'), clearBtn = $('oclearall');
   const state = { type: 'all', field: 'all', status: 'current', level: 'all', elig: 'all', sort: 'relevance', shown: PAGE };
-  try { Object.assign(state, JSON.parse(localStorage.getItem('ue-ofilters') || '{}'), { shown: PAGE }); } catch (e) {}
-  const save = () => { try { const { shown, ...rest } = state; localStorage.setItem('ue-ofilters', JSON.stringify(rest)); } catch (e) {} };
+  // Filters live in the address (opportunities/?type=research&q=biology), so a filtered view can be shared.
+  const fromUrl = readFilters(location.search);
+  Object.assign(state, {
+    type: TYPE_LABELS[fromUrl.type] ? fromUrl.type : 'all',
+    field: fromUrl.field === 'all' || FIELD_LABELS[fromUrl.field] ? fromUrl.field : 'all',
+    status: fromUrl.status, level: fromUrl.level, elig: fromUrl.elig, sort: fromUrl.sort,
+  });
+  q.value = fromUrl.q;
+  const save = () => { const { shown, ...rest } = state; history.replaceState(null, '', location.pathname + writeFilters({ ...rest, q: q.value }) + location.hash); };
   const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
 
   // chips with counts (current listings only, so the numbers match the default view)
@@ -28,7 +36,11 @@ export function init(items) {
     b.addEventListener('click', () => { state[group] = key; state.shown = PAGE; save(); render(); });
     return b;
   };
-  Object.entries(TYPE_LABELS).forEach(([k, label]) => typeRow.appendChild(chip('type', k, label, k === 'all' ? current.length : current.filter(o => o.type === k).length)));
+  // Types with no current listings (full-time jobs, for now) are not offered as filters.
+  Object.entries(TYPE_LABELS).forEach(([k, label]) => {
+    const n = k === 'all' ? current.length : current.filter(o => o.type === k).length;
+    if (n || k === 'all' || k === state.type) typeRow.appendChild(chip('type', k, label, n));
+  });
   chips.appendChild(chip('field', 'all', 'All fields', current.length));
   Object.entries(FIELD_LABELS).forEach(([k, label]) => chips.appendChild(chip('field', k, label, current.filter(o => o.sourceCategories.includes(k)).length)));
   const archivedN = ALL.length - current.length;
@@ -72,7 +84,7 @@ export function init(items) {
         <div><dt>Status</dt><dd>${esc(o.statusNote || st.label)}</dd></div>
         <div><dt>International eligibility</dt><dd>${esc(el.label)}. ${esc(o.eligibility?.evidence || el.help)}${o.eligibility?.checked ? ` Checked ${esc(formatDate(o.eligibility.checked))}.` : ''}${safeUrl(o.eligibility?.sourceUrl) && o.eligibility?.checked ? ` <a href="${esc(o.eligibility.sourceUrl)}" target="_blank" rel="noopener">Official page ↗</a>` : ''}</dd></div>
         ${o.deadline?.note ? `<div><dt>Deadline</dt><dd>${esc(o.deadline.note)}</dd></div>` : ''}
-        ${o.compensation ? `<div><dt>Pay</dt><dd>${esc(o.compensation)}</dd></div>` : ''}
+        <div><dt>Funding</dt><dd>${esc(fundingLabel(o))}</dd></div>
         <div><dt>Source</dt><dd>${o.source?.pages?.[0] ? `<a href="${esc(o.source.pages[0])}" target="_blank" rel="noopener">${esc(o.source.name)}</a>` : esc(o.source?.name || '')}${linkNote ? `. ${esc(linkNote)}.` : ''}</dd></div>
       </dl>`;
     return `<li class="ocard${o.status === 'archived' ? ' is-archived' : ''}">
@@ -119,7 +131,7 @@ export function init(items) {
   }
 
   function emptyState(term) {
-    if (state.type === 'fulltime' && state.status !== 'archived') return `<li class="o-empty">No verified full-time openings are listed yet. Browse <a href="#employers">employers that have sponsored H-1B workers</a> and check their current openings.</li>`;
+    if (state.type === 'fulltime' && state.status !== 'archived') return `<li class="o-empty">No verified full-time openings are listed yet. Browse <a href="${EMPLOYERS_URL}">employers that have sponsored H-1B workers</a> and check their current openings.</li>`;
     return `<li class="o-empty"><p>${term ? `Nothing matches “${esc(term)}” with these filters` : 'Nothing matches these filters'}. Try a broader word, such as “biology” or “software”, or clear the filters.</p><p style="margin-top:12px"><button class="btn" type="button" data-clear>Clear all filters</button></p></li>`;
   }
 
@@ -141,13 +153,7 @@ export function init(items) {
 
   list.addEventListener('click', e => { const b = e.target.closest('[data-save]'); if (b) store.toggle(b.dataset.save); });
   store.subscribe(st => list.querySelectorAll('[data-save]').forEach(b => b.setAttribute('aria-pressed', String(isSaved(st, b.dataset.save)))));
-  q.addEventListener('input', () => { state.shown = PAGE; render(); });
+  q.addEventListener('input', () => { state.shown = PAGE; save(); render(); });
   more.addEventListener('click', () => { state.shown += PAGE; render(); });
-  onFilter(f => {
-    if (f.type && TYPE_LABELS[f.type]) { state.type = f.type; state.field = 'all'; state.status = 'current'; selStatus.value = 'current'; }
-    if (typeof f.q === 'string') q.value = f.q;
-    if (f.sort && [...selSort.options].some(x => x.value === f.sort)) { state.sort = f.sort; selSort.value = f.sort; }
-    state.shown = PAGE; save(); render();
-  });
   render();
 }

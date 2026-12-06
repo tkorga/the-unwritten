@@ -4,7 +4,6 @@
 import { closingSoon, localToday, daysLeftLabel, buildICS, deadlineEvent, icsFileName } from './lib/deadlines.js';
 import { ELIGIBILITY, esc, safeUrl, formatDate } from './lib/listings.js';
 import { store, isSaved } from './lib/saved.js';
-import { requestFilter } from './filter-bus.js';
 
 const SHOW = 8;
 
@@ -69,5 +68,4 @@ export function init(items) {
   note.textContent = soon.length > SHOW ? `Showing the ${SHOW} soonest of ${soon.length} deadlines in the next 30 days.` : `${soon.length} confirmed ${soon.length === 1 ? 'deadline' : 'deadlines'} in the next 30 days.`;
   list.addEventListener('click', e => { const b = e.target.closest('[data-save]'); if (b) store.toggle(b.dataset.save); });
   store.subscribe(st => list.querySelectorAll('[data-save]').forEach(b => b.setAttribute('aria-pressed', String(isSaved(st, b.dataset.save)))));
-  document.getElementById('call')?.addEventListener('click', () => requestFilter({ type: 'all', sort: 'deadline' }));
 }

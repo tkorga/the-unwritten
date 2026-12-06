@@ -1,0 +1,54 @@
+  <section id="opt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">OPT date calculator</p>
+        <h1>Find your OPT deadlines</h1>
+        <p class="lede">Enter the program end date on your I-20. Add your DSO’s recommendation date and your EAD dates when you have them, and the estimates become your real dates.</p>
+      </div>
+      <div class="calc">
+        <form class="calc-in" id="optForm" novalidate>
+          <label for="opt-end">Program end date (on your I-20)
+            <input id="opt-end" type="date" required aria-describedby="opt-example">
+          </label>
+          <p class="calc-note" id="opt-example">Filled in with an example date. Change it to yours.</p>
+          <label for="opt-dso"><span>Date your DSO recommended OPT <span class="opt-hint">(optional)</span></span>
+            <input id="opt-dso" type="date">
+          </label>
+          <label for="opt-start"><span>Requested OPT start date <span class="opt-hint">(optional)</span></span>
+            <input id="opt-start" type="date">
+          </label>
+          <fieldset class="calc-group">
+            <legend>Your EAD card, once approved <span class="opt-hint">(optional)</span></legend>
+            <label for="opt-ead-start">Valid from <input id="opt-ead-start" type="date"></label>
+            <label for="opt-ead-end">Card expires <input id="opt-ead-end" type="date"></label>
+          </fieldset>
+          <label class="check" for="opt-stem"><input id="opt-stem" type="checkbox" checked> My degree is on the STEM list</label>
+          <label for="opt-stem-dso" id="opt-stem-dso-wrap"><span>Date your DSO recommended STEM OPT <span class="opt-hint">(optional)</span></span>
+            <input id="opt-stem-dso" type="date">
+          </label>
+          <button class="btn small" type="button" id="opt-reset">Clear and start over</button>
+        </form>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-status" id="opt-status"></p>
+          <ul class="calc-issues" id="opt-issues"></ul>
+          <div class="track" id="opt-track" aria-hidden="true"></div>
+          <ol class="dates" id="opt-dates"></ol>
+        </div>
+      </div>
+      <div class="calc-foot">
+        <div>
+          <p class="calc-foot-h">Ask your DSO to confirm</p>
+          <ul>
+            <li>Your start date must fall within the 60 days after your program end date. This comes from the federal regulations, not the USCIS OPT page.</li>
+            <li>A 60-day grace period follows the end of OPT, also from the regulations. You can’t file for STEM OPT during it.</li>
+            <li>Anything about your own case: pre-completion OPT, a change of program end date, travel, or unemployment days already used.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="calc-foot-h">Sources, rules reviewed <span id="opt-reviewed"></span></p>
+          <ul id="opt-sources"></ul>
+        </div>
+      </div>
+      <p class="disclaimer"><b>NOT LEGAL ADVICE</b><span>These are calculated estimates. They do not decide your immigration status. USCIS sets your actual OPT dates on your EAD card, and your DSO is the right person for questions about your case.</span></p>
+    </div>
+  </section>

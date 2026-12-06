@@ -31,5 +31,5 @@ export function init(opportunities, employers) {
   ];
   row.innerHTML = items.map(([label, n]) => `<div><dt>${label}</dt><dd>${n}</dd></div>`).join('');
   const note = document.querySelector('.stat-note');
-  if (note) note.textContent = `Counted from the listings below, without ${c.archived} archived ones. “Confirmed” means the program’s own page says international students can apply, checked on the date shown on each listing. ${c.notEligible ? `${c.notEligible} listed programs turned out to be restricted and are labeled “Not eligible”.` : ''}`;
+  if (note) note.textContent = `Counted from the listings in Explore, without ${c.archived} archived ones. “Confirmed” means the program’s own page says international students can apply, checked on the date shown on each listing. ${c.notEligible ? `${c.notEligible} listed programs turned out to be restricted and are labeled “Not eligible”.` : ''}`;
 }
