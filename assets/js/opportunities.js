@@ -1,9 +1,10 @@
-// Opportunities directory: type and field chips, more filters, sorting, search,
-// compact cards with an expandable details panel. Data: data/opportunities.json (schema v1).
-import { TYPE_LABELS, TYPE_SINGULAR, STATUS, ELIGIBILITY, LEVEL_LABELS, FIELD_LABELS, isActive, esc, safeUrl, nextOccurrence, relevance, formatDate, fundingLabel } from './lib/listings.js';
+// Opportunity explorer: type and field filters, more filters, sorting and search over
+// opportunity rows (see opp-row.js); each row opens the listing's detail page. Data: data/opportunities.json (schema v1).
+import { TYPE_LABELS, FIELD_LABELS, isActive, esc, nextOccurrence, relevance } from './lib/listings.js';
 import { readFilters, writeFilters } from './lib/routes.js';
 import { store, isSaved } from './lib/saved.js';
-import { confirmedDeadline, localToday, daysLeft, daysLeftLabel } from './lib/deadlines.js';
+import { row } from './opp-row.js';
+import { localToday } from './lib/deadlines.js';
 
 const PAGE = 24;
 const EMPLOYERS_URL = new URL('../../employers/', import.meta.url).href;
@@ -65,44 +66,7 @@ export function init(items) {
     save(); render(); q.focus();
   }
 
-  function badge(text, tone, title = '') { return `<span class="badge ${tone}"${title ? ` title="${esc(title)}"` : ''}>${esc(text)}</span>`; }
-
-  function card(o) {
-    const url = safeUrl(o.applicationUrl);
-    const st = STATUS[o.status] || STATUS.unverified;
-    const el = ELIGIBILITY[o.eligibility?.status] || ELIGIBILITY.unverified;
-    const meta = [TYPE_SINGULAR[o.type], o.location, (o.degreeLevel || []).map(l => LEVEL_LABELS[l]).join(' and '), o.duration].filter(Boolean).map(esc).join(' · ');
-    const cd = confirmedDeadline(o), left = cd === null ? null : daysLeft(cd, localToday());
-    const dl = cd !== null ? `<span class="kv"><b>Deadline</b> ${esc(formatDate(o.deadline.date))}${left !== null && left <= 30 ? ` <i class="${left < 0 ? 'past' : 'soon'}">(${esc(daysLeftLabel(left).toLowerCase())})</i>` : ''}</span>`
-      : o.deadline?.lastListed ? `<span class="kv"><b>Last listed deadline</b> ${esc(o.deadline.lastListed)} <i>(past cycle)</i></span>` : '';
-    const verified = o.lastVerified ? `Verified ${formatDate(o.lastVerified)}` : 'Not yet verified';
-    const link = o.linkCheck ? ({ ok: 'link works', redirected: 'link works', blocked: 'site blocks automatic checks', broken: 'link broken', error: 'link returned an error', 'redirected-to-login': 'link leads to a login page' }[o.linkCheck.result] || '') : '';
-    const linkNote = o.linkCheck?.checked ? `Link checked ${formatDate(o.linkCheck.checked)}${link ? `: ${link}` : ''}` : '';
-    const details = `
-      <dl class="ocard-details">
-        ${o.majors?.length ? `<div><dt>Fields</dt><dd>${esc(o.majors.join(', '))}</dd></div>` : ''}
-        <div><dt>Status</dt><dd>${esc(o.statusNote || st.label)}</dd></div>
-        <div><dt>International eligibility</dt><dd>${esc(el.label)}. ${esc(o.eligibility?.evidence || el.help)}${o.eligibility?.checked ? ` Checked ${esc(formatDate(o.eligibility.checked))}.` : ''}${safeUrl(o.eligibility?.sourceUrl) && o.eligibility?.checked ? ` <a href="${esc(o.eligibility.sourceUrl)}" target="_blank" rel="noopener">Official page ↗</a>` : ''}</dd></div>
-        ${o.deadline?.note ? `<div><dt>Deadline</dt><dd>${esc(o.deadline.note)}</dd></div>` : ''}
-        <div><dt>Funding</dt><dd>${esc(fundingLabel(o))}</dd></div>
-        <div><dt>Source</dt><dd>${o.source?.pages?.[0] ? `<a href="${esc(o.source.pages[0])}" target="_blank" rel="noopener">${esc(o.source.name)}</a>` : esc(o.source?.name || '')}${linkNote ? `. ${esc(linkNote)}.` : ''}</dd></div>
-      </dl>`;
-    return `<li class="ocard${o.status === 'archived' ? ' is-archived' : ''}">
-      <div class="ocard-main">
-        <p class="ocard-org">${esc(o.organization)}</p>
-        <h3 class="ocard-title">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(o.title)}</a>` : esc(o.title)}</h3>
-        <p class="ocard-meta">${meta}</p>
-        <div class="ocard-badges">${badge(el.label, el.tone, el.help)}${badge(st.label, st.tone)}</div>
-        <p class="ocard-foot">${dl}<span class="kv">${esc(verified)}</span></p>
-      </div>
-      <div class="ocard-actions">
-        ${cd !== null && left >= 0 ? `<button type="button" class="btn small cal-btn" data-ics="${esc(o.id)}"><span class="cal-label">Add to calendar</span><span class="visually-hidden"> for ${esc(o.title)}</span></button>` : ''}
-        <button type="button" class="btn small save-btn" data-save="${esc(o.id)}" aria-pressed="${isSaved(store.get(), o.id)}"><span class="save-on">Saved</span><span class="save-off">Save</span><span class="visually-hidden"> ${esc(o.title)}</span></button>
-        ${url ? `<a class="btn small primary" href="${esc(url)}" target="_blank" rel="noopener">${o.status === 'archived' ? 'Visit page' : 'Apply'} <span aria-hidden="true">↗</span><span class="visually-hidden">(opens a new tab)</span></a>` : ''}
-        <details class="ocard-more"><summary>Details</summary>${details}</details>
-      </div>
-    </li>`;
-  }
+  const card = o => row(o, { today: localToday(), saved: isSaved(store.get(), o.id) });
 
   function matches(o, term) {
     if (state.status === 'current' && !isActive(o)) return false;

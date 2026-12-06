@@ -1,0 +1,10 @@
+{
+  "about": "Site settings used by scripts/build-site.mjs. Leave a link null until the official address is confirmed; the page then shows that the link is still needed instead of guessing one.",
+  "community": {
+    "name": "The Unwritten community",
+    "formerly": "Infinite Scholars",
+    "members": "1,000+",
+    "telegramChannel": null,
+    "telegramGroup": null
+  }
+}

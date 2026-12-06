@@ -1,0 +1,61 @@
+// Run with: npm test
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { metaLine, deadlineSummary, monogram, detailPath, verifiedPicks, eligibilityOf } from '../assets/js/lib/present.js';
+import { parseDay } from '../assets/js/lib/deadlines.js';
+
+const today = parseDay('2026-12-06');
+const L = (extra = {}) => ({ id: 'x', title: 'X', organization: 'Org', type: 'research', status: 'recurring', eligibility: { status: 'confirmed' }, lastVerified: '2026-12-04', deadline: { date: null, confirmed: false }, ...extra });
+
+test('meta line', () => {
+  assert.equal(metaLine({ type: 'research', location: 'Cambridge, MA', degreeLevel: ['undergraduate', 'graduate'], duration: '10 weeks' }), 'Research program · Cambridge, MA · Undergraduate and Graduate · 10 weeks');
+  assert.equal(metaLine({ type: 'internship' }), 'Internship');
+});
+
+test('deadline summary covers every case', () => {
+  const d = date => L({ deadline: { date, confirmed: true } });
+  assert.deepEqual(deadlineSummary(d('2026-12-06'), today), { text: 'Closes today · Dec 6, 2026', tone: 'urgent' });
+  assert.deepEqual(deadlineSummary(d('2026-12-07'), today), { text: 'Closes tomorrow · Dec 7, 2026', tone: 'urgent' });
+  assert.equal(deadlineSummary(d('2026-12-13'), today).tone, 'urgent');
+  assert.deepEqual(deadlineSummary(d('2026-12-20'), today), { text: 'Closes in 14 days · Dec 20, 2026', tone: 'soon' });
+  assert.deepEqual(deadlineSummary(d('2027-02-01'), today), { text: 'Deadline Feb 1, 2027', tone: 'neutral' });
+  assert.equal(deadlineSummary(d('2026-12-01'), today).text, 'Deadline passed · Dec 1, 2026');
+  assert.equal(deadlineSummary(L({ status: 'open' }), today).text, 'Open now · deadline not stated');
+  assert.equal(deadlineSummary(L({ status: 'closed' }), today).text, 'Closed for this cycle');
+  assert.equal(deadlineSummary(L({ deadline: { date: null, confirmed: false, lastListed: 'Feb 15' } }), today).text, 'Last listed Feb 15 · past cycle');
+  assert.equal(deadlineSummary(L(), today).text, 'Recurring · this year’s date not confirmed');
+  assert.equal(deadlineSummary(L({ status: 'archived', deadline: { date: '2027-01-01', confirmed: true } }), today).tone, 'muted');
+});
+
+test('monogram', () => {
+  assert.equal(monogram('Massachusetts Institute of Technology'), 'MI');
+  assert.equal(monogram('The University of Texas MD Anderson Cancer Center'), 'UT');
+  assert.equal(monogram('TikTok'), 'TI');
+  assert.equal(monogram(''), '·');
+});
+
+test('detail path and eligibility fallback', () => {
+  assert.equal(detailPath('mit-msrp'), 'opportunities/mit-msrp/');
+  assert.equal(eligibilityOf({}).label, 'Eligibility unverified');
+});
+
+test('verified picks: confirmed, still open, soonest first', () => {
+  const items = [
+    L({ id: 'later', title: 'Later', deadline: { date: '2027-02-01', confirmed: true } }),
+    L({ id: 'soon', title: 'Soon', deadline: { date: '2026-12-20', confirmed: true } }),
+    L({ id: 'passed', deadline: { date: '2026-12-01', confirmed: true } }),
+    L({ id: 'open', title: 'Open', status: 'open' }),
+    L({ id: 'prev', eligibility: { status: 'previously-eligible' }, status: 'open' }),
+    L({ id: 'unchecked', status: 'open', lastVerified: null }),
+    L({ id: 'recurring' }),
+    L({ id: 'archived', status: 'archived', deadline: { date: '2027-01-01', confirmed: true } }),
+  ];
+  assert.deepEqual(verifiedPicks(items, today).map(o => o.id), ['soon', 'later', 'open']);
+  assert.equal(verifiedPicks(items, today, 1).length, 1);
+});
+
+test('the real data gives the home page a full selection', () => {
+  const items = JSON.parse(readFileSync(new URL('../data/opportunities.json', import.meta.url))).items;
+  assert.equal(verifiedPicks(items, today).length, 6);
+});

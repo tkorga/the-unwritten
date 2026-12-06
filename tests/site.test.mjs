@@ -10,11 +10,12 @@ import { LEGACY_HASHES, legacyTarget, readFilters, writeFilters, FILTER_DEFAULTS
 import { fundingLabel } from '../assets/js/lib/listings.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const built = buildSite();
+const files = buildSite();
+const built = files.filter(b => b.out.endsWith('.html'));
 const fileFor = out => join(ROOT, out);
 
 test('every generated page is up to date with src/ (run npm run build)', () => {
-  for (const { out, html } of built) {
+  for (const { out, html } of files) {
     assert.ok(existsSync(fileFor(out)), `${out} is missing`);
     assert.equal(readFileSync(fileFor(out), 'utf8'), html, `${out} is out of date`);
   }
@@ -122,4 +123,44 @@ test('stylesheets have balanced braces (an unclosed rule silently unstyles the r
     for (const ch of css) { if (ch === '{') depth++; else if (ch === '}') { depth--; assert.ok(depth >= 0, `${f}.css: extra }`); } }
     assert.equal(depth, 0, `${f}.css: unclosed {`);
   }
+});
+
+const listings = JSON.parse(readFileSync(join(ROOT, 'data/opportunities.json'), 'utf8')).items;
+
+test('one detail page per listing, listed in the sitemap', () => {
+  const sitemap = files.find(f => f.out === 'sitemap.xml').html;
+  for (const o of listings) {
+    const page = built.find(b => b.out === `opportunities/${o.id}/index.html`);
+    assert.ok(page, o.id);
+    assert.ok(sitemap.includes(`${SITE_URL}opportunities/${o.id}/`), `${o.id} missing from sitemap`);
+    assert.match(page.html, /id="detail-page"/);
+  }
+  assert.ok(!sitemap.includes('404'));
+});
+
+test('detail pages show the official source, the check date and one primary action', () => {
+  for (const o of listings) {
+    const html = built.find(b => b.out === `opportunities/${o.id}/index.html`).html;
+    assert.equal((html.match(/class="btn primary"/g) || []).length, o.applicationUrl ? 1 : 0, o.id);
+    if (o.eligibility?.sourceUrl) assert.ok(html.includes(o.eligibility.sourceUrl.replace(/&/g, '&amp;')), `${o.id}: eligibility source`);
+    if (o.status === 'archived') assert.match(html, /This listing is archived/);
+    const data = JSON.parse(html.match(/<script type="application\/json" id="listing-data">([^<]*)<\/script>/)[1]);
+    assert.equal(data.id, o.id);
+  }
+});
+
+test('unverified funding text never appears on any page', () => {
+  const texts = listings.filter(o => o.compensation && !o.funding?.verified).map(o => o.compensation);
+  assert.ok(texts.length > 0);
+  for (const { out, html } of built) for (const t of texts) assert.ok(!html.includes(t), `${out} shows unverified funding: ${t}`);
+});
+
+test('community links are never guessed', () => {
+  const site = JSON.parse(readFileSync(join(ROOT, 'src/site.json'), 'utf8')).community;
+  const home = built.find(b => b.out === 'index.html').html;
+  for (const key of ['telegramChannel', 'telegramGroup']) {
+    if (site[key]) assert.ok(home.includes(site[key]));
+  }
+  if (!site.telegramChannel || !site.telegramGroup) assert.match(home, /link needed/);
+  if (!site.telegramChannel && !site.telegramGroup) assert.doesNotMatch(home, /t\.me\//);
 });

@@ -123,7 +123,7 @@
 .opp-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; }
 .opp-filters { background: var(--page); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: grid; gap: 18px; align-content: start; min-width: 0; }
 .of-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.of-head h3 { margin: 0; font-family: var(--font-display); font-size: 1rem; }
+.of-head h2, .of-title { margin: 0; font-family: var(--font-display); font-size: 1rem; }
 .of-clear { font: inherit; font-size: 0.82rem; font-weight: 600; color: var(--visa); background: none; border: 0; padding: 4px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .of-search { flex: none; padding: 8px 12px; }
 .of-group { display: grid; gap: 6px; min-width: 0; }
@@ -166,3 +166,68 @@
 }
 @media (min-width: 1200px) { .opp-layout { grid-template-columns: 270px minmax(0, 1fr); gap: 36px; } }
 .of-count[hidden] { display: none; }
+
+/* ---------------------------------------------------------------------------------------------
+   Design system v2 (prototype): quieter buttons, opportunity rows, eligibility and deadline markers.
+   --------------------------------------------------------------------------------------------- */
+.btn { padding: 9px 16px; border-radius: 10px; font-size: 0.94rem; border: 1px solid var(--line); background: var(--page); color: var(--ink); transition: background-color 150ms ease, border-color 150ms ease; }
+.btn:hover { transform: none; border-color: var(--ink-soft); }
+.btn.primary { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.btn.primary:hover { background: color-mix(in srgb, var(--ink) 86%, var(--forest)); }
+.btn.small { padding: 6px 12px; font-size: 0.86rem; }
+.btn.is-pending { border-style: dashed; color: var(--ink-soft); background: transparent; cursor: not-allowed; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+
+.section-title { font-family: var(--font-display); font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem); font-weight: 700; letter-spacing: -0.02em; }
+.section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin-bottom: 18px; }
+.section-sub { color: var(--ink-soft); margin-top: 4px; }
+.link-arrow { font-weight: 600; text-decoration: none; white-space: nowrap; }
+.link-arrow:hover { text-decoration: underline; }
+.page-header { padding-bottom: 24px; margin-bottom: 28px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.page-header h1 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); font-weight: 700; letter-spacing: -0.025em; }
+.page-sub { color: var(--ink-soft); font-size: 0.95rem; }
+
+/* Opportunity rows (opp-row.js): the whole row opens the detail page; the bookmark saves */
+.orows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.orow { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 2px 16px; padding: 18px 8px; border-bottom: 1px solid var(--line); align-items: start; border-radius: 0; }
+.orow:hover { background: color-mix(in srgb, var(--visa-soft) 50%, transparent); }
+.orow:focus-within { outline: 2px solid var(--visa); outline-offset: -2px; border-radius: 8px; }
+.omark { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--visa-soft); color: var(--visa); font-family: var(--font-display); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; }
+.orow-org { font-size: 0.85rem; color: var(--ink-soft); }
+.orow-title { font-family: var(--font-display); font-size: 1.04rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3; margin-top: 2px; }
+.orow-title a { color: var(--ink); text-decoration: none; }
+.orow-title a::after { content: ""; position: absolute; inset: 0; }
+.orow-title a:focus-visible { outline: none; }
+.orow:hover .orow-title a { text-decoration: underline; text-decoration-color: var(--line); }
+.orow-meta { font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; }
+.orow-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-top: 10px; font-size: 0.85rem; }
+.orow.is-archived .orow-title a { color: var(--ink-soft); }
+.elig { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
+.elig::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.elig-good { color: var(--visa); }
+.elig-prev { color: var(--seal); }
+.elig-prev::before { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
+.elig-muted { color: var(--ink-soft); }
+.elig-muted::before { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+.elig-bad { color: var(--stamp); }
+.dl { color: var(--ink-soft); }
+.dl-urgent { color: var(--stamp); font-weight: 600; }
+.dl-soon { color: var(--ink); font-weight: 600; }
+.dl-open { color: var(--visa); font-weight: 600; }
+.bookmark { position: relative; z-index: 1; width: 36px; height: 36px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: var(--ink-soft); display: grid; place-items: center; cursor: pointer; }
+.bookmark:hover { border-color: var(--line); color: var(--ink); background: var(--page); }
+.bookmark[aria-pressed="true"] { color: var(--visa); }
+.bookmark[aria-pressed="true"] path, .save-toggle[aria-pressed="true"] path { fill: currentColor; }
+@media (max-width: 520px) { .orow { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 2px 12px; padding: 16px 4px; } .omark { width: 34px; height: 34px; font-size: 0.74rem; } }
+.orows-2 { display: grid; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 960px) { .orows-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; } }
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 0.86rem; background: var(--page); }
+.notice { margin-top: 16px; padding: 12px 14px; border: 1px solid var(--line); border-left: 3px solid var(--ink-soft); background: var(--page); border-radius: 8px; font-size: 0.92rem; }
+
+/* Explorer sidebar, v2: no box on desktop, just labelled groups */
+@media (min-width: 900px) {
+  .opp-filters, .opp-filters.collapsed { background: transparent; border: 0; padding: 2px 8px 8px 4px; margin-left: -4px; }
+}
+#opportunities { padding-top: 40px; }
+.of-search { border-radius: 10px; border-width: 1px; }

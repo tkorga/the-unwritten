@@ -6,12 +6,18 @@
 //
 // Template tokens: {{root}} is the relative path back to the site root ("./", "../", "../../"), so the same
 // files work under /the-unwritten/ on GitHub Pages and at / on a local server. {{current:key}} marks the
-// active navigation link. {{partial:name}} inserts src/partials/name.html.
+// active navigation link. {{partial:name}} inserts src/partials/name.html. {{count:key}} and {{updated}}
+// come from data/opportunities.json; {{community}} renders the community links from src/site.json.
+// One detail page is built per opportunity (scripts/detail-page.mjs), plus sitemap.xml.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PAGES } from './site-pages.mjs';
 import { SITE_URL, LEGACY_HASHES } from '../assets/js/lib/routes.js';
+import { isActive, formatDate, esc } from '../assets/js/lib/listings.js';
+import { parseDay } from '../assets/js/lib/deadlines.js';
+import { detailPath } from '../assets/js/lib/present.js';
+import { detailContent, detailMeta } from './detail-page.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => readFileSync(join(ROOT, p), 'utf8');
@@ -23,32 +29,71 @@ export function urlFor(out) { return SITE_URL + out.replace(/(^|\/)index\.html$/
 
 const legacyScript = () => `<script>(function(){var m=${JSON.stringify(LEGACY_HASHES)};var h=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(m,h))location.replace(m[h]);})();</script>\n`;
 
+// Counts shown in the page markup (so they are there without JavaScript).
+export function counts(items, employers) {
+  const cur = items.filter(isActive);
+  return {
+    current: cur.length, confirmed: cur.filter(o => o.eligibility?.status === 'confirmed').length,
+    internship: cur.filter(o => o.type === 'internship').length, research: cur.filter(o => o.type === 'research').length,
+    fellowship: cur.filter(o => o.type === 'fellowship').length, employers: employers.length,
+  };
+}
+
+function communityLinks(c) {
+  const link = (url, label) => url
+    ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${label} <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`
+    : `<span class="btn is-pending" aria-disabled="true">${label}: link needed</span>`;
+  return `${link(c.telegramChannel, 'Join the Telegram channel')}\n          ${link(c.telegramGroup, 'Join the discussion group')}`;
+}
+
 function fill(template, vars, page) {
   let html = template.replace(/\{\{partial:([a-z-]+)\}\}/g, (_, name) => read(`src/partials/${name}.html`).replace(/\n$/, ''));
   html = html.replace(/\{\{current:([a-z]+)\}\}/g, (_, key) => (key === page ? ' aria-current="page"' : ''));
   return html.replace(/\{\{([a-zA-Z]+)\}\}/g, (m, key) => (key in vars ? vars[key] : m));
 }
 
+function siteData() {
+  const opps = JSON.parse(read('data/opportunities.json')), emps = JSON.parse(read('data/employers.json'));
+  const site = JSON.parse(read('src/site.json'));
+  return { opps, emps, site, n: counts(opps.items, emps.items) };
+}
+
+function sitemap(outs) {
+  const urls = outs.filter(o => o !== '404.html').map(o => `  <url><loc>${urlFor(o)}</loc></url>`).join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+}
+
 export function buildSite() {
   const layout = read('src/layout.html'), header = read('src/partials/header.html'), footer = read('src/partials/footer.html');
-  return PAGES.map(p => {
+  const { opps, site, n } = siteData();
+  const asOf = parseDay(opps.updated);
+  const dataVars = html => html
+    .replace(/\{\{count:([a-z]+)\}\}/g, (m, k) => (k in n ? String(n[k]) : m))
+    .replace(/\{\{updated\}\}/g, formatDate(opps.updated))
+    .replace(/\{\{community\}\}/g, communityLinks(site.community))
+    .replace(/\{\{members\}\}/g, esc(site.community.members));
+  const detailPages = opps.items.map(o => ({ out: `${detailPath(o.id)}index.html`, page: 'explore', ...detailMeta(o), content: detailContent(o, asOf) }));
+  const pages = [...PAGES, ...detailPages].map(p => {
     const root = p.absolute ? new URL(SITE_URL).pathname : rootFor(p.out);
     const vars = {
       title: attr(p.title), ogTitle: attr(p.ogTitle || p.title), description: attr(p.description), url: urlFor(p.out), site: SITE_URL,
       page: p.page, robots: p.noindex ? '<meta name="robots" content="noindex">\n' : '', legacy: p.legacy ? legacyScript() : '',
     };
-    const body = { header: fill(header, {}, p.page).trimEnd(), footer: fill(footer, {}, p.page).trimEnd(), content: fill(read(`src/pages/${p.src}.html`), {}, p.page).trimEnd() };
+    const content = p.content ?? read(`src/pages/${p.src}.html`);
+    const body = { header: fill(header, {}, p.page).trimEnd(), footer: fill(footer, {}, p.page).trimEnd(), content: dataVars(fill(content, {}, p.page)).trimEnd() };
     const html = fill(fill(layout, { ...vars, ...body }, p.page), { root }, p.page);
     const left = html.match(/\{\{[^}]+\}\}/);
     if (left) throw new Error(`${p.out}: unfilled template token ${left[0]}`);
     return { out: p.out, html };
   });
+  return [...pages, { out: 'sitemap.xml', html: sitemap(pages.map(p => p.out)) }];
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  for (const { out, html } of buildSite()) {
+  const files = buildSite();
+  for (const { out, html } of files) {
     mkdirSync(dirname(join(ROOT, out)), { recursive: true });
     writeFileSync(join(ROOT, out), html);
   }
-  console.log(`Built ${PAGES.length} pages.`);
+  console.log(`Built ${files.length - 1} pages and sitemap.xml.`);
 }

@@ -15,6 +15,8 @@ import * as directory from './directory.js';
 import * as glossary from './glossary.js';
 import * as faq from './faq.js';
 import * as suggest from './suggest.js';
+import * as home from './home.js';
+import * as detail from './detail.js';
 import { store } from './lib/saved.js';
 
 // One failing feature should not stop the others.
@@ -25,7 +27,7 @@ const has = id => !!document.getElementById(id);
 
 start('nav', () => nav.init());
 [['welcome', welcome, 'greetWord'], ['guilloche', guilloche, 'guilloche'], ['stages', stages, 'steps'], ['cpt', cpt, 'cpt-list'],
- ['opt', opt, 'optForm'], ['directory', directory, 'grid'], ['glossary', glossary, 'gloss'], ['faq', faq, 'faqList'], ['suggest', suggest, 'suggestForm']]
+ ['opt', opt, 'optForm'], ['detail', detail, 'detail-page'], ['directory', directory, 'grid'], ['glossary', glossary, 'gloss'], ['faq', faq, 'faqList'], ['suggest', suggest, 'suggestForm']]
   .forEach(([name, mod, id]) => { if (has(id)) start(name, () => mod.init()); });
 
 // The Saved count in the header, on every page.
@@ -37,7 +39,7 @@ start('saved-count', () => {
 });
 
 // Listing data, only on pages that show listings. Paths resolve from this file, so they work at any page depth.
-const needs = { opps: ['olist', 'statRow', 'slist', 'clist'].some(has), emps: ['elist', 'statRow'].some(has) };
+const needs = { opps: ['olist', 'statRow', 'slist', 'clist', 'homePicks', 'detail-page'].some(has), emps: ['elist', 'statRow'].some(has) };
 const load = path => fetch(new URL(`../../${path}`, import.meta.url)).then(res => { if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`); return res.json(); });
 
 if (needs.opps || needs.emps) {
@@ -47,6 +49,7 @@ if (needs.opps || needs.emps) {
       if (has('elist')) start('employers', () => employers.init(emps.items));
       if (has('statRow')) start('stats', () => stats.init(opps.items, emps.items));
       if (has('slist')) start('saved', () => saved.init(opps.items));
+      if (has('homePicks')) start('home', () => home.init(opps.items));
       if (opps) start('closing', () => closing.init(opps.items));
     })
     .catch(err => {
