@@ -3,6 +3,7 @@
 import { TYPE_LABELS, TYPE_SINGULAR, STATUS, ELIGIBILITY, LEVEL_LABELS, FIELD_LABELS, isActive, esc, safeUrl, nextOccurrence, relevance, formatDate } from './lib/listings.js';
 import { onFilter } from './filter-bus.js';
 import { store, isSaved } from './lib/saved.js';
+import { confirmedDeadline, localToday, daysLeft, daysLeftLabel } from './lib/deadlines.js';
 
 const PAGE = 24;
 // Default order: confirmed first, restricted last.
@@ -53,7 +54,8 @@ export function init(items) {
     const st = STATUS[o.status] || STATUS.unverified;
     const el = ELIGIBILITY[o.eligibility?.status] || ELIGIBILITY.unverified;
     const meta = [TYPE_SINGULAR[o.type], o.location, (o.degreeLevel || []).map(l => LEVEL_LABELS[l]).join(' and '), o.duration].filter(Boolean).map(esc).join(' · ');
-    const dl = o.deadline?.confirmed && o.deadline.date ? `<span class="kv"><b>Deadline</b> ${esc(formatDate(o.deadline.date))}</span>`
+    const cd = confirmedDeadline(o), left = cd === null ? null : daysLeft(cd, localToday());
+    const dl = cd !== null ? `<span class="kv"><b>Deadline</b> ${esc(formatDate(o.deadline.date))}${left !== null && left <= 30 ? ` <i class="${left < 0 ? 'past' : 'soon'}">(${esc(daysLeftLabel(left).toLowerCase())})</i>` : ''}</span>`
       : o.deadline?.lastListed ? `<span class="kv"><b>Last listed deadline</b> ${esc(o.deadline.lastListed)} <i>(past cycle)</i></span>` : '';
     const verified = o.lastVerified ? `Verified ${formatDate(o.lastVerified)}` : 'Not yet verified';
     const link = o.linkCheck ? ({ ok: 'link works', redirected: 'link works', blocked: 'site blocks automatic checks', broken: 'link broken', error: 'link returned an error', 'redirected-to-login': 'link leads to a login page' }[o.linkCheck.result] || '') : '';
@@ -76,6 +78,7 @@ export function init(items) {
         <p class="ocard-foot">${dl}<span class="kv">${esc(verified)}</span></p>
       </div>
       <div class="ocard-actions">
+        ${cd !== null && left >= 0 ? `<button type="button" class="btn small cal-btn" data-ics="${esc(o.id)}"><span class="cal-label">Add to calendar</span><span class="visually-hidden"> for ${esc(o.title)}</span></button>` : ''}
         <button type="button" class="btn small save-btn" data-save="${esc(o.id)}" aria-pressed="${isSaved(store.get(), o.id)}"><span class="save-on">Saved</span><span class="save-off">Save</span><span class="visually-hidden"> ${esc(o.title)}</span></button>
         ${url ? `<a class="btn small primary" href="${esc(url)}" target="_blank" rel="noopener">${o.status === 'archived' ? 'Visit page' : 'Apply'} <span aria-hidden="true">↗</span><span class="visually-hidden">(opens a new tab)</span></a>` : ''}
         <details class="ocard-more"><summary>Details</summary>${details}</details>
@@ -135,6 +138,7 @@ export function init(items) {
   onFilter(f => {
     if (f.type && TYPE_LABELS[f.type]) { state.type = f.type; state.field = 'all'; state.status = 'current'; selStatus.value = 'current'; }
     if (typeof f.q === 'string') q.value = f.q;
+    if (f.sort && [...selSort.options].some(x => x.value === f.sort)) { state.sort = f.sort; selSort.value = f.sort; }
     state.shown = PAGE; save(); render();
   });
   render();

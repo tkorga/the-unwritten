@@ -2,6 +2,7 @@
 // (status, the student's own deadline, notes). State lives in lib/saved.js (this browser only).
 import { store, TRACKER_STATUSES, NOTES_MAX, joinSaved, sortRows, countByStatus } from './lib/saved.js';
 import { ELIGIBILITY, STATUS, esc, safeUrl, formatDate } from './lib/listings.js';
+import { confirmedDeadline, localToday, daysLeft, daysLeftLabel } from './lib/deadlines.js';
 
 export function init(listings) {
   const $ = id => document.getElementById(id);
@@ -23,7 +24,7 @@ export function init(listings) {
       ? `<p class="ocard-org">${esc(listing.organization)}</p>
          <h3 class="ocard-title">${safeUrl(listing.applicationUrl) ? `<a href="${esc(listing.applicationUrl)}" target="_blank" rel="noopener">${esc(listing.title)}</a>` : esc(listing.title)}</h3>
          <div class="ocard-badges"><span class="badge ${(ELIGIBILITY[listing.eligibility?.status] || ELIGIBILITY.unverified).tone}">${esc((ELIGIBILITY[listing.eligibility?.status] || ELIGIBILITY.unverified).label)}</span><span class="badge ${(STATUS[listing.status] || STATUS.unverified).tone}">${esc((STATUS[listing.status] || STATUS.unverified).label)}</span></div>
-         ${listing.deadline?.confirmed && listing.deadline.date ? `<p class="ocard-foot"><span class="kv"><b>Program deadline</b> ${esc(formatDate(listing.deadline.date))}</span></p>` : listing.deadline?.lastListed ? `<p class="ocard-foot"><span class="kv"><b>Last listed deadline</b> ${esc(listing.deadline.lastListed)} <i>(past cycle)</i></span></p>` : ''}`
+         ${confirmedDeadline(listing) !== null ? `<p class="ocard-foot"><span class="kv"><b>Program deadline</b> ${esc(formatDate(listing.deadline.date))} <i class="${daysLeft(confirmedDeadline(listing), localToday()) < 0 ? 'past' : 'soon'}">(${esc(daysLeftLabel(daysLeft(confirmedDeadline(listing), localToday())).toLowerCase())})</i></span></p>${daysLeft(confirmedDeadline(listing), localToday()) >= 0 ? `<p><button type="button" class="btn small cal-btn" data-ics="${esc(id)}"><span class="cal-label">Add program deadline to calendar</span></button></p>` : ''}` : listing.deadline?.lastListed ? `<p class="ocard-foot"><span class="kv"><b>Last listed deadline</b> ${esc(listing.deadline.lastListed)} <i>(past cycle)</i></span></p>` : ''}`
       : `<h3 class="ocard-title">This listing is no longer on the site</h3><p class="ocard-meta">It may have been merged or removed. Your notes are still here.</p>`;
     return `<li class="ocard track-card" data-id="${esc(id)}">
       <div class="ocard-main">${head}</div>
@@ -31,7 +32,7 @@ export function init(listings) {
         <label>Status <select data-f="status">${statusOpts}</select></label>
         <label>My deadline <input type="date" data-f="deadline" value="${esc(entry.deadline)}"></label>
         <label class="track-notes">Notes <textarea data-f="notes" rows="2" maxlength="${NOTES_MAX}" placeholder="Contacts, materials, next step">${esc(entry.notes)}</textarea></label>
-        <div class="track-actions"><span class="track-meta">Saved ${esc(formatDate(entry.savedAt.slice(0, 10)))}</span><button type="button" class="btn small" data-remove>Remove</button></div>
+        <div class="track-actions"><span class="track-meta">Saved ${esc(formatDate(entry.savedAt.slice(0, 10)))}</span><span class="track-btns">${entry.deadline && listing ? `<button type="button" class="btn small cal-btn" data-ics-own="${esc(id)}"><span class="cal-label">Remind me</span><span class="visually-hidden"> about my deadline</span></button>` : ''}<button type="button" class="btn small" data-remove>Remove</button></span></div>
       </div>
     </li>`;
   }
