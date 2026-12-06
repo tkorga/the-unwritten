@@ -51,3 +51,10 @@ export function verifiedPicks(items, today, n = 6) {
   return live.sort((a, b) => (a.cd ?? Infinity) - (b.cd ?? Infinity) || String(b.o.lastVerified).localeCompare(String(a.o.lastVerified)) || a.o.title.localeCompare(b.o.title))
     .slice(0, n).map(x => x.o);
 }
+
+// A permitted logo file for this organization, or null (then the initials are shown).
+// The data records where permission comes from: { file: 'name.svg', sourceUrl: 'https://…', checked: 'YYYY-MM-DD' }.
+export function logoFile(o) {
+  const l = o?.logo;
+  return l && typeof l.file === 'string' && /^[a-z0-9-]+\.(svg|png|webp)$/.test(l.file) && /^https:\/\//.test(l.sourceUrl || '') && l.checked ? l.file : null;
+}

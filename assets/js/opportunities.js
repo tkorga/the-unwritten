@@ -96,7 +96,7 @@ export function init(items) {
 
   function emptyState(term) {
     if (state.type === 'fulltime' && state.status !== 'archived') return `<li class="o-empty">No verified full-time openings are listed yet. Browse <a href="${EMPLOYERS_URL}">employers that have sponsored H-1B workers</a> and check their current openings.</li>`;
-    return `<li class="o-empty"><p>${term ? `Nothing matches “${esc(term)}” with these filters` : 'Nothing matches these filters'}. Try a broader word, such as “biology” or “software”, or clear the filters.</p><p style="margin-top:12px"><button class="btn" type="button" data-clear>Clear all filters</button></p></li>`;
+    return `<li class="o-empty"><p>${term ? `Nothing matches “${esc(term)}” with these filters` : 'Nothing matches these filters'}. Try a broader word, such as “biology” or “software”, or clear the filters.</p><button class="btn" type="button" data-clear>Clear all filters</button></li>`;
   }
 
   function render() {

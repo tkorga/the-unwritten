@@ -5,7 +5,8 @@
 .type-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .chip .n { font-family: var(--font-mono); font-size: 0.78rem; opacity: 0.75; margin-left: 4px; }
 .otype { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
-.o-empty { padding: 22px; color: var(--ink-soft); }
+.o-empty, .empty { padding: 26px 24px; color: var(--ink-soft); background: var(--page); border: 1px dashed var(--line); border-radius: 12px; text-align: left; list-style: none; }
+.o-empty .btn, .empty .btn { margin-top: 14px; }
 .o-empty a { font-weight: 600; }
 
 .ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
@@ -32,7 +33,6 @@
 .tag.boards { color: var(--ink-soft); } .tag.sponsor { color: var(--visa); } .tag.official { color: var(--seal); }
 .card a.go { margin-top: auto; font-weight: 600; font-size: 0.92rem; text-decoration: none; }
 .card a.go:hover { text-decoration: underline; }
-.empty { padding: 30px; text-align: center; color: var(--ink-soft); border: 1.5px dashed var(--line); border-radius: var(--radius); }
 .dir-note { margin-top: 18px; font-size: 0.88rem; color: var(--ink-soft); }
 /* Opportunities list */
 .o-count { font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 10px; }
@@ -240,3 +240,7 @@ a.ext { white-space: nowrap; }
 .link-arrow .icon { transition: transform 150ms ease; }
 .link-arrow:hover .icon { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) { .link-arrow .icon { transition: none; } }
+
+/* Organization logos: only files listed in the data with their permission source (docs/data-verification-plan.md).
+   Without one, the initials mark is shown. */
+.omark-img { background: #fff; padding: 5px; object-fit: contain; border: 1px solid var(--line); }

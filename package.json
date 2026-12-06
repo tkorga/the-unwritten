@@ -5,6 +5,7 @@
   "description": "Static site for The Unwritten Careers, served by GitHub Pages. Pages are generated from src/ by scripts/build-site.mjs (no framework, no dependencies).",
   "scripts": {
     "build": "node scripts/build-site.mjs",
+    "build:review": "node scripts/build-review.mjs",
     "test": "node --test tests/"
   }
 }

@@ -1,7 +1,7 @@
 // The detail page for one opportunity: everything we know about it, where each fact comes from,
 // and one primary action (apply on the official site). Built at build time from data/opportunities.json.
 import { TYPE_LABELS, TYPE_SINGULAR, LEVEL_LABELS, esc, safeUrl, formatDate, fundingLabel } from '../assets/js/lib/listings.js';
-import { metaLine, deadlineSummary, eligibilityOf, statusOf, monogram } from '../assets/js/lib/present.js';
+import { metaLine, deadlineSummary, eligibilityOf, statusOf, monogram, logoFile } from '../assets/js/lib/present.js';
 import { confirmedDeadline } from '../assets/js/lib/deadlines.js';
 import { icon } from '../assets/js/lib/icons.js';
 
@@ -43,7 +43,7 @@ export function detailContent(o, asOf) {
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="{{root}}opportunities/">Explore</a><span aria-hidden="true">/</span><a href="{{root}}opportunities/?type=${esc(o.type)}">${esc(TYPE_LABELS[o.type] || 'Opportunities')}</a></nav>
 ${o.status === 'archived' ? `      <p class="notice">This listing is archived. It is kept for reference and is no longer a current opportunity.</p>\n` : ''}      <header class="detail-head">
-        <span class="omark omark-lg" aria-hidden="true">${esc(monogram(o.organization))}</span>
+        ${logoFile(o) ? `<img class="omark omark-lg omark-img" src="{{root}}assets/logos/${esc(logoFile(o))}" alt="" width="56" height="56">` : `<span class="omark omark-lg" aria-hidden="true">${esc(monogram(o.organization))}</span>`}
         <div class="detail-title">
           <p class="detail-org">${esc(o.organization)}</p>
           <h1>${esc(o.title)}</h1>

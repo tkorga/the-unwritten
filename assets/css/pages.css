@@ -37,7 +37,7 @@
 .step[aria-selected="true"] { border-color: var(--visa); background: var(--visa-soft); }
 .detail { margin-top: 18px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 32px; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
 @media (max-width: 760px) { .detail { grid-template-columns: minmax(0, 1fr); } }
-.detail h3 { font-size: 1.7rem; font-weight: 800; }
+.detail h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.015em; }
 .detail .sum { color: var(--ink-soft); margin-top: 10px; }
 .detail ul { margin: 0; padding-left: 1.1em; display: grid; gap: 10px; }
 .detail .who { margin-top: 16px; display: inline-block; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em; padding: 5px 10px; border-radius: 8px; background: var(--page); border: 1px solid var(--line); }
@@ -163,7 +163,7 @@
 
 /* About */
 .about-text { display: grid; gap: 16px; min-width: 0; max-width: 66ch; }
-.about-text h2 { font-size: clamp(1.6rem, 3vw, 2.15rem); font-weight: 800; letter-spacing: -0.02em; }
+.about-text h1, .about-text h2 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.12; max-width: 22ch; }
 .about-text p { color: var(--ink-soft); }
 .about-links { list-style: none; margin: 4px 0 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; }
 .about-links a { font-weight: 600; text-decoration: none; }
@@ -172,7 +172,7 @@
 /* Contribute */
 .contribute { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; background: var(--page); border: 1px solid var(--line); border-radius: 18px; padding: 32px; }
 @media (max-width: 760px) { .contribute { grid-template-columns: minmax(0, 1fr); } }
-.contribute h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); font-weight: 800; }
+.contribute h2 { font-size: clamp(1.4rem, 1.15rem + 1vw, 1.8rem); font-weight: 700; letter-spacing: -0.02em; }
 .suggest { display: grid; gap: 14px; min-width: 0; }
 .suggest .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
 @media (max-width: 520px) { .suggest .row2 { grid-template-columns: minmax(0, 1fr); } }
@@ -276,7 +276,8 @@ footer a { color: var(--band-ink); }
 @media (max-width: 340px) { .saved-link { display: none; } }
 
 /* Page headings: each page's own title is an h1 inside the usual section head */
-.sec-head h1 { font-size: clamp(1.8rem, 3.4vw, 2.4rem); font-weight: 800; letter-spacing: -0.02em; }
+.sec-head h1 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.12; }
+main > section:first-child { padding-top: 48px; }
 .page-head + section { padding-top: 0; }
 .page-index { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 4px; border-top: 1px solid var(--line); padding-block: 16px 0; }
 .page-index a { font-weight: 600; text-decoration: none; }
@@ -399,3 +400,67 @@ footer .foot-nav a { color: var(--ink-soft); }
 footer .foot-nav a:hover { color: var(--ink); }
 footer .foot-notes { border-top-color: var(--line); }
 footer .foot-notes b { color: var(--ink); }
+
+/* ---------------------------------------------------------------------------------------------
+   Review: hero options and section surfaces (npm run build:review). Unused on live pages until one
+   option is chosen; the others are then removed.
+   --------------------------------------------------------------------------------------------- */
+.surface-forest { background: var(--surface-forest); color: var(--on-forest); }
+.surface-sage { background: var(--surface-sage); }
+.home-hero h1 { text-wrap: balance; }
+.hero-a h1, .hero-b h1, .hero-c h1 { font-size: clamp(2.2rem, 1.6rem + 2.2vw, 3rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; margin-top: 14px; }
+.hero-a .lede, .hero-b .lede, .hero-c .lede { margin-top: 16px; max-width: 56ch; }
+
+/* A: product first */
+.hero-a-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; }
+.hero-a h1 { max-width: 14ch; }
+.hero-quick { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 0.92rem; }
+.hero-quick a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.hero-quick a:hover { color: var(--ink); text-decoration-color: currentColor; }
+.hero-a-panel { background: var(--surface-white); border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 16px; box-shadow: 0 1px 2px rgba(20, 32, 29, 0.04), 0 12px 32px -24px rgba(20, 32, 29, 0.25); }
+.hero-a-panel-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding: 0 4px 12px; }
+.hero-a-panel-head h2 { font-size: 1rem; font-weight: 700; }
+.hero-a-panel-head span { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-soft); }
+.hero-a-list .orow { padding: 14px 4px; }
+.hero-a-list .orow-meta { display: none; }
+.hero-a-panel .link-arrow { display: inline-flex; align-items: center; gap: 6px; margin: 14px 4px 0; font-size: 0.92rem; }
+@media (max-width: 900px) { .hero-a-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+
+/* B: dark forest */
+.page-home main > .hero-b { padding-block: 72px 56px; }
+.hero-b .greet { color: var(--on-forest-soft); }
+.hero-b .greet b { color: var(--light-green); }
+.hero-b h1 { color: var(--on-forest); max-width: 16ch; }
+.hero-b .lede { color: var(--on-forest-soft); }
+.hero-b .search-lg { background: #fff; border-color: transparent; color: #4E5A55; }
+.hero-b .search-lg input { color: #14201D; }
+.hero-b .search-lg .btn.primary { background: #3E6B41; border-color: #3E6B41; color: #fff; }
+.hero-b-cats { list-style: none; margin: 36px 0 0; padding: 20px 0 0; border-top: 1px solid rgba(243, 241, 233, 0.18); display: flex; flex-wrap: wrap; gap: 10px 36px; }
+.hero-b-cats a { color: var(--on-forest); text-decoration: none; font-weight: 500; display: inline-flex; align-items: baseline; gap: 8px; }
+.hero-b-cats a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.hero-b-cats b { font-family: var(--font-mono); font-weight: 500; color: var(--light-green); font-variant-numeric: tabular-nums; }
+.hero-b :focus-visible { outline-color: var(--light-green); }
+
+/* C: centered on sage */
+.page-home main > .hero-c { padding-block: 72px 48px; }
+.hero-c-inner { text-align: center; display: grid; justify-items: center; }
+.hero-c h1 { max-width: 18ch; }
+.hero-c .lede { margin-inline: auto; }
+.hero-c .search-lg { width: 100%; margin-inline: auto; background: var(--surface-white); }
+.hero-c .hero-facts { justify-content: center; }
+.hero-c-langs { margin-top: 40px; padding-top: 20px; border-top: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; color: var(--ink-soft); font-size: 0.95rem; max-width: 780px; }
+
+/* Proposed section surfaces below the hero (review pages carry body.surfaces) */
+.surfaces .home-browse { background: var(--surface-white); border-block: 1px solid var(--line); }
+.surfaces .home-browse .browse-list { background: var(--line); }
+.surfaces .home-browse .browse-list li { background: var(--surface-white); }
+.surfaces .home-trust { background: var(--surface-sage); }
+.surfaces .home-trust .trust-list li { border-top-color: color-mix(in srgb, var(--ink) 14%, transparent); }
+.surfaces .home-community { background: var(--surface-forest); color: var(--on-forest); }
+.surfaces .community-grid { background: transparent; border: 0; padding: 0; }
+.surfaces .home-community .eyebrow { color: var(--light-green); }
+.surfaces .home-community .section-title { color: var(--on-forest); }
+.surfaces .home-community .community-text p:not(.eyebrow) { color: var(--on-forest-soft); }
+.surfaces .home-community .btn.is-pending { color: var(--on-forest-soft); border-color: rgba(243, 241, 233, 0.35); }
+.surfaces .home-community .btn.primary { background: var(--on-forest); border-color: var(--on-forest); color: var(--surface-forest); }
+.surfaces .home-community :focus-visible { outline-color: var(--light-green); }

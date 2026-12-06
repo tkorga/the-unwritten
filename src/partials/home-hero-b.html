@@ -1,0 +1,19 @@
+  <section class="home-hero hero-b surface-forest">
+    <div class="wrap">
+      <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
+      <h1>Your next chapter is still unwritten.</h1>
+      <p class="lede">Find internships, research programs and fellowships in the U.S. that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
+        <form class="search-lg" role="search" action="{{root}}opportunities/" method="get">
+          <label class="visually-hidden" for="hq">Search opportunities</label>
+          {{icon:search}}
+          <input id="hq" name="q" type="search" placeholder="Search by field, program, organization or place" autocomplete="off">
+          <button class="btn primary" type="submit">Search</button>
+        </form>
+      <ul class="hero-b-cats">
+        <li><a href="{{root}}opportunities/?type=internship"><b>{{count:internship}}</b> Internships</a></li>
+        <li><a href="{{root}}opportunities/?type=research"><b>{{count:research}}</b> Research programs</a></li>
+        <li><a href="{{root}}opportunities/?type=fellowship"><b>{{count:fellowship}}</b> Fellowships</a></li>
+        <li><a href="{{root}}employers/"><b>{{count:employers}}</b> Employers</a></li>
+      </ul>
+    </div>
+  </section>

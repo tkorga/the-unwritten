@@ -59,3 +59,17 @@ test('the real data gives the home page a full selection', () => {
   const items = JSON.parse(readFileSync(new URL('../data/opportunities.json', import.meta.url))).items;
   assert.equal(verifiedPicks(items, today).length, 6);
 });
+
+test('logos only with a permitted source; initials otherwise', async () => {
+  const { logoFile } = await import('../assets/js/lib/present.js');
+  const { existsSync } = await import('node:fs');
+  assert.equal(logoFile({}), null);
+  assert.equal(logoFile({ logo: { file: 'mit.svg' } }), null, 'no source, no logo');
+  assert.equal(logoFile({ logo: { file: 'mit.svg', sourceUrl: 'https://example.edu/brand', checked: '2026-12-06' } }), 'mit.svg');
+  assert.equal(logoFile({ logo: { file: '../x.svg', sourceUrl: 'https://e.org', checked: '2026-12-06' } }), null);
+  const items = JSON.parse(readFileSync(new URL('../data/opportunities.json', import.meta.url))).items;
+  for (const o of items.filter(x => x.logo)) {
+    assert.ok(logoFile(o), `${o.id}: logo needs file, https sourceUrl and checked date`);
+    assert.ok(existsSync(new URL(`../assets/logos/${o.logo.file}`, import.meta.url)), `${o.id}: logo file missing`);
+  }
+});

@@ -24,15 +24,18 @@
   --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
   --font-logo: 'Plus Jakarta Sans', 'Manrope', 'Inter', sans-serif;
   --radius: 14px;
+  --surface-white: #FFFFFF; --surface-sage: #E5EDE2; --surface-forest: #1A3326; --on-forest: #F3F1E9; --on-forest-soft: #C5D2C8;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #0F1714; --page: #16211D; --ink: #F3F1E9; --ink-soft: #B3BDB7; --line: #2A3732;
     --visa: #A5DBA9; --visa-soft: #1D3127; --mark: #8CC490; --seal: #50C8C4; --leaf: #7FB582; --sub-accent: #50C8C4;
     --stamp: #F08A7A; --band: #0A110E; --band-ink: #F3F1E9; --band-soft: #9DA8A2; color-scheme: dark;
+    --surface-white: #18241F; --surface-sage: #1A2A22; --surface-forest: #0E2018;
   }
 }
 :root[data-theme="dark"] {
+  --surface-white: #18241F; --surface-sage: #1A2A22; --surface-forest: #0E2018;
   --paper: #0F1714; --page: #16211D; --ink: #F3F1E9; --ink-soft: #B3BDB7; --line: #2A3732;
   --visa: #A5DBA9; --visa-soft: #1D3127; --mark: #8CC490; --seal: #50C8C4; --leaf: #7FB582; --sub-accent: #50C8C4;
   --stamp: #F08A7A; --band: #0A110E; --band-ink: #F3F1E9; --band-soft: #9DA8A2; color-scheme: dark;
@@ -52,7 +55,7 @@ p { margin: 0; }
 .lede { color: var(--ink-soft); font-size: 1.08rem; max-width: 62ch; }
 section { padding-block: 64px; }
 .sec-head { display: grid; gap: 12px; margin-bottom: 36px; }
-.sec-head h2 { font-size: clamp(1.6rem, 3vw, 2.15rem); font-weight: 800; letter-spacing: -0.02em; }
+.sec-head h2 { font-size: clamp(1.4rem, 1.15rem + 1vw, 1.8rem); font-weight: 700; letter-spacing: -0.02em; }
 
 /* Header */
 header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--page); border-bottom: 1px solid var(--line); }

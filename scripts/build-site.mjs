@@ -42,13 +42,16 @@ export function counts(items, employers) {
 
 function communityLinks(c) {
   const link = (url, label) => url
-    ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')}${label}<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`
-    : `<span class="btn is-pending" aria-disabled="true">${label}: link needed</span>`;
-  return `${link(c.telegramChannel, 'Join the Telegram channel')}\n          ${link(c.telegramGroup, 'Join the discussion group')}`;
+    ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')} ${label}<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`
+    : `<span class="btn is-pending" aria-disabled="true">${icon('telegram')} ${label}: link needed</span>`;
+  return `${link(c.telegramChannel, 'Join the channel')}\n          ${link(c.telegramGroup, 'Join the group chat')}`;
 }
 
+// Review builds swap partials (e.g. home-hero -> home-hero-a) without touching the real pages.
+let partialOverrides = {};
+
 function fill(template, vars, page) {
-  let html = template.replace(/\{\{partial:([a-z-]+)\}\}/g, (_, name) => read(`src/partials/${name}.html`).replace(/\n$/, ''));
+  let html = template.replace(/\{\{partial:([a-z-]+)\}\}/g, (_, name) => read(`src/partials/${partialOverrides[name] || name}.html`).replace(/\n$/, ''));
   html = html.replace(/\{\{icon:([a-zA-Z]+)\}\}/g, (_, name) => icon(name));
   html = html.replace(/\{\{current:([a-z]+)\}\}/g, (_, key) => (key === page ? ' aria-current="page"' : ''));
   return html.replace(/\{\{([a-zA-Z]+)\}\}/g, (m, key) => (key in vars ? vars[key] : m));
@@ -65,7 +68,8 @@ function sitemap(outs) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
 
-export function buildSite() {
+export function buildSite({ extraPages = [], overrides = {} } = {}) {
+  partialOverrides = overrides;
   const layout = read('src/layout.html'), header = read('src/partials/header.html'), footer = read('src/partials/footer.html');
   const { opps, site, n } = siteData();
   const asOf = parseDay(opps.updated);
@@ -75,20 +79,23 @@ export function buildSite() {
     .replace(/\{\{community\}\}/g, communityLinks(site.community))
     .replace(/\{\{members\}\}/g, esc(site.community.members));
   const detailPages = opps.items.map(o => ({ out: `${detailPath(o.id)}index.html`, page: 'explore', ...detailMeta(o), content: detailContent(o, asOf) }));
-  const pages = [...PAGES, ...detailPages].map(p => {
+  const pages = [...PAGES, ...detailPages, ...extraPages].map(p => {
     const root = p.absolute ? new URL(SITE_URL).pathname : rootFor(p.out);
     const vars = {
       title: attr(p.title), ogTitle: attr(p.ogTitle || p.title), description: attr(p.description), url: urlFor(p.out), site: SITE_URL,
-      page: p.page, robots: p.noindex ? '<meta name="robots" content="noindex">\n' : '', legacy: p.legacy ? legacyScript() : '',
+      page: p.page, bodyClass: p.bodyClass ? ` ${p.bodyClass}` : '', robots: p.noindex ? '<meta name="robots" content="noindex">\n' : '', legacy: p.legacy ? legacyScript() : '',
     };
+    if (p.overrides) partialOverrides = p.overrides;
     const content = p.content ?? read(`src/pages/${p.src}.html`);
     const body = { header: fill(header, {}, p.page).trimEnd(), footer: fill(footer, {}, p.page).trimEnd(), content: dataVars(fill(content, {}, p.page)).trimEnd() };
     const html = fill(fill(layout, { ...vars, ...body }, p.page), { root }, p.page);
+    partialOverrides = overrides;
     const left = html.match(/\{\{[^}]+\}\}/);
     if (left) throw new Error(`${p.out}: unfilled template token ${left[0]}`);
     return { out: p.out, html };
   });
-  return [...pages, { out: 'sitemap.xml', html: sitemap(pages.map(p => p.out)) }];
+  partialOverrides = {};
+  return [...pages, { out: 'sitemap.xml', html: sitemap(pages.filter(p => !p.out.startsWith('review/')).map(p => p.out)) }];
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
