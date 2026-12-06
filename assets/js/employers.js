@@ -3,14 +3,14 @@
 import { esc, safeUrl, formatDate } from './lib/listings.js';
 import { latestYear, trendYears, sortEmployers, approvalsLabel } from './lib/h1b.js';
 
-const PAGE = 24;
+const TOP = 6; // shown before "See more"
 const fmt = n => Number(n).toLocaleString('en-US');
 
 export function init(items) {
   const EMP = [...items];
   const $ = id => document.getElementById(id);
   const q = $('eq'), sel = $('eindustry'), sortSel = $('esort'), uniOnly = $('euni'), list = $('elist'), more = $('emore'), count = $('ecount');
-  let shown = PAGE;
+  let expanded = false;
 
   const industries = [...new Set(EMP.map(e => e.industry).filter(Boolean))].sort();
   sel.innerHTML = `<option value="all">All industries</option>` + industries.map(i => `<option value="${esc(i)}">${esc(i)} (${EMP.filter(e => e.industry === i).length})</option>`).join('');
@@ -58,13 +58,19 @@ export function init(items) {
   function render() {
     const term = q.value.trim().toLowerCase(), ind = sel.value;
     const hits = sortEmployers(EMP.filter(e => (ind === 'all' || e.industry === ind) && (!uniOnly.checked || e.sponsorship?.capExempt) && (!term || [e.name, e.industry, ...(e.careerFields || []), ...(e.sponsorship?.matchedNames || [])].join(' ').toLowerCase().includes(term))), sortSel.value);
+    const shown = expanded ? hits.length : TOP;
     count.textContent = hits.length ? `Showing ${Math.min(shown, hits.length)} of ${hits.length} employers` : '';
     list.innerHTML = hits.length ? hits.slice(0, shown).map(card).join('') : `<li class="o-empty">No employer matches these filters. Try a field such as “finance” or “engineering”.</li>`;
-    more.hidden = hits.length <= shown;
-    more.textContent = `Show ${Math.min(PAGE, hits.length - shown)} more`;
+    more.hidden = hits.length <= TOP;
+    more.setAttribute('aria-expanded', String(expanded));
+    more.innerHTML = expanded ? 'Show fewer <span aria-hidden="true">▴</span>' : `See ${hits.length - TOP} more <span aria-hidden="true">▾</span>`;
   }
-  [q].forEach(el => el.addEventListener('input', () => { shown = PAGE; render(); }));
-  [sel, sortSel, uniOnly].forEach(el => el.addEventListener('change', () => { shown = PAGE; render(); }));
-  more.addEventListener('click', () => { shown += PAGE; render(); });
+  [q].forEach(el => el.addEventListener('input', () => { expanded = false; render(); }));
+  [sel, sortSel, uniOnly].forEach(el => el.addEventListener('change', () => { expanded = false; render(); }));
+  more.addEventListener('click', () => {
+    expanded = !expanded; render();
+    if (expanded) list.children[TOP]?.querySelector('a, button, summary')?.focus({ preventScroll: true });
+    else document.getElementById('employers').scrollIntoView({ block: 'start' });
+  });
   render();
 }
