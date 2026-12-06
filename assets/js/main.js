@@ -15,6 +15,7 @@ import * as directory from './directory.js';
 import * as glossary from './glossary.js';
 import * as faq from './faq.js';
 import * as suggest from './suggest.js';
+import * as toolsGate from './tools-gate.js';
 
 // One failing feature should not stop the others.
 function start(name, fn) {
@@ -22,7 +23,7 @@ function start(name, fn) {
 }
 
 [['nav', nav], ['hero', hero], ['welcome', welcome], ['guilloche', guilloche], ['stages', stages], ['cpt', cpt], ['opt', opt],
- ['directory', directory], ['glossary', glossary], ['faq', faq], ['suggest', suggest]]
+ ['directory', directory], ['glossary', glossary], ['faq', faq], ['suggest', suggest], ['toolsGate', toolsGate]]
   .forEach(([name, mod]) => start(name, () => mod.init()));
 
 const load = path => fetch(path).then(res => { if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`); return res.json(); });

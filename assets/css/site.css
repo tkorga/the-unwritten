@@ -667,3 +667,12 @@ footer .foot-nav a:hover { color: var(--band-ink); text-decoration: underline; }
 .photo-band-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .photo-band-ctas .btn:not(.primary) { background: rgba(22,33,29,0.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 @media (max-width: 640px) { .photo-band::before { background-position: 55% 20%; } .photo-band .wrap { min-height: 520px; } }
+
+/* CPT and OPT tools: opened from the Career tools menu only */
+.tool-panel[hidden] { display: none; }
+.tool-panel { padding-top: 64px !important; scroll-margin-top: 64px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--page); }
+.tool-panel:focus { outline: none; }
+.tool-panel .wrap { position: relative; }
+.tool-close { float: right; margin: 0 0 12px 16px; }
+@media (max-width: 640px) { .tool-close { float: none; margin: 0 0 16px; } }
+.tool-panel:not([hidden]) ~ #timing { padding-top: 64px; }
