@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "items": [
   {
    "id": "accenture-llp",
@@ -17,12 +17,44 @@
     "Strategy"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "ACCENTURE LLP"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1076,
+      "initialDenial": 50,
+      "continuingApproval": 1965,
+      "continuingDenial": 10,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1095,
+      "initialDenial": 6,
+      "continuingApproval": 1136,
+      "continuingDenial": 13,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 98,
+      "initialDenial": 6,
+      "continuingApproval": 900,
+      "continuingDenial": 11,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -56,12 +88,44 @@
     "Tech"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "ADOBE INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 132,
+      "initialDenial": 5,
+      "continuingApproval": 549,
+      "continuingDenial": 18,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 126,
+      "initialDenial": 4,
+      "continuingApproval": 679,
+      "continuingDenial": 17,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 13,
+      "initialDenial": 2,
+      "continuingApproval": 208,
+      "continuingDenial": 13,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -93,12 +157,44 @@
     "Solutions"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "AMAZON WEB SERVICES INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 722,
+      "initialDenial": 18,
+      "continuingApproval": 1735,
+      "continuingDenial": 15,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 695,
+      "initialDenial": 8,
+      "continuingApproval": 2380,
+      "continuingDenial": 38,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 45,
+      "initialDenial": 6,
+      "continuingApproval": 909,
+      "continuingDenial": 36,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -129,12 +225,49 @@
     "Management"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "AMAZON COM SERVICES LLC",
+     "AMAZON.COM SERVICES LLC",
+     "AMAZON DEVELOPMENT CENTER US INC",
+     "AMAZON DATA SERVICES INC",
+     "AMAZON ADVERTISING LLC",
+     "AMAZON PAYMENTS INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 5445,
+      "initialDenial": 98,
+      "continuingApproval": 8946,
+      "continuingDenial": 90,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 5691,
+      "initialDenial": 70,
+      "continuingApproval": 14824,
+      "continuingDenial": 244,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 289,
+      "initialDenial": 17,
+      "continuingApproval": 4870,
+      "continuingDenial": 124,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": "Amazon Web Services files separately and is listed on its own."
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -166,12 +299,44 @@
     "Software"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "APPLE INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1071,
+      "initialDenial": 20,
+      "continuingApproval": 3656,
+      "continuingDenial": 18,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 930,
+      "initialDenial": 9,
+      "continuingApproval": 4116,
+      "continuingDenial": 44,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 47,
+      "initialDenial": 3,
+      "continuingApproval": 1778,
+      "continuingDenial": 22,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -203,12 +368,44 @@
     "Business"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "APPLIED MATERIALS INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 123,
+      "initialDenial": 4,
+      "continuingApproval": 278,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 179,
+      "initialDenial": 0,
+      "continuingApproval": 346,
+      "continuingDenial": 14,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 5,
+      "initialDenial": 0,
+      "continuingApproval": 120,
+      "continuingDenial": 1,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -239,12 +436,44 @@
     "Legal"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "AT&T SERVICES INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 9,
+      "initialDenial": 0,
+      "continuingApproval": 245,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 22,
+      "initialDenial": 0,
+      "continuingApproval": 378,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 2,
+      "initialDenial": 0,
+      "continuingApproval": 78,
+      "continuingDenial": 6,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -277,12 +506,44 @@
     "Supply Chain"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "BLOOMBERG LP"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 176,
+      "initialDenial": 1,
+      "continuingApproval": 544,
+      "continuingDenial": 7,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 175,
+      "initialDenial": 3,
+      "continuingApproval": 522,
+      "continuingDenial": 5,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 7,
+      "initialDenial": 1,
+      "continuingApproval": 289,
+      "continuingDenial": 4,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -312,12 +573,44 @@
     "Service"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "CAPGEMINI AMERICA INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 889,
+      "initialDenial": 34,
+      "continuingApproval": 2313,
+      "continuingDenial": 20,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1090,
+      "initialDenial": 16,
+      "continuingApproval": 2038,
+      "continuingDenial": 23,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 579,
+      "initialDenial": 12,
+      "continuingApproval": 848,
+      "continuingDenial": 12,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -349,12 +642,45 @@
     "Data Science"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "CAPITAL ONE SERVICES LLC",
+     "CAPITAL ONE NATIONAL ASSOCIATION"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 135,
+      "initialDenial": 3,
+      "continuingApproval": 1067,
+      "continuingDenial": 11,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 160,
+      "initialDenial": 1,
+      "continuingApproval": 847,
+      "continuingDenial": 4,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 9,
+      "initialDenial": 0,
+      "continuingApproval": 294,
+      "continuingDenial": 2,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -387,12 +713,45 @@
     "Tech"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "CITIBANK NA",
+     "CITIBANK N A"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 325,
+      "initialDenial": 14,
+      "continuingApproval": 546,
+      "continuingDenial": 7,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 489,
+      "initialDenial": 1,
+      "continuingApproval": 1281,
+      "continuingDenial": 11,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 20,
+      "initialDenial": 1,
+      "continuingApproval": 489,
+      "continuingDenial": 1,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -422,12 +781,45 @@
     "Business Analyst"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "COGNIZANT TECHNOLOGY SOLUTIONS US",
+     "COGNIZANT TECHNOLOGY SOLUTIONS US CORP"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1481,
+      "initialDenial": 19,
+      "continuingApproval": 7410,
+      "continuingDenial": 213,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 2509,
+      "initialDenial": 23,
+      "continuingApproval": 3617,
+      "continuingDenial": 38,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 1059,
+      "initialDenial": 16,
+      "continuingApproval": 2918,
+      "continuingDenial": 134,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -459,12 +851,44 @@
     "Design"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "COMPUNNEL SOFTWARE GROUP INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 254,
+      "initialDenial": 6,
+      "continuingApproval": 2095,
+      "continuingDenial": 43,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 106,
+      "initialDenial": 6,
+      "continuingApproval": 1207,
+      "continuingDenial": 32,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 56,
+      "initialDenial": 4,
+      "continuingApproval": 682,
+      "continuingDenial": 21,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -497,12 +921,46 @@
     "Health"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "CVS PHARMACY INC",
+     "CVS RX SERVICES INC",
+     "CVS/PHARMACY"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 18,
+      "initialDenial": 0,
+      "continuingApproval": 379,
+      "continuingDenial": 4,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 42,
+      "initialDenial": 0,
+      "continuingApproval": 337,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 3,
+      "initialDenial": 0,
+      "continuingApproval": 223,
+      "continuingDenial": 2,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -535,12 +993,44 @@
     "Finance"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "DELOITTE CONSULTING LLP"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 848,
+      "initialDenial": 46,
+      "continuingApproval": 5383,
+      "continuingDenial": 420,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 707,
+      "initialDenial": 8,
+      "continuingApproval": 3579,
+      "continuingDenial": 23,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 64,
+      "initialDenial": 3,
+      "continuingApproval": 1423,
+      "continuingDenial": 33,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": "Other Deloitte firms (Deloitte & Touche, Deloitte Tax) file separately and are not counted."
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -572,12 +1062,45 @@
     "Sales"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "ELEVANCE HEALTH INC",
+     "ANTHEM INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 54,
+      "initialDenial": 1,
+      "continuingApproval": 645,
+      "continuingDenial": 7,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 62,
+      "initialDenial": 0,
+      "continuingApproval": 599,
+      "continuingDenial": 0,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 5,
+      "initialDenial": 0,
+      "continuingApproval": 315,
+      "continuingDenial": 8,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": "Called Anthem, Inc. until 2022; earlier filings are under that name."
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -611,12 +1134,46 @@
     "Tech"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "ERNST YOUNG US LLP",
+     "ERNST YOUNG U S LLP",
+     "ERNST YOUNG LLP"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 485,
+      "initialDenial": 17,
+      "continuingApproval": 1822,
+      "continuingDenial": 35,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 697,
+      "initialDenial": 4,
+      "continuingApproval": 2313,
+      "continuingDenial": 20,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 36,
+      "initialDenial": 2,
+      "continuingApproval": 1184,
+      "continuingDenial": 32,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -648,12 +1205,46 @@
     "Customer Service"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "FIDELITY INVESTMENTS",
+     "FMR LLC DBA FIDELITY INVESTMENTS",
+     "NATL FIN SVCS LLC DBA FIDELITY INV"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 114,
+      "initialDenial": 2,
+      "continuingApproval": 2281,
+      "continuingDenial": 20,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 105,
+      "initialDenial": 1,
+      "continuingApproval": 1547,
+      "continuingDenial": 23,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 12,
+      "initialDenial": 0,
+      "continuingApproval": 682,
+      "continuingDenial": 22,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -685,12 +1276,44 @@
     "Engineering"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "FISERV SOLUTIONS LLC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 46,
+      "initialDenial": 2,
+      "continuingApproval": 322,
+      "continuingDenial": 4,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 49,
+      "initialDenial": 0,
+      "continuingApproval": 473,
+      "continuingDenial": 3,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 6,
+      "initialDenial": 1,
+      "continuingApproval": 130,
+      "continuingDenial": 3,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -723,12 +1346,44 @@
     "Sales"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "FORD MOTOR COMPANY"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 44,
+      "initialDenial": 0,
+      "continuingApproval": 514,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 59,
+      "initialDenial": 0,
+      "continuingApproval": 827,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 5,
+      "initialDenial": 0,
+      "continuingApproval": 257,
+      "continuingDenial": 3,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -757,12 +1412,44 @@
     "Data"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "GOOGLE LLC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1453,
+      "initialDenial": 16,
+      "continuingApproval": 5011,
+      "continuingDenial": 51,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1562,
+      "initialDenial": 11,
+      "continuingApproval": 6876,
+      "continuingDenial": 78,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 56,
+      "initialDenial": 3,
+      "continuingApproval": 2404,
+      "continuingDenial": 31,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -793,12 +1480,45 @@
     "Automation"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "HCL AMERICA INC",
+     "HCL AMERICA SOLUTIONS INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1299,
+      "initialDenial": 39,
+      "continuingApproval": 1780,
+      "continuingDenial": 46,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1260,
+      "initialDenial": 47,
+      "continuingApproval": 1881,
+      "continuingDenial": 49,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 327,
+      "initialDenial": 25,
+      "continuingApproval": 1128,
+      "continuingDenial": 19,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -831,12 +1551,44 @@
     "Product Management"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "IBM CORPORATION"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1399,
+      "initialDenial": 51,
+      "continuingApproval": 1296,
+      "continuingDenial": 41,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1238,
+      "initialDenial": 19,
+      "continuingApproval": 1836,
+      "continuingDenial": 21,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 321,
+      "initialDenial": 9,
+      "continuingApproval": 765,
+      "continuingDenial": 14,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -866,12 +1618,44 @@
     "Data Analysis"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "INFOSYS LIMITED"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 5256,
+      "initialDenial": 220,
+      "continuingApproval": 10170,
+      "continuingDenial": 250,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 3128,
+      "initialDenial": 50,
+      "continuingApproval": 3987,
+      "continuingDenial": 22,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 733,
+      "initialDenial": 38,
+      "continuingApproval": 2716,
+      "continuingDenial": 45,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -904,12 +1688,44 @@
     "Manufacturing"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "INNOVA SOLUTIONS INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 9,
+      "initialDenial": 2,
+      "continuingApproval": 25,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 14,
+      "initialDenial": 0,
+      "continuingApproval": 25,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 17,
+      "initialDenial": 1,
+      "continuingApproval": 12,
+      "continuingDenial": 0,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -944,12 +1760,45 @@
     "Construction"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "INTEL CORPORATION",
+     "INTEL CORP"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 522,
+      "initialDenial": 9,
+      "continuingApproval": 1845,
+      "continuingDenial": 13,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 861,
+      "initialDenial": 9,
+      "continuingApproval": 2785,
+      "continuingDenial": 81,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 53,
+      "initialDenial": 5,
+      "continuingApproval": 1059,
+      "continuingDenial": 64,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -983,7 +1832,12 @@
     "via": "F-1 Internships (Kutemwa Masafwa)",
     "year": null,
     "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "note": "Not matched: several unrelated companies with similar names appear in the USCIS data, so none is counted.",
+    "checked": "2026-12-05",
+    "matchedNames": [],
+    "years": [],
+    "latestCompleteYear": null,
+    "capExempt": false
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1014,12 +1868,45 @@
     "Software Engineering"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "JPMORGAN CHASE CO",
+     "JPMORGAN CHASE & CO"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 325,
+      "initialDenial": 12,
+      "continuingApproval": 2152,
+      "continuingDenial": 9,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 420,
+      "initialDenial": 3,
+      "continuingApproval": 2712,
+      "continuingDenial": 21,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 58,
+      "initialDenial": 1,
+      "continuingApproval": 1466,
+      "continuingDenial": 23,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1053,12 +1940,44 @@
     "IT"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "THE LELAND STANFORD JR UNIVERSITY"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 211,
+      "initialDenial": 4,
+      "continuingApproval": 187,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 321,
+      "initialDenial": 3,
+      "continuingApproval": 209,
+      "continuingDenial": 4,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 146,
+      "initialDenial": 0,
+      "continuingApproval": 108,
+      "continuingDenial": 2,
+      "partial": true
+     }
+    ],
+    "capExempt": true,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1091,12 +2010,44 @@
     "Talent Management"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "LINKEDIN CORPORATION"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 168,
+      "initialDenial": 3,
+      "continuingApproval": 817,
+      "continuingDenial": 9,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 177,
+      "initialDenial": 3,
+      "continuingApproval": 1206,
+      "continuingDenial": 14,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 5,
+      "initialDenial": 0,
+      "continuingApproval": 249,
+      "continuingDenial": 1,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1128,12 +2079,47 @@
     "Automotive"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "LTIMINDTREE LIMITED",
+     "LARSEN AND TOUBRO INFOTECH LIMITED",
+     "LARSEN TOUBRO INFOTECH LIMITED",
+     "MINDTREE LIMITED"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 773,
+      "initialDenial": 34,
+      "continuingApproval": 2820,
+      "continuingDenial": 26,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 572,
+      "initialDenial": 14,
+      "continuingApproval": 1580,
+      "continuingDenial": 11,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 350,
+      "initialDenial": 3,
+      "continuingApproval": 737,
+      "continuingDenial": 7,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": "Formed in late 2022 when L&T Infotech and Mindtree merged; earlier filings are under those two names."
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1168,12 +2154,44 @@
     "Tech"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "MAYO CLINIC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 145,
+      "initialDenial": 0,
+      "continuingApproval": 181,
+      "continuingDenial": 5,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 242,
+      "initialDenial": 1,
+      "continuingApproval": 161,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 99,
+      "initialDenial": 0,
+      "continuingApproval": 83,
+      "continuingDenial": 0,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1206,12 +2224,44 @@
     "Research"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "MCKINSEY COMPANY INC UNITED STATES"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 365,
+      "initialDenial": 25,
+      "continuingApproval": 349,
+      "continuingDenial": 6,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 481,
+      "initialDenial": 13,
+      "continuingApproval": 488,
+      "continuingDenial": 8,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 20,
+      "initialDenial": 3,
+      "continuingApproval": 119,
+      "continuingDenial": 1,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1244,12 +2294,45 @@
     "Security"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "META PLATFORMS INC",
+     "FACEBOOK INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1196,
+      "initialDenial": 7,
+      "continuingApproval": 3904,
+      "continuingDenial": 21,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1545,
+      "initialDenial": 8,
+      "continuingApproval": 6178,
+      "continuingDenial": 45,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 37,
+      "initialDenial": 2,
+      "continuingApproval": 1500,
+      "continuingDenial": 11,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": "Called Facebook, Inc. until October 2021; earlier filings are under that name."
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1278,12 +2361,45 @@
     "Accounting"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "MICROSOFT CORPORATION",
+     "MICROSOFT CORPORTION"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 1240,
+      "initialDenial": 14,
+      "continuingApproval": 5203,
+      "continuingDenial": 44,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1008,
+      "initialDenial": 5,
+      "continuingApproval": 6202,
+      "continuingDenial": 69,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 42,
+      "initialDenial": 0,
+      "continuingApproval": 2024,
+      "continuingDenial": 46,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1314,12 +2430,44 @@
     "Analyst"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "MPHASIS CORPORATION"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 231,
+      "initialDenial": 9,
+      "continuingApproval": 669,
+      "continuingDenial": 12,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 130,
+      "initialDenial": 2,
+      "continuingApproval": 782,
+      "continuingDenial": 1,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 34,
+      "initialDenial": 2,
+      "continuingApproval": 400,
+      "continuingDenial": 1,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1350,12 +2498,44 @@
     "Support"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "ORACLE AMERICA INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 535,
+      "initialDenial": 3,
+      "continuingApproval": 1626,
+      "continuingDenial": 8,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 462,
+      "initialDenial": 0,
+      "continuingApproval": 2258,
+      "continuingDenial": 8,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 9,
+      "initialDenial": 0,
+      "continuingApproval": 933,
+      "continuingDenial": 4,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1389,12 +2569,46 @@
     "Software Development"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "PWC ADVISORY SERVICES LLC",
+     "PRICEWATERHOUSECOOPERS ADVISORY SE",
+     "PRICEWATERHOUSECOOPERS ADVISORY SERVICES LLC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 165,
+      "initialDenial": 5,
+      "continuingApproval": 772,
+      "continuingDenial": 43,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 334,
+      "initialDenial": 9,
+      "continuingApproval": 1588,
+      "continuingDenial": 12,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 61,
+      "initialDenial": 1,
+      "continuingApproval": 311,
+      "continuingDenial": 2,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": "Filed as PricewaterhouseCoopers Advisory Services before 2022 (USCIS shortens long names). PricewaterhouseCoopers LLP files separately and is not counted."
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1426,12 +2640,45 @@
     "Business"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "SALESFORCE COM INC",
+     "SALESFORCE INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 326,
+      "initialDenial": 3,
+      "continuingApproval": 2447,
+      "continuingDenial": 27,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 278,
+      "initialDenial": 2,
+      "continuingApproval": 1975,
+      "continuingDenial": 17,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 11,
+      "initialDenial": 0,
+      "continuingApproval": 487,
+      "continuingDenial": 9,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1462,12 +2709,44 @@
     "Data Science"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "T MOBILE USA INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 32,
+      "initialDenial": 0,
+      "continuingApproval": 523,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 36,
+      "initialDenial": 1,
+      "continuingApproval": 519,
+      "continuingDenial": 5,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 5,
+      "initialDenial": 0,
+      "continuingApproval": 137,
+      "continuingDenial": 2,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1497,12 +2776,45 @@
     "Architect"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "TATA CONSULTANCY SVCS LTD",
+     "TATA CONSULTANCY SERVICES LTD"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 3063,
+      "initialDenial": 129,
+      "continuingApproval": 7460,
+      "continuingDenial": 549,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 2725,
+      "initialDenial": 86,
+      "continuingApproval": 7266,
+      "continuingDenial": 255,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 679,
+      "initialDenial": 39,
+      "continuingApproval": 3098,
+      "continuingDenial": 150,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1537,12 +2849,44 @@
     "Construction"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "TESLA INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 251,
+      "initialDenial": 2,
+      "continuingApproval": 629,
+      "continuingDenial": 5,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 337,
+      "initialDenial": 3,
+      "continuingApproval": 771,
+      "continuingDenial": 11,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 92,
+      "initialDenial": 0,
+      "continuingApproval": 405,
+      "continuingDenial": 8,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1573,12 +2917,44 @@
     "Sales"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "TIKTOK INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 34,
+      "initialDenial": 1,
+      "continuingApproval": 94,
+      "continuingDenial": 0,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 63,
+      "initialDenial": 1,
+      "continuingApproval": 231,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 10,
+      "initialDenial": 1,
+      "continuingApproval": 138,
+      "continuingDenial": 0,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1614,12 +2990,44 @@
     "Security"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "UBER TECHNOLOGIES INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 159,
+      "initialDenial": 13,
+      "continuingApproval": 685,
+      "continuingDenial": 7,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 194,
+      "initialDenial": 7,
+      "continuingApproval": 878,
+      "continuingDenial": 11,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 20,
+      "initialDenial": 0,
+      "continuingApproval": 187,
+      "continuingDenial": 2,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1653,12 +3061,44 @@
     "Athletics"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "UNIVERSITY OF MICHIGAN"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 181,
+      "initialDenial": 1,
+      "continuingApproval": 148,
+      "continuingDenial": 4,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 245,
+      "initialDenial": 1,
+      "continuingApproval": 269,
+      "continuingDenial": 6,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 114,
+      "initialDenial": 0,
+      "continuingApproval": 119,
+      "continuingDenial": 6,
+      "partial": true
+     }
+    ],
+    "capExempt": true,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1691,12 +3131,45 @@
     "Management"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "WAL MART ASSOCIATES INC",
+     "WALMART ASSOCIATES INC"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 380,
+      "initialDenial": 8,
+      "continuingApproval": 1609,
+      "continuingDenial": 12,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 392,
+      "initialDenial": 2,
+      "continuingApproval": 2274,
+      "continuingDenial": 15,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 50,
+      "initialDenial": 2,
+      "continuingApproval": 1277,
+      "continuingDenial": 22,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1717,7 +3190,7 @@
   },
   {
    "id": "washington-university-in-sr-louis",
-   "name": "Washington University in Sr. Louis",
+   "name": "Washington University in St. Louis",
    "industry": "Education",
    "careersUrl": "https://jobs.washu.edu/",
    "careerFields": [
@@ -1731,12 +3204,44 @@
     "IT"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "WASHINGTON UNIVERSITY IN ST LOUIS"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 96,
+      "initialDenial": 0,
+      "continuingApproval": 84,
+      "continuingDenial": 2,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 137,
+      "initialDenial": 2,
+      "continuingApproval": 113,
+      "continuingDenial": 5,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 54,
+      "initialDenial": 1,
+      "continuingApproval": 54,
+      "continuingDenial": 1,
+      "partial": true
+     }
+    ],
+    "capExempt": true,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {
@@ -1757,7 +3262,7 @@
   },
   {
    "id": "wirpo-limited",
-   "name": "Wirpo Limited",
+   "name": "Wipro Limited",
    "industry": "Technology and IT Consulting",
    "careersUrl": "https://careers.wipro.com/careers-home/",
    "careerFields": [
@@ -1767,12 +3272,44 @@
     "IT"
    ],
    "sponsorship": {
-    "summary": "Has sponsored H-1B workers before",
+    "summary": "Has sponsored H-1B workers",
     "source": "USCIS H-1B Employer Data Hub",
-    "via": "F-1 Internships (Kutemwa Masafwa)",
-    "year": null,
-    "verified": false,
-    "note": "Listed by F-1 Internships from USCIS data. Counts and years not yet checked here."
+    "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+    "via": null,
+    "verified": true,
+    "checked": "2026-12-05",
+    "matchedNames": [
+     "WIPRO LIMITED"
+    ],
+    "latestCompleteYear": 2022,
+    "years": [
+     {
+      "fiscalYear": 2021,
+      "initialApproval": 2121,
+      "initialDenial": 119,
+      "continuingApproval": 2774,
+      "continuingDenial": 90,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2022,
+      "initialApproval": 1152,
+      "initialDenial": 26,
+      "continuingApproval": 1119,
+      "continuingDenial": 36,
+      "partial": false
+     },
+     {
+      "fiscalYear": 2023,
+      "initialApproval": 186,
+      "initialDenial": 27,
+      "continuingApproval": 720,
+      "continuingDenial": 26,
+      "partial": true
+     }
+    ],
+    "capExempt": false,
+    "note": null
    },
    "internationalHiring": null,
    "linkCheck": {

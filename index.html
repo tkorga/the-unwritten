@@ -230,16 +230,20 @@
       <div class="sec-head">
         <p class="eyebrow">Employers</p>
         <h2>Employers that have sponsored H-1B workers</h2>
-        <p class="lede">Company career pages, not specific openings. These employers appear in the USCIS H-1B Employer Data Hub, which means they have sponsored H-1B workers before. It does not mean a particular role sponsors or accepts F-1 students.</p>
+        <p class="lede">Company career pages, not job openings, with official H-1B approval counts from USCIS. A company that sponsors many people is more likely to sponsor you, but no number guarantees that a particular role does.</p>
       </div>
       <div class="tools">
         <label class="search" for="eq"><span aria-hidden="true">⌕</span><input id="eq" type="search" placeholder="Search companies or fields" autocomplete="off"></label>
-        <div class="filters"><label for="eindustry">Industry <select id="eindustry"></select></label></div>
+        <div class="filters">
+          <label for="eindustry">Industry <select id="eindustry"></select></label>
+          <label for="esort">Sort <select id="esort"><option value="new">Most new H-1B approvals ({FY})</option><option value="total">Most H-1B approvals in total ({FY})</option><option value="name">Name, A to Z</option></select></label>
+          <label class="check-inline" for="euni"><input type="checkbox" id="euni"> Universities only (no lottery)</label>
+        </div>
       </div>
       <p class="o-count" id="ecount" aria-live="polite"></p>
       <ul class="ocards" id="elist"></ul>
       <div class="o-more"><button class="btn" type="button" id="emore">Show more</button></div>
-      <p class="dir-note">Before you apply, check the company’s record yourself with the <a href="#sponsor">sponsorship research guide</a>. Employer list first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>.</p>
+      <p class="dir-note"><b>About the numbers.</b> “New” approvals are first-time H-1B petitions for that employer, which is how most students moving from F-1 are counted. “Continuing” covers extensions and transfers. FY2022 is the latest complete year in the files USCIS publishes for download; FY2023 (marked *) covers only part of the year. Each card’s details show exactly which USCIS filing names were counted. Learn how to read this data in the <a href="#sponsor">sponsorship research guide</a>. Employer list first collected by Kutemwa Masafwa on <a href="https://kutemwamasafwa16.wixsite.com/lb1607628579276" target="_blank" rel="noopener">F-1 Internships</a>.</p>
     </div>
   </section>
 

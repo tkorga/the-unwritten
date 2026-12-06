@@ -16,7 +16,8 @@ assets/js/*.js          one module per feature (menu, cpt, opt, opportunities, .
 assets/js/lib/          pure logic with no DOM access (OPT date math)
 data/opportunities.json internships, research programs, fellowships
 data/employers.json     employer career pages (not job openings)
-scripts/                maintenance tools (link checker)
+data/h1b-name-map.json  which USCIS filing names count for each employer
+scripts/                maintenance tools (link checker, H-1B numbers)
 tests/                  Node tests for the pure logic
 docs/                   audit reports and data notes
 ```

@@ -1,0 +1,281 @@
+{
+ "about": "Which USCIS H-1B Employer Data Hub filing names count toward each employer in data/employers.json. Names are exact, as filed. Reviewed by hand on 2026-12-05. Used by scripts/build-h1b.mjs.",
+ "employers": {
+  "accenture-llp": {
+   "names": [
+    "ACCENTURE LLP"
+   ]
+  },
+  "adobe-inc": {
+   "names": [
+    "ADOBE INC"
+   ]
+  },
+  "amazon-web-services-inc": {
+   "names": [
+    "AMAZON WEB SERVICES INC"
+   ]
+  },
+  "amazon-com-inc": {
+   "names": [
+    "AMAZON COM SERVICES LLC",
+    "AMAZON.COM SERVICES LLC",
+    "AMAZON DEVELOPMENT CENTER US INC",
+    "AMAZON DATA SERVICES INC",
+    "AMAZON ADVERTISING LLC",
+    "AMAZON PAYMENTS INC"
+   ],
+   "note": "Amazon Web Services files separately and is listed on its own."
+  },
+  "apple-inc": {
+   "names": [
+    "APPLE INC"
+   ]
+  },
+  "applied-materials-inc": {
+   "names": [
+    "APPLIED MATERIALS INC"
+   ]
+  },
+  "at-t-services-inc": {
+   "names": [
+    "AT&T SERVICES INC"
+   ]
+  },
+  "bloomberg-l-p": {
+   "names": [
+    "BLOOMBERG LP"
+   ]
+  },
+  "capgemini-america-inc": {
+   "names": [
+    "CAPGEMINI AMERICA INC"
+   ]
+  },
+  "capital-one-services-llc": {
+   "names": [
+    "CAPITAL ONE SERVICES LLC",
+    "CAPITAL ONE NATIONAL ASSOCIATION"
+   ]
+  },
+  "citibank-n-a": {
+   "names": [
+    "CITIBANK NA",
+    "CITIBANK N A"
+   ]
+  },
+  "cognizant-technology-solutions-u-s-corp": {
+   "names": [
+    "COGNIZANT TECHNOLOGY SOLUTIONS US",
+    "COGNIZANT TECHNOLOGY SOLUTIONS US CORP"
+   ]
+  },
+  "compunnel-software-group-inc": {
+   "names": [
+    "COMPUNNEL SOFTWARE GROUP INC"
+   ]
+  },
+  "cvs-pharmacy-inc": {
+   "names": [
+    "CVS PHARMACY INC",
+    "CVS RX SERVICES INC",
+    "CVS/PHARMACY"
+   ]
+  },
+  "deloitte-consulting-llp": {
+   "names": [
+    "DELOITTE CONSULTING LLP"
+   ],
+   "note": "Other Deloitte firms (Deloitte & Touche, Deloitte Tax) file separately and are not counted."
+  },
+  "elevance-health-inc": {
+   "names": [
+    "ELEVANCE HEALTH INC",
+    "ANTHEM INC"
+   ],
+   "note": "Called Anthem, Inc. until 2022; earlier filings are under that name."
+  },
+  "ernst-young-u-s-llp": {
+   "names": [
+    "ERNST YOUNG US LLP",
+    "ERNST YOUNG U S LLP",
+    "ERNST YOUNG LLP"
+   ]
+  },
+  "fidelity-investments": {
+   "names": [
+    "FIDELITY INVESTMENTS",
+    "FMR LLC DBA FIDELITY INVESTMENTS",
+    "NATL FIN SVCS LLC DBA FIDELITY INV"
+   ]
+  },
+  "fiserv-solutions-llc": {
+   "names": [
+    "FISERV SOLUTIONS LLC"
+   ]
+  },
+  "ford-motor-company": {
+   "names": [
+    "FORD MOTOR COMPANY"
+   ]
+  },
+  "google-llc": {
+   "names": [
+    "GOOGLE LLC"
+   ]
+  },
+  "hcl-america-inc": {
+   "names": [
+    "HCL AMERICA INC",
+    "HCL AMERICA SOLUTIONS INC"
+   ]
+  },
+  "ibm-corporation": {
+   "names": [
+    "IBM CORPORATION"
+   ]
+  },
+  "infosys-limited": {
+   "names": [
+    "INFOSYS LIMITED"
+   ]
+  },
+  "innova-solutions-inc": {
+   "names": [
+    "INNOVA SOLUTIONS INC"
+   ]
+  },
+  "intel-corporation": {
+   "names": [
+    "INTEL CORPORATION",
+    "INTEL CORP"
+   ]
+  },
+  "intellect-inc": {
+   "names": [],
+   "note": "Not matched: several unrelated companies with similar names appear in the USCIS data, so none is counted."
+  },
+  "jpmorgan-chase-co": {
+   "names": [
+    "JPMORGAN CHASE CO",
+    "JPMORGAN CHASE & CO"
+   ]
+  },
+  "leland-stanford-jr-university-stanford-university": {
+   "names": [
+    "THE LELAND STANFORD JR UNIVERSITY"
+   ],
+   "capExempt": true
+  },
+  "linkedin-corporation": {
+   "names": [
+    "LINKEDIN CORPORATION"
+   ]
+  },
+  "ltimindtree-limited": {
+   "names": [
+    "LTIMINDTREE LIMITED",
+    "LARSEN AND TOUBRO INFOTECH LIMITED",
+    "LARSEN TOUBRO INFOTECH LIMITED",
+    "MINDTREE LIMITED"
+   ],
+   "note": "Formed in late 2022 when L&T Infotech and Mindtree merged; earlier filings are under those two names."
+  },
+  "mayo-clinic": {
+   "names": [
+    "MAYO CLINIC"
+   ]
+  },
+  "mckinsey-company-inc-united-states": {
+   "names": [
+    "MCKINSEY COMPANY INC UNITED STATES"
+   ]
+  },
+  "meta-platforms-inc": {
+   "names": [
+    "META PLATFORMS INC",
+    "FACEBOOK INC"
+   ],
+   "note": "Called Facebook, Inc. until October 2021; earlier filings are under that name."
+  },
+  "microsoft-corporation": {
+   "names": [
+    "MICROSOFT CORPORATION",
+    "MICROSOFT CORPORTION"
+   ]
+  },
+  "mphasis-corporation": {
+   "names": [
+    "MPHASIS CORPORATION"
+   ]
+  },
+  "oracle-america-inc": {
+   "names": [
+    "ORACLE AMERICA INC"
+   ]
+  },
+  "pwc-advisory-services-llc": {
+   "names": [
+    "PWC ADVISORY SERVICES LLC",
+    "PRICEWATERHOUSECOOPERS ADVISORY SE",
+    "PRICEWATERHOUSECOOPERS ADVISORY SERVICES LLC"
+   ],
+   "note": "Filed as PricewaterhouseCoopers Advisory Services before 2022 (USCIS shortens long names). PricewaterhouseCoopers LLP files separately and is not counted."
+  },
+  "salesforce-inc": {
+   "names": [
+    "SALESFORCE COM INC",
+    "SALESFORCE INC"
+   ]
+  },
+  "t-mobile-usa": {
+   "names": [
+    "T MOBILE USA INC"
+   ]
+  },
+  "tata-consultancy-svcs-ltd": {
+   "names": [
+    "TATA CONSULTANCY SVCS LTD",
+    "TATA CONSULTANCY SERVICES LTD"
+   ]
+  },
+  "tesla-inc": {
+   "names": [
+    "TESLA INC"
+   ]
+  },
+  "tiktok-inc": {
+   "names": [
+    "TIKTOK INC"
+   ]
+  },
+  "uber-technologies-inc": {
+   "names": [
+    "UBER TECHNOLOGIES INC"
+   ]
+  },
+  "university-of-michigan": {
+   "names": [
+    "UNIVERSITY OF MICHIGAN"
+   ],
+   "capExempt": true
+  },
+  "walmart-inc": {
+   "names": [
+    "WAL MART ASSOCIATES INC",
+    "WALMART ASSOCIATES INC"
+   ]
+  },
+  "washington-university-in-sr-louis": {
+   "names": [
+    "WASHINGTON UNIVERSITY IN ST LOUIS"
+   ],
+   "capExempt": true
+  },
+  "wirpo-limited": {
+   "names": [
+    "WIPRO LIMITED"
+   ]
+  }
+ }
+}

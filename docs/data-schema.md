@@ -45,7 +45,29 @@ Program eligibility is not the same as a student's own work authorization. A pro
 
 ## Employer fields
 
-`id`, `name`, `industry`, `careersUrl`, `careerFields`, `sponsorship` (`{ summary, source, via, year, verified, note }`), `internationalHiring` (`null` until verified), `linkCheck`, `lastVerified`, `source`.
+`id`, `name`, `industry`, `careersUrl`, `careerFields`, `sponsorship`, `internationalHiring` (`null` until verified), `linkCheck`, `lastVerified`, `source`.
+
+`sponsorship` holds official counts from the USCIS H-1B Employer Data Hub:
+
+| Field | Meaning |
+|---|---|
+| `verified` | `true` when counts were matched from USCIS files. |
+| `matchedNames` | The exact USCIS filing names that were added up (set in `data/h1b-name-map.json`). |
+| `years` | One entry per fiscal year: `initialApproval`, `initialDenial`, `continuingApproval`, `continuingDenial`, and `partial` when the file covers only part of the year. |
+| `latestCompleteYear` | The newest year that is not partial. The site shows this year first. |
+| `capExempt` | `true` for universities, which can file H-1B petitions outside the lottery. |
+| `note` | Name changes or other caveats, such as a company that was renamed. |
+| `source`, `sourceUrl`, `checked` | Where the numbers come from and when they were processed. |
+
+## Refreshing the H-1B numbers
+
+1. In a browser (USCIS blocks automated downloads), download the yearly files from the USCIS H-1B Employer Data Hub. Older years are on the hub's files page as `h1b_datahubexport-YYYY.csv`; newer years come from the hub's Crosstab view, "Download to Excel", CSV.
+2. Put the CSV files in one folder.
+3. Run `node scripts/build-h1b.mjs <folder> --partial=<year of any incomplete file> --checked=<today>`.
+4. Read the warnings: a filing name that isn't found may mean the company was renamed. Add new names to `data/h1b-name-map.json` and run the script again.
+5. Run `npm test`.
+
+A year is partial when its totals are far below the year before (for example, FY2023's download had about a quarter of FY2022's approvals).
 
 ## Adding a listing
 
