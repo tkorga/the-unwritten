@@ -41,6 +41,12 @@ export function init(items) {
   }
   clearBtn.addEventListener('click', () => clearAll());
 
+  // Phones and tablets: the sidebar folds behind a Filters button.
+  const panel = $('ofilters'), toggle = $('ofilterBtn'), done = $('ofilterDone'), badgeN = $('ofilterCount');
+  const setOpen = open => { panel.classList.toggle('collapsed', !open); toggle.setAttribute('aria-expanded', String(open)); };
+  toggle?.addEventListener('click', () => { const open = toggle.getAttribute('aria-expanded') !== 'true'; setOpen(open); if (open) panel.querySelector('input, button, select')?.focus(); });
+  done?.addEventListener('click', () => { setOpen(false); toggle.focus(); $('ocount').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
+
   function clearAll() {
     Object.assign(state, { type: 'all', field: 'all', status: 'current', level: 'all', elig: 'all', sort: 'relevance', shown: PAGE });
     q.value = ''; selStatus.value = 'current'; selLevel.value = 'all'; selElig.value = 'all'; selSort.value = 'relevance';
@@ -124,6 +130,8 @@ export function init(items) {
     const hits = sorted(ALL.filter(o => matches(o, term)), term);
     const filtered = state.type !== 'all' || state.field !== 'all' || state.status !== 'current' || state.level !== 'all' || state.elig !== 'all' || term;
     clearBtn.hidden = !filtered;
+    const active = [state.type !== 'all', state.field !== 'all', state.status !== 'current', state.level !== 'all', state.elig !== 'all', !!term].filter(Boolean).length;
+    if (badgeN) { badgeN.hidden = !active; badgeN.textContent = active; toggle.setAttribute('aria-label', active ? `Filters, ${active} active` : 'Filters'); }
     count.textContent = hits.length ? `Showing ${Math.min(state.shown, hits.length)} of ${hits.length}${state.status === 'archived' ? ' archived' : ''}` : '';
     list.innerHTML = hits.length ? hits.slice(0, state.shown).map(card).join('') : emptyState(term);
     list.querySelector('[data-clear]')?.addEventListener('click', clearAll);
