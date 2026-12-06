@@ -161,8 +161,9 @@ test('community: the Telegram action uses the official link from src/site.json, 
   assert.match(home, /id="community"/);
   assert.doesNotMatch(home, /link needed|is-pending/);
   const links = [...home.matchAll(/href="(https:\/\/t\.me\/[^"]+)"/g)].map(m => m[1]);
-  if (site.telegram) {
-    assert.deepEqual([...new Set(links)], [site.telegram]);
+  const official = [site.telegramChannel, site.telegramGroup].filter(Boolean);
+  if (official.length) {
+    assert.deepEqual(links, official, 'exactly the official links, channel first');
     assert.ok(home.includes(site.members));
   } else {
     assert.deepEqual(links, []);
