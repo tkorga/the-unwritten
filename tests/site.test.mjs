@@ -155,17 +155,18 @@ test('unverified funding text never appears on any page', () => {
   for (const { out, html } of built) for (const t of texts) assert.ok(!html.includes(t), `${out} shows unverified funding: ${t}`);
 });
 
-test('community: Telegram actions only with the official links, hidden until then', () => {
+test('community: the Telegram action uses the official link from src/site.json, and only that link', () => {
   const site = JSON.parse(readFileSync(join(ROOT, 'src/site.json'), 'utf8')).community;
   const home = built.find(b => b.out === 'index.html').html;
   assert.match(home, /id="community"/);
   assert.doesNotMatch(home, /link needed|is-pending/);
-  for (const key of ['telegramChannel', 'telegramGroup']) {
-    if (site[key]) assert.ok(home.includes(site[key]), key);
-  }
-  if (!site.telegramChannel && !site.telegramGroup) {
+  const links = [...home.matchAll(/href="(https:\/\/t\.me\/[^"]+)"/g)].map(m => m[1]);
+  if (site.telegram) {
+    assert.deepEqual([...new Set(links)], [site.telegram]);
+    assert.ok(home.includes(site.members));
+  } else {
+    assert.deepEqual(links, []);
     assert.doesNotMatch(home, /community-ctas/);
-    assert.doesNotMatch(home, /t\.me\//);
   }
   assert.doesNotMatch(home, /students-celebrating\.jpg|hero-students\.jpg/, 'no stock photography on the home page');
 });

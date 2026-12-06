@@ -40,11 +40,11 @@ export function counts(items, employers) {
   };
 }
 
-// Telegram actions appear only once the official links are set in src/site.json; until then nothing is shown.
+// The Telegram action appears only once the official link is set in src/site.json; until then nothing is shown.
 function communityLinks(c) {
-  const links = [[c.telegramChannel, 'Join the channel', 'primary'], [c.telegramGroup, 'Join the group chat', '']].filter(([url]) => url);
-  if (!links.length) return '';
-  return `        <div class="community-ctas">\n${links.map(([url, label, cls]) => `          <a class="btn${cls ? ` ${cls}` : ''}" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')} ${label}<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>`).join('\n')}\n        </div>`;
+  const url = c.telegram;
+  if (!url || !/^https:\/\/t\.me\/[A-Za-z0-9_+]+\/?$/.test(url)) return '';
+  return `        <div class="community-ctas">\n          <a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${icon('telegram')} Join on Telegram<span class="visually-hidden"> (opens Telegram in a new tab)</span></a>\n        </div>`;
 }
 
 // Review builds swap partials (e.g. home-hero -> home-hero-a) without touching the real pages.
