@@ -20,7 +20,9 @@ Both files look like `{ "schemaVersion": 1, "updated": "YYYY-MM-DD", "items": [ 
 | `majors` | List of fields or majors the program names. |
 | `sourceCategories` | Which F-1 Internships list it came from: `stem`, `cs`, `health`, `business`, `grad`. |
 | `degreeLevel` | List: `undergraduate`, `graduate`. |
-| `location`, `workMode`, `compensation`, `duration` | As stated by the program, or `null`. `workMode` is `on-site`, `hybrid` or `remote`. |
+| `location`, `workMode`, `duration` | As stated by the program, or `null`. `workMode` is `on-site`, `hybrid` or `remote`. |
+| `compensation` | Funding text as copied from the original directory. **Not verified and never displayed.** Kept for the funding verification workstream (`docs/data-audit-plan.md`). |
+| `funding` | Optional. `{ "text": "$6,500 stipend for 10 weeks", "verified": true, "sourceUrl": "https://…", "checked": "YYYY-MM-DD" }`, filled only after checking the official program page. The site shows `text` only when `verified` is `true`; otherwise it shows "Funding not verified". |
 | `deadline` | `{ date, confirmed, lastListed, note }`. `date` is set **only** when `confirmed` is `true` for the current cycle. `lastListed` keeps a past-cycle month and day such as `"Feb 15"`. |
 | `applicationUrl` | Official page, `https`, without tracking parameters. |
 | `status` | `open` (verified open now; needs `lastVerified`), `recurring` (runs every year, current cycle not checked), `closed` (closed this cycle), `unverified`, or `archived` (page gone or past-cycle posting; needs `statusNote`). Archived listings stay in the file. |
