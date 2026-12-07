@@ -248,3 +248,18 @@ a.ext { white-space: nowrap; }
 .omark[data-len="3"] { font-size: 0.72rem; } .omark[data-len="4"] { font-size: 0.64rem; } .omark[data-len="5"] { font-size: 0.56rem; letter-spacing: 0; }
 .omark-lg[data-len="3"] { font-size: 0.92rem; } .omark-lg[data-len="4"] { font-size: 0.82rem; } .omark-lg[data-len="5"] { font-size: 0.72rem; }
 .omark-sm[data-len="3"] { font-size: 0.6rem; } .omark-sm[data-len="4"] { font-size: 0.54rem; } .omark-sm[data-len="5"] { font-size: 0.48rem; letter-spacing: 0; }
+
+/* Scholarship rows (scholarships.js): the title opens the official page; no detail pages */
+.srow { grid-template-columns: 40px minmax(0, 1fr); }
+.srow .orow-title a::after { content: none; }
+.srow .orow-title a { display: inline; }
+.srow .orow-title .icon { margin-left: 5px; color: var(--ink-soft); }
+.srow:hover .orow-title a { text-decoration: none; }
+.srow .orow-title a:hover { text-decoration: underline; }
+.srow .orow-title a:focus-visible { outline: 2px solid var(--visa); outline-offset: 2px; border-radius: 4px; }
+.srow:focus-within { outline: 0; }
+.srow-who { font-size: 0.86rem; color: var(--ink-soft); margin-top: 4px; }
+.srow-post { display: inline-flex; align-items: center; gap: 4px; color: var(--ink-soft); font-size: 0.84rem; }
+.srow-post:hover { color: var(--visa); }
+@media (max-width: 520px) { .srow { grid-template-columns: 34px minmax(0, 1fr); } }
+#scholarships { padding-top: 40px; }

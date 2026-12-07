@@ -1,0 +1,62 @@
+  <section id="scholarships">
+    <div class="wrap">
+      <header class="page-header">
+        <p class="eyebrow">Scholarships</p>
+        <h1>Scholarships</h1>
+        <p class="page-sub">{{count:scholarships}} scholarships and funded programs shared in our Telegram community · {{count:scholarshipsVerified}} checked on the official page · Updated {{scholarshipsUpdated}}</p>
+      </header>
+      <div class="opp-layout">
+        <aside class="opp-filters collapsed" id="sfilters" aria-label="Filters">
+          <div class="of-head">
+            <h2 class="of-title">Filters</h2>
+            <button class="of-clear" type="button" id="sclearall" hidden>Clear all</button>
+          </div>
+          <label class="search of-search" for="sq">{{icon:search}}<input id="sq" type="search" placeholder="Search scholarships" autocomplete="off"></label>
+          <div class="of-group">
+            <p class="of-label" id="slevels-label">Level</p>
+            <div class="of-options" id="slevels" role="group" aria-labelledby="slevels-label"></div>
+          </div>
+          <div class="of-group">
+            <p class="of-label" id="skinds-label">Type</p>
+            <div class="of-options" id="skinds" role="group" aria-labelledby="skinds-label"></div>
+          </div>
+          <div class="of-group of-selects">
+            <label for="swhere">Where you would study
+              <select id="swhere"><option value="all">Anywhere</option><option value="us">United States</option><option value="other">Other countries</option></select>
+            </label>
+            <label for="swho">Who can apply
+              <select id="swho"><option value="all">Anyone</option><option value="international">Any international student</option><option value="africa">Students from Africa</option><option value="women">Women’s colleges</option></select>
+            </label>
+            <label for="scover">What it covers
+              <select id="scover"><option value="all">Any</option><option value="full">Full cost or full ride</option><option value="tuition">Full tuition</option><option value="need">Need-based aid</option><option value="partial">Partial or merit award</option></select>
+            </label>
+            <label for="scheck">Checked
+              <select id="scheck"><option value="all">Everything</option><option value="verified">Checked on the official page</option><option value="posted">Not yet checked</option></select>
+            </label>
+          </div>
+          <details class="legend">
+            <summary>What the labels mean</summary>
+            <dl>
+              <div><dt><span class="elig elig-good">Checked on the official page</span></dt><dd>We read the program’s own page on the date shown. Coverage, eligibility and the deadline come from that page.</dd></div>
+              <div><dt><span class="elig elig-muted">Not yet checked</span></dt><dd>Shared in the Telegram channel on the date shown. Details can change from year to year, so confirm everything on the official page before you apply.</dd></div>
+            </dl>
+            <p>Dollar amounts are shown only when the official page states them.</p>
+          </details>
+          <button class="btn small of-done" type="button" id="sfilterDone">Show results</button>
+        </aside>
+        <div class="opp-results">
+          <div class="or-bar">
+            <button class="btn small of-toggle" type="button" id="sfilterBtn" aria-expanded="false" aria-controls="sfilters">Filters<span class="of-count" id="sfilterCount" hidden></span></button>
+            <p class="o-count" id="scount" aria-live="polite"></p>
+            <label class="or-sort" for="ssort">Sort
+              <select id="ssort"><option value="relevance">Best match: checked first</option><option value="deadline">Deadline, soonest first</option><option value="newest">Recently shared</option><option value="name">A to Z</option></select>
+            </label>
+          </div>
+          <h2 class="visually-hidden">Results</h2>
+          <ul class="orows" id="schlist"></ul>
+          <div class="o-more"><button class="btn" type="button" id="smore">Show more</button></div>
+          <p class="dir-note">Collected from posts in <a href="{{telegramChannel}}" target="_blank" rel="noopener">The Unwritten community’s Telegram channel</a> (formerly Infinite Scholars), 2023 to 2026. Each listing links to the original post. Scholarships change every year: always confirm eligibility, coverage and deadlines on the official page.</p>
+        </div>
+      </div>
+    </div>
+  </section>

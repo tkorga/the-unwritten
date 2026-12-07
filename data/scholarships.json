@@ -1,0 +1,3607 @@
+{
+ "schema": 1,
+ "updated": "2026-12-06",
+ "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them.",
+ "items": [
+  {
+   "id": "king-morgridge",
+   "name": "King-Morgridge Scholars Program",
+   "provider": "University of Wisconsin–Madison",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "International students from listed countries in Africa, the Caribbean, Latin America, South Asia and Southeast Asia."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Four-year full scholarship: tuition and fees, room and board, health insurance, airfare and a stipend",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Scholarship application usually due mid-November (Nov 15 in the last cycle)"
+   },
+   "officialUrl": "https://admissions.wisc.edu/international-scholarships/",
+   "telegram": [
+    {
+     "post": 99,
+     "date": "2023-04-22"
+    },
+    {
+     "post": 336,
+     "date": "2026-10-23"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "from an institution in Africa, the Caribbean, Latin America, South Asia, and Southeast Asia",
+    "notes": "Page lists specific eligible countries per region (not captured here). Deadline year inferred as 2026 for fall 2027 entry; already passed as of 2026-12-06."
+   }
+  },
+  {
+   "id": "richmond-scholars",
+   "name": "Richmond Scholars Program",
+   "provider": "University of Richmond",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "All first-year applicants who apply by December 1 are automatically considered; international students are eligible for all Richmond merit scholarships."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full tuition, housing and food, renewable for up to eight semesters",
+    "amounts": "One-time $5,500 grant for a student-selected activity; awarded to 25 incoming students"
+   },
+   "deadline": {
+    "date": null,
+    "note": "Apply for admission by December 1 to be considered automatically"
+   },
+   "officialUrl": "https://scholars.richmond.edu/prospective-scholars/",
+   "telegram": [
+    {
+     "post": 337,
+     "date": "2026-10-23"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "All applicants for admission who apply by December 1 are automatically considered for the Richmond Scholars Program.",
+    "notes": "International eligibility confirmed on financialaid.richmond.edu/applying/international.html: 'International students are eligible for all Richmond merit scholarships, except the Army ROTC scholarship program'. Admission is need-aware for non-US citizens."
+   }
+  },
+  {
+   "id": "emory-woodruff",
+   "name": "Robert W. Woodruff Scholarship (Emory Scholars)",
+   "provider": "Emory University",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "First-year, homeschooled and international applicants regardless of citizenship (Emory College and Oxford College Woodruff Scholars)."
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Partial to full merit scholarships, renewable for eight semesters",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Nov 1 (Early Decision I) or Nov 15 (Early Decision II and Regular Decision)"
+   },
+   "officialUrl": "https://apply.emory.edu/financial-aid/scholar-program",
+   "telegram": [
+    {
+     "post": 338,
+     "date": "2026-10-26"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "First-year, homeschooled, and international applicants, regardless of citizenship, can apply to be a Woodruff Scholar.",
+    "notes": "Must answer 'Yes' to the Scholars question on the Emory application; not considered otherwise. Page does not specify what each award level covers."
+   }
+  },
+  {
+   "id": "wlu-johnson",
+   "name": "Johnson Scholarship",
+   "provider": "Washington and Lee University",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "Incoming first-year applicants (any admission plan); W&L states international students are eligible for scholarships."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Tuition and fees, housing and food, plus $10,000 for a summer experience",
+    "amounts": "$10,000 summer funding; total stated as 'more than $89,000 per year' (the apply page says 'more than $80,000 per year'); up to 44 students per year"
+   },
+   "deadline": {
+    "date": "2026-12-01",
+    "note": "Johnson Scholarship application/essay due Dec 1, 2026 for fall 2027 entry; supporting materials by Dec 15, 2026"
+   },
+   "officialUrl": "https://www.wlu.edu/admissions/the-johnson-scholarship",
+   "telegram": [
+    {
+     "post": 342,
+     "date": "2026-11-09"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "international students are eligible for both at W&L",
+    "notes": "Quote is from wlu.edu/admissions/apply/for-international-applicants (refers to scholarships and financial aid). It is a supplement (extra 800-word essay) to the Common App rather than a fully separate application; QuestBridge finalists considered automatically. Total amount differs between pages ($80k vs $89k). Notification timing inconsistent on page."
+   }
+  },
+  {
+   "id": "rochester-handler",
+   "name": "Alan and Jane Handler Scholarship",
+   "provider": "University of Rochester",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "Fall-term first-year applicants, domestic and international; transfer and spring applicants not eligible."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Four-year scholarship in the amount of the cost of attendance",
+    "amounts": "Enrichment fund of up to $5,000; Academic Supply grant of $100 per year"
+   },
+   "deadline": {
+    "date": null,
+    "note": "Apply by December 1 (first-year, fall entry)"
+   },
+   "officialUrl": "https://admissions.rochester.edu/handler-scholarship/",
+   "telegram": [
+    {
+     "post": 113,
+     "date": "2023-04-25"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Yes, our Handler Scholars are representative of the overall class, thus international students will be selected each year.",
+    "notes": "Hint URL (educationusa.state.gov) returned 403. Nominations by counselors/teachers/CBO officials only; all first-year applicants also reviewed. Financial aid docs due Mar 15."
+   }
+  },
+  {
+   "id": "wesleyan-african-scholars",
+   "name": "Wesleyan African Scholars Program",
+   "provider": "Wesleyan University",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "Citizens or permanent residents of an African country (not US citizens/permanent residents) with demonstrated need and no prior full-time college enrollment."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost of attendance for four years: tuition, fees, room and board, supplies and travel",
+    "amounts": "Over $100,000 in funding; about 10 students per year"
+   },
+   "deadline": {
+    "date": null,
+    "note": "No separate deadline; most offers are made in Regular Decision"
+   },
+   "officialUrl": "https://www.wesleyan.edu/admission/afford-aid/africa.html",
+   "telegram": [
+    {
+     "post": 149,
+     "date": "2023-05-14"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Citizens or permanent residents of one of Africa’s 54 countries",
+    "notes": "Must apply for need-based aid when applying. 'Over $100,000' figure as reported; per-year vs total not confirmed."
+   }
+  },
+  {
+   "id": "mastercard-uct",
+   "name": "Mastercard Foundation Scholars Program at UCT",
+   "provider": "University of Cape Town",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "South Africa",
+   "levels": [
+    "undergraduate",
+    "masters"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "Citizens of an African country (including South Africa) entering a first bachelor's or eligible taught postgraduate programme at UCT."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": null,
+    "amounts": null
+   },
+   "deadline": {
+    "date": "2026-10-31",
+    "note": "2027 intake closed (Sep 30 and Oct 31, 2026)"
+   },
+   "officialUrl": "https://uct.ac.za/mastercardfdn/apply-mastercard-foundation-scholars-program",
+   "telegram": [
+    {
+     "post": 190,
+     "date": "2023-07-17"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Be a citizen of an African country, including South Africa;",
+    "notes": "Page is self-contradictory: says both 'Applications are now closed' and 'Applications are now open for the 2027 intake'. Treat 2027 intake as closed. Excludes part-time, research-only master's and PhD. Coverage details not stated on fetched page."
+   }
+  },
+  {
+   "id": "mastercard-mcgill",
+   "name": "Mastercard Foundation Scholars Program at McGill",
+   "provider": "McGill University",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "Canada",
+   "levels": [
+    "masters"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "Citizens of and residents in an African country, 35 or younger, who have never started or completed a master's degree."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": null,
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Closed for fall 2027; next round expected spring 2027"
+   },
+   "officialUrl": "https://www.mcgill.ca/mastercardfdn-scholars/apply",
+   "telegram": [
+    {
+     "post": 266,
+     "date": "2023-10-11"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Be a citizen of and live in an African country",
+    "notes": "Program runs 2024-2034. Coverage not stated on fetched pages. Pre-screened applicants get fee waiver and then apply to McGill program. Priority to women, forcibly displaced, people with disability."
+   }
+  },
+  {
+   "id": "mastercard-usiu",
+   "name": "Mastercard Foundation Scholars Program at USIU-Africa",
+   "provider": "United States International University-Africa",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "Kenya",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "African nationals only, first-time undergraduate applicants aged 29 or under (32 for refugees, displaced youth and youth with disability)."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Tuition and fees, accommodation, meals, medical insurance, stipend, transport home, laptop and books",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "No open call right now; calls usually open Oct–Nov and Feb–Mar"
+   },
+   "officialUrl": "https://www.usiu.ac.ke/mastercard-foundation-scholars-program/",
+   "telegram": [
+    {
+     "post": 266,
+     "date": "2023-10-11"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "We currently DO NOT have an open Call for Applications out.",
+    "notes": "Hint URL (2024 intake call) is 404. Age wording on page ambiguous ('Be 29 years old at the time of application'). Diploma holders and transfers not eligible."
+   }
+  },
+  {
+   "id": "mastercard-cambridge",
+   "name": "Mastercard Foundation Scholars Program at Cambridge",
+   "provider": "University of Cambridge",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "United Kingdom",
+   "levels": [
+    "masters"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "Citizens of and residents in an African country with a bachelor's degree, applying for an eligible full-time master's course."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Course fees, monthly living allowance, return flight, visa and Immigration Health Surcharge",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Open for 2027–28; deadline is your course’s funding deadline (early December or early January)"
+   },
+   "officialUrl": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+   "telegram": [
+    {
+     "post": 266,
+     "date": "2023-10-11"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Be from, and live in, an African country.",
+    "notes": "Excludes MACC, MBA, MCL, MFIN. Applicants temporarily outside Africa for study/work may apply. Application is via the course's graduate application; separate form not confirmed."
+   }
+  },
+  {
+   "id": "mastercard-oxford",
+   "name": "Mastercard Foundation AfOx Scholarships",
+   "provider": "University of Oxford",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "United Kingdom",
+   "levels": [
+    "masters"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost or full ride (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.law.ox.ac.uk/mastercard-foundation-afox-scholarships",
+   "telegram": [
+    {
+     "post": 266,
+     "date": "2023-10-11"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "mastercard-sciencespo",
+   "name": "Mastercard Foundation Scholarships at Sciences Po",
+   "provider": "Sciences Po",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "France",
+   "levels": [
+    "masters"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "African citizens (no non-African dual citizenship) under 35, without a master's, applying for a two-year Sciences Po master's for the first time."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full financial needs of selected Scholars for the two-year master's",
+    "amounts": null
+   },
+   "deadline": {
+    "date": "2026-12-14",
+    "note": "Deadlines 23 Nov 2026 (decision by 11 Feb 2027) and 14 Dec 2026 (decision by 1 Apr 2027); scholarship results April 2027"
+   },
+   "officialUrl": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
+   "telegram": [
+    {
+     "post": 266,
+     "date": "2023-10-11"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Hold African citizenship. Applicants with dual citizenship that includes a non-African country are not eligible.",
+    "notes": "Quote is from fetch summary and may be paraphrased; verify wording. Requires eligibility request on Mastercard platform plus Sciences Po admissions application. Must hold bachelor's from a listed institution, bridge programme, or UNHCR refugee status. Page contained an embedded instruction aimed at automated readers; ignored."
+   }
+  },
+  {
+   "id": "exeter-business-funded",
+   "name": "Exeter Business School funded Master’s and PhD scholarships",
+   "provider": "University of Exeter",
+   "kind": "scholarship",
+   "where": "other",
+   "studyCountry": "United Kingdom",
+   "levels": [
+    "masters",
+    "phd"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost or full ride (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.exeter.ac.uk/study/postgraduate/courses/finance/finance-pathway-phd/",
+   "telegram": [
+    {
+     "post": 276,
+     "date": "2023-12-09"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "uwc-ethiopia",
+   "name": "UWC (United World Colleges) through the Ethiopia national committee",
+   "provider": "UWC",
+   "kind": "program",
+   "where": "other",
+   "studyCountry": "UWC schools worldwide",
+   "levels": [
+    "high-school"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.et.uwc.org/",
+   "telegram": [
+    {
+     "post": 89,
+     "date": "2023-04-22"
+    },
+    {
+     "post": 285,
+     "date": "2023-12-17"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "ala",
+   "name": "African Leadership Academy",
+   "provider": "African Leadership Academy",
+   "kind": "program",
+   "where": "other",
+   "studyCountry": "South Africa",
+   "levels": [
+    "high-school"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": "Applicants born on or after September 1, 2007 for 2027 admission; no nationality restriction stated."
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based financial aid toward an all-inclusive fee (tuition, accommodation, meals, uniforms)",
+    "amounts": "Annual cost USD 30,900; 97% of students receive financial assistance"
+   },
+   "deadline": {
+    "date": "2027-01-15",
+    "note": "Regular Decision deadline Jan 15, 2027"
+   },
+   "officialUrl": "https://www.africanleadershipacademy.org/apply/",
+   "telegram": [
+    {
+     "post": 197,
+     "date": "2023-07-25"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "For admission in 2027, applicants must have been born on or after September 1, 2007.",
+    "notes": "Aid amounts set after admission based on family financial means."
+   }
+  },
+  {
+   "id": "aspire-leaders",
+   "name": "Aspire Leaders Program",
+   "provider": "Aspire Institute",
+   "kind": "program",
+   "where": "other",
+   "studyCountry": "Online",
+   "levels": [],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "18-29 year olds currently enrolled in or graduated from a university program, from a limited-income background or first-generation to attend university."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Free online leadership program",
+    "amounts": null
+   },
+   "deadline": {
+    "date": "2027-01-10",
+    "note": "2027 cohort applications due Jan 10, 2027"
+   },
+   "officialUrl": "https://www.aspireleaders.org/",
+   "telegram": [
+    {
+     "post": 70,
+     "date": "2023-04-16"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Register your profile and fill out our application HERE before the January 10, 2027 deadline.",
+    "notes": "Eligibility details from https://www.aspireleaders.org/faq/ ('18-29 years old'; 'Currently enrolled in or graduated from a university program')."
+   }
+  },
+  {
+   "id": "yali-east-africa",
+   "name": "YALI Regional Leadership Center East Africa",
+   "provider": "Young African Leaders Initiative (YALI)",
+   "kind": "program",
+   "where": "other",
+   "studyCountry": "Kenya",
+   "levels": [],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost or full ride (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.rlceastafrica.org/",
+   "telegram": [
+    {
+     "post": 81,
+     "date": "2023-04-19"
+    },
+    {
+     "post": 82,
+     "date": "2023-04-19"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "new-seasons",
+   "name": "New Seasons Youth Program",
+   "provider": "New Seasons Youth Program",
+   "kind": "program",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Partial or merit award (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://newseasonsyouthprogram.com/student-application/",
+   "telegram": [
+    {
+     "post": 105,
+     "date": "2023-04-24"
+    },
+    {
+     "post": 106,
+     "date": "2023-04-24"
+    },
+    {
+     "post": 107,
+     "date": "2023-04-24"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "educationusa-esp-ethiopia",
+   "name": "EducationUSA Scholars Program (ESP)",
+   "provider": "U.S. Embassy Ethiopia",
+   "kind": "program",
+   "where": "other",
+   "studyCountry": "Ethiopia",
+   "levels": [
+    "high-school"
+   ],
+   "openTo": {
+    "groups": [
+     "africa"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost or full ride (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://sites.google.com/amspaceseth.net/educationusaesp2026/home",
+   "telegram": [
+    {
+     "post": 9,
+     "date": "2023-03-11"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "centre-lincoln",
+   "name": "Lincoln Scholars Program",
+   "provider": "Centre College",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "All first-year applicants, domestic or international high school or gap year students."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost of attendance (tuition, fees, housing and food), mentoring, three funded summer enrichment experiences",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Due December 1 each year"
+   },
+   "officialUrl": "https://www.centre.edu/lincoln-scholars",
+   "telegram": [
+    {
+     "post": 34,
+     "date": "2023-03-28"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Domestic or international high school students or gap year students",
+    "notes": "Centre international aid page: 'Centre has one scholarship program that offers full funding for international students.'"
+   }
+  },
+  {
+   "id": "marietta-rickey",
+   "name": "Rickey Physics Scholarship",
+   "provider": "Marietta College",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full cost or full ride (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.marietta.edu/physics-scholarships",
+   "telegram": [
+    {
+     "post": 34,
+     "date": "2023-03-28"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "clark-presidential",
+   "name": "Presidential Scholarship",
+   "provider": "Clark University",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "All admitted students are considered based on the strength of the admissions application; finalists interview."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full tuition plus on-campus housing and meals for four years",
+    "amounts": "About five awards per year; international recipients still pay approx. $12,000-$15,000 per year in additional costs"
+   },
+   "deadline": {
+    "date": null,
+    "note": "No separate application; follows the regular admission deadlines"
+   },
+   "officialUrl": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/",
+   "telegram": [
+    {
+     "post": 34,
+     "date": "2023-03-28"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Clark offers the highly competitive Presidential Scholarship, covering tuition, room, and board.",
+    "notes": "Also confirmed on https://www.clarku.edu/financial-aid/types/scholarships/ ('There is no separate application process'). Clark is need-aware for international applicants."
+   }
+  },
+  {
+   "id": "columbia-chicago-grad",
+   "name": "Graduate Merit Award and Graduate Assistantships",
+   "provider": "Columbia College Chicago",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "masters"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Partial or merit award (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.colum.edu/academics/graduate-studies/graduate-opportunities",
+   "telegram": [
+    {
+     "post": 36,
+     "date": "2023-03-28"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "siu-assistantships",
+   "name": "Graduate assistantships",
+   "provider": "Southern Illinois University Carbondale",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "masters",
+    "phd"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "Graduate students appointed by departments; international students limited to 50% (20 hrs/week) appointments."
+   },
+   "coverage": {
+    "kind": "tuition",
+    "text": "Stipend plus tuition waiver up to 12 credit hours (fall/spring, tuition only - fees not covered)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Apply through departments; no single deadline"
+   },
+   "officialUrl": "https://siu.edu/admissions/graduate/funding-aid/grad-assistantships/index.php",
+   "telegram": [
+    {
+     "post": 145,
+     "date": "2023-05-11"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "International students are not allowed by Immigration Services to hold more than a 50% assistantship.",
+    "notes": "Salary rates vary by unit. Department examples (Geology ~$14,742/yr) not on this page."
+   }
+  },
+  {
+   "id": "uindy-merit",
+   "name": "International first-year merit scholarships",
+   "provider": "University of Indianapolis",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "Admitted international first-year students pursuing a first bachelor's degree; awards tiered by academic record."
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Partial tuition merit scholarships (renewable up to eight semesters); no need-based aid for international students",
+    "amounts": "Provost up to $20,000/yr; Dean's up to $19,000/yr; Trustees up to $18,000/yr; Hanna up to $16,000/yr; Pathway up to $14,000/yr; Horizon up to $12,000/yr; Alumni Legacy up to $1,500/yr"
+   },
+   "deadline": {
+    "date": null,
+    "note": "Awarded at admission; no separate merit deadline"
+   },
+   "officialUrl": "https://uindy.edu/admissions-international-students/scholarships-grants-for-international-students",
+   "telegram": [
+    {
+     "post": 160,
+     "date": "2023-05-22"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "No additional application is required unless noted.",
+    "notes": "Telegram claim of 'up to 100% scholarships' is WRONG: page lists dollar awards (max $20,000/yr), no 100% award. Page also says UIndy 'does not offer need-based aid to international students'."
+   }
+  },
+  {
+   "id": "indiana-tech-aid",
+   "name": "International undergraduate scholarships",
+   "provider": "Indiana Tech",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "International undergraduate applicants; merit award based on high school GPA, plus two competitive full-tuition scholarships."
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Merit scholarships toward tuition; two competitive full-tuition scholarships (Global Scholar of Excellence; Vietnamese Scholarship for Excellence, Vietnamese citizens only)",
+    "amounts": "Merit $5,000–$18,000 per year; full tuition for Global Scholar of Excellence (8 semesters)"
+   },
+   "deadline": {
+    "date": "2027-04-30",
+    "note": "Merit is automatic; the full-tuition Global Scholar of Excellence application is due Apr 30, 2027"
+   },
+   "officialUrl": "https://international.indianatech.edu/undergrad/finaid",
+   "telegram": [
+    {
+     "post": 160,
+     "date": "2023-05-22"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "The award ranges from $5,000 to $18,000 per year based on the student's high school GPA.",
+    "notes": "Telegram's '$15,000' is outdated; current max merit is $18,000/yr. Full-tuition awards need separate application (essay, resume, recommendation). Vietnamese award limited to Vietnamese citizens."
+   }
+  },
+  {
+   "id": "anderson-merit",
+   "name": "Merit scholarships",
+   "provider": "Anderson University",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "First-time undergraduates; merit awarded automatically by GPA upon admission. International page says scholarships are available to international students."
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "GPA-based merit scholarships, renewable yearly",
+    "amounts": "Presidential (4.0+) $22,000/yr; Edwards (3.75–3.99) $20,000/yr; Nicholson (2.75–3.74) $18,000/yr; Reardon (2.25–2.74) $14,000/yr; Morrison (≤2.24) $10,000/yr; International Student Scholarship $5,000 (details not stated)"
+   },
+   "deadline": {
+    "date": null,
+    "note": "Awarded automatically at admission"
+   },
+   "officialUrl": "https://anderson.edu/2027-2028-anderson-university-scholarships/",
+   "telegram": [
+    {
+     "post": 160,
+     "date": "2023-05-22"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Merit scholarships are automatically awarded based on GPA upon admission to Anderson University.",
+    "notes": "Telegram's 'up to $18,000' is outdated; 2027-28 max is $22,000/yr. Scholarship page itself does not explicitly say international students get these tiers; international financial-info page (anderson.edu/admissions/international/financial-info/) says 'Scholarships are available to International Students applying to Anderson University.' and search snippet of international admissions page says merit is GPA-based for undergrad internationals. Graduate internationals get no scholarships."
+   }
+  },
+  {
+   "id": "hartwick-aid",
+   "name": "Financial aid for admitted students",
+   "provider": "Hartwick College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Partial or merit award (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.hartwick.edu/admissions/cost-aid/scholarships/",
+   "telegram": [
+    {
+     "post": 160,
+     "date": "2023-05-22"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "stetson-intl",
+   "name": "Scholarships for international students",
+   "provider": "Stetson University",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "partial",
+    "text": "Partial or merit award (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": null,
+   "telegram": [
+    {
+     "post": 332,
+     "date": "2026-03-26"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "georgetown-qatar",
+   "name": "Need-based financial aid",
+   "provider": "Georgetown University in Qatar",
+   "kind": "aid",
+   "where": "other",
+   "studyCountry": "Qatar",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "Admitted GU-Q students; non-U.S. citizens apply via CSS Profile; Qatari citizens may also seek Ministry scholarships."
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Individual need-based package (grants, scholarships, federal aid for U.S. citizens, sponsorships); family pays at least $1,000",
+    "amounts": "Minimum family contribution $1,000 (per FAQ)"
+   },
+   "deadline": {
+    "date": "2027-01-15",
+    "note": "CSS Profile due Jan 15, 2027"
+   },
+   "officialUrl": "https://www.qatar.georgetown.edu/admissions/financial-aid/",
+   "telegram": [
+    {
+     "post": 85,
+     "date": "2023-04-19"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "We are committed to meeting the financial need of every student who is admitted to our university.",
+    "notes": "Telegram claim broadly matches. Admission is need-blind ('ability to meet college costs is not a criterion for admission'). Pages do not explicitly list nationality restrictions on GU-Q grants. FAQ page (guq.qatar.georgetown.edu/admissions/financial-aid/frequent-questions/) still shows old March 15, 2026 deadline; admissions page shows Jan 15, 2027."
+   }
+  },
+  {
+   "id": "berea",
+   "name": "Tuition Promise Scholarship",
+   "provider": "Berea College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "Admitted international students (about 40 or fewer new international students per year)."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Aid and scholarships cover 100% of tuition, housing, food, and fees",
+    "amounts": "$2,200 enrollment deposit required (aid possible if unable to pay)"
+   },
+   "deadline": {
+    "date": null,
+    "note": "International applications due November 30"
+   },
+   "officialUrl": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+   "telegram": [
+    {
+     "post": 144,
+     "date": "2023-05-10"
+    },
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "receive financial aid and scholarships that cover 100% of tuition, housing, food, and fees.",
+    "notes": "Telegram claim confirmed and actually understated: internationals get tuition plus housing, food and fees covered. Very competitive (~40 international admits/yr). Year of the Nov 30 deadline not printed; assumed current cycle."
+   }
+  },
+  {
+   "id": "deep-springs",
+   "name": "Full scholarship for every student",
+   "provider": "Deep Springs College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "All admitted students, including international applicants (same process, plus English proficiency if not schooled in English)."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Full scholarship covering tuition, room and board; books, travel, insurance can be covered with demonstrated need",
+    "amounts": "Valued at over $50,000"
+   },
+   "deadline": {
+    "date": null,
+    "note": "FAQ lists no application deadline"
+   },
+   "officialUrl": "https://www.deepsprings.edu/frequently-asked-questions/",
+   "telegram": [
+    {
+     "post": 144,
+     "date": "2023-05-10"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "all students receive a full scholarship valued at over $50,000, which includes tuition, room, and board.",
+    "notes": "Confirmed free for internationals. Recommended TOEFL 98+, IELTS 7+, Duolingo 130+. No ESL. It is a two-year college; students usually transfer afterwards."
+   }
+  },
+  {
+   "id": "curtis",
+   "name": "Tuition-free study",
+   "provider": "Curtis Institute of Music",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "All students accepted by audition into any degree program, including international students."
+   },
+   "coverage": {
+    "kind": "tuition",
+    "text": "Full tuition; need-based aid for living expenses (CSS Profile required)",
+    "amounts": "$57,563 per year for undergraduates (2027-28 value, financial-aid page)"
+   },
+   "deadline": {
+    "date": null,
+    "note": "Admission is by audition"
+   },
+   "officialUrl": "https://www.curtis.edu/apply/faq/",
+   "telegram": [
+    {
+     "post": 144,
+     "date": "2023-05-10"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "Do international students qualify for the full-tuition scholarship? Yes.",
+    "notes": "Confirmed. Admission by audition only (very selective). Living-cost aid is need-based and separate (CSS Profile)."
+   }
+  },
+  {
+   "id": "miami-stamps",
+   "name": "Stamps and Singer Scholarships",
+   "provider": "University of Miami",
+   "kind": "scholarship",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "All first-year applicants (Stamps and Singer); must apply by Nov 1 and be admitted Early Decision I or Early Action."
+   },
+   "coverage": {
+    "kind": "full",
+    "text": "Stamps: tuition and fees, on-campus housing, meal plan, health insurance, textbooks, laptop allowance, $12,000 enrichment fund. Singer: full tuition.",
+    "amounts": "$12,000 enrichment fund (Stamps)"
+   },
+   "deadline": {
+    "date": null,
+    "note": "Apply by November 1 (Early Decision I or Early Action)"
+   },
+   "officialUrl": "https://admissions.miami.edu/undergraduate/about/FAQs/financial-aid/merit-scholarship/index.html",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "you must apply by November 1st and be admitted under either the Early Decision I or Early Action",
+    "notes": "Stamps (full cost) and Singer (full tuition) are both listed for 'All first-year applicants'. Hammond and Weeks are U.S. citizens/permanent residents only; Jenkins is regional. Stamps coverage from admissions.miami.edu/.../stamps/index.html."
+   }
+  },
+  {
+   "id": "reed-intl",
+   "name": "Need-based financial aid for international students",
+   "provider": "Reed College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": "International applicants who apply for need-based aid (CSS Profile) at the time of admission."
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Meets 100% of demonstrated need for admitted students; aid includes Reed Loan; Continental Scholarship plan of full tuition for two students per continent",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": "Deadlines not listed on page"
+   },
+   "officialUrl": "https://www.reed.edu/admission-aid/how-to-apply/international.html",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    },
+    {
+     "post": 265,
+     "date": "2023-10-08"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "checked": "2026-12-06",
+    "quote": "International applicants admitted without financial aid are not eligible to receive financial aid during their time at Reed.",
+    "notes": "Claim confirmed: aid is need-based only ('Reed offers no academic or athletic scholarships'); funds for internationals are limited per FAQ. Continental Scholarship: 'Reed intends to offer full-tuition scholarships to two students from each continent' starting fall 2026 (selection details not stated). Reed Loan amounts ($3,500 first-year) appeared only in search snippets, not verified."
+   }
+  },
+  {
+   "id": "dartmouth-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Dartmouth College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "harvard-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Harvard University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://college.harvard.edu/financial-aid/how-aid-works/types-aid",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "columbia-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Columbia University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.sfs.columbia.edu/content/scholarships-grants",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "yale-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Yale University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.yale.edu/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "stanford-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Stanford University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://financialaid.stanford.edu/undergrad/how/international.html",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "university-of-pennsylvania-aid",
+   "name": "Financial aid for international students",
+   "provider": "University of Pennsylvania",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://srfs.upenn.edu/financial-aid/international",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "tufts-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Tufts University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "rice-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Rice University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://financialaid.rice.edu/apply-aid/international-students",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "princeton-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Princeton University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.princeton.edu/admission-aid/international-students",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "university-of-chicago-aid",
+   "name": "Financial aid for international students",
+   "provider": "University of Chicago",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "northwestern-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Northwestern University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://admissions.northwestern.edu/tuition-aid/international-student-aid/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "brandeis-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Brandeis University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.brandeis.edu/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "brown-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Brown University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://admission.brown.edu/international/financial-aid",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "university-of-rochester-aid",
+   "name": "Financial aid for international students",
+   "provider": "University of Rochester",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "duke-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Duke University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://ousf.duke.edu/merit-scholarships/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "grinnell-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Grinnell College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.grinnell.edu/admission/apply/international",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "wellesley-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Wellesley College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.wellesley.edu/sfs/apply/international",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    },
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "barnard-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Barnard College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://barnard.edu/costs-and-aid",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    },
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "pomona-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Pomona College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "middlebury-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Middlebury College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.middlebury.edu/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "amherst-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Amherst College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.amherst.edu/offices/financialaid/international_students",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "williams-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Williams College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.williams.edu/admission-aid/apply/international/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "davidson-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Davidson College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "colby-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Colby College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.colby.edu/admission/apply/international-applicant-frequently-asked-questions/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "skidmore-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Skidmore College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.skidmore.edu/financialaid/deadlines/international-deadlines.php",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "franklin-marshall-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Franklin & Marshall College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.fandm.edu/financial-aid/financial-aid-resources/international-students",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "denison-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Denison University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "depauw-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "DePauw University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "oberlin-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Oberlin College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered/scholarships-international",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "connecticut-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Connecticut College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "haverford-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Haverford College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.haverford.edu/financial-aid/applying-financial-aid/international-applicants",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "smith-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Smith College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.smith.edu/admission-aid/how-apply/international",
+   "telegram": [
+    {
+     "post": 215,
+     "date": "2023-08-10"
+    },
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "bowdoin-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Bowdoin College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "swarthmore-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Swarthmore College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.swarthmore.edu/admissions-aid/international-students",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "gettysburg-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Gettysburg College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.gettysburg.edu/admissions-aid/applying-to-gettysburg/international-students/financial-aid-for-international-students",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "carleton-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Carleton College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.carleton.edu/admissions/apply/steps/international/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "hamilton-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Hamilton College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.hamilton.edu/admission/finaid/international",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "vassar-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Vassar College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://offices.vassar.edu/international-programs/financing/financial-aid/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "wesleyan-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Wesleyan University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.wesleyan.edu/admission/informationfor/international.html",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "colgate-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Colgate University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "colorado-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Colorado College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.coloradocollege.edu/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "kenyon-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Kenyon College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/scholarships-grants/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "mount-holyoke-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Mount Holyoke College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.mtholyoke.edu/sfs/international",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    },
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "providence-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Providence College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://admission.providence.edu/international-applicants/cost-financial-aid/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "wartburg-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Wartburg College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.wartburg.edu/international-aid/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "bates-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Bates College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "kalamazoo-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Kalamazoo College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "lafayette-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Lafayette College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://admissions.lafayette.edu/apply/international-students/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "drake-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Drake University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.drake.edu/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "university-of-richmond-aid",
+   "name": "Financial aid for international students",
+   "provider": "University of Richmond",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://financialaid.richmond.edu/applying/international.html",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "occidental-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Occidental College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.oxy.edu/admission-aid/costs-financial-aid/international-students",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "sewanee-the-university-of-the-south-aid",
+   "name": "Financial aid for international students",
+   "provider": "Sewanee: The University of the South",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international"
+    ],
+    "text": null
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+   "telegram": [
+    {
+     "post": 216,
+     "date": "2023-08-10"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "bryn-mawr-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Bryn Mawr College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.brynmawr.edu/",
+   "telegram": [
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "simmons-university-aid",
+   "name": "Financial aid for international students",
+   "provider": "Simmons University",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.simmons.edu/",
+   "telegram": [
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "meredith-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Meredith College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.meredith.edu/",
+   "telegram": [
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  },
+  {
+   "id": "scripps-college-aid",
+   "name": "Financial aid for international students",
+   "provider": "Scripps College",
+   "kind": "aid",
+   "where": "us",
+   "studyCountry": "United States",
+   "levels": [
+    "undergraduate"
+   ],
+   "openTo": {
+    "groups": [
+     "international",
+     "women"
+    ],
+    "text": "Women’s college"
+   },
+   "coverage": {
+    "kind": "need",
+    "text": "Need-based aid (as shared)",
+    "amounts": null
+   },
+   "deadline": {
+    "date": null,
+    "note": null
+   },
+   "officialUrl": "https://www.scrippscollege.edu/",
+   "telegram": [
+    {
+     "post": 207,
+     "date": "2023-08-02"
+    }
+   ],
+   "verification": {
+    "status": "posted",
+    "checked": null,
+    "quote": null,
+    "notes": null
+   }
+  }
+ ]
+}

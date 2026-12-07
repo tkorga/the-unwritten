@@ -6,6 +6,8 @@ export const PAGES = [
     description: 'Internships, research programs, fellowships and employers for international students in the U.S., with free tools for CPT, OPT and sponsorship research.' },
   { out: 'opportunities/index.html', src: 'opportunities', page: 'explore', title: `Explore opportunities · ${brand}`,
     description: 'Search internships, research programs and fellowships listed as open to international students, with eligibility labels, deadlines and sources.' },
+  { out: 'scholarships/index.html', src: 'scholarships', page: 'scholarships', title: `Scholarships · ${brand}`,
+    description: 'Scholarships, university financial aid and fully funded programs for international students, collected from The Unwritten community and linked to official pages.' },
   { out: 'employers/index.html', src: 'employers', page: 'employers', title: `Employers · ${brand}`,
     description: 'Employers with a history of sponsoring H-1B workers, with official USCIS approval counts. These are careers pages, not job openings.' },
   { out: 'tools/index.html', src: 'tools', page: 'tools', title: `Career tools · ${brand}`,

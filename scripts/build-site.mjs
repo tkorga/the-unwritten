@@ -7,7 +7,7 @@
 // Template tokens: {{root}} is the relative path back to the site root ("./", "../", "../../"), so the same
 // files work under /the-unwritten/ on GitHub Pages and at / on a local server. {{current:key}} marks the
 // active navigation link. {{partial:name}} inserts src/partials/name.html. {{count:key}} and {{updated}}
-// come from data/opportunities.json; {{community}} renders the community links from src/site.json.
+// come from data/opportunities.json ({{count:scholarships}} and {{scholarshipsUpdated}} from data/scholarships.json); {{community}} renders the community links from src/site.json.
 // One detail page is built per opportunity (scripts/detail-page.mjs), plus sitemap.xml.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -31,12 +31,13 @@ export function urlFor(out) { return SITE_URL + out.replace(/(^|\/)index\.html$/
 const legacyScript = () => `<script>(function(){var m=${JSON.stringify(LEGACY_HASHES)};var h=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(m,h))location.replace(m[h]);})();</script>\n`;
 
 // Counts shown in the page markup (so they are there without JavaScript).
-export function counts(items, employers) {
+export function counts(items, employers, scholarships = []) {
   const cur = items.filter(isActive);
   return {
     current: cur.length, confirmed: cur.filter(o => o.eligibility?.status === 'confirmed').length,
     internship: cur.filter(o => o.type === 'internship').length, research: cur.filter(o => o.type === 'research').length,
     fellowship: cur.filter(o => o.type === 'fellowship').length, employers: employers.length,
+    scholarships: scholarships.length, scholarshipsVerified: scholarships.filter(s => s.verification?.status === 'verified').length,
   };
 }
 
@@ -60,8 +61,9 @@ function fill(template, vars, page) {
 
 function siteData() {
   const opps = JSON.parse(read('data/opportunities.json')), emps = JSON.parse(read('data/employers.json'));
+  const schol = JSON.parse(read('data/scholarships.json'));
   const site = JSON.parse(read('src/site.json'));
-  return { opps, emps, site, n: counts(opps.items, emps.items) };
+  return { opps, emps, schol, site, n: counts(opps.items, emps.items, schol.items) };
 }
 
 function sitemap(outs) {
@@ -72,11 +74,13 @@ function sitemap(outs) {
 export function buildSite({ extraPages = [], overrides = {} } = {}) {
   partialOverrides = overrides;
   const layout = read('src/layout.html'), header = read('src/partials/header.html'), footer = read('src/partials/footer.html');
-  const { opps, site, n } = siteData();
+  const { opps, schol, site, n } = siteData();
   const asOf = parseDay(opps.updated);
   const dataVars = html => html
-    .replace(/\{\{count:([a-z]+)\}\}/g, (m, k) => (k in n ? String(n[k]) : m))
+    .replace(/\{\{count:([a-zA-Z]+)\}\}/g, (m, k) => (k in n ? String(n[k]) : m))
     .replace(/\{\{updated\}\}/g, formatDate(opps.updated))
+    .replace(/\{\{scholarshipsUpdated\}\}/g, formatDate(schol.updated))
+    .replace(/\{\{telegramChannel\}\}/g, esc(site.community.telegramChannel))
     .replace(/\{\{community\}\}\n?/g, (m) => { const html = communityLinks(site.community); return html ? html + '\n' : ''; })
     .replace(/\{\{members\}\}/g, esc(site.community.members));
   const detailPages = opps.items.map(o => ({ out: `${detailPath(o.id)}index.html`, page: 'explore', ...detailMeta(o), content: detailContent(o, asOf) }));

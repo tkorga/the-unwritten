@@ -28,17 +28,20 @@ export function legacyTarget(hash) {
 // Filters on the opportunity explorer live in the address, e.g. opportunities/?type=research&elig=confirmed.
 export const FILTER_DEFAULTS = { q: '', type: 'all', field: 'all', status: 'current', level: 'all', elig: 'all', sort: 'relevance' };
 
-export function readFilters(search) {
+// The scholarships page keeps its own filters in the address the same way.
+export const SCHOLARSHIP_FILTER_DEFAULTS = { q: '', level: 'all', kind: 'all', where: 'all', who: 'all', cover: 'all', check: 'all', sort: 'relevance' };
+
+export function readFilters(search, defaults = FILTER_DEFAULTS) {
   const params = new URLSearchParams(search);
-  const out = { ...FILTER_DEFAULTS };
-  for (const k of Object.keys(FILTER_DEFAULTS)) { const v = params.get(k); if (v !== null) out[k] = k === 'q' ? v.slice(0, 200) : v; }
+  const out = { ...defaults };
+  for (const k of Object.keys(defaults)) { const v = params.get(k); if (v !== null) out[k] = k === 'q' ? v.slice(0, 200) : v; }
   return out;
 }
 
 // Only values that differ from the defaults go in the address, so the plain page has a clean URL.
-export function writeFilters(filters) {
+export function writeFilters(filters, defaults = FILTER_DEFAULTS) {
   const params = new URLSearchParams();
-  for (const [k, d] of Object.entries(FILTER_DEFAULTS)) { const v = filters[k]; if (v !== undefined && v !== null && String(v).trim() !== '' && v !== d) params.set(k, k === 'q' ? String(v).trim() : v); }
+  for (const [k, d] of Object.entries(defaults)) { const v = filters[k]; if (v !== undefined && v !== null && String(v).trim() !== '' && v !== d) params.set(k, k === 'q' ? String(v).trim() : v); }
   const s = params.toString();
   return s ? `?${s}` : '';
 }

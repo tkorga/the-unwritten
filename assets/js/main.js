@@ -17,6 +17,7 @@ import * as faq from './faq.js';
 import * as suggest from './suggest.js';
 import * as home from './home.js';
 import * as detail from './detail.js';
+import * as scholarships from './scholarships.js';
 import { store } from './lib/saved.js';
 
 // One failing feature should not stop the others.
@@ -41,6 +42,15 @@ start('saved-count', () => {
 // Listing data, only on pages that show listings. Paths resolve from this file, so they work at any page depth.
 const needs = { opps: ['olist', 'statRow', 'slist', 'clist', 'homePicks', 'detail-page'].some(has), emps: ['elist', 'statRow'].some(has) };
 const load = path => fetch(new URL(`../../${path}`, import.meta.url)).then(res => { if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`); return res.json(); });
+
+if (has('schlist')) {
+  load('data/scholarships.json')
+    .then(data => start('scholarships', () => scholarships.init(data.items)))
+    .catch(err => {
+      console.error('[data] could not load scholarships', err);
+      document.getElementById('schlist').innerHTML = '<li class="o-empty">The list could not load. Refresh the page to try again.</li>';
+    });
+}
 
 if (needs.opps || needs.emps) {
   Promise.all([needs.opps ? load('data/opportunities.json') : null, needs.emps ? load('data/employers.json') : null])

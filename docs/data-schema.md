@@ -91,3 +91,7 @@ node scripts/check-links.mjs          # report only
 ```
 
 It requests every `applicationUrl` and `careersUrl` and prints anything that is broken, blocked or redirected. Update the data by hand after reviewing the report.
+
+## Scholarships (`data/scholarships.json`)
+
+Collected from the community Telegram channel; see `docs/scholarships-2026-12.md`. Each item: `id`, `name`, `provider`, `kind` (`scholarship` | `aid` | `program`), `where` (`us` | `other`), `studyCountry`, `levels` (`high-school`, `undergraduate`, `masters`, `phd`), `openTo` {`groups` (`international`, `africa`, `women`), `text`}, `coverage` {`kind` (`full` | `tuition` | `need` | `partial`), `text`, `amounts`}, `deadline` {`date`, `note`}, `officialUrl`, `telegram` [{`post`, `date`}], `verification` {`status` (`verified` | `posted`), `checked`, `quote`, `notes`}. Amounts and deadline dates are set only for `verified` items (enforced by tests).
