@@ -1,0 +1,108 @@
+{
+ "id": "swedish-institute-pioneering-women-in-stem-scholarship",
+ "key": "opportunity-desk:179553",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+ "rejectReason": null,
+ "record": {
+  "title": "Swedish Institute Pioneering Women in STEM Scholarship",
+  "organization": "Swedish Institute (SI)",
+  "category": "government",
+  "summary": "A Swedish Institute programme said to fund women from selected countries for STEM master's study in Sweden; details await confirmation from the official page.",
+  "destination": {
+   "countries": [
+    "SE"
+   ],
+   "label": null
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/10/24/si-pioneering-women-in-stem-scholarship-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "Official si.se page returned HTTP 403 Forbidden to automated fetch; per rules no workaround attempted. Needs manual review of the si.se page for eligible countries, level, funding, and 2027/28 application dates. Aggregator (opportunitydesk) claims fully funded but that is not evidence. Not a duplicate of any existing listing."
+}

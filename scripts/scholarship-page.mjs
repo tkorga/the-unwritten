@@ -60,6 +60,7 @@ export function scholarshipContent(r, all, asOf) {
   const sources = [
     ...(r.sources.telegram || []).map(t => `<li>${ext(`https://t.me/joinunwritten/${t.post}`, 'Post in The Unwritten Telegram channel')} · ${esc(shortDate(t.date))}</li>`),
     ...(r.sources.discovery || []).filter(d => safeUrl(d.url)).map(d => `<li>Found through ${ext(d.url, esc(SOURCE_NAMES[d.source] || d.source))}${d.seen ? ` · ${esc(shortDate(d.seen))}` : ''}</li>`),
+    ...(r.sources.discovery || []).filter(d => d.source === 'editorial').map(d => `<li>Added by The Unwritten from the awarding organization’s own page${d.seen ? ` · ${esc(shortDate(d.seen))}` : ''}</li>`),
   ];
   const data = JSON.stringify({ id: r.id, title: r.title, organization: r.organization, application: r.application, links: r.links,
     verification: { fields: { deadline: r.verification.fields.deadline, status: r.verification.fields.status, eligibility: r.verification.fields.eligibility }, lastVerified: r.verification.lastVerified },

@@ -1,0 +1,139 @@
+{
+ "id": "beit-trust-postgraduate-scholarships",
+ "key": "opportunity-desk:180689",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://beittrust.org.uk/scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Beit Trust Postgraduate Scholarships 2027/28",
+  "organization": "Beit Trust",
+  "category": "foundation",
+  "summary": "The Beit Trust funds Master's study at partner universities in the UK and South Africa for nationals of Zambia, Zimbabwe and Malawi, covering tuition, living costs and flights.",
+  "destination": {
+   "countries": [
+    "GB",
+    "ZA"
+   ],
+   "label": "United Kingdom and South Africa (partner universities)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "ZM",
+     "ZW",
+     "MW"
+    ],
+    "exclude": null,
+    "regions": [
+     "africa"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Nationals of Zambia, Zimbabwe or Malawi, and permanent residents who live in or will return to those countries. Funds Master's study only; PhDs only in exceptional cases.",
+   "exclusions": "No undergraduate study. Spouses and dependents are not supported. St Andrews places are for Computer Science only, and Strathclyde places are for Engineering only."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Full tuition and academic fees paid to the university, a living allowance, UK visa and health surcharge costs, arrival, laptop and departure allowances, and economy flights. Spouses and dependents are not supported.",
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-12-01",
+   "deadline": "2027-02-12",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Applications opened 1 December 2026 and close 12 February 2027. UK courses start September 2027 and South African courses start January 2028.",
+   "cycle": "2027/28",
+   "duration": "One-year taught MSc in the UK; two-year taught MSc or four-year MMed in South Africa",
+   "method": "Online application form (Typeform) linked from the Beit Trust site"
+  },
+  "links": {
+   "official": "https://beittrust.org.uk/scholarships/",
+   "apply": "https://scholarships255225.typeform.com/to/xJ92j2jh"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/12/03/beit-trust-postgraduate-scholarships-2027-2028/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "Click here to apply for a Beit Trust Scholarship"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "By Act of Parliament, the Beit Trust supports only applicants who:"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "Are nationals of Zambia, Zimbabwe, or Malawi."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "our postgraduate focus is on Master's programmes."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "Full tuition and academic fees, paid directly to the university."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "Close: 12 February 2027. No applications can be processed after this date."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://beittrust.org.uk/scholarships/",
+    "quote": "Our scholarship application window opened on 1 December 2026 and will close on 12 February 2027."
+   }
+  }
+ },
+ "notes": "I checked these details on the official Beit Trust page. The Typeform link from discovery is the Trust's own apply link. The award is for nationals of Zambia, Zimbabwe and Malawi to study abroad in the UK and South Africa, so it was marked international. The page also lists a living allowance, which together with full tuition supports the fully-funded label. It does not match any existing listing. Second check did not confirm international eligibility. Check: Eligibility is limited to nationals or permanent residents of Zambia, Zimbabwe or Malawi who live in or intend to return to those countries. The award is not open to international students in general, so a plain 'international students eligible: true' is misleading. Check: Living costs are covered by a 'living allowance', but the page gives no amount. Tuition, visa/IHS, flights and the arrival, laptop and departure allowances are covered. Spouses and dependents are not supported. Check: The award is tied to specific partner universities and programmes: UK one-year taught MSc at Cambridge, Edinburgh, Glasgow, Leeds, Oxford/Blavatnik, St Andrews (CS only) and Strathclyde (Engineering only); South Africa two-year MSc or four-year MMed at Rhodes, Stellenbosch, UCT and UP. Check: Applications opened 1 December 2026 and close 12 February 2027. Studies start September 2027 (UK) or January 2028 (South Africa). Editor review 2026-12-06: the second check objected that eligibility is limited to listed nationalities; that limit is verified and recorded (nationalities.include), so the listing is published as restricted, not open to all.",
+ "applied": "2026-12-07"
+}

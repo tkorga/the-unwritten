@@ -1,0 +1,149 @@
+{
+ "id": "aga-khan-foundation-international-scholarship-programme-akf-isp",
+ "key": "editorial:akf-isp",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://the.akdn/en/international-scholarships",
+ "rejectReason": null,
+ "record": {
+  "title": "Aga Khan Foundation International Scholarship Programme (AKF ISP)",
+  "organization": "Aga Khan Foundation (AKDN)",
+  "category": "foundation",
+  "summary": "Postgraduate funding, mainly for Master's degrees, for strong students from selected developing countries. Half of each award is a grant and half is a loan that must be repaid.",
+  "destination": {
+   "countries": [],
+   "label": "Study abroad (not UK or Russia)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "AF",
+     "AU",
+     "BD",
+     "EG",
+     "IN",
+     "KE",
+     "KG",
+     "MG",
+     "MZ",
+     "NZ",
+     "PK",
+     "SY",
+     "TJ",
+     "TZ",
+     "UG"
+    ],
+    "exclude": null,
+    "regions": [
+     "asia",
+     "africa",
+     "middle-east",
+     "oceania"
+    ]
+   },
+   "levels": [
+    "masters",
+    "phd"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Nationals of listed countries who live in a country with a local AKF/AKES/AKEB office. Priority goes to Master's study, though PhD applications are considered. Part-time and short courses are excluded, and the award cannot be used to study in the UK or Russia.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": false,
+    "insurance": null
+   },
+   "summary": "Covers tuition and student living expenses. The award is 50% grant and 50% loan, which must be repaid and needs a guarantor. International travel is not covered. Master's awards cover the full degree; PhD awards cover only the first two years.",
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "The 2026-2027 cycle is closed. The official page says the next cycle opens in early 2027 but gives no exact date.",
+   "cycle": "2027-2028",
+   "duration": null,
+   "method": "Apply through the local AKF/AKES contact in the applicant's country, not through the Geneva head office."
+  },
+  "links": {
+   "official": "https://the.akdn/en/international-scholarships",
+   "apply": "https://the.akdn/en/international-scholarships"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://the.akdn/en/international-scholarships",
+    "quote": "The 2026-2027 application cycle is now closed."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://the.akdn/en/international-scholarships",
+    "quote": "At this time, the AKF ISP is not available to students who wish to study in the United Kingdom or Russia."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://the.akdn/en/international-scholarships",
+    "quote": "available in Afghanistan, Australia, Bangladesh, Egypt, India, Kenya"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://the.akdn/en/international-scholarships",
+    "quote": "AKF ISP gives priority to Master's programmes but will also consider applications for PhD studies."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://the.akdn/en/international-scholarships",
+    "quote": "The award covers tuition expenses and student living expenses."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://the.akdn/en/international-scholarships",
+    "quote": "The next cycle will open in early 2027."
+   }
+  }
+ },
+ "notes": "Sent to review rather than published because half of every award is a loan. The official page says awards are 'structured as half grant and half loan', so recipients repay 50%, and a guarantor must co-sign. A human should decide whether a grant/loan mix fits the site's definition of a scholarship. If it is published, the listing must say so clearly. The discovery URL (the.akdn/.../aga-khan-foundation/international-scholarship-programme) is an outdated page with no programme details; the official page is the.akdn/en/international-scholarships. The country list came from a summary of that page. Besides the 15 countries listed, people from Canada, Portugal and the USA can apply if they are originally from a listed country. Ethiopia is NOT eligible. Not covered: international travel, clothing, furniture, and family members' living costs. PhD awards cover only the first two years. Not a duplicate of any existing listing."
+}

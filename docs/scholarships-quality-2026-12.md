@@ -41,3 +41,11 @@ Batch 1 used 67 agent runs and about 2.8 million tokens for 40 candidates (about
 - Review queue: 494 candidates (8 need a person, 3 possible duplicates).
 - 66 Telegram listings still unverified (mostly 2023 university aid pages) and Stetson University (site blocks automated checks).
 - Fields of study, language requirements and application fees are recorded when the official page states them, but too few records have them yet to offer them as filters.
+
+## Verification batch 2 (focused)
+
+30 candidates chosen for impact: 18 from the queue (open now, fully funded or for African applicants) and 12 government and foundation programmes added from the awarding bodies' own pages (new `editorial` source). 48 agent runs, about 2.3 million tokens.
+
+- Published: 21 (19 directly; Commonwealth Shared and the Beit Trust after editor review. The second check objected that they are not open to every nationality; both are published as restricted to their verified country lists, and Commonwealth Shared shows its exclusion of applicants who have spent a year studying or working in a high-income country.)
+- Left for a person: 9. Official site blocks automated reading: Swedish Institute (both programmes), UCD, UCL Bartlett Promise, Imperial Women in STEM. Unclear on the official page: Wells Mountain Initiative, Chinese Government Scholarship, Aga Khan Foundation, Islamic Development Bank (benefits "may include", eligibility "depends on the program").
+- After batch 2: 140 published, 74 with verified facts, 34 open or opening soon, 33 fully funded (verified).

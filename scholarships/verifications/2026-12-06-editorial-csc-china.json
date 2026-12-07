@@ -1,0 +1,108 @@
+{
+ "id": "chinese-government-scholarship",
+ "key": "editorial:csc-china",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.campuschina.org/",
+ "rejectReason": null,
+ "record": {
+  "title": "Chinese Government Scholarship",
+  "organization": "China Scholarship Council (Ministry of Education of the People's Republic of China)",
+  "category": "government",
+  "summary": "A Chinese government award for international students studying at Chinese universities; its funding and deadlines could not be checked because the official site blocked automated access.",
+  "destination": {
+   "countries": [
+    "CN"
+   ],
+   "label": null
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://www.campuschina.org/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "campuschina.org returned HTTP 412 Precondition Failed for both the homepage and /scholarships/index.html. This looks like an anti-bot challenge, so I did not try to get around it. Nothing could be verified. A person needs to check the site in a browser. Deadlines usually differ by channel (Chinese embassy, university, or bilateral programme), so the deadline will probably vary. It is not a duplicate of any existing listing."
+}

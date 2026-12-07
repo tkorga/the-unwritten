@@ -1,0 +1,110 @@
+{
+ "id": "bartlett-promise-sub-saharan-africa-masters-scholarship",
+ "key": "scholars4dev:24919",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ucl.ac.uk/bartlett/study/scholarships-and-funding/bartlett-promise-scholarship/bartlett-promise-sub-saharan-africa-masters-scholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "Bartlett Promise Sub-Saharan Africa Master’s Scholarship",
+  "organization": "The Bartlett, University College London (UCL)",
+  "category": "university-aid",
+  "summary": "UCL's Bartlett faculty offers a Master's scholarship aimed at students from Sub-Saharan Africa; details could not be confirmed because the official page blocked automated access.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": null
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://www.ucl.ac.uk/bartlett/study/scholarships-and-funding/bartlett-promise-scholarship/bartlett-promise-sub-saharan-africa-masters-scholarship",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/the-barlett-masters-scholarship-scheme-at-the-university-of-london/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official UCL page returned HTTP 403 Forbidden to WebFetch on 2026-12-06. Following the rules, no workaround was tried and no facts were taken from the aggregator (scholars4dev). A person needs to check eligible countries, funding coverage, the 2027/28 deadline and open status on the UCL page by hand. It does not duplicate any existing listing."
+}

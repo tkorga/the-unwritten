@@ -1,0 +1,108 @@
+{
+ "id": "women-in-stem-scholarships",
+ "key": "scholars4dev:30622",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/women-in-stem-scholarships-20272028.php",
+ "rejectReason": null,
+ "record": {
+  "title": "Women in STEM Scholarships (2027/28)",
+  "organization": "Imperial College London",
+  "category": "university-aid",
+  "summary": "Imperial College London scholarship aimed at women pursuing STEM study; details could not be confirmed because the official page refused automated access.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": null
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/women-in-stem-scholarships-20272028.php",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/imperial-women-in-stem-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official Imperial page returned HTTP 403 Forbidden to automated fetch, so I did not try to get around it. I could not confirm eligibility, level, funding or deadline, and none of that was taken from the aggregator. A person needs to check the official page in a browser. It is not a duplicate of any existing listing."
+}

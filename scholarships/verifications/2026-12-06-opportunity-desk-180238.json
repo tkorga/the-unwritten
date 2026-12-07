@@ -1,0 +1,113 @@
+{
+ "id": "ucd-iseult-honohan-doctoral-scholarship",
+ "key": "opportunity-desk:180238",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ucd.ie/spire/study/prospectivephdstudents/iseulthonohandoctoralscholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "UCD Iseult Honohan Doctoral Scholarship",
+  "organization": "University College Dublin, School of Politics and International Relations (SPIRe)",
+  "category": "university-aid",
+  "summary": "A doctoral scholarship from University College Dublin's politics school for new PhD students in its politics and international relations doctoral programmes.",
+  "destination": {
+   "countries": [
+    "IE"
+   ],
+   "label": "Ireland"
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "Politics",
+    "International Relations"
+   ],
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Aggregators list 15 January 2027 (unverified; official page blocked).",
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://www.ucd.ie/spire/study/prospectivephdstudents/iseulthonohandoctoralscholarship",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/11/13/ucd-iseult-honohan-doctoral-scholarship-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official UCD SPIRe page and the 2026 terms-and-conditions PDF both returned HTTP 403 to automated fetch, so the official pages could not be read. Discovery's 'official link' is a Google Forms short link (forms.gle), which is an application form, not the official info page. Search snippets suggest the official page still describes the 2026 round (closed 30 Jan 2026). Aggregators claim the 2027 round has a 15 Jan 2027 5pm Dublin deadline, a Sept 2027 start, EU/non-EU fees and a EUR 25,000/yr stipend for up to 4 years. None of this is verified. A person needs to check the UCD page by hand. Not a duplicate of any existing listing."
+}

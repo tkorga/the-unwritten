@@ -1,0 +1,126 @@
+{
+ "id": "islamic-development-bank-scholarship-programmes",
+ "key": "editorial:isdb-scholarships",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.isdb.org/scholarships",
+ "rejectReason": null,
+ "record": {
+  "title": "Islamic Development Bank Scholarship Programmes",
+  "organization": "Islamic Development Bank (IsDB)",
+  "category": "foundation",
+  "summary": "IsDB runs four scholarship schemes for 2027-2028: bachelor's, master's, PhD and postdoctoral awards for students from member countries, least developed member countries, and Muslim communities elsewhere.",
+  "destination": {
+   "countries": [],
+   "label": "Home country, IsDB member countries or other approved countries (varies by programme)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "developing",
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters",
+    "phd",
+    "postdoc"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Eligibility depends on the programme. SPMC (bachelor's) is for Muslim communities in non-member countries. The M.Sc. and ICF Undergraduate programmes are for IsDB Least Developed Member Countries. MSP (PhD and postdoc in applied sciences and high technology) is for IsDB member countries.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "The official pages say applications are open for 2027-2028 but give no closing date. The previous cycle (2026-2027) closed on 31 January 2026, according to university notices, which are not official IsDB pages.",
+   "cycle": "2027-2028",
+   "duration": null,
+   "method": "Online portal (SmartSimple)"
+  },
+  "links": {
+   "official": "https://www.isdb.org/scholarships",
+   "apply": "https://isdbscholarships.smartsimple.com"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.isdb.org/scholarships",
+    "quote": "The Islamic Development Bank (IsDB) is pleased to announce the opening of applications"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.isdb.org/scholarships/frequently-asked-questions-faqs-0",
+    "quote": "Eligibility depends on the scholarship program"
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.isdb.org/scholarships",
+    "quote": "to support Ph.D. studies and post-doctoral research in applied sciences and high technology"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.isdb.org/scholarships",
+    "quote": "for its Scholarship Programs for the Academic Year 2027-2028."
+   }
+  }
+ },
+ "notes": "This is an umbrella listing for four IsDB programmes: SPMC, M.Sc. for LDMCs, MSP and ICF Undergraduate. The isdb.org/scholarships page says applications are open for 2027-2028 but gives no deadline. The per-programme eligibility, country lists and benefits are in PDF booklets, such as https://www.isdb.org/sites/default/files/media/documents/2026-11/Booklet-%20SPMC.pdf, which could not be parsed here. The FAQ wording on benefits is hedged (\"may include tuition fees, monthly living allowance, medical insurance\"), so funding is marked unverified. The programmes-page language links still use a 2025-2026 slug. A human should confirm the deadline and the benefits from the booklets before marking this fully funded. It is not a duplicate of any existing listing. Second check did not confirm international eligibility. Check: Funding: the main /scholarships page says nothing about what is covered. The FAQ page says benefits 'vary by program but may include tuition fees, monthly living allowance, medical insurance' and possibly travel, and that family costs are not covered. The page neither clearly confirms nor clearly rules out full funding, so the 'not fully funded' claim cannot be confirmed either way. Check: Open: the /scholarships page says applications are open for Academic Year 2027-2028 through the isdbscholarships.smartsimple.com portal. The Call for Applicants page is titled 'Scholarship Programs 2027 - 2028' but gives no closing date. Check: Deadline: no closing date appears on /scholarships, Call for Applicants, or the FAQs. The FAQ says only that applications are taken 'during the application period'. Check: Eligibility: the scholarships are limited to particular groups, not offered to international students in general. SPMC is for Muslim communities in non-member countries, M.Sc. and ICF are for Least Developed Member Countries, and MSP is for member countries. The FAQ says eligibility 'may include nationality', so the broad claim that international students are eligible is not clearly supported."
+}

@@ -1,0 +1,137 @@
+{
+ "id": "ku-leuven-global-minds-doctoral-scholarships",
+ "key": "scholars4dev:23848",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.kuleuven.be/english/international/development-cooperation/funding-possibilities/research-possibilities/phdcalls",
+ "rejectReason": null,
+ "record": {
+  "title": "KU Leuven Global Minds Doctoral Scholarships",
+  "organization": "KU Leuven",
+  "category": "university-aid",
+  "summary": "KU Leuven funds sandwich-model PhD stays in Belgium for university-affiliated scholars from selected Global South countries, covering stipend, tuition waiver, travel and insurance while in Leuven.",
+  "destination": {
+   "countries": [
+    "BE"
+   ],
+   "label": "Belgium (KU Leuven)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "developing"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": null,
+   "academic": "Most recent Master's awarded no more than ten years ago, with High Distinction or higher.",
+   "language": null,
+   "summary": "Nationals and residents of 29 listed Global South countries, formally affiliated with a home-country university that guarantees a funded full-time position; Master's within the last ten years with High Distinction or higher; EU citizens and long-term EU residence holders excluded.",
+   "exclusions": "EU citizens and holders of a long-term EU residence permit are not selected."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend",
+    "travel",
+    "research"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "While in Belgium: stipend of at least EUR 2,400/month, tuition waived, 4 return economy tickets, health and accident insurance; home institution funds at least 50% of the research period.",
+   "amountText": "Minimum EUR 2,400/month stipend while in Belgium (doctoral track); EUR 1,900/month for predoctoral track",
+   "amount": 2400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-02-04",
+   "timezone": "GMT",
+   "deadlineType": "fixed",
+   "deadlineNote": "Scholarship application due 4 February 2027, 5:00 PM GMT. Admission to a KU Leuven doctoral programme must be started first (suggested by November 2026, at least 2.5 months before the deadline). Results June 2027; programme starts 1 October 2027.",
+   "cycle": "2027-28",
+   "duration": "4-year sandwich PhD, up to 24 months in Belgium",
+   "method": "Admission to a KU Leuven doctoral programme first, then online scholarship application form"
+  },
+  "links": {
+   "official": "https://www.kuleuven.be/english/international/development-cooperation/funding-possibilities/research-possibilities/phdcalls",
+   "apply": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/application"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/global-minds-doctoral-scholarships-programme-ku-leuven/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/global/global-development/research-possibilities",
+    "quote": "Scholars from 29 selected countries in the Global South"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/general-conditions",
+    "quote": "The candidate must be formally affiliated with a university in the home country."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/general-conditions",
+    "quote": "The applicant must be a national and resident of one of the countries included in this list."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/english/international/development-cooperation/funding-possibilities/research-possibilities/phdcalls",
+    "quote": "4 years of PhD research in a 'sandwich' system"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/included",
+    "quote": "100% of the net salary of a research assistant, minimum € 2,400/month"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/timeframe",
+    "quote": "4 February 2027, 5:00PM GMT"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/global/global-development/research-possibilities",
+    "quote": "The call is open."
+   }
+  }
+ },
+ "notes": "The 29 eligible countries are listed only in a PDF (kuleuven-gm-countrylist-2027-28.pdf) that could not be text-extracted, so nationalitiesInclude is left null. The page says the country list changed from previous editions. 4 scholarships are reserved for DR Congo (Lovanium). Funding covers only the time in Belgium; the home institution must fund the rest, so this is not classed as fully-funded. The quick-guide page (updated Oct 2026) said the form would be online soon, while the research-possibilities page (updated Nov 9, 2026) says the call is open. The included page warns amounts may change under a new guideline for Sept 2027 to Aug 2032. Not a duplicate of the KU Leuven 'Inspiring the Outstanding' listing. Check: The main phdcalls page itself lists no deadline, coverage or open status. Those details come from official KU Leuven subpages it links to: /global/global-development/research-possibilities/phdcalls/timeframe, /included and /general-conditions. Check: The 'not fully funded' claim holds, with a caveat. KU Leuven waives tuition and pays a living allowance (at least EUR 2,400/month), insurance and four return flights, but only for up to 24 months in Belgium. This is a sandwich PhD: the home institution must fund at least 50% of the research and pay the scholar's salary during the home-country periods. The scholar is not charged any personal costs. Check: The 'applications open' claim is inferred, not stated. The timeframe page covers the 2027 intake (start October 1, 2027), was last updated October 5, 2026, and sets a 4 February 2027 deadline that is still ahead of today, 2026-12-06. No page says in so many words that the call is open. Applicants must first be admitted to the KU Leuven doctoral programme, and the page suggests starting that by November 2026, so it may already be late to start. Check: Deadline confirmed: 4 February 2027 at 17:00 GMT. Late or incomplete applications are not considered. Check: International eligibility is limited. Applicants must be nationals and residents of a country on KU Leuven's 2027-28 eligible list of Global South countries. EU citizens, EU long-term residents and people previously employed in another EEA country are excluded. Applicants also need a formal affiliation with a home university and its funded, full-time position. Check: The main page says that in the 2026-2027 call four scholarships go to students from the DRC, and that the number of scholarships is uncertain because of budget limits. A new funding guideline for September 2027 to August 2032 is being prepared, so the funding amounts may change.",
+ "applied": "2026-12-07"
+}

@@ -1,0 +1,139 @@
+{
+ "id": "japanese-government-mext-scholarship-embassy-recommendation-research-students",
+ "key": "editorial:mext-embassy",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+ "rejectReason": null,
+ "record": {
+  "title": "Japanese Government (MEXT) Scholarship, Embassy Recommendation (Research Students)",
+  "organization": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+  "category": "government",
+  "summary": "Japan's government funds graduate study and research at Japanese universities for international applicants nominated through the Japanese embassy or consulate in their home country.",
+  "destination": {
+   "countries": [
+    "JP"
+   ],
+   "label": "Japan"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "JP"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters",
+    "phd"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "Japanese or English (depends on program)",
+   "summary": "You must be a national of a country with diplomatic relations with Japan, born on or after April 2, 1992 (in principle), and qualified to enter a Japanese master's or doctoral course.",
+   "exclusions": "Japanese nationals are not eligible. Dual nationals can apply only if they give up Japanese nationality by the time they arrive."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend",
+    "travel"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Pays university entrance exam, matriculation and tuition fees, a monthly allowance of 143,000-145,000 yen, and round-trip economy airfare. Grantees pay airport taxes, domestic travel and travel insurance themselves.",
+   "amountText": "143,000-145,000 JPY per month depending on course, plus tuition waiver and round-trip economy airfare",
+   "amount": null,
+   "currency": "JPY"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "varies",
+   "deadlineNote": "For the 2027 intake, applications opened around mid-April 2026 at each Japanese embassy/consulate, and each mission set its own deadline. That cycle has now closed. The 2028 call is expected around April 2027, but no date has been announced.",
+   "cycle": "2027 (closed); annual",
+   "duration": "The standard length of the degree course (non-regular research students: until March 2029), with up to 6 months of preparatory Japanese language study possible",
+   "method": "Apply to the Japanese embassy or consulate in your country of nationality. It runs the first screening, and MEXT runs the second screening and university placement."
+  },
+  "links": {
+   "official": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+    "quote": "DO NOT send any application documents directly to MEXT"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Applicants, in principle, must have been born on or after April 2, 1992."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Applicants must have the nationality of a country that has diplomatic relations with Japan."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Those who are enrolled in a master's course, a doctoral course, or a professional graduate course at a graduate school"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Fees for the entrance examination, matriculation, and tuition at universities are waivered."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "The deadline for submission of application documents varies according to each Japanese diplomatic mission."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+    "quote": "Around mid-Apr. 2026 Call for applications opens at each Japanese diplomatic mission"
+   }
+  }
+ },
+ "notes": "The evidence comes from the official JASSO/Study in Japan page and the MEXT 2027 Research Students guidelines PDF it links to. This listing covers only the Research Students (graduate) track of Embassy Recommendation; MEXT also runs separate undergraduate, college of technology, specialized training college, teacher training and Japanese studies tracks. The 2027 cycle has closed: the call opened around mid-April 2026, first screening ran May-July 2026, and results come in Jan-Mar 2027. Marked 'recurring', not 'fully-funded': the guidelines say grantees pay domestic travel, airport taxes and travel insurance, and housing is not covered. Monthly amounts: 143,000 yen (preparatory/non-regular), 144,000 yen (master's), 145,000 yen (doctoral), plus a 2,000-3,000 yen regional supplement in some areas; amounts may change each fiscal year.",
+ "applied": "2026-12-07"
+}

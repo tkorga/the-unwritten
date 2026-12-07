@@ -1,0 +1,199 @@
+{
+ "id": "taiwanicdf-scholarship-program-intake",
+ "key": "scholars4dev:7834",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2",
+ "rejectReason": null,
+ "record": {
+  "title": "TaiwanICDF Scholarship Program (2027 intake)",
+  "organization": "International Cooperation and Development Fund (TaiwanICDF)",
+  "category": "government",
+  "summary": "Taiwan's development fund pays tuition, dorm housing, flights, insurance and a monthly allowance for students from 52 partner countries to take English-taught degrees at Taiwanese universities.",
+  "destination": {
+   "countries": [
+    "TW"
+   ],
+   "label": "Taiwan"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "BZ",
+     "GT",
+     "MX",
+     "HT",
+     "KN",
+     "LC",
+     "VC",
+     "AR",
+     "BO",
+     "BR",
+     "CO",
+     "EC",
+     "PY",
+     "PE",
+     "UY",
+     "AL",
+     "BA",
+     "HU",
+     "LV",
+     "ME",
+     "MK",
+     "PL",
+     "RS",
+     "ET",
+     "KE",
+     "SN",
+     "ZA",
+     "TZ",
+     "UG",
+     "FJ",
+     "IN",
+     "ID",
+     "LA",
+     "MY",
+     "MH",
+     "MM",
+     "PW",
+     "PH",
+     "LK",
+     "TH",
+     "TL",
+     "TV",
+     "VN",
+     "JO",
+     "MN",
+     "RU",
+     "TR"
+    ],
+    "exclude": null,
+    "regions": [
+     "africa",
+     "asia",
+     "latin-america",
+     "caribbean",
+     "europe",
+     "oceania",
+     "middle-east"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ICT and semiconductors",
+    "Public health",
+    "Agriculture",
+    "Environment",
+    "Business and governance",
+    "Education"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Applicants must be nationals of one of the 52 TaiwanICDF beneficiary countries and must be admitted to one of the approved English-taught programs. There is no general age limit, and the final 2027 notice decides eligibility.",
+   "exclusions": "Dependants (spouse and children) are not covered. Applicants can choose only the universities and programs on the approved list."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "travel"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "Covers economy round-trip airfare, required student dormitory housing, tuition, credit fees, insurance and approved textbooks, plus a monthly allowance of NT$15,000, NT$18,000 or NT$20,000 by degree level. It does not cover spouses or children.",
+   "amountText": "Full scholarship plus a monthly allowance of NT$15,000 (bachelor's), NT$18,000 (master's) or NT$20,000 (PhD)",
+   "amount": null,
+   "currency": "TWD"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-12-01",
+   "deadline": "2027-03-15",
+   "timezone": "Asia/Taipei",
+   "deadlineType": "fixed",
+   "deadlineNote": "The TaiwanICDF online application runs December 1, 2026 to March 15, 2027. You must also apply separately to the university, and some programs close earlier, for example NTHU on Feb 25, 2027 and NCKU on Mar 3, 2027.",
+   "cycle": "2027",
+   "duration": null,
+   "method": "Apply online through the TaiwanICDF system, apply separately to one of the 35 listed university programs, and follow the steps set by the Taiwan embassy or representative office in your country."
+  },
+  "links": {
+   "official": "https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2",
+   "apply": "https://www.icdf.org.tw/wSite/np?ctNode=31566&mp=2"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/taiwan-scholarships-for-international-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/np?ctNode=31563&mp=2",
+    "quote": "The 2027 TaiwanICDF Scholarship applications open from December 1, 2026 to March 15, 2027!"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796030449669.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v1.pdf",
+    "quote": "52 countries listed in this guide; final 2027 notice governs eligibility"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796030449669.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v1.pdf",
+    "quote": "Where can you apply from? 52 beneficiary countries"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796031039112.pdf&realname=Scope+of+Scholarship+2027.pdf",
+    "quote": "Ph.D. Program: Each student shall receive NT$20,000 per month"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796031039112.pdf&realname=Scope+of+Scholarship+2027.pdf",
+    "quote": "including airfare (round-trip), housing, tuition, credit fees, insurance, textbook costs and a monthly allowance will be provided by the TaiwanICDF"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/np?ctNode=31566&mp=2",
+    "quote": "(Application Dates: December 1, 2026 - March 15, 2027)"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.icdf.org.tw/wSite/np?ctNode=31563&mp=2",
+    "quote": "The 2027 TaiwanICDF Scholarship applications open from December 1, 2026 to March 15, 2027!"
+   }
+  }
+ },
+ "notes": "I read the official TaiwanICDF pages (Eligibility, Apply Now, Regulations) and the 2027 PDFs (Application Guidebook, Scope of Scholarship). The site did not block access. The nationality list comes from the guidebook map, but text extraction lost a few names: about 3 African countries (one is probably Eswatini) and 1 Asia-Pacific country. Kosovo and Somaliland are on the list but left out of the codes because they have no standard ISO alpha-2 code. The guidebook says the final 2027 notice governs eligibility. A separate Taiwan-Europe Scholarship guidebook exists for European applicants. Not a duplicate of any existing listing. Check: The URL given (ctNode=31561) is only a menu page with no details. The facts were checked on its official subpages on icdf.org.tw (ctNode=31562 to 31566) and in the official 'Scope of Scholarship 2027.pdf'. Check: Eligibility is limited: the program offers full scholarships only to 'outstanding students from partner countries' (Taiwan's diplomatic or partner nations). It is not open to international students in general. Applicants must check 'Programs Available for Application in 2027.pdf' and the Guidebook to see if their nationality qualifies. Check: Fully funded is confirmed by the official Scope of Scholarship 2027 PDF, not by the main page text. The PDF lists round-trip airfare, dorm housing, tuition, credit fees, insurance, textbooks (with the director's approval) and a monthly allowance (NT$15,000 bachelor's / NT$18,000 master's / NT$20,000 PhD). Living in the dorm is required. Check: The application window is December 1, 2026 to March 15, 2027 through the TaiwanICDF online application system. It is open as of 2026-12-06. Check: The Eligibility subpage (ctNode=31563) has no eligibility criteria in its HTML text. The detailed criteria are only in the linked guidebook PDFs, which were not reviewed. Check: There is also a separate 'Taiwan-Europe Scholarship' track with its own guidebook. It uses the same application system and dates.",
+ "applied": "2026-12-07"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "daad-development-related-postgraduate-courses-epos",
+ "key": "editorial:daad-epos",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+ "rejectReason": null,
+ "record": {
+  "title": "DAAD Development-Related Postgraduate Courses (EPOS)",
+  "organization": "DAAD (German Academic Exchange Service)",
+  "category": "government",
+  "summary": "German DAAD funding for experienced professionals from developing countries to complete selected development-focused master's programmes at German universities, with a monthly stipend, insurance and travel support.",
+  "destination": {
+   "countries": [
+    "DE"
+   ],
+   "label": "Germany"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "developing"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "development economics",
+    "engineering",
+    "environment and natural resources",
+    "agriculture and forestry",
+    "public health",
+    "urban planning",
+    "development cooperation",
+    "education management"
+   ],
+   "academic": null,
+   "language": "English (most courses); some German-taught",
+   "summary": "Graduates from DAAD-listed developing or newly industrialised countries with a relevant bachelor's degree (upper third), at least two years of related professional experience, and degrees normally no older than six years.",
+   "exclusions": "Applicants resident in Germany for more than 15 months at the application deadline cannot be considered."
+  },
+  "funding": {
+   "classes": [
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "Monthly DAAD stipend (EUR 992 for master's students), health/accident/liability insurance payments, and a travel allowance; rent subsidy and family allowance possible in some cases. Tuition coverage not stated.",
+   "amountText": "EUR 992 per month for graduates (EUR 1,400/month for doctoral candidates from Feb 2026), plus insurance, travel allowance, and in some cases rent subsidy and family allowance",
+   "amount": 992,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "varies",
+   "deadlineNote": "Deadline depends on the chosen course; apply directly to the course (up to three, ranked). DAAD's 2027/2028 deadline list (Stand 06/2026) refers each course to its own website.",
+   "cycle": "2027/2028 intake",
+   "duration": "12 to 42 months depending on study programme",
+   "method": "Apply directly to the chosen EPOS course(s); course selection committees nominate candidates, who then submit a full application via the DAAD Portal."
+  },
+  "links": {
+   "official": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+   "apply": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_epos_deadlines.pdf"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+    "quote": "Development-Related Postgraduate Courses (EPOS)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+    "quote": "far above average results (upper third) and at least two years of related professional experience after the first degree (bachelor)"
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+    "quote": "List of all Postgraduate courses with application deadlines 2027/2028"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+    "quote": "monthly payments of 992 euros for graduates or 1,300 euros (1,400 euros beginning with February 2026) for doctoral candidates"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "I read the official DAAD database entry (detail=50076777) and the DAAD 2027/2028 deadline list PDF (Stand 06/2026, about 24 courses). That PDF gives \"see website of the course\" for every deadline, so I could not confirm a single deadline or status. An aggregator-style search summary mentioned Bochum's MA Development Management with a 30 Sept 2027 EPOS deadline (biennial, next intake 2028). I did not verify that on the university's own page. Eligible countries come from a separate DAAD PDF that I did not read, so nationalities are still pending; Ethiopia is likely on the list but that is not confirmed. A PhD is possible only \"in exceptional cases\". The page does not say whether tuition is covered. The discovery URL was the generic database landing page, so I replaced it with the programme's detail URL.",
+ "applied": "2026-12-07"
+}

@@ -1,17 +1,17 @@
-# Scholarship pipeline report, 2026-12-06
+# Scholarship pipeline report, 2026-12-07
 
 ## Published data
 
-- published: 119
-- verified (any field): 53
-- international eligibility verified: 53
-- open: 19
-- opening soon: 3
-- recurring, next cycle unannounced: 17
-- closed: 0
+- published: 140
+- verified (any field): 74
+- international eligibility verified: 74
+- open: 30
+- opening soon: 4
+- recurring, next cycle unannounced: 22
+- closed: 2
 - archived: 0
-- status unknown: 80
-- fully funded (verified): 25
+- status unknown: 82
+- fully funded (verified): 33
 - re-verification due: 0
 - broken or blocked links: 0
 
@@ -20,6 +20,7 @@
 | Source | Access | Last run | Found | New | Candidates kept | Last error |
 |---|---|---|---|---|---|---|
 | The Unwritten community Telegram channel | adapter | 2026-12-06 | 86 | 86 | 86 |  |
+| Editorial research (official awarding bodies) | manual | — | — | — | 0 |  |
 | Erasmus Mundus catalogue (EACEA) | adapter | 2026-12-06 | 198 | 198 | 198 |  |
 | Scholars4Dev | adapter | 2026-12-06 | 158 | 158 | 158 |  |
 | Opportunity Desk | adapter | 2026-12-06 | 109 | 109 | 109 |  |
@@ -35,7 +36,7 @@
 
 ## Review
 
-- In the review queue: 494
-- Possible duplicates in the queue: 11
+- In the review queue: 485
+- Possible duplicates in the queue: 19
 - Rejected so far: 4
 - Possible duplicate pairs among published records: 0

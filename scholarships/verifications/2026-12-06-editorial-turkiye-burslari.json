@@ -1,0 +1,137 @@
+{
+ "id": "turkiye-scholarships-turkiye-burslar",
+ "key": "editorial:turkiye-burslari",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.turkiyeburslari.gov.tr/",
+ "rejectReason": null,
+ "record": {
+  "title": "Türkiye Scholarships (Türkiye Bursları)",
+  "organization": "Republic of Türkiye (Türkiye Scholarships / YTB)",
+  "category": "government",
+  "summary": "Turkish government programme that places international students at Turkish universities from associate to PhD level, paying tuition, a monthly allowance, housing, flights, insurance and a Turkish language year.",
+  "destination": {
+   "countries": [
+    "TR"
+   ],
+   "label": "Türkiye"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "TR"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters",
+    "phd",
+    "postdoc"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "Turkish (1-year preparatory course provided); some programmes are taught in English",
+   "summary": "Open to citizens of all countries except Turkish citizens. Age limits: under 21 for associate/bachelor's, under 30 for master's, under 35 for PhD, under 50 for research. Minimum grades: 70% for associate/bachelor's, 75% for graduate study, 90% for medicine, dentistry and pharmacy.",
+   "exclusions": "Turkish citizens, people who have lost Turkish citizenship, and students already enrolled at a Turkish university at the level they are applying for."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "Covers tuition, a monthly stipend, accommodation, a one-time round-trip flight, health insurance and a one-year Turkish language course.",
+   "amountText": "Monthly stipend: 6,500 TL (undergraduate), 9,500 TL (master's), 13,000 TL (PhD)",
+   "amount": null,
+   "currency": "TRY"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "The official calendar lists the General Application window as January 10 – February 20, with no year printed. The Success Scholarship runs October–November, and the Research Scholarship has four quarterly periods.",
+   "cycle": "2027/28 intake (General Application, usually January–February)",
+   "duration": "Full length of the degree, plus a 1-year Turkish language course",
+   "method": "Online application on the official Türkiye Scholarships portal"
+  },
+  "links": {
+   "official": "https://www.turkiyeburslari.gov.tr/",
+   "apply": "https://www.turkiyeburslari.gov.tr/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.turkiyeburslari.gov.tr/",
+    "quote": "Türkiye Scholarships considers everything that international students will need during their academic studies."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+    "quote": "Citizens of all countries"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+    "quote": "Turkish citizens and individuals who have lost Turkish citizenship"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.turkiyeburslari.gov.tr/",
+    "quote": "Türkiye Scholarships are available for associate, bachelor's, master's, PhD and research degrees in a range of subjects."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "quote": "Monthly Stipend Undergraduate : 6.500 TL, Master's: 9.500 TL, PhD: 13.000 TL"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.turkiyeburslari.gov.tr/calendar",
+    "quote": "January 10 – February 20"
+   }
+  }
+ },
+ "notes": "Not a duplicate of any existing listing. The calendar page prints dates without years, so deadline is null and status is 'recurring'. The 2027 call has not been confirmed yet; the homepage still shows the '2026 Applications' announcement. The full-time programmes page lists tuition fee, stipend, accommodation, a once-off flight ticket, health insurance and a 1-year Turkish course. Stipend amounts may change each year. The postdoc level here stands for the Research Scholarship (researchers and academics under 50). Quotes come from the fetch tool's extraction of each page, so it is worth a quick manual spot-check before publishing. Check: No deadline was claimed, but the official Application Calendar (/calendar) lists a recurring general application period of January 10 to February 20. The last announcement found, 'Türkiye Scholarships 2026 Applications' (posted 12/29/2025), gives 10 January to 20 February 2026. Check: The claim 'not open now' is confirmed. As of 2026-12-06, the 2026 window closed on 20 Feb 2026. No 2027 application announcement has been posted yet. Based on the calendar, the next window probably opens around 10 Jan 2027, but the site does not confirm this. Check: Fully funded is confirmed on /whyturkiyescholarships. It covers tuition, a monthly stipend (6,500 TL bachelor's, 9,500 TL master's, 13,000 TL PhD), accommodation (dorm, or a housing allowance after year 1 for graduate students), health insurance, a one-time flight ticket, and a 1-year Turkish course. The stipends are in TL, so their real value depends on Turkish inflation. Check: International eligibility is confirmed on /scholarshipsprograms: 'Citizens of all countries' are eligible, except Turkish citizens and people who lost Turkish citizenship. There are age limits (bachelor's under 21, master's under 30, PhD under 35) and minimum grades (70% for undergraduate, 75% for graduate, 90% for medicine, dentistry and pharmacy). Check: The homepage alone does not support most of these claims. The evidence comes from subpages on the same official domain: /announcements/turkiye-scholarships-2026-applications-121, /calendar, /scholarshipsprograms and /whyturkiyescholarships.",
+ "applied": "2026-12-07"
+}

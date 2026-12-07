@@ -1,0 +1,130 @@
+{
+ "id": "chevening-scholarships",
+ "key": "editorial:chevening",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.chevening.org/scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Chevening Scholarships",
+  "organization": "Chevening (UK Foreign, Commonwealth & Development Office)",
+  "category": "government",
+  "summary": "The UK government's flagship award funds future leaders from eligible countries to complete a one-year master's at a UK university, covering fees, flights and a monthly allowance.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "GB"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": "Undergraduate degree qualifying for a UK master's; minimum two years' work experience after graduation",
+   "language": "English",
+   "summary": "Citizens of Chevening-eligible countries/territories with an undergraduate degree, at least two years' (2,800 hours) post-degree work experience, applications to three eligible UK master's courses, and a commitment to return home for two years after the award.",
+   "exclusions": "Holders of British or dual British citizenship are ineligible (exceptions for British Overseas Territory citizens and BN(O) holders applying from Hong Kong). No provision for dependants."
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "closed",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "UTC",
+   "deadlineType": "fixed",
+   "deadlineNote": "2027-28 cycle: applications opened August 2026 and closed October 2026 (11:00 UTC; exact day on each country page). Applicants must hold an unconditional UK university offer by 8 July 2027. Next cycle (2028-29) expected to open around August 2027.",
+   "cycle": "2027-28",
+   "duration": "One year (one-year master's degree)",
+   "method": "Online application via the applicant's country/territory page on chevening.org"
+  },
+  "links": {
+   "official": "https://www.chevening.org/scholarships/",
+   "apply": "https://www.chevening.org/scholarships/application-timeline/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chevening.org/scholarships/",
+    "quote": "one-year master's degrees in the UK"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "quote": "Have at least two years' work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+    "quote": "Be a citizen of a Chevening-eligible country or territory."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chevening.org/scholarships/",
+    "quote": "one-year master's degrees in the UK"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chevening.org/scholarship/ethiopia/",
+    "quote": "Applications for 2027-2028 Chevening Scholarships are now closed."
+   }
+  }
+ },
+ "notes": "Read the official Chevening pages: the scholarships page, eligibility, the application timeline, what the award covers, and the Ethiopia country page. The cover page lists tuition fees, a stipend for accommodation and living costs, economy travel and one visa. It does not mention the Immigration Health Surcharge or insurance, so insurance=null. The official timeline gives only 'October 2026' for closing and points to country pages for the exact day. Search results cite 6 October 2026, but that day was not seen on an official page, so deadline=null. The 2027-28 cycle is closed. Per third-party search results that were not checked against an official page, awards in Taiwan and Singapore may cover only tuition and a visa, and an MBA tuition cap of £22,000 may apply. Not a duplicate of any existing listing. Second check did not confirm \"fully funded\"; class removed. Check: Fully funded: the page says Chevening Scholarships are 'fully-funded' but never lists what that covers (tuition, living allowance, flights, or anything else). It does not explicitly support 'tuition AND living costs covered, with no other required costs', so this is marked false (unconfirmed). The breakdown would be on a linked page that was not checked here. Check: Applications not open now: the page gives no open/closed status, no cycle year, and no dates. It only links to a separate 'Application timeline' page. It neither confirms nor contradicts that applications are closed, so this is marked false (unconfirmed). Check: Deadline: no deadline was claimed, and the page lists none, so this is null. Check: International eligibility: the page says the scholarships are for 'outstanding emerging leaders from all over the world' to study in the UK. Eligibility is limited to participating countries (Standard, SIDS and ASEAN lists on separate pages), so not every nationality is eligible.",
+ "applied": "2026-12-07"
+}

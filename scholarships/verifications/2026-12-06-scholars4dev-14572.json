@@ -1,0 +1,145 @@
+{
+ "id": "ruth-first-scholarship-for-southern-africans-at-durham-university-28",
+ "key": "scholars4dev:14572",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+ "rejectReason": null,
+ "record": {
+  "title": "Ruth First Scholarship for Southern Africans at Durham University (2027-28)",
+  "organization": "Ruth First Educational Trust, Durham University",
+  "category": "named-scholarship",
+  "summary": "One scholarship each year lets a southern African citizen or resident take a one-year taught Master's at Durham, covering fees, board, a monthly allowance and travel.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "Durham University, United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "AO",
+     "BW",
+     "SZ",
+     "LS",
+     "MW",
+     "MZ",
+     "NA",
+     "ZA",
+     "ZM",
+     "ZW"
+    ],
+    "exclude": null,
+    "regions": [
+     "africa"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Citizens or residents of Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambique, Namibia, South Africa, Zambia or Zimbabwe applying to a one-year taught Master's at Durham.",
+   "exclusions": "MBA and two-year programmes such as the MSW are not eligible; no support for dependants."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "Full international tuition, full-board college accommodation, £530 monthly allowance, travel to and from southern Africa, visa fee and Immigration Health Surcharge.",
+   "amountText": "Full international tuition + full-board accommodation + £530/month allowance + travel, visa and IHS",
+   "amount": 530,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-03-01",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": null,
+   "cycle": "2027-28",
+   "duration": "One year (one-year taught Master's)",
+   "method": "Apply to Durham University first, then complete the online scholarship form and email a transcript and two references."
+  },
+  "links": {
+   "official": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "Deadline for applications: 1 March 2027"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "be a citizen of or resident in one of the following countries"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambique, Namibia, Republic of South Africa, Zambia, Zimbabwe"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "a one-year taught course in the academic year 2027-28 leading to the award of a Master's degree at Durham University"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "a tuition fee scholarship covering the full international fee for the programme chosen"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "Deadline for applications: 1 March 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "quote": "Deadline for applications: 1 March 2027"
+   }
+  }
+ },
+ "notes": "The official page, updated Nov 2026, covers the 2027-28 intake. Funding: the full international tuition fee, a £530/month allowance, full-board accommodation at St Chad's College (worth about £980/month), travel to Durham and the return journey within 6 months of finishing, the UK Student visa fee and the Immigration Health Surcharge. Nothing for dependants or for travel during the award. Not for the MBA or 2-year programmes such as the MSW. Applicants apply to the University first, then submit the scholarship form and email a transcript and 2 references. Usually one award per year. The page gives no explicit 'applications open' statement; status 'open' is based on the 1 March 2027 deadline. Check: The page does not say outright that applications are open. It covers the 2027-28 cycle, gives a future deadline of 1 March 2027 and tells applicants to complete the online University and Scholarship forms, which strongly implies the cycle is open. No opening date is stated. Check: Eligibility is limited to citizens or residents of 10 southern African countries (Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambique, Namibia, South Africa, Zambia, Zimbabwe). It is not open to all international students. Check: It covers one-year taught Master's programmes only. Check: Applicants must apply separately to the University for a place and to the Scholarship. Check: Support for dependants and travel during the scholarship period are not covered. Otherwise it covers the full international tuition fee, a £530 monthly allowance for 12 months, a settling-in payment, full-board accommodation at St Chad's College, travel to Durham and back, the visa fee and the Immigration Health Surcharge. No tuition deposit is required.",
+ "applied": "2026-12-07"
+}

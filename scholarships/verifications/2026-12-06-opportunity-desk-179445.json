@@ -1,0 +1,110 @@
+{
+ "id": "swedish-institute-scholarships-for-global-professionals-sisgp",
+ "key": "opportunity-desk:179445",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+ "rejectReason": null,
+ "record": {
+  "title": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+  "organization": "Swedish Institute (SI)",
+  "category": "government",
+  "summary": "Swedish government scholarship for professionals from selected countries to complete a master's degree in Sweden; details pending verification on the official site.",
+  "destination": {
+   "countries": [
+    "SE"
+   ],
+   "label": null
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/10/22/si-scholarship-for-global-professionals-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "Official si.se page returned HTTP 403 Forbidden on two fetch attempts; per rules, no circumvention attempted. Needs manual review of eligible country list, funding (tuition, living allowance, travel grant, insurance), and 2027/28 application dates on si.se. Not a duplicate of any existing listing. Level 'masters' is based on general knowledge of the programme, not verified."
+}

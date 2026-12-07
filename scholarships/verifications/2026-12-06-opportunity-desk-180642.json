@@ -1,0 +1,135 @@
+{
+ "id": "ghent-university-special-research-fund-bof-doctoral-scholarships-for-candidates",
+ "key": "opportunity-desk:180642",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ugent.be/en/research/funding/bof/dos",
+ "rejectReason": null,
+ "record": {
+  "title": "Ghent University Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South – Call 2027",
+  "organization": "Ghent University (Special Research Fund / BOF)",
+  "category": "university-aid",
+  "summary": "A sandwich PhD scheme in which Ghent University funds 24 months of doctoral research in Belgium for Global South nationals, with a home partner institution co-funding the remaining 24 months.",
+  "destination": {
+   "countries": [
+    "BE"
+   ],
+   "label": "Ghent, Belgium"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "developing"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Nationals of countries on Ghent's Global South list who are starting a (joint) PhD at Ghent University. They need a Ghent supervisor, a Global South partner supervisor, and the partner's written commitment to fund 24 months. At least 36 months of doctoral research must remain on 1 October 2027.",
+   "exclusions": "Exchange students are not eligible. Applicants without guaranteed co-funding from a Global South partner cannot apply. Each Ghent supervisor can put forward at most 2 candidates, who must be of different genders."
+  },
+  "funding": {
+   "classes": [
+    "stipend",
+    "research"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Ghent funds the 24 months spent in Ghent as a PhD scholarship (monthly amount not stated). The Ghent promoter receives a €310/month bench fee plus €8,000 for operational and travel costs. The partner institution must fund the other 24 months. Tuition and insurance are not mentioned.",
+   "amountText": "24-month PhD scholarship at Ghent (amount not stated on page); promoter receives €310/month bench fee and €8,000 budget for operational and part of travel costs",
+   "amount": null,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-02-09",
+   "timezone": "Europe/Brussels",
+   "deadlineType": "fixed",
+   "deadlineNote": "Exception requests due 15 January 2027; application deadline 9 February 2027; results published from 12 May 2027. First Ghent stay must begin between 1 October 2027 and 28 February 2028.",
+   "cycle": "Call 2027 (start 1 October 2027)",
+   "duration": "48 months total (24 months funded by Ghent University, 24 by the Global South partner)",
+   "method": "Email the English application form to BOFapplication@ugent.be, together with the Ghent supervisor's advice on the candidate and the ethics/biosafety advice."
+  },
+  "links": {
+   "official": "https://www.ugent.be/en/research/funding/bof/dos",
+   "apply": "https://www.ugent.be/en/research/funding/bof/dos"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "Special Research Fund - Doctoral Scholarships for Candidates from the Global South - call 2027"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "Candidates need to come from - and have the nationality of – one of the selected Global South countries"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "Candidates need to come from - and have the nationality of – one of the selected Global South countries"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "PhD scholarship at Ghent University (in total 24 months)"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "PhD scholarship at Ghent University (in total 24 months)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "Application deadline: 9 February 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ugent.be/en/research/funding/bof/dos",
+    "quote": "Application deadline: 9 February 2027"
+   }
+  }
+ },
+ "notes": "The eligible-country list is a separate PDF linked from the official page, so the ISO nationality codes were not enumerated. The page says co-funding is mandatory. The fellow's monthly stipend amount, tuition and insurance are not stated, so this is not classed as fully funded. The bench fee and travel budget go to the Ghent promoter. About 15 scholarships are awarded each year. Not a duplicate of any existing listing. Check: Fully funded is not supported. The page does not state that tuition or the living stipend are covered. Ghent funds 24 months of research in Ghent, and the promoter receives a bench fee of EUR 310 per month plus an EUR 8,000 travel budget. The Global South partner must co-fund a full-time local PhD scholarship or salary for 24 months. Check: Open status is inferred, not stated outright. The page shows the 'call 2027' with a future deadline of 9 Feb 2027, but it has no explicit 'open' label. Check: International eligibility is restricted. Candidates must come from, and hold the nationality of, one of the selected Global South countries. That country list is in a separate PDF, which was not checked. Applicants must be degree students aiming for a (joint) PhD at Ghent. Check: Exception requests are due by 15 Jan 2027, earlier than the main deadline of 9 Feb 2027. Results come out from 12 May 2027, and the fellowship starts 1 Oct 2027.",
+ "applied": "2026-12-07"
+}

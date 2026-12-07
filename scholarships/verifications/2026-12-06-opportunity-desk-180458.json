@@ -1,0 +1,148 @@
+{
+ "id": "anso-cas-twas-unesco-phd-scholarship-call",
+ "key": "opportunity-desk:180458",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship (2026/2027 call)",
+  "organization": "TWAS / UNESCO, Chinese Academy of Sciences (CAS) and ANSO",
+  "category": "fellowship",
+  "summary": "Funds up to four years of doctoral study in China at USTC or UCAS for young scientists from eligible developing countries, covering tuition, insurance, a monthly stipend and one flight.",
+  "destination": {
+   "countries": [
+    "CN"
+   ],
+   "label": "China (USTC / UCAS institutes)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "CN"
+    ],
+    "regions": [
+     "developing"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "Agricultural Sciences",
+    "Biology",
+    "Medical and Health Sciences",
+    "Chemical Sciences",
+    "Engineering Sciences",
+    "Astronomy, Space and Earth Sciences",
+    "Mathematical Sciences",
+    "Physics",
+    "Social and Economic Sciences"
+   ],
+   "academic": "Master's degree (MSc) required",
+   "language": "English or Chinese",
+   "summary": "Nationals of TWAS-listed developing countries in the South, not holding Chinese citizenship, born on or after 1 January 1992, with a master's degree and English or Chinese proficiency.",
+   "exclusions": "Chinese citizens are not eligible. Applicants already in China receive no travel subsidy."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "travel"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "CAS provides the tuition waiver, health insurance and a monthly stipend of 6,000 to 7,000 CNY. TWAS/UNESCO pays for one international trip to China.",
+   "amountText": "Stipend of 6,000 or 7,000 CNY per month (depending on qualification test) for up to 48 months, plus tuition waiver, health insurance, application fee waiver and one international trip to China",
+   "amount": 7000,
+   "currency": "CNY"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-11-17",
+   "deadline": "2027-02-28",
+   "timezone": "Asia/Shanghai",
+   "deadlineType": "fixed",
+   "deadlineNote": "Deadline is 28 February 2027, Beijing Time. Applications go through the USTC or UCAS admission portals.",
+   "cycle": "2026/2027",
+   "duration": "Up to 4 years (48 months)",
+   "method": "Online application via USTC (isa.ustc.edu.cn) or UCAS (is.ucas.ac.cn) admission portals"
+  },
+  "links": {
+   "official": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+   "apply": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/11/24/anso-cas-twas-unesco-phd-scholarship-2026-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "TWAS/UNESCO selects up to 40 PhD candidates from developing countries"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "For PhD program applicants: you should be born after 1st January 1992 (inclusive);"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "Eligible applicants must be nationals of eligible developing countries in the South"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "TWAS/UNESCO selects up to 40 PhD candidates from developing countries"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "6,000 or 7,000 CNY/month (depending on whether the awardee has passed the qualification test"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "28 February 2027 (Beijing Time)"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "quote": "OPENING DATE OF CALL: 17 November 2026"
+   }
+  }
+ },
+ "notes": "Read the official TWAS page directly. The call opened on 17 November 2026 and closes on 28 February 2027 (Beijing Time), so it is open now. Up to 40 PhD awards are available. The page lists both \"age limit 35\" and \"born after 1 Jan 1992 (inclusive)\". The eligible-country list is a separate TWAS page that was not fetched, so nationalitiesInclude is null. The page does not mention accommodation. The amount field is set to the higher monthly stipend (7,000 CNY). This is not a duplicate of any existing listing. Check: International eligibility is restricted: applicants must NOT hold Chinese citizenship and must be nationals of eligible developing countries in the Global South, so not every international student qualifies. Check: Other eligibility limits: must be born after 1 January 1992 and be proficient in English or Chinese. Check: Travel support (one trip from the home country to China) and the one-time visa are covered only for eligible awardees. Applicants already in China when they apply get no travel support. Check: The stipend is 6,000 or 7,000 CNY per month for up to 48 months, depending on passing the university qualification test. Check: The page shows no posted or updated date. 'Open' is based on the stated window: the call opened 17 Nov 2026 and closes 28 Feb 2027 (Beijing Time). Today, 2026-12-06, falls inside it. Check: The deadline is given in Beijing Time.",
+ "applied": "2026-12-07"
+}

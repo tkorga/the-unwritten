@@ -1,0 +1,143 @@
+{
+ "id": "bocconi-university-phd-fellowships-43rd-cycle",
+ "key": "scholars4dev:31328",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+ "rejectReason": null,
+ "record": {
+  "title": "Bocconi University PhD Fellowships (2027/28, 43rd cycle)",
+  "organization": "Università Bocconi",
+  "category": "university-aid",
+  "summary": "Bocconi in Milan funds top-ranked PhD admits from any country with a yearly €27,000 fellowship and a tuition exemption, across business, economics, law, social science, AI, mathematics and statistics.",
+  "destination": {
+   "countries": [
+    "IT"
+   ],
+   "label": "Milan, Italy"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "Business Administration and Management",
+    "Economics and Finance",
+    "Legal Studies",
+    "Social and Political Science",
+    "Computing Sciences and Artificial Intelligence",
+    "Mathematics and Applications",
+    "Statistics and Machine Learning"
+   ],
+   "academic": "Master's-level degree completed by 31 October 2027; proven B2 (CEFR) English or higher",
+   "language": "English",
+   "summary": "Candidates of any citizenship who have completed or are completing a master's-level degree (EQF 7 or equivalent) and have at least proven B2 English. Fellowships go to the top-ranked candidates.",
+   "exclusions": "Limited number of fellowships per program; some places are paying places or tuition waivers only"
+  },
+  "funding": {
+   "classes": [
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Fellowship holders receive €27,000/year and do not pay tuition. All PhD students also get a €1,650 annual research budget and a mobility allowance for stays abroad.",
+   "amountText": "€27,000 per year (gross) for the official program length, plus a tuition exemption",
+   "amount": 27000,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-11-03",
+   "deadline": "2027-01-18",
+   "timezone": "CET",
+   "deadlineType": "fixed",
+   "deadlineNote": "18 January 2027, 23:59 CET for most programs; 8 February 2027 for Statistics and Machine Learning and for Computing Sciences and AI. Applications opened 3 November 2026; final results by 15 March 2027.",
+   "cycle": "2027/28 (43rd cycle)",
+   "duration": "4 years (3 years for Legal Studies); some programs allow 6–12 month extensions",
+   "method": "Online application to the Bocconi PhD program; ranking-based award, with interviews for some programs"
+  },
+  "links": {
+   "official": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+   "apply": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "The places available for the academic year 2027-28 are as follows:"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "Applications can be submitted by candidates of any citizenship who:"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "Applications can be submitted by candidates of any citizenship who:"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "PhD students with fellowship are exempted from the payment of tuition fees."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "PhD students with fellowship are exempted from the payment of tuition fees."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "The deadline for submitting the application is 18 January 2027 at 23:59 CET"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "quote": "The deadline for submitting the application is 18 January 2027 at 23:59 CET"
+   }
+  }
+ },
+ "notes": "The €27,000/year amount came from a WebFetch summary of the official page, and was not captured as a verbatim quote. The tuition exemption is quoted verbatim. Fellowships for 2027/28: BAM 9+1 TEF, Economics and Finance 17, Legal Studies 8, SPS 6, CS-AI 8 TEF, Mathematics 4 TEF, Statistics and ML 6 TEF. Most programs close 18 Jan 2027; CS-AI and STAT-ML close 8 Feb 2027. Second check did not confirm \"fully funded\"; class removed. Check: Not fully funded under the claim's definition. The fellowship is EUR 27,000 gross per year and fellows don't pay tuition, but every PhD student must pay a EUR 190 regional tax each year. That is a required cost the page states. Check: Fellowships are not guaranteed to every admitted student. They go to the top-ranked candidates up to the number available. Students admitted without a fellowship or waiver pay tuition of EUR 15,000 per year in years 1-2 and EUR 5,000 per year after that. Check: The page gives no estimate of living costs. It only links to housing information, so it doesn't show that EUR 27,000 gross covers living costs. Check: The 2027-01-18 (23:59 CET) deadline applies to most programs only. Computing Sciences and AI and Statistics and Machine Learning close on 2027-02-08. Check: Fellowship length differs by program: 4 years for most, 3 years for Legal Studies. Check: Applications opened on 2026-11-03 and close on 2027-01-18, so they are open as of 2026-12-06.",
+ "applied": "2026-12-07"
+}

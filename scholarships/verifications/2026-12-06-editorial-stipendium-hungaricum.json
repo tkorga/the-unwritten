@@ -1,0 +1,134 @@
+{
+ "id": "stipendium-hungaricum-scholarship",
+ "key": "editorial:stipendium-hungaricum",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://stipendiumhungaricum.hu/",
+ "rejectReason": null,
+ "record": {
+  "title": "Stipendium Hungaricum Scholarship",
+  "organization": "Hungarian Government (Tempus Public Foundation)",
+  "category": "government",
+  "summary": "The Hungarian government waives tuition and gives a monthly allowance, housing support and insurance to students from partner countries studying at Hungarian universities.",
+  "destination": {
+   "countries": [
+    "HU"
+   ],
+   "label": "Hungary"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide",
+     "developing"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters",
+    "phd",
+    "exchange"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English or Hungarian",
+   "summary": "Open to citizens of countries or territories that have a bilateral education agreement with Hungary (over 100 Sending Partners). Applicants must be nominated by their home country's Sending Partner and can apply only for the study types and fields set out in that agreement.",
+   "exclusions": "Only citizens of countries with a valid education cooperation agreement with Hungary can apply."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "Tuition is fully waived, and students get a monthly stipend, a free dormitory place or a housing contribution, and medical insurance. The programme says these amounts only help with living costs, so students need their own funds as well.",
+   "amountText": "HUF 43,700/month stipend (bachelor's/master's); HUF 140,000–180,000/month (doctoral); free dormitory or HUF 40,000/month for housing; up to HUF 65,000/year supplementary insurance",
+   "amount": 43700,
+   "currency": "HUF"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "The 2027/28 round has not opened yet; the homepage says it \"will open soon\" and gives no dates. The 2026/27 deadline was 15 January 2026, and there is one deadline each year.",
+   "cycle": "2027/28",
+   "duration": "Full length of the degree programme",
+   "method": "Apply online through the Stipendium Hungaricum application system and to your home country's Sending Partner, which must nominate you."
+  },
+  "links": {
+   "official": "https://stipendiumhungaricum.hu/",
+   "apply": "https://stipendiumhungaricum.hu/apply/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://stipendiumhungaricum.hu/",
+    "quote": "Application for the 2027/28 academic year will open soon."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "It is based on bilateral education agreements between Hungary and the governments of the sending countries."
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "covering all higher education fields at all degree levels, including part-time and doctoral programmes"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "quote": "Tuition-free education – exemption from the payment of tuition fee"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://stipendiumhungaricum.hu/",
+    "quote": "Application for the 2027/28 academic year will open soon."
+   }
+  }
+ },
+ "notes": "Not marked fully-funded: the /about/ page says \"these provisions are only a contribution to the living expenses of the Scholarship Holders\". Eligible nationalities depend on bilateral agreements. The /partners/ page loaded its country list dynamically and showed no countries when fetched, so I could not check specific countries (such as ET, NG or KE). Levels: bachelor's, master's, one-tier master's, doctoral and non-degree/partial studies. Status is 'recurring' because the 2027/28 round is described as \"opening soon\" with no date. Stipend amounts are from the /about/ page (EUR conversions as of 13 October 2025). Not a duplicate of any existing listing.",
+ "applied": "2026-12-07"
+}

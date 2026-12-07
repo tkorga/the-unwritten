@@ -1,0 +1,160 @@
+{
+ "id": "radboud-scholarship-programme",
+ "key": "scholars4dev:6127",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+ "rejectReason": null,
+ "record": {
+  "title": "Radboud Scholarship Programme",
+  "organization": "Radboud University",
+  "category": "university-aid",
+  "summary": "Partial scholarship from Radboud University for non-EU/EEA students in English-taught Master's programmes. It lowers tuition to about €2,771 and pays for visa and insurance costs.",
+  "destination": {
+   "countries": [
+    "NL"
+   ],
+   "label": "Netherlands"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "AT",
+     "BE",
+     "BG",
+     "HR",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "FI",
+     "FR",
+     "DE",
+     "GR",
+     "HU",
+     "IE",
+     "IT",
+     "LV",
+     "LT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "RO",
+     "SK",
+     "SI",
+     "ES",
+     "SE",
+     "IS",
+     "LI",
+     "NO"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Requires a non-EU/EEA passport and a Bachelor's degree from outside the Netherlands, with no prior Dutch education. Applicants must meet the English requirement, be fully admitted to an English-taught Master's starting 1 September 2027, and study full-time.",
+   "exclusions": "EU/EEA nationals; holders of Dutch degrees or prior Dutch education; Erasmus Mundus and joint-degree programmes."
+  },
+  "funding": {
+   "classes": [
+    "partial-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": false,
+    "accommodation": false,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "Partial tuition waiver lowers the fee to about €2,771, plus visa, residence permit and insurance costs. Living costs are not covered.",
+   "amountText": "Tuition reduced to €2,771 (amount to be confirmed). Also covers visa, residence permit, health and liability insurance.",
+   "amount": null,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-01-31",
+   "timezone": "CET",
+   "deadlineType": "fixed",
+   "deadlineNote": "Submit the online application by 31 January 2027, 23:59 CET. The complete application, including documents and English proof, is due 14 February 2027. Decisions are expected before mid-April 2027.",
+   "cycle": "2027/28 (start 1 September 2027)",
+   "duration": "Nominal duration of the Master's programme. Year two requires passing all first-year courses.",
+   "method": "Apply for admission and the scholarship online. Two reference letters are needed, and faculties may add interviews."
+  },
+  "links": {
+   "official": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+   "apply": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/radboud-university-scholarships-for-international-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "Radboud Scholarship Programme"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "All non-EU/non-EEA countries"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "All non-EU/non-EEA countries"
+   }
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "reduce your tuition fee to €2,771.- (amount to be confirmed)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "quote": "31 January 2027 23:59 CET"
+   }
+  },
+  "status": {
+   "status": "conflict",
+   "evidence": null
+  }
+ },
+ "notes": "The discovery link pointed to the general application-procedure page; the official page is the scholarship page above. The 2027/28 cycle offers up to 32 awards across faculties and can be combined with the NL Scholarship. Living costs are explicitly not covered. covers.tuition is left null because the award reduces tuition but does not cover it in full. The page shows no explicit \"open\" wording; status 'open' is inferred from the 31 Jan 2027 deadline being after today. Levels marked pending because no exact quote for the Master's level was captured, though the page describes English-taught Master's programmes. Quotes were extracted by a fetch summarizer and should be spot-checked. Second check did not confirm applications are open. Check: The page backs the claim that this is not fully funded. The scholarship cuts tuition to EUR 2,771 (amount still to be confirmed) and covers visa, residence permit, health insurance and liability insurance. It says living and study costs are not covered, and applicants also pay a handling fee. Check: The page does not say whether applications are open or closed. It lists 2027/2028 deadlines that are still ahead, but it never says applications are open now, so I could not confirm that claim. Check: There are two deadlines. Applicants must submit their OSIRIS application by 31 January 2027, 23:59 CET, and the application must be complete by 14 February 2027, 23:59 CET. Decisions come before mid-April 2027. Check: Only some international students are eligible. Applicants need a non-EU/non-EEA passport, must not qualify for the EU/EEA fee, need a Bachelor's degree from outside the Netherlands with no prior Dutch education (exchange programmes excepted), and need full admission to an English-taught Master's starting 1 September 2027. Students from EU/EEA countries cannot apply.",
+ "applied": "2026-12-07"
+}

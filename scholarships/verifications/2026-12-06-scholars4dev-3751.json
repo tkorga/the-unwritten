@@ -1,0 +1,136 @@
+{
+ "id": "think-big-scholarships",
+ "key": "scholars4dev:3751",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Think Big Scholarships",
+  "organization": "University of Bristol",
+  "category": "university-aid",
+  "summary": "University of Bristol awards for overseas-fee students starting full-time, in-person undergraduate or one-year postgraduate study in September 2027, contributing toward tuition costs.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Must be classed as an overseas student for fee purposes and have applied to an eligible in-person UG course (up to four years) or one-year PGT/master's by research starting September 2027. Offer not required before applying.",
+   "exclusions": "Distance learning, online and part-time programmes are not eligible."
+  },
+  "funding": {
+   "classes": [
+    "partial-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Funding towards tuition fees; the official page does not state award amounts.",
+   "amountText": null,
+   "amount": null,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-03-19",
+   "timezone": "Europe/London",
+   "deadlineType": "fixed",
+   "deadlineNote": "19 March 2027 at 1 pm UK time; outcomes by end of May 2027.",
+   "cycle": "September 2027 entry",
+   "duration": null,
+   "method": "Online application form; the same form also considers applicants for GREAT Scholarships, the Siriwardena Memorial Scholarship and the Michael Wong Pakshong bursary."
+  },
+  "links": {
+   "official": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/international-postgraduate-scholarships-at-bristol-university/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "Think Big Scholarship applications for September 2027 entry are now open."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "classed as an overseas student for fee purposes"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "classed as an overseas student for fee purposes"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "any one-year postgraduate taught or master's by research programme delivered in person"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "funding towards tuition fees for international students"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "19 March 2027 at 1 pm UK time"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "quote": "Think Big Scholarship applications for September 2027 entry are now open."
+   }
+  }
+ },
+ "notes": "Official page read 2026-12-06. Award amounts are not printed on the page, so amount is null. It contributes toward tuition only, so it is listed as partial-tuition; the merit tag is inferred from the competitive scheme. The apply form URL contains 'thinkbig2026', which may be left over from an earlier cycle, so applyUrl is null. Not a duplicate of any existing listing. Check: Not fully funded: the page says the award is 'funding towards tuition fees'. It does not mention living costs and gives no award amount. Check: The deadline is 1pm UK time on Friday 19 March 2027, so applicants should note the cut-off time as well as the date. Check: Only students who count as 'overseas' for fee purposes and have applied to start an eligible course in September 2027 can apply. That means in-person undergraduate courses of up to 4 years, or 1-year taught master's or master's by research courses. Distance, online and part-time courses are not eligible. Check: These facts come from a summary of the page made by a smaller model, not from reading the full page text.",
+ "applied": "2026-12-07"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "commonwealth-master-s-scholarships",
+ "key": "editorial:csc-uk-masters",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Commonwealth Master's Scholarships",
+  "organization": "Commonwealth Scholarship Commission in the UK (CSC)",
+  "category": "government",
+  "summary": "UK government-funded awards that pay fees, flights and a monthly allowance for citizens of eligible lower-income Commonwealth countries to complete a one-year taught Master's in Britain.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "BD",
+     "BZ",
+     "BW",
+     "DM",
+     "SZ",
+     "FJ",
+     "GA",
+     "GM",
+     "GH",
+     "GD",
+     "GY",
+     "IN",
+     "JM",
+     "KE",
+     "KI",
+     "LS",
+     "MW",
+     "MY",
+     "MV",
+     "MU",
+     "MS",
+     "MZ",
+     "NA",
+     "NR",
+     "NG",
+     "PK",
+     "PG",
+     "RW",
+     "SH",
+     "LC",
+     "VC",
+     "WS",
+     "SL",
+     "SB",
+     "ZA",
+     "LK",
+     "TZ",
+     "TG",
+     "TO",
+     "TV",
+     "UG",
+     "VU",
+     "ZM"
+    ],
+    "exclude": null,
+    "regions": [
+     "commonwealth",
+     "africa",
+     "asia",
+     "caribbean",
+     "oceania",
+     "developing"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": "First degree of at least upper second-class (2:1) honours, or a lower second-class degree plus a relevant postgraduate qualification, by September 2027.",
+   "language": "English",
+   "summary": "Citizens or refugees of 43 eligible Commonwealth countries (or British Protected Persons) who are permanently resident in an eligible country, hold at least a 2:1 first degree (or a 2:2 plus a relevant postgraduate qualification), and will start a one-year taught Master's in the UK in Sept/Oct 2027.",
+   "exclusions": "MBA degrees are not funded. Only one-year taught Master's programmes are eligible."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "travel"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Covers full tuition, an approved return airfare, a monthly stipend of £1,712 (£2,000 in London), and a study travel grant. Child allowances are available to widowed, divorced or single-parent scholars.",
+   "amountText": "Full tuition, return airfare, study travel grant, and a stipend of £1,712/month (£2,000/month at London universities)",
+   "amount": 1712,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "closed",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "Europe/London",
+   "deadlineType": "varies",
+   "deadlineNote": "The CSC application deadline for 2027/28 was 16:00 BST on Tuesday 20 October (no year printed). Applicants apply through national nominating agencies or selected NGOs, each with its own deadline.",
+   "cycle": "2027/28",
+   "duration": "One year (full-time taught Master's)",
+   "method": "Apply through a national nominating agency or a selected NGO/charitable nominator, then through the CSC online system. Direct applications to the CSC are not accepted."
+  },
+  "links": {
+   "official": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "apply": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "quote": "The CSC funds one-year taught Master's programmes only and does not fund MBA degrees."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "quote": "Be a citizen of or have been granted refugee status by an eligible Commonwealth country, or be a British Protected Person."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "quote": "Be a citizen of or have been granted refugee status by an eligible Commonwealth country, or be a British Protected Person."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "quote": "The CSC funds one-year taught Master's programmes only and does not fund MBA degrees."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "quote": "Scholars are not liable to pay for any part of the tuition fee."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "quote": "Applications for Commonwealth Master's Scholarships for the 2027/28 academic year are now closed."
+   }
+  }
+ },
+ "notes": "The 2027/28 cycle is closed. The CSC deadline was printed as \"16:00 BST on Tuesday 20 October\" with no year, so the deadline field is null. Nominators put candidates forward to the CSC by December 2026. The page lists 43 eligible countries, and Ethiopia is not one of them. The stipend is £2,000/month at London universities. No existing listing matches this scholarship. Check: Eligibility is narrow: only citizens, refugees or permanent residents of about 43 listed low and middle income Commonwealth countries (for example India, Nigeria, Kenya, Pakistan, Bangladesh, Ghana) can apply, plus British Protected Persons. International students from other countries, including the US, are not eligible. Check: Candidates cannot apply to the CSC directly. They must be nominated by a national nominating agency or a partner NGO, and each of these sets its own earlier deadline. Check: Applications for 2027/28 are closed. The CSC deadline was 20 October 2026, and nominators must submit to the CSC by December 2026. Check: The page counts as fully funded: it covers full tuition, a monthly stipend of £1,712 (£2,000 in London), return airfare and a study travel grant. But allowances for family members are limited and the page says they will need extra money. It also says nothing about visa costs. Check: Applicants also need at least a 2:1 first degree, or a 2:2 plus a relevant postgraduate qualification, and must show they could not afford to study in the UK without the scholarship.",
+ "applied": "2026-12-07"
+}

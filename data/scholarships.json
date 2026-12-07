@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them. Schema 2: see docs/data-schema.md.",
  "items": [
   {
@@ -845,6 +845,163 @@
    }
   },
   {
+   "id": "anso-cas-twas-unesco-phd-scholarship-call",
+   "slug": "anso-cas-twas-unesco-phd-scholarship-call",
+   "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship (2026/2027 call)",
+   "organization": "TWAS / UNESCO, Chinese Academy of Sciences (CAS) and ANSO",
+   "category": "fellowship",
+   "summary": "Funds up to four years of doctoral study in China at USTC or UCAS for young scientists from eligible developing countries, covering tuition, insurance, a monthly stipend and one flight.",
+   "destination": {
+    "countries": [
+     "CN"
+    ],
+    "label": "China (USTC / UCAS institutes)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "CN"
+     ],
+     "regions": [
+      "developing"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": [
+     "Agricultural Sciences",
+     "Biology",
+     "Medical and Health Sciences",
+     "Chemical Sciences",
+     "Engineering Sciences",
+     "Astronomy, Space and Earth Sciences",
+     "Mathematical Sciences",
+     "Physics",
+     "Social and Economic Sciences"
+    ],
+    "academic": "Master's degree (MSc) required",
+    "language": "English or Chinese",
+    "financialNeed": null,
+    "summary": "Nationals of TWAS-listed developing countries in the South, not holding Chinese citizenship, born on or after 1 January 1992, with a master's degree and English or Chinese proficiency.",
+    "exclusions": "Chinese citizens are not eligible. Applicants already in China receive no travel subsidy."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "stipend",
+     "travel"
+    ],
+    "amount": 7000,
+    "currency": "CNY",
+    "amountText": "Stipend of 6,000 or 7,000 CNY per month (depending on qualification test) for up to 48 months, plus tuition waiver, health insurance, application fee waiver and one international trip to China",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "CAS provides the tuition waiver, health insurance and a monthly stipend of 6,000 to 7,000 CNY. TWAS/UNESCO pays for one international trip to China."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-11-17",
+    "deadline": "2027-02-28",
+    "timezone": "Asia/Shanghai",
+    "deadlineType": "fixed",
+    "deadlineNote": "Deadline is 28 February 2027, Beijing Time. Applications go through the USTC or UCAS admission portals.",
+    "cycle": "2026/2027",
+    "duration": "Up to 4 years (48 months)",
+    "requirements": null,
+    "method": "Online application via USTC (isa.ustc.edu.cn) or UCAS (is.ucas.ac.cn) admission portals",
+    "fee": null
+   },
+   "links": {
+    "official": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+    "apply": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/11/24/anso-cas-twas-unesco-phd-scholarship-2026-2027/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "TWAS/UNESCO selects up to 40 PhD candidates from developing countries"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "For PhD program applicants: you should be born after 1st January 1992 (inclusive);"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "Eligible applicants must be nationals of eligible developing countries in the South"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "TWAS/UNESCO selects up to 40 PhD candidates from developing countries"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "6,000 or 7,000 CNY/month (depending on whether the awardee has passed the qualification test"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "28 February 2027 (Beijing Time)"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+       "quote": "OPENING DATE OF CALL: 17 November 2026"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "aspire-leaders",
    "slug": "aspire-leaders",
    "title": "Aspire Leaders Program",
@@ -1517,6 +1674,154 @@
    }
   },
   {
+   "id": "beit-trust-postgraduate-scholarships",
+   "slug": "beit-trust-postgraduate-scholarships",
+   "title": "Beit Trust Postgraduate Scholarships 2027/28",
+   "organization": "Beit Trust",
+   "category": "foundation",
+   "summary": "The Beit Trust funds Master's study at partner universities in the UK and South Africa for nationals of Zambia, Zimbabwe and Malawi, covering tuition, living costs and flights.",
+   "destination": {
+    "countries": [
+     "GB",
+     "ZA"
+    ],
+    "label": "United Kingdom and South Africa (partner universities)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": [
+      "ZM",
+      "ZW",
+      "MW"
+     ],
+     "exclude": null,
+     "regions": [
+      "africa"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": null,
+    "financialNeed": null,
+    "summary": "Nationals of Zambia, Zimbabwe or Malawi, and permanent residents who live in or will return to those countries. Funds Master's study only; PhDs only in exceptional cases.",
+    "exclusions": "No undergraduate study. Spouses and dependents are not supported. St Andrews places are for Computer Science only, and Strathclyde places are for Engineering only."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": null,
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": null
+    },
+    "summary": "Full tuition and academic fees paid to the university, a living allowance, UK visa and health surcharge costs, arrival, laptop and departure allowances, and economy flights. Spouses and dependents are not supported."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-12-01",
+    "deadline": "2027-02-12",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Applications opened 1 December 2026 and close 12 February 2027. UK courses start September 2027 and South African courses start January 2028.",
+    "cycle": "2027/28",
+    "duration": "One-year taught MSc in the UK; two-year taught MSc or four-year MMed in South Africa",
+    "requirements": null,
+    "method": "Online application form (Typeform) linked from the Beit Trust site",
+    "fee": null
+   },
+   "links": {
+    "official": "https://beittrust.org.uk/scholarships/",
+    "apply": "https://scholarships255225.typeform.com/to/xJ92j2jh"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/12/03/beit-trust-postgraduate-scholarships-2027-2028/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "Click here to apply for a Beit Trust Scholarship"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "By Act of Parliament, the Beit Trust supports only applicants who:"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "Are nationals of Zambia, Zimbabwe, or Malawi."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "our postgraduate focus is on Master's programmes."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "Full tuition and academic fees, paid directly to the university."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "Close: 12 February 2027. No applications can be processed after this date."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://beittrust.org.uk/scholarships/",
+       "quote": "Our scholarship application window opened on 1 December 2026 and will close on 12 February 2027."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "berea",
    "slug": "berea",
    "title": "Tuition Promise Scholarship",
@@ -1655,6 +1960,158 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "Telegram claim confirmed and actually understated: internationals get tuition plus housing, food and fees covered. Very competitive (~40 international admits/yr). Year of the Nov 30 deadline not printed; assumed current cycle."
+   }
+  },
+  {
+   "id": "bocconi-university-phd-fellowships-43rd-cycle",
+   "slug": "bocconi-university-phd-fellowships-43rd-cycle",
+   "title": "Bocconi University PhD Fellowships (2027/28, 43rd cycle)",
+   "organization": "Università Bocconi",
+   "category": "university-aid",
+   "summary": "Bocconi in Milan funds top-ranked PhD admits from any country with a yearly €27,000 fellowship and a tuition exemption, across business, economics, law, social science, AI, mathematics and statistics.",
+   "destination": {
+    "countries": [
+     "IT"
+    ],
+    "label": "Milan, Italy"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": [
+     "Business Administration and Management",
+     "Economics and Finance",
+     "Legal Studies",
+     "Social and Political Science",
+     "Computing Sciences and Artificial Intelligence",
+     "Mathematics and Applications",
+     "Statistics and Machine Learning"
+    ],
+    "academic": "Master's-level degree completed by 31 October 2027; proven B2 (CEFR) English or higher",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Candidates of any citizenship who have completed or are completing a master's-level degree (EQF 7 or equivalent) and have at least proven B2 English. Fellowships go to the top-ranked candidates.",
+    "exclusions": "Limited number of fellowships per program; some places are paying places or tuition waivers only"
+   },
+   "funding": {
+    "classes": [
+     "stipend",
+     "merit"
+    ],
+    "amount": 27000,
+    "currency": "EUR",
+    "amountText": "€27,000 per year (gross) for the official program length, plus a tuition exemption",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Fellowship holders receive €27,000/year and do not pay tuition. All PhD students also get a €1,650 annual research budget and a mobility allowance for stays abroad."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-11-03",
+    "deadline": "2027-01-18",
+    "timezone": "CET",
+    "deadlineType": "fixed",
+    "deadlineNote": "18 January 2027, 23:59 CET for most programs; 8 February 2027 for Statistics and Machine Learning and for Computing Sciences and AI. Applications opened 3 November 2026; final results by 15 March 2027.",
+    "cycle": "2027/28 (43rd cycle)",
+    "duration": "4 years (3 years for Legal Studies); some programs allow 6–12 month extensions",
+    "requirements": null,
+    "method": "Online application to the Bocconi PhD program; ranking-based award, with interviews for some programs",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "apply": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "The places available for the academic year 2027-28 are as follows:"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "Applications can be submitted by candidates of any citizenship who:"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "Applications can be submitted by candidates of any citizenship who:"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "PhD students with fellowship are exempted from the payment of tuition fees."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "PhD students with fellowship are exempted from the payment of tuition fees."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "The deadline for submitting the application is 18 January 2027 at 23:59 CET"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+       "quote": "The deadline for submitting the application is 18 January 2027 at 23:59 CET"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -2532,6 +2989,145 @@
    }
   },
   {
+   "id": "chevening-scholarships",
+   "slug": "chevening-scholarships",
+   "title": "Chevening Scholarships",
+   "organization": "Chevening (UK Foreign, Commonwealth & Development Office)",
+   "category": "government",
+   "summary": "The UK government's flagship award funds future leaders from eligible countries to complete a one-year master's at a UK university, covering fees, flights and a monthly allowance.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "GB"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": "Undergraduate degree qualifying for a UK master's; minimum two years' work experience after graduation",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Citizens of Chevening-eligible countries/territories with an undergraduate degree, at least two years' (2,800 hours) post-degree work experience, applications to three eligible UK master's courses, and a commitment to return home for two years after the award.",
+    "exclusions": "Holders of British or dual British citizenship are ineligible (exceptions for British Overseas Territory citizens and BN(O) holders applying from Hong Kong). No provision for dependants."
+   },
+   "funding": {
+    "classes": [
+     "unverified"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": null,
+    "covers": {
+     "tuition": null,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": null
+   },
+   "application": {
+    "status": "closed",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": "UTC",
+    "deadlineType": "fixed",
+    "deadlineNote": "2027-28 cycle: applications opened August 2026 and closed October 2026 (11:00 UTC; exact day on each country page). Applicants must hold an unconditional UK university offer by 8 July 2027. Next cycle (2028-29) expected to open around August 2027.",
+    "cycle": "2027-28",
+    "duration": "One year (one-year master's degree)",
+    "requirements": null,
+    "method": "Online application via the applicant's country/territory page on chevening.org",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.chevening.org/scholarships/",
+    "apply": "https://www.chevening.org/scholarships/application-timeline/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chevening.org/scholarships/",
+       "quote": "one-year master's degrees in the UK"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+       "quote": "Have at least two years' work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chevening.org/scholarships/who-can-apply/eligibility/",
+       "quote": "Be a citizen of a Chevening-eligible country or territory."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chevening.org/scholarships/",
+       "quote": "one-year master's degrees in the UK"
+      }
+     },
+     "funding": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chevening.org/scholarship/ethiopia/",
+       "quote": "Applications for 2027-2028 Chevening Scholarships are now closed."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "clark-presidential",
    "slug": "clark-presidential",
    "title": "Presidential Scholarship",
@@ -3262,6 +3858,386 @@
    }
   },
   {
+   "id": "commonwealth-master-s-scholarships",
+   "slug": "commonwealth-master-s-scholarships",
+   "title": "Commonwealth Master's Scholarships",
+   "organization": "Commonwealth Scholarship Commission in the UK (CSC)",
+   "category": "government",
+   "summary": "UK government-funded awards that pay fees, flights and a monthly allowance for citizens of eligible lower-income Commonwealth countries to complete a one-year taught Master's in Britain.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": [
+      "BD",
+      "BZ",
+      "BW",
+      "DM",
+      "SZ",
+      "FJ",
+      "GA",
+      "GM",
+      "GH",
+      "GD",
+      "GY",
+      "IN",
+      "JM",
+      "KE",
+      "KI",
+      "LS",
+      "MW",
+      "MY",
+      "MV",
+      "MU",
+      "MS",
+      "MZ",
+      "NA",
+      "NR",
+      "NG",
+      "PK",
+      "PG",
+      "RW",
+      "SH",
+      "LC",
+      "VC",
+      "WS",
+      "SL",
+      "SB",
+      "ZA",
+      "LK",
+      "TZ",
+      "TG",
+      "TO",
+      "TV",
+      "UG",
+      "VU",
+      "ZM"
+     ],
+     "exclude": null,
+     "regions": [
+      "commonwealth",
+      "africa",
+      "asia",
+      "caribbean",
+      "oceania",
+      "developing"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": "First degree of at least upper second-class (2:1) honours, or a lower second-class degree plus a relevant postgraduate qualification, by September 2027.",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Citizens or refugees of 43 eligible Commonwealth countries (or British Protected Persons) who are permanently resident in an eligible country, hold at least a 2:1 first degree (or a 2:2 plus a relevant postgraduate qualification), and will start a one-year taught Master's in the UK in Sept/Oct 2027.",
+    "exclusions": "MBA degrees are not funded. Only one-year taught Master's programmes are eligible."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "stipend",
+     "travel"
+    ],
+    "amount": 1712,
+    "currency": "GBP",
+    "amountText": "Full tuition, return airfare, study travel grant, and a stipend of £1,712/month (£2,000/month at London universities)",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": null
+    },
+    "summary": "Covers full tuition, an approved return airfare, a monthly stipend of £1,712 (£2,000 in London), and a study travel grant. Child allowances are available to widowed, divorced or single-parent scholars."
+   },
+   "application": {
+    "status": "closed",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": "Europe/London",
+    "deadlineType": "varies",
+    "deadlineNote": "The CSC application deadline for 2027/28 was 16:00 BST on Tuesday 20 October (no year printed). Applicants apply through national nominating agencies or selected NGOs, each with its own deadline.",
+    "cycle": "2027/28",
+    "duration": "One year (full-time taught Master's)",
+    "requirements": null,
+    "method": "Apply through a national nominating agency or a selected NGO/charitable nominator, then through the CSC online system. Direct applications to the CSC are not accepted.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "apply": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+       "quote": "The CSC funds one-year taught Master's programmes only and does not fund MBA degrees."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+       "quote": "Be a citizen of or have been granted refugee status by an eligible Commonwealth country, or be a British Protected Person."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+       "quote": "Be a citizen of or have been granted refugee status by an eligible Commonwealth country, or be a British Protected Person."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+       "quote": "The CSC funds one-year taught Master's programmes only and does not fund MBA degrees."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+       "quote": "Scholars are not liable to pay for any part of the tuition fee."
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+       "quote": "Applications for Commonwealth Master's Scholarships for the 2027/28 academic year are now closed."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "commonwealth-shared-scholarships",
+   "slug": "commonwealth-shared-scholarships",
+   "title": "Commonwealth Shared Scholarships 2027/28",
+   "organization": "Commonwealth Scholarship Commission in the UK (CSC) with UK universities",
+   "category": "government",
+   "summary": "Jointly funded by the UK Commission and partner universities, this award pays for a one-year UK master's for students with financial need from 43 lower-income Commonwealth countries.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": [
+      "BD",
+      "BZ",
+      "BW",
+      "DM",
+      "SZ",
+      "FJ",
+      "GA",
+      "GH",
+      "GD",
+      "GY",
+      "IN",
+      "JM",
+      "KE",
+      "KI",
+      "LS",
+      "MW",
+      "MY",
+      "MV",
+      "MU",
+      "MS",
+      "MZ",
+      "NA",
+      "NR",
+      "NG",
+      "PK",
+      "PG",
+      "RW",
+      "SH",
+      "LC",
+      "VC",
+      "WS",
+      "SL",
+      "SB",
+      "ZA",
+      "LK",
+      "TZ",
+      "GM",
+      "TG",
+      "TO",
+      "TV",
+      "UG",
+      "VU",
+      "ZM"
+     ],
+     "exclude": null,
+     "regions": [
+      "commonwealth",
+      "developing"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "You must be a citizen of one of 43 eligible Commonwealth countries, or have refugee status there, and be permanently resident there. You need a 2:1 first degree by September 2027, or a 2:2 plus a relevant postgraduate qualification. You must be unable to afford UK study without the scholarship and have spent no more than one academic year studying or working in a high-income country.",
+    "exclusions": "Master's courses only, so undergraduate and PhD study are not eligible. Applicants who have spent more than one academic year studying or working in a high-income country cannot apply."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "need-based"
+    ],
+    "amount": 1712,
+    "currency": "GBP",
+    "amountText": "Full tuition fees, return airfare, and a monthly stipend of £1,712 (£2,000 at universities in the London area), plus thesis and study travel grants",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": null
+    },
+    "summary": "Covers full tuition fees, an approved return airfare, and a monthly stipend of £1,712 (£2,000 in the London area). It also includes a thesis grant, a study travel grant, a TB test contribution and child allowances for eligible single parents."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-11-10",
+    "deadline": "2026-12-08",
+    "timezone": "GMT",
+    "deadlineType": "fixed",
+    "deadlineNote": "Closes 16:00 GMT on Tuesday 8 December 2026. Applicants must also apply separately to the university for admission. Universities nominate candidates to the CSC in March 2027.",
+    "cycle": "2027/28",
+    "duration": "Normally 12 months (one-year taught master's)",
+    "requirements": null,
+    "method": "Apply to a participating UK university for admission and through the CSC online application system. Universities then nominate candidates to the CSC.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "apply": "https://portal.csccentralonline.org.uk/application"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/11/11/commonwealth-shared-scholarship-programme-2027-2028/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "Applications for Commonwealth Shared Scholarships for the 2027/28 academic year are now open."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "Citizenship of, or refugee status in, an eligible Commonwealth country, and permanent residence there."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "Master's courses only."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "£1,712 per month, or £2,000 per month at London-area universities"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "16:00 GMT on Tuesday 8 December 2026"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+       "quote": "Applications for Commonwealth Shared Scholarships for the 2027/28 academic year are now open."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "connecticut-college-aid",
    "slug": "connecticut-college-aid",
    "title": "Financial aid for international students",
@@ -3513,6 +4489,160 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "Confirmed. Admission by audition only (very selective). Living-cost aid is need-based and separate (CSS Profile)."
+   }
+  },
+  {
+   "id": "daad-development-related-postgraduate-courses-epos",
+   "slug": "daad-development-related-postgraduate-courses-epos",
+   "title": "DAAD Development-Related Postgraduate Courses (EPOS)",
+   "organization": "DAAD (German Academic Exchange Service)",
+   "category": "government",
+   "summary": "German DAAD funding for experienced professionals from developing countries to complete selected development-focused master's programmes at German universities, with a monthly stipend, insurance and travel support.",
+   "destination": {
+    "countries": [
+     "DE"
+    ],
+    "label": "Germany"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "developing"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "development economics",
+     "engineering",
+     "environment and natural resources",
+     "agriculture and forestry",
+     "public health",
+     "urban planning",
+     "development cooperation",
+     "education management"
+    ],
+    "academic": null,
+    "language": "English (most courses); some German-taught",
+    "financialNeed": null,
+    "summary": "Graduates from DAAD-listed developing or newly industrialised countries with a relevant bachelor's degree (upper third), at least two years of related professional experience, and degrees normally no older than six years.",
+    "exclusions": "Applicants resident in Germany for more than 15 months at the application deadline cannot be considered."
+   },
+   "funding": {
+    "classes": [
+     "stipend",
+     "merit"
+    ],
+    "amount": 992,
+    "currency": "EUR",
+    "amountText": "EUR 992 per month for graduates (EUR 1,400/month for doctoral candidates from Feb 2026), plus insurance, travel allowance, and in some cases rent subsidy and family allowance",
+    "covers": {
+     "tuition": null,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "Monthly DAAD stipend (EUR 992 for master's students), health/accident/liability insurance payments, and a travel allowance; rent subsidy and family allowance possible in some cases. Tuition coverage not stated."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "varies",
+    "deadlineNote": "Deadline depends on the chosen course; apply directly to the course (up to three, ranked). DAAD's 2027/2028 deadline list (Stand 06/2026) refers each course to its own website.",
+    "cycle": "2027/2028 intake",
+    "duration": "12 to 42 months depending on study programme",
+    "requirements": null,
+    "method": "Apply directly to the chosen EPOS course(s); course selection committees nominate candidates, who then submit a full application via the DAAD Portal.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+    "apply": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_epos_deadlines.pdf"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     },
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/daad-research-grants-for-doctoral-candidates-and-young-academics-and-scientists-2/",
+      "seen": "2026-12-06"
+     },
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/drd-scholarships-for-sub-saharan-africans/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+       "quote": "Development-Related Postgraduate Courses (EPOS)"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+       "quote": "far above average results (upper third) and at least two years of related professional experience after the first degree (bachelor)"
+      }
+     },
+     "nationalities": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+       "quote": "List of all Postgraduate courses with application deadlines 2027/2028"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+       "quote": "monthly payments of 992 euros for graduates or 1,300 euros (1,400 euros beginning with February 2026) for doctoral candidates"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -6462,6 +7592,293 @@
    }
   },
   {
+   "id": "ghent-university-special-research-fund-bof-doctoral-scholarships-for-candidates",
+   "slug": "ghent-university-special-research-fund-bof-doctoral-scholarships-for-candidates",
+   "title": "Ghent University Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South – Call 2027",
+   "organization": "Ghent University (Special Research Fund / BOF)",
+   "category": "university-aid",
+   "summary": "A sandwich PhD scheme in which Ghent University funds 24 months of doctoral research in Belgium for Global South nationals, with a home partner institution co-funding the remaining 24 months.",
+   "destination": {
+    "countries": [
+     "BE"
+    ],
+    "label": "Ghent, Belgium"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "developing"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Nationals of countries on Ghent's Global South list who are starting a (joint) PhD at Ghent University. They need a Ghent supervisor, a Global South partner supervisor, and the partner's written commitment to fund 24 months. At least 36 months of doctoral research must remain on 1 October 2027.",
+    "exclusions": "Exchange students are not eligible. Applicants without guaranteed co-funding from a Global South partner cannot apply. Each Ghent supervisor can put forward at most 2 candidates, who must be of different genders."
+   },
+   "funding": {
+    "classes": [
+     "stipend",
+     "research"
+    ],
+    "amount": null,
+    "currency": "EUR",
+    "amountText": "24-month PhD scholarship at Ghent (amount not stated on page); promoter receives €310/month bench fee and €8,000 budget for operational and part of travel costs",
+    "covers": {
+     "tuition": null,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Ghent funds the 24 months spent in Ghent as a PhD scholarship (monthly amount not stated). The Ghent promoter receives a €310/month bench fee plus €8,000 for operational and travel costs. The partner institution must fund the other 24 months. Tuition and insurance are not mentioned."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-02-09",
+    "timezone": "Europe/Brussels",
+    "deadlineType": "fixed",
+    "deadlineNote": "Exception requests due 15 January 2027; application deadline 9 February 2027; results published from 12 May 2027. First Ghent stay must begin between 1 October 2027 and 28 February 2028.",
+    "cycle": "Call 2027 (start 1 October 2027)",
+    "duration": "48 months total (24 months funded by Ghent University, 24 by the Global South partner)",
+    "requirements": null,
+    "method": "Email the English application form to BOFapplication@ugent.be, together with the Ghent supervisor's advice on the candidate and the ethics/biosafety advice.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.ugent.be/en/research/funding/bof/dos",
+    "apply": "https://www.ugent.be/en/research/funding/bof/dos"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "Special Research Fund - Doctoral Scholarships for Candidates from the Global South - call 2027"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "Candidates need to come from - and have the nationality of – one of the selected Global South countries"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "Candidates need to come from - and have the nationality of – one of the selected Global South countries"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "PhD scholarship at Ghent University (in total 24 months)"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "PhD scholarship at Ghent University (in total 24 months)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "Application deadline: 9 February 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ugent.be/en/research/funding/bof/dos",
+       "quote": "Application deadline: 9 February 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "global-korea-scholarship-gks-for-graduate-degrees",
+   "slug": "global-korea-scholarship-gks-for-graduate-degrees",
+   "title": "Global Korea Scholarship (GKS) for Graduate Degrees",
+   "organization": "National Institute for International Education (NIIED), Government of the Republic of Korea",
+   "category": "government",
+   "summary": "Korean government award that brings non-Korean students to South Korean universities for master's or doctoral study, paying airfare, language training, tuition and a monthly allowance.",
+   "destination": {
+    "countries": [
+     "KR"
+    ],
+    "label": "South Korea"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "KR"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters",
+     "phd"
+    ],
+    "fields": null,
+    "academic": "Minimum GPA of 80% from the most recent academic programme",
+    "language": "Korean or English (Korean language training provided)",
+    "financialNeed": null,
+    "summary": "Applicant and both parents must hold non-Korean citizenship; under 40; must hold a bachelor's degree (master's for doctoral applicants) with a GPA of at least 80% from the most recent programme.",
+    "exclusions": "Korean citizens and applicants with a Korean-citizen parent (there is a separate Overseas Korean track); applicants aged 40 or older."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded"
+    ],
+    "amount": null,
+    "currency": "KRW",
+    "amountText": null,
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": null
+    },
+    "summary": "Airfare, Korean language training fees, tuition and monthly allowances. Exact amounts are set in each year's guidelines and are not on the overview page."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "unknown",
+    "deadlineNote": "Official schedule gives no year: NIIED announcement in February, applications through an embassy or university February–March, review April–June, final results in June. The 2027 GKS-G call has not been posted yet.",
+    "cycle": "2027 intake (call expected February 2027)",
+    "duration": "Master's 2 years, doctoral 3 years, plus Korean language training (generally 1 year) where it applies",
+    "requirements": null,
+    "method": "Apply through the Korean embassy in your country or directly through a participating Korean university, as set out in the annual NIIED guidelines.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "apply": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+       "quote": "Graduate Degrees (Master's and Doctoral Degrees)"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+       "quote": "Nationality: The applicant and both parents must hold non-Korean citizenship."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+       "quote": "The applicant and both parents must hold non-Korean citizenship."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+       "quote": "Graduate Degrees (Master's and Doctoral Degrees)"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+       "quote": "Airfare, Korean language training fees, tuition, and monthly allowances."
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+       "quote": "Application Period : February - March"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "grinnell-college-aid",
    "slug": "grinnell-college-aid",
    "title": "Financial aid for international students",
@@ -7485,6 +8902,303 @@
    }
   },
   {
+   "id": "japanese-government-mext-scholarship-embassy-recommendation-research-students",
+   "slug": "japanese-government-mext-scholarship-embassy-recommendation-research-students",
+   "title": "Japanese Government (MEXT) Scholarship, Embassy Recommendation (Research Students)",
+   "organization": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+   "category": "government",
+   "summary": "Japan's government funds graduate study and research at Japanese universities for international applicants nominated through the Japanese embassy or consulate in their home country.",
+   "destination": {
+    "countries": [
+     "JP"
+    ],
+    "label": "Japan"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "JP"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters",
+     "phd"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "Japanese or English (depends on program)",
+    "financialNeed": null,
+    "summary": "You must be a national of a country with diplomatic relations with Japan, born on or after April 2, 1992 (in principle), and qualified to enter a Japanese master's or doctoral course.",
+    "exclusions": "Japanese nationals are not eligible. Dual nationals can apply only if they give up Japanese nationality by the time they arrive."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "travel"
+    ],
+    "amount": null,
+    "currency": "JPY",
+    "amountText": "143,000-145,000 JPY per month depending on course, plus tuition waiver and round-trip economy airfare",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": null
+    },
+    "summary": "Pays university entrance exam, matriculation and tuition fees, a monthly allowance of 143,000-145,000 yen, and round-trip economy airfare. Grantees pay airport taxes, domestic travel and travel insurance themselves."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "varies",
+    "deadlineNote": "For the 2027 intake, applications opened around mid-April 2026 at each Japanese embassy/consulate, and each mission set its own deadline. That cycle has now closed. The 2028 call is expected around April 2027, but no date has been announced.",
+    "cycle": "2027 (closed); annual",
+    "duration": "The standard length of the degree course (non-regular research students: until March 2029), with up to 6 months of preparatory Japanese language study possible",
+    "requirements": null,
+    "method": "Apply to the Japanese embassy or consulate in your country of nationality. It runs the first screening, and MEXT runs the second screening and university placement.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+       "quote": "DO NOT send any application documents directly to MEXT"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+       "quote": "Applicants, in principle, must have been born on or after April 2, 1992."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+       "quote": "Applicants must have the nationality of a country that has diplomatic relations with Japan."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+       "quote": "Those who are enrolled in a master's course, a doctoral course, or a professional graduate course at a graduate school"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+       "quote": "Fees for the entrance examination, matriculation, and tuition at universities are waivered."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+       "quote": "The deadline for submission of application documents varies according to each Japanese diplomatic mission."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+       "quote": "Around mid-Apr. 2026 Call for applications opens at each Japanese diplomatic mission"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "joint-japan-world-bank-graduate-scholarship-program-jj-wbgsp",
+   "slug": "joint-japan-world-bank-graduate-scholarship-program-jj-wbgsp",
+   "title": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
+   "organization": "World Bank (funded by the Government of Japan)",
+   "category": "named-scholarship",
+   "summary": "Japan-funded World Bank award paying tuition, living allowance, flights and insurance for experienced development professionals from eligible developing countries taking a participating master's programme abroad.",
+   "destination": {
+    "countries": [],
+    "label": "44 participating master's programmes at 24 universities in the U.S., Europe, Africa, Oceania and Japan"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "developing"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "development economics",
+     "economic policy management",
+     "tax policy",
+     "infrastructure management",
+     "development-related fields"
+    ],
+    "academic": null,
+    "language": null,
+    "financialNeed": null,
+    "summary": "Nationals of World Bank member developing countries listed in Annex 1, with no dual citizenship of a developed country. Applicants need a bachelor's degree earned at least three years before the deadline, current full-time paid development-related work, and at least 3 years of such work in the past 6 years. They must also hold an unconditional offer from a participating master's programme outside their country of citizenship and residence. Japanese nationals apply through a separate track. World Bank Group staff and their close relatives are not eligible.",
+    "exclusions": "Does not cover visa application costs, residence permit fees, family members' expenses, extra courses or language training, extra travel during studies, research, field trips or internships, or equipment such as computers."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "travel"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": "Tuition, basic medical insurance, monthly subsistence allowance (varies by host country), economy round-trip airfare plus US$600 travel allowance per trip",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": true,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "Covers tuition, basic medical insurance through the university, a monthly subsistence allowance for living costs including accommodation, food and books, economy airfare at the start and end of the programme, and a US$600 travel allowance per trip. Funding lasts for the programme or two years, whichever is shorter."
+   },
+   "application": {
+    "status": "opening-soon",
+    "recurring": true,
+    "opens": "2027-01-18",
+    "deadline": "2027-02-26",
+    "timezone": "America/New_York",
+    "deadlineType": "fixed",
+    "deadlineNote": "There are two windows for developing-country nationals in 2027. Window 1 runs from January 18 to February 26, 2027. Window 2 runs from March 29 to May 21, 2027, closing at 12:00 noon EST. Which window applies depends on the participating programme. The separate Japanese-nationals window has dates of its own.",
+    "cycle": "2027",
+    "duration": "Length of the graduate programme or two years, whichever is less",
+    "requirements": null,
+    "method": "Get an unconditional admission to a JJ/WBGSP participating master's programme first. The participating programme then sends the link to the online application to shortlisted applicants. Applicants submit one online application with two professional recommendations.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+    "apply": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.worldbank.org/en/programs/scholarships",
+       "quote": "On an annual basis, the Government of Japan solely funds the JJ/WBGSP."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://thedocs.worldbank.org/en/doc/fb18adc82a2cc6746503a520fe18a3f9-0050052026/original/2027-Application-Guidelines-for-DevelopingCountryNationals-W1.pdf",
+       "quote": "Hold a bachelor's degree (or equivalent university degree) earned at least three years before the date of the application deadline."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://thedocs.worldbank.org/en/doc/fb18adc82a2cc6746503a520fe18a3f9-0050052026/original/2027-Application-Guidelines-for-DevelopingCountryNationals-W1.pdf",
+       "quote": "Be a national of a World Bank member country listed in Annex 1 of these Guidelines."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+       "quote": "JJ/WBGSP offers scholarships for 44 Participating Master's Programs in 24 universities in the U.S., Europe, Africa, Oceania and Japan"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+       "quote": "A JJ/WBGSP scholarship provides tuition, a monthly living stipend, round-trip airfare, health insurance, and travel allowance."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+       "quote": "Application Window #1 from January 18 to February 26, 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+       "quote": "Dates of the 2027 application windows for developing country nationals have been announced."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "kalamazoo-college-aid",
    "slug": "kalamazoo-college-aid",
    "title": "Financial aid for international students",
@@ -8009,6 +9723,296 @@
    }
   },
   {
+   "id": "kth-scholarship",
+   "slug": "kth-scholarship",
+   "title": "KTH Scholarship",
+   "organization": "KTH Royal Institute of Technology",
+   "category": "university-aid",
+   "summary": "KTH waives the full tuition fee for a small share of tuition-paying master's applicants who list a KTH programme first; it does not cover living costs.",
+   "destination": {
+    "countries": [
+     "SE"
+    ],
+    "label": "Sweden"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants must pay tuition fees, which generally means citizens of countries outside the EU, EEA and Switzerland. They must rank a KTH master's programme as their first choice and pay the application fee.",
+    "exclusions": "Programmes ranked second to fourth do not qualify. Joint Erasmus+ and EIT programmes and Computer Simulations for Science and Engineering are excluded. Living costs are not covered."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "SEK",
+    "amountText": "Full tuition fee for a one- or two-year master's programme",
+    "covers": {
+     "tuition": true,
+     "stipend": false,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Covers the full tuition fee for the first and second year. Living costs are not included."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-12-01",
+    "deadline": "2027-01-15",
+    "timezone": "Europe/Stockholm",
+    "deadlineType": "fixed",
+    "deadlineNote": "Scholarship application window: 1 December 2026 to 15 January 2027. Supporting documents are due to universityadmissions.se by 1 February (year not printed). Results are announced 1 April 2027.",
+    "cycle": "2027/28 intake",
+    "duration": "1–2 years (length of the master's programme)",
+    "requirements": null,
+    "method": "Apply to a KTH master's programme through universityadmissions.se, then submit the scholarship form on the KTH page while the window is open.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "apply": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+       "quote": "The KTH Scholarship covers the tuition fee at KTH for the first and the second year"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+       "quote": "you must be a fee-paying student and have applied for a master's programme at KTH as your first priority"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/application-and-tuition-fees-for-master-s-studies-1.65817",
+       "quote": "If you are not a citizen of EU, EEA or Switzerland, you usually have to pay application and tuition fees"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+       "quote": "covers the full tuition fee of a one or two year master's programme"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+       "quote": "The scholarship does not include living costs."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+       "quote": "15 January 2027: Application closes"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+       "quote": "1 December 2026: Application opens"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "ku-leuven-global-minds-doctoral-scholarships",
+   "slug": "ku-leuven-global-minds-doctoral-scholarships",
+   "title": "KU Leuven Global Minds Doctoral Scholarships",
+   "organization": "KU Leuven",
+   "category": "university-aid",
+   "summary": "KU Leuven funds sandwich-model PhD stays in Belgium for university-affiliated scholars from selected Global South countries, covering stipend, tuition waiver, travel and insurance while in Leuven.",
+   "destination": {
+    "countries": [
+     "BE"
+    ],
+    "label": "Belgium (KU Leuven)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "developing"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": null,
+    "academic": "Most recent Master's awarded no more than ten years ago, with High Distinction or higher.",
+    "language": null,
+    "financialNeed": null,
+    "summary": "Nationals and residents of 29 listed Global South countries, formally affiliated with a home-country university that guarantees a funded full-time position; Master's within the last ten years with High Distinction or higher; EU citizens and long-term EU residence holders excluded.",
+    "exclusions": "EU citizens and holders of a long-term EU residence permit are not selected."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "travel",
+     "research"
+    ],
+    "amount": 2400,
+    "currency": "EUR",
+    "amountText": "Minimum EUR 2,400/month stipend while in Belgium (doctoral track); EUR 1,900/month for predoctoral track",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "While in Belgium: stipend of at least EUR 2,400/month, tuition waived, 4 return economy tickets, health and accident insurance; home institution funds at least 50% of the research period."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-02-04",
+    "timezone": "GMT",
+    "deadlineType": "fixed",
+    "deadlineNote": "Scholarship application due 4 February 2027, 5:00 PM GMT. Admission to a KU Leuven doctoral programme must be started first (suggested by November 2026, at least 2.5 months before the deadline). Results June 2027; programme starts 1 October 2027.",
+    "cycle": "2027-28",
+    "duration": "4-year sandwich PhD, up to 24 months in Belgium",
+    "requirements": null,
+    "method": "Admission to a KU Leuven doctoral programme first, then online scholarship application form",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.kuleuven.be/english/international/development-cooperation/funding-possibilities/research-possibilities/phdcalls",
+    "apply": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/application"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/global-minds-doctoral-scholarships-programme-ku-leuven/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/global/global-development/research-possibilities",
+       "quote": "Scholars from 29 selected countries in the Global South"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/general-conditions",
+       "quote": "The candidate must be formally affiliated with a university in the home country."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/general-conditions",
+       "quote": "The applicant must be a national and resident of one of the countries included in this list."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/english/international/development-cooperation/funding-possibilities/research-possibilities/phdcalls",
+       "quote": "4 years of PhD research in a 'sandwich' system"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/included",
+       "quote": "100% of the net salary of a research assistant, minimum € 2,400/month"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/global/global-development/research-possibilities/phdcalls/timeframe",
+       "quote": "4 February 2027, 5:00PM GMT"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/global/global-development/research-possibilities",
+       "quote": "The call is open."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "lafayette-college-aid",
    "slug": "lafayette-college-aid",
    "title": "Financial aid for international students",
@@ -8125,6 +10129,151 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "loughborough-ferguson-trust-african-scholarship",
+   "slug": "loughborough-ferguson-trust-african-scholarship",
+   "title": "Loughborough-Ferguson Trust African Scholarship",
+   "organization": "Loughborough University (Ferguson Trust)",
+   "category": "university-aid",
+   "summary": "Loughborough University award for high-achieving postgraduate taught students living in Africa, paying one year of course fees plus living expenses for September 2027 entry.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom (Loughborough and London campuses)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "africa"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": "Normally a first-class honours degree; must hold a Loughborough PGT offer",
+    "language": null,
+    "financialNeed": null,
+    "summary": "International fee-status applicants permanently living in Africa, holding an offer (conditional or unconditional) for a Loughborough postgraduate taught course; normally a first-class honours degree and commitment to return home after study.",
+    "exclusions": "Replaces any departmental or university scholarship; cannot be combined with another University award."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "GBP",
+    "amountText": "100% tuition for one year plus living expenses",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "100% of course fees for one year plus living expenses; applicants must show they can secure funds for the remainder of the costs. Cannot be combined with other University awards."
+   },
+   "application": {
+    "status": "open",
+    "recurring": null,
+    "opens": null,
+    "deadline": "2027-05-03",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Outcomes expected by 1 July (year not printed).",
+    "cycle": "September 2027 entry",
+    "duration": "One year",
+    "requirements": null,
+    "method": "Application form on the official page; must already hold a Loughborough offer.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "apply": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/loughborough-university-graduate-school-development-trust-africa-scholarships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "To be considered for this scholarship, please complete the application form below."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "Currently be domiciled (permanently living) in Africa."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "Currently be domiciled (permanently living) in Africa."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "will cover 100% of the course fees for your postgraduate taught course for one year"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "will cover 100% of the course fees for your postgraduate taught course for one year ... It will also cover living expenses."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "The deadline to apply is 3 May 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+       "quote": "The deadline to apply is 3 May 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -11170,6 +13319,175 @@
    }
   },
   {
+   "id": "radboud-scholarship-programme",
+   "slug": "radboud-scholarship-programme",
+   "title": "Radboud Scholarship Programme",
+   "organization": "Radboud University",
+   "category": "university-aid",
+   "summary": "Partial scholarship from Radboud University for non-EU/EEA students in English-taught Master's programmes. It lowers tuition to about €2,771 and pays for visa and insurance costs.",
+   "destination": {
+    "countries": [
+     "NL"
+    ],
+    "label": "Netherlands"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "AT",
+      "BE",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "FR",
+      "DE",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "LV",
+      "LT",
+      "LU",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SK",
+      "SI",
+      "ES",
+      "SE",
+      "IS",
+      "LI",
+      "NO"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Requires a non-EU/EEA passport and a Bachelor's degree from outside the Netherlands, with no prior Dutch education. Applicants must meet the English requirement, be fully admitted to an English-taught Master's starting 1 September 2027, and study full-time.",
+    "exclusions": "EU/EEA nationals; holders of Dutch degrees or prior Dutch education; Erasmus Mundus and joint-degree programmes."
+   },
+   "funding": {
+    "classes": [
+     "partial-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "EUR",
+    "amountText": "Tuition reduced to €2,771 (amount to be confirmed). Also covers visa, residence permit, health and liability insurance.",
+    "covers": {
+     "tuition": null,
+     "stipend": false,
+     "accommodation": false,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "Partial tuition waiver lowers the fee to about €2,771, plus visa, residence permit and insurance costs. Living costs are not covered."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-01-31",
+    "timezone": "CET",
+    "deadlineType": "fixed",
+    "deadlineNote": "Submit the online application by 31 January 2027, 23:59 CET. The complete application, including documents and English proof, is due 14 February 2027. Decisions are expected before mid-April 2027.",
+    "cycle": "2027/28 (start 1 September 2027)",
+    "duration": "Nominal duration of the Master's programme. Year two requires passing all first-year courses.",
+    "requirements": null,
+    "method": "Apply for admission and the scholarship online. Two reference letters are needed, and faculties may add interviews.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "apply": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/radboud-university-scholarships-for-international-students/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+       "quote": "Radboud Scholarship Programme"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+       "quote": "All non-EU/non-EEA countries"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+       "quote": "All non-EU/non-EEA countries"
+      }
+     },
+     "levels": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+       "quote": "reduce your tuition fee to €2,771.- (amount to be confirmed)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+       "quote": "31 January 2027 23:59 CET"
+      }
+     },
+     "status": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "reed-intl",
    "slug": "reed-intl",
    "title": "Need-based financial aid for international students",
@@ -11699,6 +14017,160 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "Hint URL (educationusa.state.gov) returned 403. Nominations by counselors/teachers/CBO officials only; all first-year applicants also reviewed. Financial aid docs due Mar 15."
+   }
+  },
+  {
+   "id": "ruth-first-scholarship-for-southern-africans-at-durham-university-28",
+   "slug": "ruth-first-scholarship-for-southern-africans-at-durham-university-28",
+   "title": "Ruth First Scholarship for Southern Africans at Durham University (2027-28)",
+   "organization": "Ruth First Educational Trust, Durham University",
+   "category": "named-scholarship",
+   "summary": "One scholarship each year lets a southern African citizen or resident take a one-year taught Master's at Durham, covering fees, board, a monthly allowance and travel.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "Durham University, United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": [
+      "AO",
+      "BW",
+      "SZ",
+      "LS",
+      "MW",
+      "MZ",
+      "NA",
+      "ZA",
+      "ZM",
+      "ZW"
+     ],
+     "exclude": null,
+     "regions": [
+      "africa"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Citizens or residents of Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambique, Namibia, South Africa, Zambia or Zimbabwe applying to a one-year taught Master's at Durham.",
+    "exclusions": "MBA and two-year programmes such as the MSW are not eligible; no support for dependants."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded"
+    ],
+    "amount": 530,
+    "currency": "GBP",
+    "amountText": "Full international tuition + full-board accommodation + £530/month allowance + travel, visa and IHS",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": true,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "Full international tuition, full-board college accommodation, £530 monthly allowance, travel to and from southern Africa, visa fee and Immigration Health Surcharge."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-03-01",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": null,
+    "cycle": "2027-28",
+    "duration": "One year (one-year taught Master's)",
+    "requirements": null,
+    "method": "Apply to Durham University first, then complete the online scholarship form and email a transcript and two references.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "Deadline for applications: 1 March 2027"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "be a citizen of or resident in one of the following countries"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambique, Namibia, Republic of South Africa, Zambia, Zimbabwe"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "a one-year taught course in the academic year 2027-28 leading to the award of a Master's degree at Durham University"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "a tuition fee scholarship covering the full international fee for the programme chosen"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "Deadline for applications: 1 March 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ruthfirsttrust.webspace.durham.ac.uk/how-to-apply/",
+       "quote": "Deadline for applications: 1 March 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -12977,6 +15449,149 @@
    }
   },
   {
+   "id": "stipendium-hungaricum-scholarship",
+   "slug": "stipendium-hungaricum-scholarship",
+   "title": "Stipendium Hungaricum Scholarship",
+   "organization": "Hungarian Government (Tempus Public Foundation)",
+   "category": "government",
+   "summary": "The Hungarian government waives tuition and gives a monthly allowance, housing support and insurance to students from partner countries studying at Hungarian universities.",
+   "destination": {
+    "countries": [
+     "HU"
+    ],
+    "label": "Hungary"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide",
+      "developing"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters",
+     "phd",
+     "exchange"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English or Hungarian",
+    "financialNeed": null,
+    "summary": "Open to citizens of countries or territories that have a bilateral education agreement with Hungary (over 100 Sending Partners). Applicants must be nominated by their home country's Sending Partner and can apply only for the study types and fields set out in that agreement.",
+    "exclusions": "Only citizens of countries with a valid education cooperation agreement with Hungary can apply."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "merit"
+    ],
+    "amount": 43700,
+    "currency": "HUF",
+    "amountText": "HUF 43,700/month stipend (bachelor's/master's); HUF 140,000–180,000/month (doctoral); free dormitory or HUF 40,000/month for housing; up to HUF 65,000/year supplementary insurance",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": true,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "Tuition is fully waived, and students get a monthly stipend, a free dormitory place or a housing contribution, and medical insurance. The programme says these amounts only help with living costs, so students need their own funds as well."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "The 2027/28 round has not opened yet; the homepage says it \"will open soon\" and gives no dates. The 2026/27 deadline was 15 January 2026, and there is one deadline each year.",
+    "cycle": "2027/28",
+    "duration": "Full length of the degree programme",
+    "requirements": null,
+    "method": "Apply online through the Stipendium Hungaricum application system and to your home country's Sending Partner, which must nominate you.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://stipendiumhungaricum.hu/",
+    "apply": "https://stipendiumhungaricum.hu/apply/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://stipendiumhungaricum.hu/",
+       "quote": "Application for the 2027/28 academic year will open soon."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://stipendiumhungaricum.hu/about/",
+       "quote": "It is based on bilateral education agreements between Hungary and the governments of the sending countries."
+      }
+     },
+     "nationalities": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://stipendiumhungaricum.hu/about/",
+       "quote": "covering all higher education fields at all degree levels, including part-time and doctoral programmes"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://stipendiumhungaricum.hu/about/",
+       "quote": "Tuition-free education – exemption from the payment of tuition fee"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://stipendiumhungaricum.hu/",
+       "quote": "Application for the 2027/28 academic year will open soon."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "swarthmore-college-aid",
    "slug": "swarthmore-college-aid",
    "title": "Financial aid for international students",
@@ -13096,6 +15711,502 @@
    }
   },
   {
+   "id": "swiss-government-excellence-scholarships",
+   "slug": "swiss-government-excellence-scholarships",
+   "title": "Swiss Government Excellence Scholarships",
+   "organization": "Swiss State Secretariat for Education, Research and Innovation (SERI) / Federal Commission for Scholarships for Foreign Students (FCS)",
+   "category": "government",
+   "summary": "Switzerland's federal government funds foreign early-career researchers for PhD or research stays, and some arts Master's students, with a monthly living grant and extra benefits.",
+   "destination": {
+    "countries": [
+     "CH"
+    ],
+    "label": "Switzerland"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd",
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": null,
+    "financialNeed": null,
+    "summary": "Early-career researchers from 183 eligible countries holding a Master's degree (for PhD/research) with a Swiss academic supervisor; born after 31 December 1991. Arts Master's scholarships only for a limited set of countries.",
+    "exclusions": "Does not cover tuition or semester fees (about CHF 600-2,000 per semester). No postdoctoral scholarships from 2027-28. EU/EFTA holders pay their own health insurance and receive no flight allowance."
+   },
+   "funding": {
+    "classes": [
+     "stipend",
+     "merit",
+     "travel"
+    ],
+    "amount": 2450,
+    "currency": "CHF",
+    "amountText": "CHF 2,450 per month",
+    "covers": {
+     "tuition": false,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "CHF 2,450/month living grant; compulsory health insurance and a return flight allowance for non-EU/EFTA holders; one-time CHF 600 rental deposit grant; tuition not covered."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": "Europe/Zurich",
+    "deadlineType": "varies",
+    "deadlineNote": "Deadlines are set per country in regional lists. The 2027-28 cycle opened 20 August 2026 (e.g. Ethiopia's deadline was 13 November 2026, now passed). The 2028-29 cycle will be advertised from August 2027.",
+    "cycle": "2027-2028",
+    "duration": "Research fellowships 6-12 months; PhD scholarships 12 months renewable up to 36; Master in Arts 12 months, extendable to 21",
+    "requirements": null,
+    "method": "Online application via the SERI portal; deadlines and eligibility per country listed in regional PDFs; Swiss supervisor support required for research/PhD.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "apply": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+       "quote": "Swiss Government Excellence Scholarships are mainly intended for talented early career researchers (ECRs) from abroad"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+       "quote": "Swiss Government Excellence Scholarships are mainly intended for talented early career researchers (ECRs) from abroad"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+       "quote": "The scholarship programme is currently open to applicants from 183 countries."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+       "quote": "This scholarship is intended to support selected applicants in pursuing a PhD at a Swiss university"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+       "quote": "The Federal Excellence Scholarship does not cover tuition or semester fees."
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+       "quote": "Scholarships for the 2028–2029 academic year will be advertised online from August 2027."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "taiwanicdf-scholarship-program-intake",
+   "slug": "taiwanicdf-scholarship-program-intake",
+   "title": "TaiwanICDF Scholarship Program (2027 intake)",
+   "organization": "International Cooperation and Development Fund (TaiwanICDF)",
+   "category": "government",
+   "summary": "Taiwan's development fund pays tuition, dorm housing, flights, insurance and a monthly allowance for students from 52 partner countries to take English-taught degrees at Taiwanese universities.",
+   "destination": {
+    "countries": [
+     "TW"
+    ],
+    "label": "Taiwan"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": [
+      "BZ",
+      "GT",
+      "MX",
+      "HT",
+      "KN",
+      "LC",
+      "VC",
+      "AR",
+      "BO",
+      "BR",
+      "CO",
+      "EC",
+      "PY",
+      "PE",
+      "UY",
+      "AL",
+      "BA",
+      "HU",
+      "LV",
+      "ME",
+      "MK",
+      "PL",
+      "RS",
+      "ET",
+      "KE",
+      "SN",
+      "ZA",
+      "TZ",
+      "UG",
+      "FJ",
+      "IN",
+      "ID",
+      "LA",
+      "MY",
+      "MH",
+      "MM",
+      "PW",
+      "PH",
+      "LK",
+      "TH",
+      "TL",
+      "TV",
+      "VN",
+      "JO",
+      "MN",
+      "RU",
+      "TR"
+     ],
+     "exclude": null,
+     "regions": [
+      "africa",
+      "asia",
+      "latin-america",
+      "caribbean",
+      "europe",
+      "oceania",
+      "middle-east"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters",
+     "phd"
+    ],
+    "fields": [
+     "ICT and semiconductors",
+     "Public health",
+     "Agriculture",
+     "Environment",
+     "Business and governance",
+     "Education"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants must be nationals of one of the 52 TaiwanICDF beneficiary countries and must be admitted to one of the approved English-taught programs. There is no general age limit, and the final 2027 notice decides eligibility.",
+    "exclusions": "Dependants (spouse and children) are not covered. Applicants can choose only the universities and programs on the approved list."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "stipend",
+     "travel"
+    ],
+    "amount": null,
+    "currency": "TWD",
+    "amountText": "Full scholarship plus a monthly allowance of NT$15,000 (bachelor's), NT$18,000 (master's) or NT$20,000 (PhD)",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": true,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "Covers economy round-trip airfare, required student dormitory housing, tuition, credit fees, insurance and approved textbooks, plus a monthly allowance of NT$15,000, NT$18,000 or NT$20,000 by degree level. It does not cover spouses or children."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-12-01",
+    "deadline": "2027-03-15",
+    "timezone": "Asia/Taipei",
+    "deadlineType": "fixed",
+    "deadlineNote": "The TaiwanICDF online application runs December 1, 2026 to March 15, 2027. You must also apply separately to the university, and some programs close earlier, for example NTHU on Feb 25, 2027 and NCKU on Mar 3, 2027.",
+    "cycle": "2027",
+    "duration": null,
+    "requirements": null,
+    "method": "Apply online through the TaiwanICDF system, apply separately to one of the 35 listed university programs, and follow the steps set by the Taiwan embassy or representative office in your country.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2",
+    "apply": "https://www.icdf.org.tw/wSite/np?ctNode=31566&mp=2"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/taiwan-scholarships-for-international-students/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/np?ctNode=31563&mp=2",
+       "quote": "The 2027 TaiwanICDF Scholarship applications open from December 1, 2026 to March 15, 2027!"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796030449669.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v1.pdf",
+       "quote": "52 countries listed in this guide; final 2027 notice governs eligibility"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796030449669.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v1.pdf",
+       "quote": "Where can you apply from? 52 beneficiary countries"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796031039112.pdf&realname=Scope+of+Scholarship+2027.pdf",
+       "quote": "Ph.D. Program: Each student shall receive NT$20,000 per month"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796031039112.pdf&realname=Scope+of+Scholarship+2027.pdf",
+       "quote": "including airfare (round-trip), housing, tuition, credit fees, insurance, textbook costs and a monthly allowance will be provided by the TaiwanICDF"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/np?ctNode=31566&mp=2",
+       "quote": "(Application Dates: December 1, 2026 - March 15, 2027)"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.icdf.org.tw/wSite/np?ctNode=31563&mp=2",
+       "quote": "The 2027 TaiwanICDF Scholarship applications open from December 1, 2026 to March 15, 2027!"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "think-big-scholarships",
+   "slug": "think-big-scholarships",
+   "title": "Think Big Scholarships",
+   "organization": "University of Bristol",
+   "category": "university-aid",
+   "summary": "University of Bristol awards for overseas-fee students starting full-time, in-person undergraduate or one-year postgraduate study in September 2027, contributing toward tuition costs.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Must be classed as an overseas student for fee purposes and have applied to an eligible in-person UG course (up to four years) or one-year PGT/master's by research starting September 2027. Offer not required before applying.",
+    "exclusions": "Distance learning, online and part-time programmes are not eligible."
+   },
+   "funding": {
+    "classes": [
+     "partial-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "GBP",
+    "amountText": null,
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Funding towards tuition fees; the official page does not state award amounts."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-03-19",
+    "timezone": "Europe/London",
+    "deadlineType": "fixed",
+    "deadlineNote": "19 March 2027 at 1 pm UK time; outcomes by end of May 2027.",
+    "cycle": "September 2027 entry",
+    "duration": null,
+    "requirements": null,
+    "method": "Online application form; the same form also considers applicants for GREAT Scholarships, the Siriwardena Memorial Scholarship and the Michael Wong Pakshong bursary.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/international-postgraduate-scholarships-at-bristol-university/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "Think Big Scholarship applications for September 2027 entry are now open."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "classed as an overseas student for fee purposes"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "classed as an overseas student for fee purposes"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "any one-year postgraduate taught or master's by research programme delivered in person"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "funding towards tuition fees for international students"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "19 March 2027 at 1 pm UK time"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+       "quote": "Think Big Scholarship applications for September 2027 entry are now open."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "tufts-university-aid",
    "slug": "tufts-university-aid",
    "title": "Financial aid for international students",
@@ -13212,6 +16323,152 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "turkiye-scholarships-turkiye-burslar",
+   "slug": "turkiye-scholarships-turkiye-burslar",
+   "title": "Türkiye Scholarships (Türkiye Bursları)",
+   "organization": "Republic of Türkiye (Türkiye Scholarships / YTB)",
+   "category": "government",
+   "summary": "Turkish government programme that places international students at Turkish universities from associate to PhD level, paying tuition, a monthly allowance, housing, flights, insurance and a Turkish language year.",
+   "destination": {
+    "countries": [
+     "TR"
+    ],
+    "label": "Türkiye"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "TR"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters",
+     "phd",
+     "postdoc"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "Turkish (1-year preparatory course provided); some programmes are taught in English",
+    "financialNeed": null,
+    "summary": "Open to citizens of all countries except Turkish citizens. Age limits: under 21 for associate/bachelor's, under 30 for master's, under 35 for PhD, under 50 for research. Minimum grades: 70% for associate/bachelor's, 75% for graduate study, 90% for medicine, dentistry and pharmacy.",
+    "exclusions": "Turkish citizens, people who have lost Turkish citizenship, and students already enrolled at a Turkish university at the level they are applying for."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "TRY",
+    "amountText": "Monthly stipend: 6,500 TL (undergraduate), 9,500 TL (master's), 13,000 TL (PhD)",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": true,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "Covers tuition, a monthly stipend, accommodation, a one-time round-trip flight, health insurance and a one-year Turkish language course."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "The official calendar lists the General Application window as January 10 – February 20, with no year printed. The Success Scholarship runs October–November, and the Research Scholarship has four quarterly periods.",
+    "cycle": "2027/28 intake (General Application, usually January–February)",
+    "duration": "Full length of the degree, plus a 1-year Turkish language course",
+    "requirements": null,
+    "method": "Online application on the official Türkiye Scholarships portal",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.turkiyeburslari.gov.tr/",
+    "apply": "https://www.turkiyeburslari.gov.tr/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.turkiyeburslari.gov.tr/",
+       "quote": "Türkiye Scholarships considers everything that international students will need during their academic studies."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+       "quote": "Citizens of all countries"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+       "quote": "Turkish citizens and individuals who have lost Turkish citizenship"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.turkiyeburslari.gov.tr/",
+       "quote": "Türkiye Scholarships are available for associate, bachelor's, master's, PhD and research degrees in a range of subjects."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+       "quote": "Monthly Stipend Undergraduate : 6.500 TL, Master's: 9.500 TL, PhD: 13.000 TL"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.turkiyeburslari.gov.tr/calendar",
+       "quote": "January 10 – February 20"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-07",
+   "review": {
+    "notes": null
    }
   },
   {

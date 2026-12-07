@@ -1,0 +1,180 @@
+{
+ "id": "commonwealth-shared-scholarships",
+ "key": "opportunity-desk:180094",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Commonwealth Shared Scholarships 2027/28",
+  "organization": "Commonwealth Scholarship Commission in the UK (CSC) with UK universities",
+  "category": "government",
+  "summary": "Jointly funded by the UK Commission and partner universities, this award pays for a one-year UK master's for students with financial need from 43 lower-income Commonwealth countries.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "BD",
+     "BZ",
+     "BW",
+     "DM",
+     "SZ",
+     "FJ",
+     "GA",
+     "GH",
+     "GD",
+     "GY",
+     "IN",
+     "JM",
+     "KE",
+     "KI",
+     "LS",
+     "MW",
+     "MY",
+     "MV",
+     "MU",
+     "MS",
+     "MZ",
+     "NA",
+     "NR",
+     "NG",
+     "PK",
+     "PG",
+     "RW",
+     "SH",
+     "LC",
+     "VC",
+     "WS",
+     "SL",
+     "SB",
+     "ZA",
+     "LK",
+     "TZ",
+     "GM",
+     "TG",
+     "TO",
+     "TV",
+     "UG",
+     "VU",
+     "ZM"
+    ],
+    "exclude": null,
+    "regions": [
+     "commonwealth",
+     "developing"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "You must be a citizen of one of 43 eligible Commonwealth countries, or have refugee status there, and be permanently resident there. You need a 2:1 first degree by September 2027, or a 2:2 plus a relevant postgraduate qualification. You must be unable to afford UK study without the scholarship and have spent no more than one academic year studying or working in a high-income country.",
+   "exclusions": "Master's courses only, so undergraduate and PhD study are not eligible. Applicants who have spent more than one academic year studying or working in a high-income country cannot apply."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "need-based"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Covers full tuition fees, an approved return airfare, and a monthly stipend of £1,712 (£2,000 in the London area). It also includes a thesis grant, a study travel grant, a TB test contribution and child allowances for eligible single parents.",
+   "amountText": "Full tuition fees, return airfare, and a monthly stipend of £1,712 (£2,000 at universities in the London area), plus thesis and study travel grants",
+   "amount": 1712,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-11-10",
+   "deadline": "2026-12-08",
+   "timezone": "GMT",
+   "deadlineType": "fixed",
+   "deadlineNote": "Closes 16:00 GMT on Tuesday 8 December 2026. Applicants must also apply separately to the university for admission. Universities nominate candidates to the CSC in March 2027.",
+   "cycle": "2027/28",
+   "duration": "Normally 12 months (one-year taught master's)",
+   "method": "Apply to a participating UK university for admission and through the CSC online application system. Universities then nominate candidates to the CSC."
+  },
+  "links": {
+   "official": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+   "apply": "https://portal.csccentralonline.org.uk/application"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/11/11/commonwealth-shared-scholarship-programme-2027-2028/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "Applications for Commonwealth Shared Scholarships for the 2027/28 academic year are now open."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "Citizenship of, or refugee status in, an eligible Commonwealth country, and permanent residence there."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "Master's courses only."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "£1,712 per month, or £2,000 per month at London-area universities"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "16:00 GMT on Tuesday 8 December 2026"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "quote": "Applications for Commonwealth Shared Scholarships for the 2027/28 academic year are now open."
+   }
+  }
+ },
+ "notes": "Verified on the official CSC page (cscuk.fcdo.gov.uk). This is not a duplicate of any existing listing. The deadline is 8 December 2026 at 16:00 GMT, two days from today, so the listing will close almost at once and should be marked closed after that date. Ethiopia is not on the eligible-country list. The quotes come from a tool summary of the page, not a direct read, so the exact wording should be checked before display. Separately, a university's own internal admission deadline can differ from the CSC deadline (Imperial's is 6 January 2027). Second check did not confirm international eligibility. Check: Eligibility is much narrower than 'international students': applicants must be citizens of (or refugees from) AND permanently resident in one of about 43 listed eligible Commonwealth countries (low/middle income, e.g. Bangladesh, India, Kenya, Nigeria, South Africa). The page never uses 'international students' in its eligibility rules. Check: Applicants must not have studied or worked for one academic year or more in a high-income country. That likely rules out international students who are already studying in the US, such as F-1 students. Check: Deadline is 16:00 GMT on Tuesday 8 December 2026, only 2 days from today (2026-12-06). Universities then nominate candidates to the CSC in March 2027, so applicants should also check each university's own internal process. Check: Funding covers full tuition, a monthly stipend (GBP 1,712, or GBP 2,000 in London), return airfare, a thesis grant and study travel grant, plus a contribution to the TB test. The page does not say visa fees or the immigration health surcharge are covered. Dependants' fares are not reimbursed, and family allowances are only a partial contribution. Check: Study must start in September/October 2027. Applicants need at least a 2:1 first degree, or a 2:2 plus a relevant postgraduate qualification. Editor review 2026-12-06: the second check objected that eligibility is limited to listed nationalities; that limit is verified and recorded (nationalities.include), so the listing is published as restricted, not open to all.",
+ "applied": "2026-12-07"
+}

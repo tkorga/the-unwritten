@@ -1,0 +1,135 @@
+{
+ "id": "kth-scholarship",
+ "key": "scholars4dev:14048",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+ "rejectReason": null,
+ "record": {
+  "title": "KTH Scholarship",
+  "organization": "KTH Royal Institute of Technology",
+  "category": "university-aid",
+  "summary": "KTH waives the full tuition fee for a small share of tuition-paying master's applicants who list a KTH programme first; it does not cover living costs.",
+  "destination": {
+   "countries": [
+    "SE"
+   ],
+   "label": "Sweden"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Applicants must pay tuition fees, which generally means citizens of countries outside the EU, EEA and Switzerland. They must rank a KTH master's programme as their first choice and pay the application fee.",
+   "exclusions": "Programmes ranked second to fourth do not qualify. Joint Erasmus+ and EIT programmes and Computer Simulations for Science and Engineering are excluded. Living costs are not covered."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": false,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Covers the full tuition fee for the first and second year. Living costs are not included.",
+   "amountText": "Full tuition fee for a one- or two-year master's programme",
+   "amount": null,
+   "currency": "SEK"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-12-01",
+   "deadline": "2027-01-15",
+   "timezone": "Europe/Stockholm",
+   "deadlineType": "fixed",
+   "deadlineNote": "Scholarship application window: 1 December 2026 to 15 January 2027. Supporting documents are due to universityadmissions.se by 1 February (year not printed). Results are announced 1 April 2027.",
+   "cycle": "2027/28 intake",
+   "duration": "1–2 years (length of the master's programme)",
+   "method": "Apply to a KTH master's programme through universityadmissions.se, then submit the scholarship form on the KTH page while the window is open."
+  },
+  "links": {
+   "official": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+   "apply": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The KTH Scholarship covers the tuition fee at KTH for the first and the second year"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "you must be a fee-paying student and have applied for a master's programme at KTH as your first priority"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/application-and-tuition-fees-for-master-s-studies-1.65817",
+    "quote": "If you are not a citizen of EU, EEA or Switzerland, you usually have to pay application and tuition fees"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "covers the full tuition fee of a one or two year master's programme"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "The scholarship does not include living costs."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "15 January 2027: Application closes"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "quote": "1 December 2026: Application opens"
+   }
+  }
+ },
+ "notes": "The scholarship page does not mention citizenship. It limits eligibility to fee-paying students, and KTH's tuition-fee page says fee payers are usually non-EU/EEA/Swiss citizens. Status is 'open' because the page prints a window of 1 Dec 2026 to 15 Jan 2027 and today falls inside it, although the page does not explicitly say applications are open now. The page was last updated 13 Oct 2026. It is highly competitive: for 2026, 65 of 718 admitted scholarship applicants (about 9%) were nominated. Not a duplicate of any existing listing. Check: The scholarship is not fully funded. It covers tuition for years one and two, and the page says it 'does not include living costs'. That matches the claim of false. Check: Year two of the tuition waiver depends on satisfactory study results in year one. Check: Eligibility needs a fee-paying applicant who put a KTH master's programme as first priority and paid the application fee. Joint Erasmus+/EIT programmes and Computer Simulations for Science and Engineering are excluded. Check: International eligibility comes from the fee-paying student requirement, because fee-paying students are non-EU/EEA. The page states no explicit nationality rule. Check: The application window runs 1 Dec 2026 to 15 Jan 2027, so it is open as of 2026-12-06. Results come out 1 April 2027. Check: There is a separate deadline: documents must reach universityadmissions.se by 1 February (the page gives no year, presumably 2027) because they are used in the evaluation.",
+ "applied": "2026-12-07"
+}

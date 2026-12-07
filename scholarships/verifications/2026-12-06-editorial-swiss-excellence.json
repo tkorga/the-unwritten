@@ -1,0 +1,134 @@
+{
+ "id": "swiss-government-excellence-scholarships",
+ "key": "editorial:swiss-excellence",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+ "rejectReason": null,
+ "record": {
+  "title": "Swiss Government Excellence Scholarships",
+  "organization": "Swiss State Secretariat for Education, Research and Innovation (SERI) / Federal Commission for Scholarships for Foreign Students (FCS)",
+  "category": "government",
+  "summary": "Switzerland's federal government funds foreign early-career researchers for PhD or research stays, and some arts Master's students, with a monthly living grant and extra benefits.",
+  "destination": {
+   "countries": [
+    "CH"
+   ],
+   "label": "Switzerland"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd",
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Early-career researchers from 183 eligible countries holding a Master's degree (for PhD/research) with a Swiss academic supervisor; born after 31 December 1991. Arts Master's scholarships only for a limited set of countries.",
+   "exclusions": "Does not cover tuition or semester fees (about CHF 600-2,000 per semester). No postdoctoral scholarships from 2027-28. EU/EFTA holders pay their own health insurance and receive no flight allowance."
+  },
+  "funding": {
+   "classes": [
+    "stipend",
+    "merit",
+    "travel"
+   ],
+   "covers": {
+    "tuition": false,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "CHF 2,450/month living grant; compulsory health insurance and a return flight allowance for non-EU/EFTA holders; one-time CHF 600 rental deposit grant; tuition not covered.",
+   "amountText": "CHF 2,450 per month",
+   "amount": 2450,
+   "currency": "CHF"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "Europe/Zurich",
+   "deadlineType": "varies",
+   "deadlineNote": "Deadlines are set per country in regional lists. The 2027-28 cycle opened 20 August 2026 (e.g. Ethiopia's deadline was 13 November 2026, now passed). The 2028-29 cycle will be advertised from August 2027.",
+   "cycle": "2027-2028",
+   "duration": "Research fellowships 6-12 months; PhD scholarships 12 months renewable up to 36; Master in Arts 12 months, extendable to 21",
+   "method": "Online application via the SERI portal; deadlines and eligibility per country listed in regional PDFs; Swiss supervisor support required for research/PhD."
+  },
+  "links": {
+   "official": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "apply": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "quote": "Swiss Government Excellence Scholarships are mainly intended for talented early career researchers (ECRs) from abroad"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "quote": "Swiss Government Excellence Scholarships are mainly intended for talented early career researchers (ECRs) from abroad"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "quote": "The scholarship programme is currently open to applicants from 183 countries."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+    "quote": "This scholarship is intended to support selected applicants in pursuing a PhD at a Swiss university"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+    "quote": "The Federal Excellence Scholarship does not cover tuition or semester fees."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "quote": "Scholarships for the 2028–2029 academic year will be advertised online from August 2027."
+   }
+  }
+ },
+ "notes": "Not fully funded: the scholarship gives CHF 2,450 a month for living costs, and for non-EU/EFTA holders it also pays health insurance and a return flight allowance. It explicitly does not cover tuition or semester fees. For 2027-28, deadlines vary by country and are listed in regional PDFs. The Swiss Embassy in Ethiopia's page gives 13 November 2026 for Ethiopia, which has passed. Many other countries probably close around Nov-Dec 2026, but this was not checked one by one, so status is set to recurring rather than open or closed. No postdoc scholarships from 2027-28. Arts Master's scholarships are only for a limited set of countries. The official page warns about scam offers that ask for fees. Opening date given as \"2027-08\".",
+ "applied": "2026-12-07"
+}

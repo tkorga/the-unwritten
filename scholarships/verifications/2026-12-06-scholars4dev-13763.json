@@ -1,0 +1,136 @@
+{
+ "id": "loughborough-ferguson-trust-african-scholarship",
+ "key": "scholars4dev:13763",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+ "rejectReason": null,
+ "record": {
+  "title": "Loughborough-Ferguson Trust African Scholarship",
+  "organization": "Loughborough University (Ferguson Trust)",
+  "category": "university-aid",
+  "summary": "Loughborough University award for high-achieving postgraduate taught students living in Africa, paying one year of course fees plus living expenses for September 2027 entry.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom (Loughborough and London campuses)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "africa"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": "Normally a first-class honours degree; must hold a Loughborough PGT offer",
+   "language": null,
+   "summary": "International fee-status applicants permanently living in Africa, holding an offer (conditional or unconditional) for a Loughborough postgraduate taught course; normally a first-class honours degree and commitment to return home after study.",
+   "exclusions": "Replaces any departmental or university scholarship; cannot be combined with another University award."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "100% of course fees for one year plus living expenses; applicants must show they can secure funds for the remainder of the costs. Cannot be combined with other University awards.",
+   "amountText": "100% tuition for one year plus living expenses",
+   "amount": null,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "open",
+   "recurring": null,
+   "opens": null,
+   "deadline": "2027-05-03",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Outcomes expected by 1 July (year not printed).",
+   "cycle": "September 2027 entry",
+   "duration": "One year",
+   "method": "Application form on the official page; must already hold a Loughborough offer."
+  },
+  "links": {
+   "official": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+   "apply": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/loughborough-university-graduate-school-development-trust-africa-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "To be considered for this scholarship, please complete the application form below."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "Currently be domiciled (permanently living) in Africa."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "Currently be domiciled (permanently living) in Africa."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "will cover 100% of the course fees for your postgraduate taught course for one year"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "will cover 100% of the course fees for your postgraduate taught course for one year ... It will also cover living expenses."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "The deadline to apply is 3 May 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/",
+    "quote": "The deadline to apply is 3 May 2027"
+   }
+  }
+ },
+ "notes": "Eligibility is by residence in Africa (domicile), not nationality, so nationality codes are left empty. Fee status: International only. Not marked fully-funded because the page asks for evidence that applicants can secure funds to cover the remainder of the costs. Only a limited number of awards are made. The application form link could not be confirmed in the fetched text. Recurring status is not stated. Check: The claim that the award is not fully funded holds. The page says it covers 100% of tuition for one year plus living expenses, but gives no amount for the living expenses. It also requires evidence of securing funds for any remaining costs and a full understanding of UK study and living costs, so other costs are expected. Check: The scholarship replaces any departmental or University scholarship or bursary and can't be combined with another University award. Check: The page doesn't state outright that applications are open. It points to an application form for September 2027 entry with a deadline of 3 May 2027, which is still in the future, so 'open' is inferred. Check: International eligibility is narrow: applicants must be currently domiciled in Africa, have international fee status, normally hold a first-class degree, already hold a Loughborough offer (conditional or unconditional), and commit to returning home after the course. Check: Outcomes are notified by 1 July. The award covers one year of a postgraduate taught course only.",
+ "applied": "2026-12-07"
+}

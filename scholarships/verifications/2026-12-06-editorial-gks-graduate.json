@@ -1,0 +1,134 @@
+{
+ "id": "global-korea-scholarship-gks-for-graduate-degrees",
+ "key": "editorial:gks-graduate",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+ "rejectReason": null,
+ "record": {
+  "title": "Global Korea Scholarship (GKS) for Graduate Degrees",
+  "organization": "National Institute for International Education (NIIED), Government of the Republic of Korea",
+  "category": "government",
+  "summary": "Korean government award that brings non-Korean students to South Korean universities for master's or doctoral study, paying airfare, language training, tuition and a monthly allowance.",
+  "destination": {
+   "countries": [
+    "KR"
+   ],
+   "label": "South Korea"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "KR"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters",
+    "phd"
+   ],
+   "fields": null,
+   "academic": "Minimum GPA of 80% from the most recent academic programme",
+   "language": "Korean or English (Korean language training provided)",
+   "summary": "Applicant and both parents must hold non-Korean citizenship; under 40; must hold a bachelor's degree (master's for doctoral applicants) with a GPA of at least 80% from the most recent programme.",
+   "exclusions": "Korean citizens and applicants with a Korean-citizen parent (there is a separate Overseas Korean track); applicants aged 40 or older."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Airfare, Korean language training fees, tuition and monthly allowances. Exact amounts are set in each year's guidelines and are not on the overview page.",
+   "amountText": null,
+   "amount": null,
+   "currency": "KRW"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Official schedule gives no year: NIIED announcement in February, applications through an embassy or university February–March, review April–June, final results in June. The 2027 GKS-G call has not been posted yet.",
+   "cycle": "2027 intake (call expected February 2027)",
+   "duration": "Master's 2 years, doctoral 3 years, plus Korean language training (generally 1 year) where it applies",
+   "method": "Apply through the Korean embassy in your country or directly through a participating Korean university, as set out in the annual NIIED guidelines."
+  },
+  "links": {
+   "official": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+   "apply": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "editorial",
+     "url": null,
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "quote": "Graduate Degrees (Master's and Doctoral Degrees)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "quote": "Nationality: The applicant and both parents must hold non-Korean citizenship."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "quote": "The applicant and both parents must hold non-Korean citizenship."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "quote": "Graduate Degrees (Master's and Doctoral Degrees)"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "quote": "Airfare, Korean language training fees, tuition, and monthly allowances."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+    "quote": "Application Period : February - March"
+   }
+  }
+ },
+ "notes": "Not a duplicate of any existing listing. The official page studyinkorea.go.kr (NIIED) was read directly. On 2026-12-06 the scholarships notice board shows 2027 GKS undergraduate notices and the 2027 Korea-Japan undergraduate/graduate call (posted 2026-09-10), but no general 2027 GKS-G call yet. The site's apply button says it is not the application period. The overview page lists benefits without amounts and says nothing about insurance, so insurance is left null. Aggregators and 2026 guidelines (leads only) show tuition covered up to a cap per semester (5M KRW in 2026); check the 2027 guidelines for caps when they are released. Fully-funded is based on the official benefits line, which covers tuition plus monthly allowances. Re-check in February 2027 for exact deadlines. Check: Fully funded: the page lists the benefits as airfare, Korean language training fees, tuition, and monthly allowances, and states no required costs for the applicant. The amount of the degree-program monthly allowance is not given on this tab (the only KRW 630,000/month figure belongs to the exchange student program), and health insurance and settlement allowance are not mentioned, so 'living costs covered' rests on the monthly allowance alone. Check: Open now: the graduate selection timeline is announcement in February, applications February - March, review April - June, and results in June. On 2026-12-06 applications are not open, which supports the claim of false. The page gives months, not dated cycle-specific windows. Check: Deadline: none was claimed. The page gives only the month range February - March, with no exact closing date, and Embassy and University track deadlines may differ. Check: International eligibility: the applicant and both parents must hold non-Korean citizenship. Dual Korean nationals are excluded, as are people currently enrolled in or graduated from a Korean university. Applicants must be under 40, hold a bachelor's or master's degree by September 1 of the selection year, and have a GPA of 80% or higher. International students are therefore eligible, but not without conditions.",
+ "applied": "2026-12-07"
+}
