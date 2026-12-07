@@ -152,7 +152,8 @@ test('detail pages show the official source, the check date and one primary acti
 test('unverified funding text never appears on any page', () => {
   const texts = listings.filter(o => o.compensation && !o.funding?.verified).map(o => o.compensation);
   assert.ok(texts.length > 0);
-  for (const { out, html } of built) for (const t of texts) assert.ok(!html.includes(t), `${out} shows unverified funding: ${t}`);
+  // Scholarship pages are excluded: their verified amounts (e.g. "$4,000") can coincide with an internship's pay text.
+  for (const { out, html } of built.filter(b => !b.out.startsWith('scholarships/'))) for (const t of texts) assert.ok(!html.includes(t), `${out} shows unverified funding: ${t}`);
 });
 
 test('community: the Telegram action uses the official link from src/site.json, and only that link', () => {

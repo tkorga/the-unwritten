@@ -29,7 +29,7 @@ export function legacyTarget(hash) {
 export const FILTER_DEFAULTS = { q: '', type: 'all', field: 'all', status: 'current', level: 'all', elig: 'all', sort: 'relevance' };
 
 // The scholarships page keeps its own filters in the address the same way.
-export const SCHOLARSHIP_FILTER_DEFAULTS = { q: '', level: 'all', kind: 'all', where: 'all', who: 'all', cover: 'all', check: 'all', sort: 'relevance' };
+export const SCHOLARSHIP_FILTER_DEFAULTS = { q: '', citizen: '', dest: 'all', region: 'all', level: 'all', funding: 'all', status: 'all', due: 'all', check: 'all', category: 'all', sort: 'best' };
 
 export function readFilters(search, defaults = FILTER_DEFAULTS) {
   const params = new URLSearchParams(search);

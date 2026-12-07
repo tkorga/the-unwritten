@@ -3,14 +3,19 @@
       <div class="hero-text">
         <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
         <h1>Your next chapter is still <span class="unwritten">unwritten</span>.</h1>
-        <p class="lede">Find internships, research programs and fellowships in the U.S. that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
-        <form class="search-lg" role="search" action="{{root}}opportunities/" method="get">
+        <p class="lede">Find scholarships around the world, and internships, research programs and fellowships in the U.S., that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
+        <fieldset class="search-scope" id="searchScope">
+          <legend class="visually-hidden">What to search</legend>
+          <label><input type="radio" name="scope" value="opportunities" checked data-action="{{root}}opportunities/" data-placeholder="Search by field, program, organization or place"><span>Careers and research</span></label>
+          <label><input type="radio" name="scope" value="scholarships" data-action="{{root}}scholarships/" data-placeholder="Search by scholarship, university or country"><span>Scholarships</span></label>
+        </fieldset>
+        <form class="search-lg" role="search" action="{{root}}opportunities/" method="get" id="heroSearch">
           <label class="visually-hidden" for="hq">Search opportunities</label>
           {{icon:search}}
           <input id="hq" name="q" type="search" placeholder="Search by field, program, organization or place" autocomplete="off">
           <button class="btn primary" type="submit">Search</button>
         </form>
-        <p class="hero-quick"><a href="{{root}}opportunities/?type=internship">Internships</a><a href="{{root}}opportunities/?type=research">Research programs</a><a href="{{root}}opportunities/?type=fellowship">Fellowships</a><a href="{{root}}employers/">Employers</a></p>
+        <p class="hero-quick"><a href="{{root}}scholarships/">Scholarships</a><a href="{{root}}opportunities/?type=internship">Internships</a><a href="{{root}}opportunities/?type=research">Research programs</a><a href="{{root}}opportunities/?type=fellowship">Fellowships</a><a href="{{root}}employers/">Employers</a></p>
       </div>
       <aside class="closing-panel" aria-labelledby="closing-title">
         <div class="closing-head">

@@ -16,14 +16,17 @@ src/pages/               the content of each page
 scripts/site-pages.mjs   the list of pages: address, title, description
 scripts/build-site.mjs   the generator (npm run build)
 
-index.html, opportunities/, employers/, tools/, resources/, saved/, about/, 404.html
-                         generated pages (do not edit by hand)
+index.html, opportunities/, scholarships/, employers/, tools/, resources/, saved/, about/, 404.html
+                         generated pages, including one detail page per opportunity and per scholarship
+                         (do not edit by hand)
 assets/css/              base.css (tokens, layout, header, footer), components.css, pages.css
 assets/js/main.js        entry point; starts the features present on the current page
 assets/js/*.js           one module per feature (menu, cpt, opt, opportunities, ...)
 assets/js/lib/           pure logic with no DOM access (dates, filters, addresses, listings)
 data/opportunities.json  internships, research programs, fellowships
 data/employers.json      employer career pages (not job openings)
+data/scholarships.json   scholarships (schema 2), written only by the scholarship pipeline
+scholarships/            the scholarship pipeline (Python): sources, adapters, review queue, verification files
 data/h1b-name-map.json   which USCIS filing names count for each employer
 scripts/                 maintenance tools (generator, link checker, H-1B numbers)
 tests/                   Node tests
@@ -57,10 +60,17 @@ python3 -m http.server 8000
 ## Tests
 
 ```bash
-npm test
+npm test                 # site tests (Node 18 or newer, nothing to install)
+npm run test:pipeline    # scholarship pipeline tests (Python 3.11, standard library only)
 ```
 
-Requires Node 18 or newer. There is nothing to install.
+GitHub Actions runs both on every pull request (`.github/workflows/tests.yml`).
+
+## Scholarships
+
+`scholarships/README.md` explains the collection and verification pipeline: which sources are used and how
+(`docs/scholarship-sources.md`), how candidates are matched, verified on official pages and published, and the
+daily scheduled job that opens a pull request for review. Nothing reaches the site without a merge.
 
 ## Data and attribution
 

@@ -1583,8 +1583,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "The homepage says the call is open with a 27 Jan 2027 deadline. It does not name the intake year, but because applications open each October this is taken to be the 2027 intake. The scholarships page says each intake gets 15 to 18 scholarships and does not name an edition. The site does not mention insurance or label a coordinator; Universidade Lusófona (COFAC) runs the site and is the likely coordinator. The amount field is the monthly allowance. Second check did not confirm applications are open. Deadline 2027-01-27 not confirmed by second check. Second check did not confirm international eligibility. Check: The scholarships page gives no application deadline, so 2027-01-27 cannot be checked against it. Check: The page says nothing about whether applications are open now or which intake is being recruited. Check: The page does not say that international or non-EU students are eligible. The only requirement it lists is a first higher-education degree or a recognised equivalent. Erasmus Mundus is usually open to all nationalities, but this page does not say so. Check: Funding: the page says the scholarship covers the full tuition fee plus 1,400 EUR a month for up to 24 months, for installation, travel and living costs. That supports 'fully funded'. Only 15 to 18 scholarships are given per intake, awarded on excellence, so not every admitted student gets one. Check: Students who already received an EMJM or Erasmus Mundus scholarship cannot apply, and holders cannot combine it with another EU-funded scholarship. Check: The page footer says 2023, so the content may be out of date."
   },
   {
    "key": "eacea:101325641",
@@ -1607,8 +1608,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "Official site read (tpti.eu). Apply page lists a 2027-2029 campaign (opens 02 Nov 2026, closes 15 Mar 2027) with a separate 'EMJM TPTI Scholarships' admission track, so EM scholarships appear to be offered for the 2027 intake. However, no page explicitly states that non-European/worldwide applicants are eligible for the scholarship: the FAQ says 'European students selected as part of the EMJM TPTI scholarship receive a scholarship of 33,600 € for two years', which conflicts with the standard Erasmus Mundus rule (open worldwide) and may be outdated wording. The homepage says students come from Europe, Latin America, Africa and Asia, but that refers to the programme, not the scholarship. Scholarship coverage (tuition/insurance/travel/monthly allowance) is not described on the site; Financial Aid page covers only generic Erasmus+/Crous grants. Non-scholarship fee: EUR 2,000/year, with possible 50-100% reductions. Needs human review to confirm worldwide scholarship eligibility and coverage (contact tpti@univ-paris1.fr) before publishing."
   },
   {
    "key": "eacea:101325565",
@@ -1679,8 +1681,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "The official WAVES site (master-waves.eu) says that on 1 October 2025 the consortium decided not to open recruitment for the 2026-2028 cohort, and its application platform is disabled. None of the official pages read (master-waves.eu home, applications, FAQ, consortium; UPV programme pages) mention Erasmus Mundus scholarships, a 2027 intake call, or a deadline with a year. The applications page lists only self-funded fees: about EUR 4,000 total for EU students and EUR 7,000 for non-EU students. The UPV home page lists Phase 0 (16 Nov 2026 to 12 Feb 2027, non-EU) as 'Not open in this phase'. The EACEA project page (101325260, apparently the new WAVES+ grant) returned 403. Aggregators (erasmusscholarship.com, advance-africa) claim 18 scholarships, EUR 1,400/month and a 15 Jan 2027 deadline, but no official page confirms this. Re-check master-waves.eu for a WAVES+ 2027 call before publishing."
   },
   {
    "key": "eacea:101324944",
@@ -6373,8 +6376,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "Not a duplicate of any existing listing. Sources were the official ISTA pages: admissions, FAQ, and Funding & Awards. Salary quote from Funding & Awards: \"Gross salaries in the year 2026 for PhD students range\" from EUR 3,053 to 3,673/month, paid 14 times a year. The FAQ says full social security, including health insurance, is provided. The FAQ also says \"ISTA cannot provide funding for visa and relocation expenses\", so covers.travel is false, although conference travel is supported. On-campus housing is available, with international students prioritized, but it is not stated to be free, so accommodation is null. The amount field uses the minimum monthly gross salary. Second check did not confirm \"fully funded\"; class removed. Second check did not confirm international eligibility. Check: Fully funded: the application/admission page never mentions funding. It says nothing about tuition, salary, stipend or living costs, so it does not support the claim that tuition and living costs are covered. The claim may appear on a separate 'Funding & Awards' page, but that page was not given as the source. Check: International eligibility: the page never says that international or non-EU applicants are eligible. It only hints at this indirectly: transcripts must be provided in English and in the original language, and 'previous mobility and international experiences' is listed as a selection criterion. That is not a clear statement of eligibility. Check: Deadline nuance: the deadline is January 8, 2027 at 3:00 PM CET, not the end of that day. Referees have until January 12, 2027, 11:59 PM CET to submit letters. Check: Open status confirmed: the page says 'PhD Call 2027 NOW OPEN' and 'The application portal for the 2027 PhD intake of PhD students is now OPEN'. The portal runs from the second half of October until the deadline, which fits today's date of 2026-12-06. The program starts September 15."
   },
   {
    "key": "scholars4dev:31347",
@@ -6425,8 +6429,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "The candidate combined two EPFL programmes. This listing keeps only the Master's fellowship. The Bachelor fellowship page (https://www.epfl.ch/education/bachelor/bachelor-excellence-fellowships/) offers CHF 10,000 over three years plus housing and the McCall MacBain leadership programme, but only to Swiss maturity diploma holders, so it has no international path. The Master fellowship page doesn't use the word 'international'. International eligibility comes from two points: the fellowship is open to students who began at 'another institution', and EPFL's Master admission page lets anyone with a university Bachelor's apply and advises visa-holders to use the December deadline. Status is 'open' because the 2027 fellowship cycle is announced and the December 15 window, which on the admission page runs mid-November to December 15, has not yet passed on 2026-12-06. Neither date is printed with a year, so deadline is null; the inferred date would be 2026-12-15. Tuition coverage isn't stated, so this is not marked fully funded. Second check did not confirm international eligibility. Check: Funding: the page says the fellowship is worth CHF 10,000 per semester plus guaranteed housing. It does not say tuition is covered, so the claim that it is not fully funded holds. Check: Open now: the page does not say applications are open. It gives a 'New deadline for the 2027 EPFL Master Excellence Fellowship' of December 15, which is still ahead as of 2026-12-06, so the claim is plausible but inferred. The years for the deadlines are not stated explicitly. Check: Deadline: the claim gave none, but the page lists December 15 (applications through IS-Academia) and January 31 (current EPFL students applying for a consecutive Master's). Late applicants cannot get the fellowship. Check: International eligibility: the page does not mention nationality or international or foreign applicants. It says only that applicants with a Bachelor's from EPFL or from another institution can apply. 'International' appears only in a phrase about strategic alliances with international academic partners. The claim is not clearly supported, so it is marked false. Check: Renewal for the second year requires at least 50 ECTS credits and an overall average of 5.0/6."
   },
   {
    "key": "scholars4dev:28789",
@@ -6474,8 +6479,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "The official Saïd Business School page returned HTTP 403, so fetch is 'blocked' and the decision is 'review'. I made no attempt to get around the block. Coverage and level come from another official Oxford page, the Blavatnik School of Government page at bsg.ox.ac.uk/node/9136. It says the award covers full fees plus a set living allowance across both years of the 1+1 MBA. It also says the Foundation awards up to six scholarships a year, while aggregators say up to five, so the number is unconfirmed. That page states no nationality rules, deadlines or open status. Aggregators list a 2027/28 deadline of 6 or 8 January 2027 and stipends of about £20,870 or £21,805. None of these are verified. A human should check the SBS page for international eligibility, the 2027/28 deadline and the stipend amount. It is not a duplicate of any existing listing, including mastercard-oxford."
   },
   {
    "key": "scholars4dev:22637",
@@ -8245,8 +8251,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "The official La Trobe page returned HTTP 403 Forbidden to the automated fetch, so I made no attempt to get around it. None of the fields were verified. A person needs to open the page in a browser and confirm whether the scholarship still exists (the URL is under 'other' and may be outdated), whether international students can apply, the study levels, the amount, and the 2027 deadline. The scholars4dev lead was not used as evidence. It does not duplicate any existing listing."
   },
   {
    "key": "scholars4dev:2834",
@@ -10548,8 +10555,9 @@
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
+   "reason": "needs a person",
+   "queued": "2026-12-06",
+   "notes": "The Oxford official page returned HTTP 403 to automated access, so it was not read and no workaround was tried. Funding, levels and general eligibility come from the co-awarding Weidenfeld-Hoffmann Trust's own FAQ (whtrust.org). The list of eligible countries and courses, the 2027-28 deadlines and whether applications are open are only on the blocked Oxford page. A human should confirm those on ox.ac.uk before publishing. The stipend figure is for 2026-27. This is not a duplicate of an existing listing; mastercard-oxford is a different Oxford scholarship."
   },
   {
    "key": "opportunity-desk:179347",

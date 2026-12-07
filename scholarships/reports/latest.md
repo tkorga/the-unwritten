@@ -2,16 +2,16 @@
 
 ## Published data
 
-- published: 91
-- verified (any field): 25
-- international eligibility verified: 25
-- open: 6
-- opening soon: 0
-- recurring, next cycle unannounced: 11
+- published: 119
+- verified (any field): 53
+- international eligibility verified: 53
+- open: 19
+- opening soon: 3
+- recurring, next cycle unannounced: 17
 - closed: 0
 - archived: 0
-- status unknown: 74
-- fully funded (verified): 11
+- status unknown: 80
+- fully funded (verified): 25
 - re-verification due: 0
 - broken or blocked links: 0
 
@@ -35,7 +35,7 @@
 
 ## Review
 
-- In the review queue: 515
-- Possible duplicates in the queue: 1
-- Rejected so far: 0
+- In the review queue: 494
+- Possible duplicates in the queue: 11
+- Rejected so far: 4
 - Possible duplicate pairs among published records: 0

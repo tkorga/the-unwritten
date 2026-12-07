@@ -4,6 +4,8 @@ import { store, TRACKER_STATUSES, NOTES_MAX, joinSaved, sortRows, countByStatus 
 import { ELIGIBILITY, STATUS, esc, safeUrl, formatDate } from './lib/listings.js';
 import { confirmedDeadline, localToday, daysLeft, daysLeftLabel } from './lib/deadlines.js';
 
+const ROOT = new URL('../../', import.meta.url);
+
 export function init(listings) {
   const $ = id => document.getElementById(id);
   const list = $('slist'), chips = $('sfilter'), sortSel = $('ssort'), count = $('scount'), empty = $('sempty'), warn = $('sstorage');
@@ -22,7 +24,8 @@ export function init(listings) {
     const statusOpts = Object.entries(TRACKER_STATUSES).map(([k, l]) => `<option value="${k}"${k === entry.status ? ' selected' : ''}>${esc(l)}</option>`).join('');
     const head = listing
       ? `<p class="ocard-org">${esc(listing.organization)}</p>
-         <h3 class="ocard-title">${safeUrl(listing.applicationUrl) ? `<a href="${esc(listing.applicationUrl)}" target="_blank" rel="noopener">${esc(listing.title)}</a>` : esc(listing.title)}</h3>
+         <h3 class="ocard-title">${listing.detailPath ? `<a href="${esc(new URL(listing.detailPath, ROOT).href)}">${esc(listing.title)}</a>` : safeUrl(listing.applicationUrl) ? `<a href="${esc(listing.applicationUrl)}" target="_blank" rel="noopener">${esc(listing.title)}</a>` : esc(listing.title)}</h3>
+         ${listing.kind === 'scholarship' ? '<p class="ocard-meta">Scholarship</p>' : ''}
          <div class="ocard-badges"><span class="badge ${(ELIGIBILITY[listing.eligibility?.status] || ELIGIBILITY.unverified).tone}">${esc((ELIGIBILITY[listing.eligibility?.status] || ELIGIBILITY.unverified).label)}</span><span class="badge ${(STATUS[listing.status] || STATUS.unverified).tone}">${esc((STATUS[listing.status] || STATUS.unverified).label)}</span></div>
          ${confirmedDeadline(listing) !== null ? `<p class="ocard-foot"><span class="kv"><b>Program deadline</b> ${esc(formatDate(listing.deadline.date))} <i class="${daysLeft(confirmedDeadline(listing), localToday()) < 0 ? 'past' : 'soon'}">(${esc(daysLeftLabel(daysLeft(confirmedDeadline(listing), localToday())).toLowerCase())})</i></span></p>${daysLeft(confirmedDeadline(listing), localToday()) >= 0 ? `<p><button type="button" class="btn small cal-btn" data-ics="${esc(id)}"><span class="cal-label">Add program deadline to calendar</span></button></p>` : ''}` : listing.deadline?.lastListed ? `<p class="ocard-foot"><span class="kv"><b>Last listed deadline</b> ${esc(listing.deadline.lastListed)} <i>(past cycle)</i></span></p>` : ''}`
       : `<h3 class="ocard-title">This listing is no longer on the site</h3><p class="ocard-meta">It may have been merged or removed. Your notes are still here.</p>`;

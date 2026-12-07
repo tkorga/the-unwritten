@@ -18,6 +18,8 @@ import { isActive, formatDate, esc } from '../assets/js/lib/listings.js';
 import { parseDay } from '../assets/js/lib/deadlines.js';
 import { detailPath } from '../assets/js/lib/present.js';
 import { detailContent, detailMeta } from './detail-page.mjs';
+import { scholarshipMeta, scholarshipContent } from './scholarship-page.mjs';
+import * as SL from '../assets/js/lib/scholarships.js';
 import { icon } from '../assets/js/lib/icons.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -31,14 +33,31 @@ export function urlFor(out) { return SITE_URL + out.replace(/(^|\/)index\.html$/
 const legacyScript = () => `<script>(function(){var m=${JSON.stringify(LEGACY_HASHES)};var h=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(m,h))location.replace(m[h]);})();</script>\n`;
 
 // Counts shown in the page markup (so they are there without JavaScript).
-export function counts(items, employers, scholarships = []) {
+export function counts(items, employers, scholarships = [], asOf = null) {
   const cur = items.filter(isActive);
+  const sc = SL.counts(scholarships, asOf ?? Date.now());
   return {
     current: cur.length, confirmed: cur.filter(o => o.eligibility?.status === 'confirmed').length,
     internship: cur.filter(o => o.type === 'internship').length, research: cur.filter(o => o.type === 'research').length,
     fellowship: cur.filter(o => o.type === 'fellowship').length, employers: employers.length,
-    scholarships: scholarships.length, scholarshipsVerified: scholarships.filter(s => s.verification?.lastVerified).length,
+    scholarships: sc.total, scholarshipsVerified: sc.verified, scholarshipsOpen: sc.open, scholarshipsFullyFunded: sc.fullyFunded,
   };
+}
+
+// Scholarship page sections that are plain links, so they work without JavaScript and are indexed.
+function scholarshipDestinations(items) {
+  return SL.counts(items, 0).countries.slice(0, 16).map(([c, n]) =>
+    `        <li><a href="?dest=${c}#directory"><span class="dest-name">${esc(SL.countryName(c))}</span><code>${c}</code><span class="dots" aria-hidden="true"></span><span class="dest-n">${n}<span class="visually-hidden"> scholarships</span></span></a></li>`).join('\n');
+}
+function scholarshipLevels(items) {
+  return SL.counts(items, 0).levels.map(([k, n]) => `<a href="?level=${k}#directory">${esc(SL.LEVELS[k])}<span>${n}</span></a>`).join('');
+}
+function scholarshipQuick(n) {
+  return [['level=undergraduate', 'Undergraduate'], ['level=masters', 'Master’s'], ['level=phd', 'PhD'], ['level=high-school', 'High school']]
+    .map(([q, l]) => `<a href="?${q}#directory">${l}</a>`).join('') + `<a class="ff" href="?funding=fully-funded#directory">Fully funded · ${n.scholarshipsFullyFunded}</a>`;
+}
+function citizenshipOptions() {
+  return SL.CITIZENSHIP.map(([r, list]) => `<optgroup label="${esc(SL.REGIONS[r])}">${list.map(c => `<option value="${c}">${esc(SL.countryName(c))}</option>`).join('')}</optgroup>`).join('');
 }
 
 // Telegram actions appear only for official links set in src/site.json (t.me addresses); a missing link shows nothing.
@@ -63,7 +82,7 @@ function siteData() {
   const opps = JSON.parse(read('data/opportunities.json')), emps = JSON.parse(read('data/employers.json'));
   const schol = JSON.parse(read('data/scholarships.json'));
   const site = JSON.parse(read('src/site.json'));
-  return { opps, emps, schol, site, n: counts(opps.items, emps.items, schol.items) };
+  return { opps, emps, schol, site, n: counts(opps.items, emps.items, schol.items, parseDay(schol.updated)) };
 }
 
 function sitemap(outs) {
@@ -81,10 +100,16 @@ export function buildSite({ extraPages = [], overrides = {} } = {}) {
     .replace(/\{\{updated\}\}/g, formatDate(opps.updated))
     .replace(/\{\{scholarshipsUpdated\}\}/g, formatDate(schol.updated))
     .replace(/\{\{telegramChannel\}\}/g, esc(site.community.telegramChannel))
+    .replace(/\{\{scholarshipDestinations\}\}/g, scholarshipDestinations(schol.items))
+    .replace(/\{\{scholarshipLevels\}\}/g, scholarshipLevels(schol.items))
+    .replace(/\{\{scholarshipQuick\}\}/g, scholarshipQuick(n))
+    .replace(/\{\{citizenshipOptions\}\}/g, citizenshipOptions())
     .replace(/\{\{community\}\}\n?/g, (m) => { const html = communityLinks(site.community); return html ? html + '\n' : ''; })
     .replace(/\{\{members\}\}/g, esc(site.community.members));
+  const schAsOf = parseDay(schol.updated);
+  const scholarshipPages = schol.items.map(r => ({ out: `${SL.detailPath(r.id)}index.html`, page: 'scholarships', ...scholarshipMeta(r), content: scholarshipContent(r, schol.items, schAsOf) }));
   const detailPages = opps.items.map(o => ({ out: `${detailPath(o.id)}index.html`, page: 'explore', ...detailMeta(o), content: detailContent(o, asOf) }));
-  const pages = [...PAGES, ...detailPages, ...extraPages].map(p => {
+  const pages = [...PAGES, ...detailPages, ...scholarshipPages, ...extraPages].map(p => {
     const root = p.absolute ? new URL(SITE_URL).pathname : rootFor(p.out);
     const vars = {
       title: attr(p.title), ogTitle: attr(p.ogTitle || p.title), description: attr(p.description), url: urlFor(p.out), site: SITE_URL,

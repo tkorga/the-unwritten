@@ -4,6 +4,7 @@
     <div class="wrap">
       <h2 id="browse-title" class="section-title">Browse</h2>
       <ul class="browse-list">
+        <li><a href="{{root}}scholarships/"><span class="browse-name">Scholarships</span><span class="browse-count">{{count:scholarships}}</span><span class="browse-desc">Scholarships and funded programs worldwide, checked against official sources.</span></a></li>
         <li><a href="{{root}}opportunities/?type=internship"><span class="browse-name">Internships</span><span class="browse-count">{{count:internship}}</span><span class="browse-desc">Summer and semester roles at companies, labs and nonprofits.</span></a></li>
         <li><a href="{{root}}opportunities/?type=research"><span class="browse-name">Research programs</span><span class="browse-count">{{count:research}}</span><span class="browse-desc">Summer research at universities, hospitals and national labs.</span></a></li>
         <li><a href="{{root}}opportunities/?type=fellowship"><span class="browse-name">Fellowships</span><span class="browse-count">{{count:fellowship}}</span><span class="browse-desc">Programs for training, leadership and study.</span></a></li>
@@ -23,6 +24,20 @@
       </div>
       <ul class="orows orows-2" id="homePicks" aria-live="polite"></ul>
       <noscript><p><a href="{{root}}opportunities/?elig=confirmed">See confirmed opportunities</a></p></noscript>
+    </div>
+  </section>
+
+  <section class="home-scholarships" aria-labelledby="hs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="hs-title" class="section-title">Scholarships open now</h2>
+          <p class="section-sub">Verified on the official source, fully funded first, then the soonest deadline.</p>
+        </div>
+        <a class="link-arrow" href="{{root}}scholarships/">All {{count:scholarships}} scholarships {{icon:arrowRight}}</a>
+      </div>
+      <ul class="orows srows orows-2" id="homeScholarships" aria-live="polite"></ul>
+      <noscript><p><a href="{{root}}scholarships/">See scholarships</a></p></noscript>
     </div>
   </section>
 

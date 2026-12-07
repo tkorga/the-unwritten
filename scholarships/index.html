@@ -70,49 +70,132 @@
   </nav>
 </header>
 <main id="main" tabindex="-1">
-  <section id="scholarships">
-    <div class="wrap">
-      <header class="page-header">
+  <section class="sch-hero">
+    <div class="wrap sch-hero-grid">
+      <div class="sch-hero-text">
         <p class="eyebrow">Scholarships</p>
-        <h1>Scholarships</h1>
-        <p class="page-sub">119 scholarships and funded programs shared in our Telegram community · 53 checked on the official page · Updated Dec 6, 2026</p>
+        <h1 id="sch-title">Your education. Your possibilities.</h1>
+        <p class="lede">Discover scholarships and funded programs from around the world, with eligibility, deadlines and funding information checked against official sources.</p>
+        <form class="search-lg" role="search" action="#directory" method="get">
+          <svg class="icon icon-search" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><label class="visually-hidden" for="schq">Search scholarships</label><input id="schq" name="q" type="search" placeholder="Search by scholarship, university or country" autocomplete="off">
+          <button class="btn primary" type="submit">Search</button>
+        </form>
+        <p class="sch-quick" aria-label="Quick filters"><a href="?level=undergraduate#directory">Undergraduate</a><a href="?level=masters#directory">Master’s</a><a href="?level=phd#directory">PhD</a><a href="?level=high-school#directory">High school</a><a class="ff" href="?funding=fully-funded#directory">Fully funded · 25</a></p>
+        <p class="sch-stats" data-sch-stats><b>119</b> scholarships · <b>53</b> verified on official sources · <b>22</b> open now</p>
+      </div>
+      <aside class="closing-panel" aria-labelledby="sch-closing-title">
+        <div class="closing-head">
+          <h2 id="sch-closing-title">Closing soon</h2>
+          <p>Open now · deadlines verified on official pages</p>
+        </div>
+        <ol class="closing-list" id="schClosing" aria-live="polite"></ol>
+        <p class="closing-empty" id="schClosingEmpty" hidden>No verified deadlines in the coming weeks. Browse <a href="?status=available#directory">everything open now</a>.</p>
+        <noscript><p class="closing-empty"><a href="?status=available&amp;sort=deadline#directory">See open scholarships by deadline</a></p></noscript>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sch-dest" aria-labelledby="dest-title">
+    <div class="wrap">
+      <h2 id="dest-title" class="section-title">Explore by destination</h2>
+      <p class="section-sub">Where you would study. The number is how many scholarships in the directory are in that country.</p>
+      <ul class="dest-index">
+        <li><a href="?dest=US#directory"><span class="dest-name">United States</span><code>US</code><span class="dots" aria-hidden="true"></span><span class="dest-n">80<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=GB#directory"><span class="dest-name">United Kingdom</span><code>GB</code><span class="dots" aria-hidden="true"></span><span class="dest-n">10<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=FR#directory"><span class="dest-name">France</span><code>FR</code><span class="dots" aria-hidden="true"></span><span class="dest-n">8<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=IT#directory"><span class="dest-name">Italy</span><code>IT</code><span class="dots" aria-hidden="true"></span><span class="dest-n">6<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=ES#directory"><span class="dest-name">Spain</span><code>ES</code><span class="dots" aria-hidden="true"></span><span class="dest-n">5<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=SE#directory"><span class="dest-name">Sweden</span><code>SE</code><span class="dots" aria-hidden="true"></span><span class="dest-n">5<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=DE#directory"><span class="dest-name">Germany</span><code>DE</code><span class="dots" aria-hidden="true"></span><span class="dest-n">4<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=DK#directory"><span class="dest-name">Denmark</span><code>DK</code><span class="dots" aria-hidden="true"></span><span class="dest-n">3<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=ZA#directory"><span class="dest-name">South Africa</span><code>ZA</code><span class="dots" aria-hidden="true"></span><span class="dest-n">3<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=FI#directory"><span class="dest-name">Finland</span><code>FI</code><span class="dots" aria-hidden="true"></span><span class="dest-n">2<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=KE#directory"><span class="dest-name">Kenya</span><code>KE</code><span class="dots" aria-hidden="true"></span><span class="dest-n">2<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=AU#directory"><span class="dest-name">Australia</span><code>AU</code><span class="dots" aria-hidden="true"></span><span class="dest-n">1<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=AT#directory"><span class="dest-name">Austria</span><code>AT</code><span class="dots" aria-hidden="true"></span><span class="dest-n">1<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=BE#directory"><span class="dest-name">Belgium</span><code>BE</code><span class="dots" aria-hidden="true"></span><span class="dest-n">1<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=CA#directory"><span class="dest-name">Canada</span><code>CA</code><span class="dots" aria-hidden="true"></span><span class="dest-n">1<span class="visually-hidden"> scholarships</span></span></a></li>
+        <li><a href="?dest=CZ#directory"><span class="dest-name">Czechia</span><code>CZ</code><span class="dots" aria-hidden="true"></span><span class="dest-n">1<span class="visually-hidden"> scholarships</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sch-levels" aria-labelledby="levels-title">
+    <div class="wrap">
+      <h2 id="levels-title" class="section-title">Explore by academic level</h2>
+      <p class="level-links"><a href="?level=high-school#directory">High school<span>3</span></a><a href="?level=undergraduate#directory">Undergraduate<span>84</span></a><a href="?level=masters#directory">Master’s<span>29</span></a><a href="?level=phd#directory">PhD<span>8</span></a><a href="?level=short-program#directory">Short program<span>2</span></a></p>
+    </div>
+  </section>
+
+  <section class="sch-featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title" class="section-title">Verified and open</h2>
+          <p class="section-sub">Chosen by a fixed rule: international eligibility verified on the official source, open now, fully funded first, then the soonest deadline. Never paid placement.</p>
+        </div>
+        <a class="link-arrow" href="?status=available&amp;check=verified#directory">See all open <svg class="icon icon-arrowRight" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <ul class="orows srows" id="schFeatured" aria-live="polite"></ul>
+      <h3 class="sch-subhead">Recently added</h3>
+      <ul class="orows srows srows-compact" id="schRecent"></ul>
+    </div>
+  </section>
+
+  <section id="directory" class="sch-directory">
+    <div class="wrap">
+      <header class="page-header sch-dir-head">
+        <h2 id="dir-title">All scholarships</h2>
+        <p class="page-sub">Collected from The Unwritten community and official sources · updated Dec 6, 2026</p>
       </header>
       <div class="opp-layout">
         <aside class="opp-filters collapsed" id="sfilters" aria-label="Filters">
           <div class="of-head">
-            <h2 class="of-title">Filters</h2>
+            <h3 class="of-title">Filters</h3>
             <button class="of-clear" type="button" id="sclearall" hidden>Clear all</button>
           </div>
-          <label class="search of-search" for="sq"><svg class="icon icon-search" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="sq" type="search" placeholder="Search scholarships" autocomplete="off"></label>
+          <label class="search of-search" for="sq"><svg class="icon icon-search" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="visually-hidden">Search scholarships</span><input id="sq" type="search" placeholder="Search scholarships" autocomplete="off"></label>
+          <div class="of-group of-selects">
+            <label for="scitizen">I am a citizen of
+              <select id="scitizen"><option value="">Any country</option><optgroup label="Africa"><option value="DZ">Algeria</option><option value="AO">Angola</option><option value="BJ">Benin</option><option value="BW">Botswana</option><option value="BF">Burkina Faso</option><option value="BI">Burundi</option><option value="CV">Cabo Verde</option><option value="CM">Cameroon</option><option value="CF">Central African Republic</option><option value="TD">Chad</option><option value="KM">Comoros</option><option value="CG">Congo</option><option value="CI">Côte d’Ivoire</option><option value="DJ">Djibouti</option><option value="CD">DR Congo</option><option value="EG">Egypt</option><option value="GQ">Equatorial Guinea</option><option value="ER">Eritrea</option><option value="SZ">Eswatini</option><option value="ET">Ethiopia</option><option value="GA">Gabon</option><option value="GM">Gambia</option><option value="GH">Ghana</option><option value="GN">Guinea</option><option value="GW">Guinea-Bissau</option><option value="KE">Kenya</option><option value="LS">Lesotho</option><option value="LR">Liberia</option><option value="LY">Libya</option><option value="MG">Madagascar</option><option value="MW">Malawi</option><option value="ML">Mali</option><option value="MR">Mauritania</option><option value="MU">Mauritius</option><option value="MA">Morocco</option><option value="MZ">Mozambique</option><option value="NA">Namibia</option><option value="NE">Niger</option><option value="NG">Nigeria</option><option value="RW">Rwanda</option><option value="ST">São Tomé and Príncipe</option><option value="SN">Senegal</option><option value="SC">Seychelles</option><option value="SL">Sierra Leone</option><option value="SO">Somalia</option><option value="ZA">South Africa</option><option value="SS">South Sudan</option><option value="SD">Sudan</option><option value="TZ">Tanzania</option><option value="TG">Togo</option><option value="TN">Tunisia</option><option value="UG">Uganda</option><option value="ZM">Zambia</option><option value="ZW">Zimbabwe</option></optgroup><optgroup label="Asia"><option value="AF">Afghanistan</option><option value="BD">Bangladesh</option><option value="BN">Brunei</option><option value="KH">Cambodia</option><option value="CN">China</option><option value="HK">Hong Kong</option><option value="IN">India</option><option value="ID">Indonesia</option><option value="JP">Japan</option><option value="KZ">Kazakhstan</option><option value="MY">Malaysia</option><option value="MN">Mongolia</option><option value="MM">Myanmar</option><option value="NP">Nepal</option><option value="PK">Pakistan</option><option value="PH">Philippines</option><option value="SG">Singapore</option><option value="KR">South Korea</option><option value="LK">Sri Lanka</option><option value="TW">Taiwan</option><option value="TH">Thailand</option><option value="UZ">Uzbekistan</option><option value="VN">Vietnam</option></optgroup><optgroup label="Middle East"><option value="IR">Iran</option><option value="IQ">Iraq</option><option value="IL">Israel</option><option value="JO">Jordan</option><option value="LB">Lebanon</option><option value="PS">Palestine</option><option value="QA">Qatar</option><option value="SA">Saudi Arabia</option><option value="SY">Syria</option><option value="TR">Türkiye</option><option value="AE">United Arab Emirates</option><option value="YE">Yemen</option></optgroup><optgroup label="Latin America and the Caribbean"><option value="AR">Argentina</option><option value="BR">Brazil</option><option value="CL">Chile</option><option value="CO">Colombia</option><option value="HT">Haiti</option><option value="JM">Jamaica</option><option value="MX">Mexico</option><option value="PE">Peru</option></optgroup><optgroup label="Europe"><option value="AL">Albania</option><option value="AT">Austria</option><option value="BE">Belgium</option><option value="BG">Bulgaria</option><option value="HR">Croatia</option><option value="CY">Cyprus</option><option value="CZ">Czechia</option><option value="DK">Denmark</option><option value="EE">Estonia</option><option value="FI">Finland</option><option value="FR">France</option><option value="DE">Germany</option><option value="GR">Greece</option><option value="HU">Hungary</option><option value="IS">Iceland</option><option value="IE">Ireland</option><option value="IT">Italy</option><option value="LV">Latvia</option><option value="LT">Lithuania</option><option value="LU">Luxembourg</option><option value="MT">Malta</option><option value="NL">Netherlands</option><option value="NO">Norway</option><option value="PL">Poland</option><option value="PT">Portugal</option><option value="RO">Romania</option><option value="RS">Serbia</option><option value="SK">Slovakia</option><option value="SI">Slovenia</option><option value="ES">Spain</option><option value="SE">Sweden</option><option value="CH">Switzerland</option><option value="UA">Ukraine</option><option value="GB">United Kingdom</option></optgroup><optgroup label="North America"><option value="CA">Canada</option><option value="US">United States</option></optgroup><optgroup label="Oceania"><option value="AU">Australia</option><option value="NZ">New Zealand</option></optgroup></select>
+            </label>
+          </div>
           <div class="of-group">
-            <p class="of-label" id="slevels-label">Level</p>
+            <p class="of-label" id="slevels-label">Academic level</p>
             <div class="of-options" id="slevels" role="group" aria-labelledby="slevels-label"></div>
           </div>
-          <div class="of-group">
-            <p class="of-label" id="skinds-label">Type</p>
-            <div class="of-options" id="skinds" role="group" aria-labelledby="skinds-label"></div>
-          </div>
           <div class="of-group of-selects">
-            <label for="swhere">Where you would study
-              <select id="swhere"><option value="all">Anywhere</option><option value="us">United States</option><option value="other">Other countries</option></select>
+            <label for="sfunding">Funding
+              <select id="sfunding"><option value="all">Any funding</option><option value="fully-funded">Fully funded</option><option value="full-tuition">Full tuition</option><option value="partial-tuition">Partial tuition</option><option value="need-based">Need-based aid</option><option value="merit">Merit scholarship</option><option value="stipend">Living stipend</option><option value="research">Research funding</option><option value="unverified">Funding not verified</option></select>
             </label>
-            <label for="swho">Who can apply
-              <select id="swho"><option value="all">Anyone</option><option value="international">Any international student</option><option value="africa">Students from Africa</option><option value="women">Women’s colleges</option></select>
+            <label for="sstatus">Application status
+              <select id="sstatus"><option value="all">Any status</option><option value="available">Open or opening soon</option><option value="open">Open</option><option value="opening-soon">Opening soon</option><option value="recurring">Recurring, next cycle not announced</option><option value="closed">Closed</option><option value="unknown">Status unknown</option></select>
             </label>
-            <label for="scover">What it covers
-              <select id="scover"><option value="all">Any</option><option value="full">Full cost or full ride</option><option value="tuition">Full tuition</option><option value="need">Need-based aid</option><option value="partial">Partial or merit award</option></select>
+            <label for="sdue">Deadline
+              <select id="sdue"><option value="all">Any time</option><option value="14">In the next 2 weeks</option><option value="30">In the next 30 days</option><option value="90">In the next 3 months</option></select>
             </label>
-            <label for="scheck">Checked
-              <select id="scheck"><option value="all">Everything</option><option value="verified">Checked on the official page</option><option value="posted">Not yet checked</option></select>
+            <label for="sdest">Where you would study
+              <select id="sdest"><option value="all">Any country</option></select>
+            </label>
+            <label for="sregion">Region
+              <select id="sregion"><option value="all">Any region</option><option value="europe">Europe</option><option value="north-america">North America</option><option value="africa">Africa</option><option value="asia">Asia</option><option value="middle-east">Middle East</option><option value="oceania">Oceania</option><option value="latin-america">Latin America and the Caribbean</option></select>
+            </label>
+            <label for="scategory">Type
+              <select id="scategory"><option value="all">Any type</option><option value="named-scholarship">Named scholarship</option><option value="university-aid">University financial aid</option><option value="government">Government scholarship</option><option value="foundation">Foundation scholarship</option><option value="funded-degree">Funded degree program</option><option value="exchange">Exchange program</option><option value="research">Research scholarship</option><option value="fellowship">Fellowship</option></select>
+            </label>
+            <label for="scheck">Verification
+              <select id="scheck"><option value="all">Any</option><option value="verified">Verified on official source</option><option value="conflict">Conflicting information</option><option value="previous">Previously verified</option><option value="pending">Verification pending</option></select>
             </label>
           </div>
           <details class="legend">
             <summary>What the labels mean</summary>
             <dl>
-              <div><dt><span class="elig elig-good">Checked on the official page</span></dt><dd>We read the program’s own page on the date shown. Coverage, eligibility and the deadline come from that page.</dd></div>
-              <div><dt><span class="elig elig-muted">Not yet checked</span></dt><dd>Shared in the Telegram channel on the date shown. Details can change from year to year, so confirm everything on the official page before you apply.</dd></div>
+              <div><dt><span class="elig elig-good">Verified on official source</span></dt><dd>We read the awarding organization’s own page on the date shown. The detail page lists which facts were checked.</dd></div>
+              <div><dt><span class="elig elig-warn">Conflicting information</span></dt><dd>Official pages disagree on at least one fact. That fact is not shown as confirmed.</dd></div>
+              <div><dt><span class="elig elig-muted">Verification pending</span></dt><dd>Shared in our community or found by our collection, not yet checked. Confirm everything on the official page.</dd></div>
+              <div><dt>Fully funded</dt><dd>The official page confirms tuition and living costs. Full tuition alone is labeled full tuition.</dd></div>
             </dl>
-            <p>Dollar amounts are shown only when the official page states them.</p>
+            <p>Amounts and deadlines are shown only when the official page states them.</p>
           </details>
           <button class="btn small of-done" type="button" id="sfilterDone">Show results</button>
         </aside>
@@ -121,13 +204,14 @@
             <button class="btn small of-toggle" type="button" id="sfilterBtn" aria-expanded="false" aria-controls="sfilters">Filters<span class="of-count" id="sfilterCount" hidden></span></button>
             <p class="o-count" id="scount" aria-live="polite"></p>
             <label class="or-sort" for="ssort">Sort
-              <select id="ssort"><option value="relevance">Best match: checked first</option><option value="deadline">Deadline, soonest first</option><option value="newest">Recently shared</option><option value="name">A to Z</option></select>
+              <select id="ssort"><option value="best">Best match</option><option value="deadline">Deadline approaching</option><option value="added">Recently added</option><option value="verified">Recently verified</option><option value="name">Alphabetical</option></select>
             </label>
           </div>
-          <h2 class="visually-hidden">Results</h2>
-          <ul class="orows" id="schlist"></ul>
+          <h3 class="visually-hidden">Results</h3>
+          <ul class="orows srows" id="schlist"></ul>
+          <noscript><p class="o-empty">The filters need JavaScript. Every scholarship also has its own page; see the <a href="../sitemap.xml">site map</a>.</p></noscript>
           <div class="o-more"><button class="btn" type="button" id="smore">Show more</button></div>
-          <p class="dir-note">Collected from posts in <a href="https://t.me/joinunwritten" target="_blank" rel="noopener">The Unwritten community’s Telegram channel</a> (formerly Infinite Scholars), 2023 to 2026. Each listing links to the original post. Scholarships change every year: always confirm eligibility, coverage and deadlines on the official page.</p>
+          <p class="dir-note">Listings come from <a href="https://t.me/joinunwritten" target="_blank" rel="noopener">The Unwritten community on Telegram</a>, the Erasmus Mundus catalogue (European Education and Culture Executive Agency, CC BY 4.0), and scholarship news sites used only to find programs. Every fact marked verified was read on the awarding organization’s own page. <a href="../about/#contribute">Report a problem</a>.</p>
         </div>
       </div>
     </div>

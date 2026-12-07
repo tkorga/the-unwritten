@@ -84,9 +84,18 @@ def cmd_queue(args, today):
     sets = {s['id']: store.candidates(s['id'])['items'] for s in store.sources()}
     rejected = store.read_json(os.path.join(store.BASE, 'review', 'rejected.json'), [])
     queue, attributions = build_queue(data['items'], sets, rejected, today)
+    # Candidates an agent already checked but left for a person: keep them out of the next agent batch.
+    held = {}
+    if os.path.isdir(store.VERIFICATIONS):
+        for name in os.listdir(store.VERIFICATIONS):
+            v = store.read_json(os.path.join(store.VERIFICATIONS, name))
+            if v.get('decision') == 'review': held[v.get('key')] = v.get('notes')
+    for q in queue:
+        if q['key'] in held: q.update(reason='needs a person', notes=held[q['key']])
     by_id = {r['id']: r for r in data['items']}
     added = sum(add_attribution(by_id[i], s, u, d) for i, s, u, d in attributions)
-    print(f'{len(queue)} candidates to review ({sum(q["reason"] != "new" for q in queue)} possible duplicates); '
+    print(f'{len(queue)} candidates to review ({sum(q["reason"] == "possible duplicate" for q in queue)} possible duplicates, '
+          f'{sum(q["reason"] == "needs a person" for q in queue)} need a person); '
           f'{len(attributions)} matched published records ({added} new attributions)')
     if not args.dry_run:
         store.write_json(store.REVIEW, {'built': today, 'items': queue})

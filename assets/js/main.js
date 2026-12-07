@@ -18,6 +18,10 @@ import * as suggest from './suggest.js';
 import * as home from './home.js';
 import * as detail from './detail.js';
 import * as scholarships from './scholarships.js';
+import * as scholarshipDetail from './scholarship-detail.js';
+import * as homeScholarships from './home-scholarships.js';
+import * as searchScope from './search-scope.js';
+import { asListing } from './lib/scholarships.js';
 import { store } from './lib/saved.js';
 
 // One failing feature should not stop the others.
@@ -28,7 +32,7 @@ const has = id => !!document.getElementById(id);
 
 start('nav', () => nav.init());
 [['welcome', welcome, 'greetWord'], ['guilloche', guilloche, 'guilloche'], ['stages', stages, 'steps'], ['cpt', cpt, 'cpt-list'],
- ['opt', opt, 'optForm'], ['detail', detail, 'detail-page'], ['directory', directory, 'grid'], ['glossary', glossary, 'gloss'], ['faq', faq, 'faqList'], ['suggest', suggest, 'suggestForm']]
+ ['opt', opt, 'optForm'], ['detail', detail, 'detail-page'], ['scholarship-detail', scholarshipDetail, 'scholarship-page'], ['search-scope', searchScope, 'searchScope'], ['directory', directory, 'grid'], ['glossary', glossary, 'gloss'], ['faq', faq, 'faqList'], ['suggest', suggest, 'suggestForm']]
   .forEach(([name, mod, id]) => { if (has(id)) start(name, () => mod.init()); });
 
 // The Saved count in the header, on every page.
@@ -40,31 +44,26 @@ start('saved-count', () => {
 });
 
 // Listing data, only on pages that show listings. Paths resolve from this file, so they work at any page depth.
-const needs = { opps: ['olist', 'statRow', 'slist', 'clist', 'homePicks', 'detail-page'].some(has), emps: ['elist', 'statRow'].some(has) };
+const needs = { opps: ['olist', 'statRow', 'slist', 'clist', 'homePicks', 'detail-page'].some(has), emps: ['elist', 'statRow'].some(has),
+  schol: ['schlist', 'schFeatured', 'slist', 'homeScholarships'].some(has) };
 const load = path => fetch(new URL(`../../${path}`, import.meta.url)).then(res => { if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`); return res.json(); });
 
-if (has('schlist')) {
-  load('data/scholarships.json')
-    .then(data => start('scholarships', () => scholarships.init(data.items)))
-    .catch(err => {
-      console.error('[data] could not load scholarships', err);
-      document.getElementById('schlist').innerHTML = '<li class="o-empty">The list could not load. Refresh the page to try again.</li>';
-    });
-}
-
-if (needs.opps || needs.emps) {
-  Promise.all([needs.opps ? load('data/opportunities.json') : null, needs.emps ? load('data/employers.json') : null])
-    .then(([opps, emps]) => {
+if (needs.opps || needs.emps || needs.schol) {
+  Promise.all([needs.opps ? load('data/opportunities.json') : null, needs.emps ? load('data/employers.json') : null, needs.schol ? load('data/scholarships.json').catch(err => { console.error('[data] could not load scholarships', err); return null; }) : null])
+    .then(([opps, emps, schol]) => {
+      const savedListings = [...(opps?.items || []), ...(schol?.items || []).map(asListing)];
+      if (schol && (has('schFeatured') || has('schlist'))) start('scholarships', () => scholarships.init(schol.items));
+      if (schol && has('homeScholarships')) start('home-scholarships', () => homeScholarships.init(schol.items));
       if (has('olist')) start('opportunities', () => opportunities.init(opps.items));
       if (has('elist')) start('employers', () => employers.init(emps.items));
       if (has('statRow')) start('stats', () => stats.init(opps.items, emps.items));
-      if (has('slist')) start('saved', () => saved.init(opps.items));
+      if (has('slist')) start('saved', () => saved.init(savedListings));
       if (has('homePicks')) start('home', () => home.init(opps.items));
-      if (opps) start('closing', () => closing.init(opps.items));
+      if (opps) start('closing', () => closing.init(has('slist') ? savedListings : opps.items));
     })
     .catch(err => {
       console.error('[data] could not load listings', err);
-      for (const id of ['olist', 'elist', 'slist']) {
+      for (const id of ['olist', 'elist', 'slist', 'schlist', 'schFeatured']) {
         const list = document.getElementById(id);
         if (list) list.innerHTML = '<li class="o-empty">The list could not load. Refresh the page to try again.</li>';
       }

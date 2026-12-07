@@ -76,14 +76,19 @@
       <div class="hero-text">
         <p class="greet" aria-live="polite"><b id="greetWord">Welcome</b> <span class="lang" id="greetLang">English</span></p>
         <h1>Your next chapter is still <span class="unwritten">unwritten</span>.</h1>
-        <p class="lede">Find internships, research programs and fellowships in the U.S. that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
-        <form class="search-lg" role="search" action="./opportunities/" method="get">
+        <p class="lede">Find scholarships around the world, and internships, research programs and fellowships in the U.S., that accept international students. Every listing shows whether you can apply, the real deadline and the official source.</p>
+        <fieldset class="search-scope" id="searchScope">
+          <legend class="visually-hidden">What to search</legend>
+          <label><input type="radio" name="scope" value="opportunities" checked data-action="./opportunities/" data-placeholder="Search by field, program, organization or place"><span>Careers and research</span></label>
+          <label><input type="radio" name="scope" value="scholarships" data-action="./scholarships/" data-placeholder="Search by scholarship, university or country"><span>Scholarships</span></label>
+        </fieldset>
+        <form class="search-lg" role="search" action="./opportunities/" method="get" id="heroSearch">
           <label class="visually-hidden" for="hq">Search opportunities</label>
           <svg class="icon icon-search" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           <input id="hq" name="q" type="search" placeholder="Search by field, program, organization or place" autocomplete="off">
           <button class="btn primary" type="submit">Search</button>
         </form>
-        <p class="hero-quick"><a href="./opportunities/?type=internship">Internships</a><a href="./opportunities/?type=research">Research programs</a><a href="./opportunities/?type=fellowship">Fellowships</a><a href="./employers/">Employers</a></p>
+        <p class="hero-quick"><a href="./scholarships/">Scholarships</a><a href="./opportunities/?type=internship">Internships</a><a href="./opportunities/?type=research">Research programs</a><a href="./opportunities/?type=fellowship">Fellowships</a><a href="./employers/">Employers</a></p>
       </div>
       <aside class="closing-panel" aria-labelledby="closing-title">
         <div class="closing-head">
@@ -101,6 +106,7 @@
     <div class="wrap">
       <h2 id="browse-title" class="section-title">Browse</h2>
       <ul class="browse-list">
+        <li><a href="./scholarships/"><span class="browse-name">Scholarships</span><span class="browse-count">119</span><span class="browse-desc">Scholarships and funded programs worldwide, checked against official sources.</span></a></li>
         <li><a href="./opportunities/?type=internship"><span class="browse-name">Internships</span><span class="browse-count">37</span><span class="browse-desc">Summer and semester roles at companies, labs and nonprofits.</span></a></li>
         <li><a href="./opportunities/?type=research"><span class="browse-name">Research programs</span><span class="browse-count">42</span><span class="browse-desc">Summer research at universities, hospitals and national labs.</span></a></li>
         <li><a href="./opportunities/?type=fellowship"><span class="browse-name">Fellowships</span><span class="browse-count">17</span><span class="browse-desc">Programs for training, leadership and study.</span></a></li>
@@ -120,6 +126,20 @@
       </div>
       <ul class="orows orows-2" id="homePicks" aria-live="polite"></ul>
       <noscript><p><a href="./opportunities/?elig=confirmed">See confirmed opportunities</a></p></noscript>
+    </div>
+  </section>
+
+  <section class="home-scholarships" aria-labelledby="hs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="hs-title" class="section-title">Scholarships open now</h2>
+          <p class="section-sub">Verified on the official source, fully funded first, then the soonest deadline.</p>
+        </div>
+        <a class="link-arrow" href="./scholarships/">All 119 scholarships <svg class="icon icon-arrowRight" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <ul class="orows srows orows-2" id="homeScholarships" aria-live="polite"></ul>
+      <noscript><p><a href="./scholarships/">See scholarships</a></p></noscript>
     </div>
   </section>
 
