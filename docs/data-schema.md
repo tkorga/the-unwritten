@@ -92,6 +92,18 @@ node scripts/check-links.mjs          # report only
 
 It requests every `applicationUrl` and `careersUrl` and prints anything that is broken, blocked or redirected. Update the data by hand after reviewing the report.
 
-## Scholarships (`data/scholarships.json`)
+## Scholarships (`data/scholarships.json`, schema 2)
 
-Collected from the community Telegram channel; see `docs/scholarships-2026-12.md`. Each item: `id`, `name`, `provider`, `kind` (`scholarship` | `aid` | `program`), `where` (`us` | `other`), `studyCountry`, `levels` (`high-school`, `undergraduate`, `masters`, `phd`), `openTo` {`groups` (`international`, `africa`, `women`), `text`}, `coverage` {`kind` (`full` | `tuition` | `need` | `partial`), `text`, `amounts`}, `deadline` {`date`, `note`}, `officialUrl`, `telegram` [{`post`, `date`}], `verification` {`status` (`verified` | `posted`), `checked`, `quote`, `notes`}. Amounts and deadline dates are set only for `verified` items (enforced by tests).
+Written only by the pipeline in `scholarships/` (see `scholarships/README.md`); the rules are enforced by `scholarships/pipeline/model.py`. Unknown facts are `null`.
+
+| Section | Fields |
+|---|---|
+| identity | `id` = `slug` (stable URL), `title`, `organization`, `category` (`named-scholarship`, `university-aid`, `government`, `foundation`, `funded-degree`, `exchange`, `research`, `fellowship`), `summary` (our own words), `tags` |
+| `destination` | `countries` (ISO 3166 alpha-2), `label` (e.g. "Online") |
+| `eligibility` | `international` (true/false/null), `nationalities` {`include`, `exclude` (ISO codes), `regions`}, `levels` (`high-school`, `undergraduate`, `masters`, `phd`, `postdoc`, `exchange`, `short-program`), `fields`, `academic`, `language`, `financialNeed`, `summary`, `exclusions` |
+| `funding` | `classes` (`fully-funded`, `full-tuition`, `partial-tuition`, `need-based`, `merit`, `stipend`, `travel`, `research`, or `unverified`), `amount`, `currency`, `amountText`, `covers` {`tuition`, `stipend`, `accommodation`, `travel`, `insurance`: true/false/null}, `summary` |
+| `application` | `status` (`open`, `opening-soon`, `recurring`, `closed`, `archived`, `unknown`), `recurring`, `opens`, `deadline`, `timezone`, `deadlineType` (`fixed`, `rolling`, `varies`, `none`, `unknown`), `deadlineNote`, `cycle`, `duration`, `requirements`, `method`, `fee` |
+| `links` | `official`, `apply` |
+| `sources` | `discovery` [{`source`, `url`, `seen`}], `telegram` [{`post`, `date`}] |
+| `verification` | `fields` {`officialUrl`, `eligibility`, `nationalities`, `levels`, `funding`, `deadline`, `status`: {`status` (`verified`, `previously-verified`, `pending`, `conflict`), `checked`, `evidence` {`url`, `quote`}}}, `lastVerified` |
+| housekeeping | `created`, `modified`, `review.notes` (internal), `checks` {`checked`, `link`, `fingerprint`, `changedSince`} |

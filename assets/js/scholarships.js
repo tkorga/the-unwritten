@@ -2,7 +2,7 @@
 // (scholarships/?level=undergraduate&who=africa) so a filtered view can be shared. Data: data/scholarships.json.
 import { esc, safeUrl } from './lib/listings.js';
 import { readFilters, writeFilters, SCHOLARSHIP_FILTER_DEFAULTS as DEFAULTS } from './lib/routes.js';
-import { LEVELS, KINDS, matches, sortScholarships, deadlineOf, checkLabel, metaOf } from './lib/scholarships.js';
+import { LEVELS, KINDS, toView, matches, sortScholarships, deadlineOf, checkLabel, metaOf } from './lib/scholarships.js';
 import { monogram } from './lib/present.js';
 import { icon } from './lib/icons.js';
 import { localToday } from './lib/deadlines.js';
@@ -30,7 +30,8 @@ function rowHtml(s, today) {
   </li>`;
 }
 
-export function init(items) {
+export function init(records) {
+  const items = records.map(toView);
   const $ = id => document.getElementById(id);
   const q = $('sq'), levelRow = $('slevels'), kindRow = $('skinds'), list = $('schlist'), more = $('smore'), count = $('scount'), clearBtn = $('sclearall');
   const selects = { where: $('swhere'), who: $('swho'), cover: $('scover'), check: $('scheck'), sort: $('ssort') };

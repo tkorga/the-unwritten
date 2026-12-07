@@ -2,41 +2,55 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { deadlineOf, checkLabel, matches, sortScholarships, metaOf, LEVELS, KINDS, COVER } from '../assets/js/lib/scholarships.js';
+import { deadlineOf, checkLabel, matches, sortScholarships, metaOf, toView } from '../assets/js/lib/scholarships.js';
 import { readFilters, writeFilters, SCHOLARSHIP_FILTER_DEFAULTS as D } from '../assets/js/lib/routes.js';
 
 const data = JSON.parse(readFileSync(new URL('../data/scholarships.json', import.meta.url)));
 const today = Date.UTC(2026, 11, 6);
 const ALL = { ...D };
 
-test('every scholarship has the fields the page needs and a Telegram source', () => {
+test('schema 2: every record has the fields the page needs and a source', () => {
+  assert.equal(data.schema, 2);
   const ids = new Set();
-  for (const s of data.items) {
-    assert.ok(!ids.has(s.id), `duplicate id ${s.id}`); ids.add(s.id);
-    assert.ok(s.name && s.provider, s.id);
-    assert.ok(KINDS[s.kind], `${s.id}: kind`);
-    assert.ok(['us', 'other'].includes(s.where), `${s.id}: where`);
-    assert.ok(s.levels.every(l => LEVELS[l]), `${s.id}: levels`);
-    assert.ok(COVER[s.coverage.kind], `${s.id}: coverage kind`);
-    assert.ok(s.telegram.length && s.telegram.every(t => Number.isInteger(t.post) && /^\d{4}-\d{2}-\d{2}$/.test(t.date)), `${s.id}: telegram`);
-    if (s.officialUrl) assert.match(s.officialUrl, /^https:\/\//, `${s.id}: url`);
+  for (const r of data.items) {
+    assert.ok(!ids.has(r.id), `duplicate id ${r.id}`); ids.add(r.id);
+    assert.equal(r.slug, r.id, `${r.id}: slug`);
+    assert.ok(r.title && r.organization, r.id);
+    assert.ok(r.sources.telegram.length || r.sources.discovery.length, `${r.id}: source`);
+    if (r.links.official) assert.match(r.links.official, /^https?:\/\//, `${r.id}: url`);
   }
 });
 
-test('unchecked scholarships never show amounts, dates or eligibility text', () => {
-  for (const s of data.items.filter(x => x.verification.status !== 'verified')) {
-    assert.equal(s.coverage.amounts, null, s.id);
-    assert.equal(s.deadline.date, null, s.id);
-    assert.doesNotMatch(s.coverage.text || '', /[$£€]\s?\d/, `${s.id}: amount in coverage text`);
-    assert.match(s.coverage.text, /\(as shared\)$/, s.id);
+test('unchecked records show no funding claims, amounts or deadline dates', () => {
+  for (const r of data.items.filter(x => !x.verification.lastVerified)) {
+    const v = toView(r);
+    assert.equal(v.coverage.kind, null, r.id); assert.equal(v.coverage.amounts, null, r.id);
+    assert.equal(v.coverage.text, 'Funding not verified', r.id);
+    assert.equal(r.application.deadline, null, r.id);
+    assert.deepEqual(r.funding.classes, ['unverified'], r.id);
   }
 });
 
-test('checked scholarships carry the check date and an official page', () => {
-  for (const s of data.items.filter(x => x.verification.status === 'verified')) {
-    assert.match(s.verification.checked, /^\d{4}-\d{2}-\d{2}$/, s.id);
-    assert.ok(s.officialUrl, s.id);
+test('fully funded only when tuition and living costs are confirmed', () => {
+  for (const r of data.items.filter(x => x.funding.classes.includes('fully-funded'))) {
+    assert.equal(r.verification.fields.funding.status, 'verified', r.id);
+    assert.ok(r.funding.covers.tuition && (r.funding.covers.accommodation || r.funding.covers.stipend), r.id);
   }
+});
+
+test('open listings have a verified status and no passed deadline', () => {
+  for (const r of data.items.filter(x => x.application.status === 'open')) {
+    assert.equal(r.verification.fields.status.status, 'verified', r.id);
+    if (r.application.deadline) assert.ok(r.application.deadline >= data.updated, `${r.id}: open with a passed deadline`);
+  }
+});
+
+test('toView keeps the Telegram source and maps countries and groups', () => {
+  const km = toView(data.items.find(r => r.id === 'king-morgridge'));
+  assert.equal(km.studyCountry, 'United States'); assert.equal(km.where, 'us');
+  assert.ok(km.openTo.groups.includes('africa')); assert.equal(km.coverage.kind, 'full');
+  assert.ok(km.telegram.length);
+  assert.ok(data.items.map(toView).some(v => v.openTo.groups.includes('women')));
 });
 
 test('deadline labels: a date only when checked, otherwise a pointer to the official page', () => {
@@ -45,6 +59,7 @@ test('deadline labels: a date only when checked, otherwise a pointer to the offi
   assert.equal(deadlineOf({ ...v, deadline: { date: '2026-12-07' } }, today).tone, 'urgent');
   assert.match(deadlineOf({ ...v, deadline: { date: '2026-12-01' } }, today).text, /^Closed Dec 1, 2026/);
   assert.equal(deadlineOf({ ...v, deadline: { date: null, note: 'Due December 1 each year' } }, today).text, 'Due December 1 each year');
+  assert.equal(deadlineOf({ ...v, status: 'recurring', deadline: { date: null, note: 'Dec 1' } }, today).text, 'Next cycle not announced · last cycle: Dec 1');
   assert.equal(deadlineOf({ verification: { status: 'posted' }, deadline: { date: '2027-01-01', note: 'x' } }, today).text, 'Deadline: see the official page');
 });
 
@@ -54,7 +69,7 @@ test('check labels say where the information came from', () => {
 });
 
 test('filters and sorting', () => {
-  const items = data.items;
+  const items = data.items.map(toView);
   const us = items.filter(s => matches(s, { ...ALL, where: 'us' }));
   assert.ok(us.length && us.every(s => s.where === 'us'));
   const africa = items.filter(s => matches(s, { ...ALL, who: 'africa' }));

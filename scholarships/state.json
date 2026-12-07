@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "telegram": {
+   "lastRun": "2026-12-06",
+   "lastError": null,
+   "found": 86,
+   "new": 86,
+   "lastPost": 344
+  },
+  "eacea-erasmus-mundus": {
+   "lastRun": "2026-12-06",
+   "lastError": null,
+   "found": 198,
+   "new": 198
+  },
+  "scholars4dev": {
+   "lastRun": "2026-12-06",
+   "lastError": null,
+   "found": 158,
+   "new": 158
+  },
+  "opportunity-desk": {
+   "lastRun": "2026-12-06",
+   "lastError": null,
+   "found": 109,
+   "new": 109
+  }
+ }
+}

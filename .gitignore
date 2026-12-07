@@ -1,2 +1,7 @@
 # design review pages (npm run build:review), never deployed
-review/
+/review/
+
+# scholarship pipeline cache
+scholarships/.cache/
+__pycache__/
+*.pyc

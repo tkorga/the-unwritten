@@ -1,0 +1,3174 @@
+{
+ "source": "eacea-erasmus-mundus",
+ "lastRun": "2026-12-06",
+ "items": [
+  {
+   "key": "eacea:101325714",
+   "title": "RE:ANIMA - European Master in Animation",
+   "organization": "Erasmus Mundus consortium (\"> ReAnima)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325714",
+   "officialUrl": "http://www.reanima.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325641",
+   "title": "Techniques, Patrimoine, Territoires de l'Industrie : Histoire, Valorisation, Didactique",
+   "organization": "Erasmus Mundus consortium (\"> TPTI)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325641",
+   "officialUrl": "https://www.tpti.eu/en/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325565",
+   "title": "Euroculture: European Politics, Culture and Society in a Global Context",
+   "organization": "Erasmus Mundus consortium (\"> Euroculture)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325565",
+   "officialUrl": "http://www.euroculturemaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325441",
+   "title": "EMJMD in Medical Image Analysis",
+   "organization": "Erasmus Mundus consortium (\"> MAIA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325441",
+   "officialUrl": "https://maiamaster.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325260",
+   "title": "Waves, Acoustics, Vibrations, Engineering and Sound+",
+   "organization": "Erasmus Mundus consortium (\"> WAVES_Plus)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325260",
+   "officialUrl": "https://master-waves.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101324944",
+   "title": "Cyberspace, Behaviour, and e-Therapy",
+   "organization": "Erasmus Mundus consortium (\"> CYBER)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324944",
+   "officialUrl": "http://www.cyber-t.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101324024",
+   "title": "Joint European Master Programme in Advanced Materials Science and Engineering",
+   "organization": "Erasmus Mundus consortium (\"> AMASE)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
+   "officialUrl": "https://www.eusmat.net/international-studies/master/amase/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101323165",
+   "title": "Master of Urban Climate and Sustainability Plus",
+   "organization": "Erasmus Mundus consortium (\"> MUrCS_Plus)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323165",
+   "officialUrl": "http://www.murcs.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101323159",
+   "title": "Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future",
+   "organization": "Erasmus Mundus consortium (\"> ME3-4S)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323159",
+   "officialUrl": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325739",
+   "title": "Quantum Technologies and Engineering Erasmus Mundus Master Plus",
+   "organization": "Erasmus Mundus consortium (\"> QuanTEEM plus)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325739",
+   "officialUrl": "https://www.quanteem.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325655",
+   "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
+   "organization": "Erasmus Mundus consortium (\"> JMPMB Community)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325655",
+   "officialUrl": "https://www.eu-conexus.eu/en/marine-biotechnology/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325643",
+   "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+   "organization": "Erasmus Mundus consortium (\"> MICROSCOM)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325643",
+   "officialUrl": "https://microscom.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325640",
+   "title": "Innovative Bioinspired Materials for Sustainable Applications",
+   "organization": "Erasmus Mundus consortium (\"> IBISA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325640",
+   "officialUrl": "https://put.poznan.pl/en",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325634",
+   "title": "Joint MSc Water Vulnerability Engineering in Spatial Sciences",
+   "organization": "Erasmus Mundus consortium (\"> WAVES)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325634",
+   "officialUrl": "https://www.msc-waves.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325623",
+   "title": "European Master in Law, Data and Artificial Intelligence",
+   "organization": "Erasmus Mundus consortium (\"> EMILDAI)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325623",
+   "officialUrl": "https://emildai.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325610",
+   "title": "Joint International Master in Semiconductor ChipS Integration and Innovation",
+   "organization": "Erasmus Mundus consortium (\"> SSI2)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325610",
+   "officialUrl": "https://ssi-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325571",
+   "title": "Master in Nuclear Decommissioning and Environmental Remediation",
+   "organization": "Erasmus Mundus consortium (\"> MINDER)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325571",
+   "officialUrl": "https://www.up.pt/minder/web/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325467",
+   "title": "European Master in Migration and Intercultural Relations",
+   "organization": "Erasmus Mundus consortium (\"> EMMIR)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325467",
+   "officialUrl": "https://www.emmir.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325458",
+   "title": "Responsible Leadership in Cultural and Religious Heritage",
+   "organization": "Erasmus Mundus consortium (\"> RELIC)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325458",
+   "officialUrl": "https://www.relic-ma.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325360",
+   "title": "Master of Science in Geospatial Technologies",
+   "organization": "Erasmus Mundus consortium (\"> GeoTech)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325360",
+   "officialUrl": "https://mastergeotech.info/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325306",
+   "title": "Applied Biodiversity Management and Resilient Ecosystem Transitions",
+   "organization": "Erasmus Mundus consortium (\"> BIOVERTE)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325306",
+   "officialUrl": "https://www.bioverte.us.edu.pl",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325276",
+   "title": "Erasmus Mundus Joint Master in Economics of Globalisation and European Integration",
+   "organization": "Erasmus Mundus consortium (\"> EGEI)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325276",
+   "officialUrl": "https://www.master-egei.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325204",
+   "title": "Master in Infectious Diseases and One Health-IDOHNext",
+   "organization": "Erasmus Mundus consortium (\"> IDOH Next)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325204",
+   "officialUrl": "https://www.infectious-diseases-one-health.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325186",
+   "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+   "organization": "Erasmus Mundus consortium (\"> FIPDes)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325186",
+   "officialUrl": "https://www.fipdes.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101324508",
+   "title": "European master in Advanced Solid Mechanics",
+   "organization": "Erasmus Mundus consortium (\"> STRAINS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324508",
+   "officialUrl": "https://www.master-strains.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101324404",
+   "title": "Chemical Nano-Engineering",
+   "organization": "Erasmus Mundus consortium (\"> CNE)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324404",
+   "officialUrl": "https://master-cne.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101323042",
+   "title": "Navigating AI Business Transformation in the EU",
+   "organization": "Erasmus Mundus consortium (\"> NavigAIte EU)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323042",
+   "officialUrl": "https://www.haaga-helia.fi/en/master-k/joint-degree-programme-ai-business-transformation-master-business-administration",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101314713",
+   "title": "sustainable ocean services and Marine EnviRonment",
+   "organization": "Erasmus Mundus consortium (\"> sosMER)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101314713",
+   "officialUrl": "https://merconsortium.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241136",
+   "title": "Erasmus Mundus Joint Master in Multilingualism and Cultural Diversity",
+   "organization": "Erasmus Mundus consortium (\"> MultiDiverse)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241136",
+   "officialUrl": "https://www.multidiverse.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101240350",
+   "title": "Law and Gender, Intersectionality and Diversity",
+   "organization": "Erasmus Mundus consortium (\"> LAWGID)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240350",
+   "officialUrl": "https://lawgid.ius.bg.ac.rs/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241106",
+   "title": "International Master in Contemporary Challenges in the World of Work",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241106",
+   "officialUrl": "https://www.master-wocc.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241178",
+   "title": "InterCultural Leadership in Digital Era International Master",
+   "organization": "Erasmus Mundus consortium (\"> CLIDE)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241178",
+   "officialUrl": "https://clide.umk.pl/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241082",
+   "title": "Erasmus Mundus Joint Master in Sustainable Transportation and Electric Power Systems",
+   "organization": "Erasmus Mundus consortium (\"> EMJM STEPS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241082",
+   "officialUrl": "https://www.emjmdstepsrock.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241064",
+   "title": "European Politics and Society: Václav Havel Joint Master Degree",
+   "organization": "Erasmus Mundus consortium (\"> EPS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241064",
+   "officialUrl": "https://epsmaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239077",
+   "title": "Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future",
+   "organization": "Erasmus Mundus consortium (\"> ISSF)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239077",
+   "officialUrl": "https://issf-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238875",
+   "title": "Renewable Energy and Sustainable COnstruction, RESCO",
+   "organization": "Erasmus Mundus consortium (\"> RESCO)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238875",
+   "officialUrl": "http://resco-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238589",
+   "title": "Erasmus Mundus Joint Master Degree in Sports Ethics and Integrity",
+   "organization": "Erasmus Mundus consortium (\"> MAiSI)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238589",
+   "officialUrl": "https://www.maisi-project.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101234513",
+   "title": "Erasmus Mundus Masters in Journalism, Media and Globalisation (Mundus Journalism)",
+   "organization": "Erasmus Mundus consortium (\"> EMMA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101234513",
+   "officialUrl": "https://mundusjournalism.com",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241190",
+   "title": "European Masters in Earthen Architecture and Construction",
+   "organization": "Erasmus Mundus consortium (\"> TERRA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241190",
+   "officialUrl": "https://msc-terra.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101240181",
+   "title": "Transfers-Fluids-Materials Aeronautical Sustainable Applications",
+   "organization": "Erasmus Mundus consortium (\"> TFMASA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240181",
+   "officialUrl": "https://tfmasa.com/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238940",
+   "title": "Erasmus Mundus Joint Master Programme on the Engineering of Data-intensive Intelligent Software Systems",
+   "organization": "Erasmus Mundus consortium (\"> EDISS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238940",
+   "officialUrl": "https://www.master-ediss.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238766",
+   "title": "Radiation and its Effects on MicroElectronics and Photonics Technologies",
+   "organization": "Erasmus Mundus consortium (\"> RADMEP)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238766",
+   "officialUrl": "https://master-radmep.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241095",
+   "title": "Bio and Pharmaceutical Materials Science",
+   "organization": "Erasmus Mundus consortium (\"> BIOPHAM)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241095",
+   "officialUrl": "https://www.master-biopham.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241135",
+   "title": "Master's Programme in Cybersecurity and Assurance",
+   "organization": "Erasmus Mundus consortium (\"> CYBERSURE)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241135",
+   "officialUrl": "https://www.cybersure-master.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241133",
+   "title": "Data Engineering and Artificial Intelligence",
+   "organization": "Erasmus Mundus consortium (\"> DEAI)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241133",
+   "officialUrl": "https://deai.ulb.be/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239651",
+   "title": "Renewable Energy in the Marine environment",
+   "organization": "Erasmus Mundus consortium (\"> REM Plus Plus)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239651",
+   "officialUrl": "https://master-remplus2.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238854",
+   "title": "Sustainable Catalysis",
+   "organization": "Erasmus Mundus consortium (\"> SuCat)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238854",
+   "officialUrl": "https://www.master-sucat.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238242",
+   "title": "International Law of Security, Peace and Sustainable Development",
+   "organization": "Erasmus Mundus consortium (\"> ILSPSD)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238242",
+   "officialUrl": "https://master-international-law-erasmusmundus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241222",
+   "title": "International Master in Transnational Migrations",
+   "organization": "Erasmus Mundus consortium (\"> MITRA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241222",
+   "officialUrl": "https://www.master-mitra.eu/en/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101240871",
+   "title": "Engineering for Environmental Sustainability and International Cooperation",
+   "organization": "Erasmus Mundus consortium (\"> EESIC)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240871",
+   "officialUrl": "https://eesic.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241310",
+   "title": "Joint master in Applied security and defense - Networks for Unified Strategies",
+   "organization": "Erasmus Mundus consortium (\"> JANUS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241310",
+   "officialUrl": "https://master-janus-security-defense.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241086",
+   "title": "Large Scale Accelerators and Lasers",
+   "organization": "Erasmus Mundus consortium (\"> LASCALA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241086",
+   "officialUrl": "https://www.master-lascala.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101240600",
+   "title": "NOHA Erasmus Mundus Joint Master in International Humanitarian Action (NOHA)",
+   "organization": "Erasmus Mundus consortium (\"> NOHA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240600",
+   "officialUrl": "https://www.nohanet.org/masters",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239299",
+   "title": "Teaching, designing, managing, foreign Language learning for a Multicultural and inclusive Environment",
+   "organization": "Erasmus Mundus consortium (\"> TELME)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239299",
+   "officialUrl": "https://telme.hypotheses.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101238231",
+   "title": "Data Science of Human Multimodal Communication: European and International Joint Masters Degree",
+   "organization": "Erasmus Mundus consortium (\"> MULTICOM)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238231",
+   "officialUrl": "https://multicom-em.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241068",
+   "title": "Theatre in Social, Participatory Art, Community and Educational contexts",
+   "organization": "Erasmus Mundus consortium (\"> Theatre SPACEs)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241068",
+   "officialUrl": "https://www.theatre-spaces.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239847",
+   "title": "Joint European Master Degree in Nuclear Physics",
+   "organization": "Erasmus Mundus consortium (\"> NucPhys)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239847",
+   "officialUrl": "https://www.emm-nucphys.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239726",
+   "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
+   "organization": "Erasmus Mundus consortium (\"> Bioceb)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239726",
+   "officialUrl": "https://www.bioceb.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239524",
+   "title": "DocNomadsPlus, Joint Master in Documentary Filmmaking",
+   "organization": "Erasmus Mundus consortium (\"> DocNomadsPlus)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239524",
+   "officialUrl": "https://docnomadsplus.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239924",
+   "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
+   "organization": "Erasmus Mundus consortium (\"> Neurasmus)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239924",
+   "officialUrl": "https://www.neurasmus.u-bordeaux.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101240661",
+   "title": "Geo-Information Science and Earth Observation for Environmental Modelling and Management",
+   "organization": "Erasmus Mundus consortium (\"> GEM)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240661",
+   "officialUrl": "https://www.gem-msc.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101240735",
+   "title": "Interdisciplinary Mathematics",
+   "organization": "Erasmus Mundus consortium (\"> InterMaths)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240735",
+   "officialUrl": "https://www.intermaths.eu/erasmus-mundus",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241097",
+   "title": "International Master in Security, Intelligence and Strategic Studies",
+   "organization": "Erasmus Mundus consortium (\"> IMSISS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241097",
+   "officialUrl": "https://www.securityintelligence-erasmusmundus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101241246",
+   "title": "Choreomundus – Erasmus Mundus Master in Dance and Movement as Practical Knowledge and Heritage",
+   "organization": "Erasmus Mundus consortium (\"> CHOREOMUNDUS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241246",
+   "officialUrl": "https://choreomundus.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239448",
+   "title": "European Master's in Clinical Linguistics 25",
+   "organization": "Erasmus Mundus consortium (\"> EMCL-25)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239448",
+   "officialUrl": "https://www.emcl.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101239159",
+   "title": "Master of Science in European Forestry",
+   "organization": "Erasmus Mundus consortium (\"> MSc EF)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239159",
+   "officialUrl": "http://www.europeanforestry.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101235187",
+   "title": "Excellence in Analytical Chemistry",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101235187",
+   "officialUrl": "https://www.analyticalchemistry.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101179080",
+   "title": "European Master in Animal Biodiversity and Genomics",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179080",
+   "officialUrl": "https://www.emabg.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180273",
+   "title": "RESOUND - Joint Master of Arts in Sound Design for Media Arts",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180273",
+   "officialUrl": "https://resound-ma.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180052",
+   "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180052",
+   "officialUrl": "https://www.ectplus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101177274",
+   "title": "International Master in Quaternary and Prehistory",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101177274",
+   "officialUrl": "https://quaternaryprehistory.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180119",
+   "title": "Europubhealth+│European Master in Public Health",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180119",
+   "officialUrl": "https://www.europubhealth.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180353",
+   "title": "European Master in Linguistic Data Science",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180353",
+   "officialUrl": "https://emlds.fcsh.unl.pt/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180007",
+   "title": "Education, Migration, and Diversity",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180007",
+   "officialUrl": "https://www.edumig.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180418",
+   "title": "Master International en Sciences de l'Education Inclusive",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180418",
+   "officialUrl": "https://master-misei.com",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180050",
+   "title": "Erasmus Mundus Master Course in Mechatronics",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180050",
+   "officialUrl": "https://www.eu4m.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180274",
+   "title": "Digital Creativity Art&Science European Master",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180274",
+   "officialUrl": "https://master-digicrea.univ-st-etienne.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180080",
+   "title": "Mathematical Modelling, Simulation and Data Science for Industrial and Societal Challenges",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180080",
+   "officialUrl": "https://mathsdisc.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180342",
+   "title": "International Master degree on the biology of Ageing",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180342",
+   "officialUrl": "https://life.univ-cotedazur.fr/international/imagein",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101172104",
+   "title": "Leading International Vaccinology Education for Innovation",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101172104",
+   "officialUrl": "https://masterlive-vaccinology.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101179940",
+   "title": "Greening Energy Market and Finance",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179940",
+   "officialUrl": "https://site.unibo.it/grenfin-emjm",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101177425",
+   "title": "Global Markets, Local Creativities",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101177425",
+   "officialUrl": "https://globallocal-erasmusmundus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180000",
+   "title": "Erasmus Mundus Master in European Environmental Economics and Policy",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180000",
+   "officialUrl": "https://4euplus.eu/4EU-981.html",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180030",
+   "title": "Health and Wellbeing across the Lifespan",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180030",
+   "officialUrl": "https://www.hygieiamaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101179938",
+   "title": "Erasmus Mundus - Master of Science in Imaging and Light in Extended Reality",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179938",
+   "officialUrl": "https://imlex.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101179922",
+   "title": "Economic POlicies for the Global bifurcation - Joint Master",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179922",
+   "officialUrl": "https://www.epog.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180354",
+   "title": "Intelligent Photonics for Security Reliability Sustainability and Safety",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180354",
+   "officialUrl": "https://www.master-photonics4security.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180512",
+   "title": "Coordinated Humanitarian Response, Health and Displacement",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180512",
+   "officialUrl": "https://humanresponse.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180094",
+   "title": "MASTER IN INTELLECTUAL PROPERTY AND DATA LAW",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180094",
+   "officialUrl": "https://mipdal.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180493",
+   "title": "Response_Able Futures; A European Joint Masters in Design and Care",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180493",
+   "officialUrl": "https://www.response-able-futures.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180476",
+   "title": "EUropean master on COntrol of Renewable Energy systems",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180476",
+   "officialUrl": "https://master-eu-core.ec-nantes.fr",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180446",
+   "title": "Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180446",
+   "officialUrl": "https://sustagri-em.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180445",
+   "title": "Erasmus Mundus Joint Master's programme in Surface, Electro, Radiation, and Photo-chemistry",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180445",
+   "officialUrl": "https://master-serp.com/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180348",
+   "title": "Theoretical Chemistry and Computational Modeling",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180348",
+   "officialUrl": "https://www.emtccm.org",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180302",
+   "title": "Social Psychology of Transformation:  Understanding and Mastering Social Change",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180302",
+   "officialUrl": "https://spot-psychology.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180266",
+   "title": "Research and Innovation in Higher Education",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180266",
+   "officialUrl": "http://www.marihe.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180228",
+   "title": "From Membrane Biology to Neuroscience and Experimental Medicine",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180228",
+   "officialUrl": "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180198",
+   "title": "Electric vehicle PropulsIon & COntrol Plus",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180198",
+   "officialUrl": "https://master-epico.ec-nantes.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180177",
+   "title": "International Master's in Advanced Research in Criminology",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180177",
+   "officialUrl": "https://www.internationalmastercriminology.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180112",
+   "title": "Decentralised Smart Energy Systems 2.0",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180112",
+   "officialUrl": "https://densys.univ-lorraine.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180032",
+   "title": "International Master in Innovative Medicine",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180032",
+   "officialUrl": "https://www.innovativemedicine.eu/home",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101178091",
+   "title": "Mechanics of Sustainable Materials and Structures",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101178091",
+   "officialUrl": "https://www.ms2master.com",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101180104",
+   "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180104",
+   "officialUrl": "https://globe-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127887",
+   "title": "EMerald Master in Georesources Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127887",
+   "officialUrl": "https://www.em-georesources.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127690",
+   "title": "FilmMemory - Joint Master of Arts in European Film Heritage, History and Cultures",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127690",
+   "officialUrl": "https://www.filmmemory.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128215",
+   "title": "MSc in Smart Cities and Communities",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128215",
+   "officialUrl": "https://www.smaccs.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128187",
+   "title": "European Master For Industry in Microwave Electronics and Photonics",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128187",
+   "officialUrl": "https://www.erasmus-mundus.emimep.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128275",
+   "title": "Multiphase Systems for Sustainable Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128275",
+   "officialUrl": "https://www.multiphase-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128167",
+   "title": "Safe and Reliable Nuclear Applications",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128167",
+   "officialUrl": "https://www.imt-atlantique.fr/en/study/masters/emjmd/sarena",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128259",
+   "title": "Education Policies for Global Development",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128259",
+   "officialUrl": "http://www.globed.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128281",
+   "title": "Communications Engineering and Data Science",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128281",
+   "officialUrl": "https://www.unite-codas-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128240",
+   "title": "Erasmus Mundus Masters Program in Public Policy",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128240",
+   "officialUrl": "https://www.mundusmapp.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128273",
+   "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128273",
+   "officialUrl": "https://www.planthealth.upv.es/web/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127568",
+   "title": "Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127568",
+   "officialUrl": "https://space-med.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128227",
+   "title": "Erasmus Mundus Joint Master Programme in Imaging",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128227",
+   "officialUrl": "https://www.emjm-imaging.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128171",
+   "title": "International Masters in Risk Assessment and Management of Civil Infrastructures",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128171",
+   "officialUrl": "https://msc-norisk.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128159",
+   "title": "Interdisciplinarity in Materials for Energy Storage and Conversion",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128159",
+   "officialUrl": "https://i-mesc.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127959",
+   "title": "Erasmus Mundus Master in 'Global Studies'",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127959",
+   "officialUrl": "https://globalstudies-masters.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128127",
+   "title": "European Master of Science in Skin Health and Care",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128127",
+   "officialUrl": "http://www.emotion-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127924",
+   "title": "Image Processing and Computer Vision ai",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127924",
+   "officialUrl": "http://ipcv.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101126545",
+   "title": "Master Erasmus Mundus in Lexicography",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101126545",
+   "officialUrl": "https://www.emlex.eu.usc.gal/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127390",
+   "title": "Groundwater and Global Change - Impacts and Adaptation",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127390",
+   "officialUrl": "https://www.groundwatermaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101126726",
+   "title": "Children’s Literature, Media and Cultural Entrepreneurship",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101126726",
+   "officialUrl": "https://www.clmce-erasmusmundus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128126",
+   "title": "Erasmus Mundus Joint Master Redesigning the Post-Industrial City",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128126",
+   "officialUrl": "https://www.unic.eu/en/repic#all",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128161",
+   "title": "RE_PLAY: EUROPEAN JOINT MASTERS IN GAMES",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128161",
+   "officialUrl": "https://www.replaymasters.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127545",
+   "title": "Joint Master's in Nanomaterials for Green and Digital Transitions",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127545",
+   "officialUrl": "https://www.greenanomaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128198",
+   "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128198",
+   "officialUrl": "https://masterpublichealthdisasters.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128183",
+   "title": "International Master in Advanced Design of Sustainable Ships and Offshore Structures",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128183",
+   "officialUrl": "http://www.EMship.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128124",
+   "title": "EUROPHOTONICS",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128124",
+   "officialUrl": "http://www.europhotonics.org/wordpress/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127953",
+   "title": "Sustainable Information Technologies for Societies Joint Masters",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127953",
+   "officialUrl": "https://aissprogram.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127220",
+   "title": "Sustainable Forest and Nature Management",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127220",
+   "officialUrl": "https://em-sufonama.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101126802",
+   "title": "International Master in Soils and Global Change",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101126802",
+   "officialUrl": "https://imsoglo.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101127982",
+   "title": "Flood Risk Management",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127982",
+   "officialUrl": "https://www.floodriskmaster.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128119",
+   "title": "European Master in Sustainable Systems Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128119",
+   "officialUrl": "https://www.emsse.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128051",
+   "title": "European Master on Embedded Intelligence Nanosystems Engineering – from Nanoscale Technologies to Ubiquitous Smart Sensors",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128051",
+   "officialUrl": "http://eminent-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128006",
+   "title": "Copernicus Master in Digital Earth",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128006",
+   "officialUrl": "https://master-cde.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101128149",
+   "title": "International Master on Wine Tourism Transitions and Innovations",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128149",
+   "officialUrl": "http://www.wintour-master.eu/en/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082643",
+   "title": "Manufacturing 4.0 by intElligent and susTAinable technologies - META 4.0",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082643",
+   "officialUrl": "https://www.master-meta4-0.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082155",
+   "title": "Human Diseases Models Morphological Phenotyping",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082155",
+   "officialUrl": "https://morphophen.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082688",
+   "title": "Erasmus Mundus Master in Biomedical Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082688",
+   "officialUrl": "http://www.emmbiome.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081786",
+   "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081786",
+   "officialUrl": "https://master-emmah.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082651",
+   "title": "Hydrogen Systems and Enabling Technologies",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082651",
+   "officialUrl": "https://www.hysetmaster.polito.it/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082117",
+   "title": "Master of Science (MSc) in Global Environment and Development",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082117",
+   "officialUrl": "https://merged.info/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082433",
+   "title": "Erasmus Mundus Joint Master In Artificial Intelligence",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082433",
+   "officialUrl": "https://emai-master.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101080968",
+   "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101080968",
+   "officialUrl": "https://www.emm-aces.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081341",
+   "title": "International Master of Advanced Methods in Particle Physics",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081341",
+   "officialUrl": "https://imapp.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:https://www.mamaself.eu/",
+   "title": "Master in Materials Science powEred by Large-Scale Facilities",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": null,
+   "officialUrl": "https://www.mamaself.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081182",
+   "title": "Architectural and Urban Contemporary Heritage",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081182",
+   "officialUrl": "https://www.arurcohe.com/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082211",
+   "title": "Masters degree in Environmental Sciences, Policy and Management",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082211",
+   "officialUrl": "https://mespom.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081874",
+   "title": "Master in Membrane Engineering for Sustainable Development",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081874",
+   "officialUrl": "https://mesd.edu.umontpellier.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082420",
+   "title": "EMJM in Global Forestry",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082420",
+   "officialUrl": "https://globalforestry.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082428",
+   "title": "Joint Master Programme in Resilience in Educational Contexts",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082428",
+   "officialUrl": "http://flourishproject.mt/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082398",
+   "title": "Erasmus Mundus Joint Master on “Climate Change and Diversity: Sustainable Territorial Development”",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082398",
+   "officialUrl": "https://ccd-stede.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082567",
+   "title": "ERASMUS MUNDUS JOINT MASTER in ARCHAEOLOGICAl MATERIALS SCIENCE",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082567",
+   "officialUrl": "http://www.erasmusmundus-archmat.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082683",
+   "title": "Master of Applied Cybersecurity",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082683",
+   "officialUrl": "http://cybermacs.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082393",
+   "title": "European Master in Law and Economics",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082393",
+   "officialUrl": "http://www.emle.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082749",
+   "title": "Functional Advanced Materials Engineering with Artificial Intelligence for Sustainability",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082749",
+   "officialUrl": "https://www.fame-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082707",
+   "title": "Global MINDS European Master in the Psychology of Global Mobility, Inclusion and Diversity in Society",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082707",
+   "officialUrl": "https://global-minds.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082574",
+   "title": "Public Sector Innovation and eGovernance",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082574",
+   "officialUrl": "https://pioneer-master.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082436",
+   "title": "International Master in Technology and Management for Circular Economy",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082436",
+   "officialUrl": "https://imatec-mundus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082388",
+   "title": "Joint Master's Degree Programme in Service Design Strategies and Innovations",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082388",
+   "officialUrl": "https://www.sdsi.ma/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082003",
+   "title": "Education in Museums and Heritage",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082003",
+   "officialUrl": "https://www.gla.ac.uk/postgraduate/erasmusmundus/edumah/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081356",
+   "title": "International Master in Brain and Data Science",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081356",
+   "officialUrl": "https://www.neurodata-master.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101082417",
+   "title": "Religious Diversity in a Globalised World",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082417",
+   "officialUrl": "https://www.red-global.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081748",
+   "title": "International Master of Science in Fire Safety Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081748",
+   "officialUrl": "https://imfse.be/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081552",
+   "title": "Erasmus Mundus Joint Master in Planetary Geosciences",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081552",
+   "officialUrl": "https://geoplanet-impg.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101081731",
+   "title": "Managing Art and Cultural Heritage in Global Markets",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081731",
+   "officialUrl": "https://www.gla.ac.uk/postgraduate/erasmusmundus/magma/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050239",
+   "title": "Governance & Administration of Leisure and Sports International Master",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050239",
+   "officialUrl": "http://www.master-goals.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050331",
+   "title": "Coastal Hazards – Risks, Climate Change Impacts and Adaptation",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050331",
+   "officialUrl": "https://www.coasthazar.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050462",
+   "title": "Master of Science in Coastal and Marine Engineering and Management",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050462",
+   "officialUrl": "https://www.ntnu.edu/studies/mscomem",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050459",
+   "title": "Cartography - Mapping for a sustainable world",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050459",
+   "officialUrl": "https://cartographymaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050446",
+   "title": "Erasmus Mundus Joint Master in Sustainable Mineral and Metal Processing Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050446",
+   "officialUrl": "https://www.master-promise.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050349",
+   "title": "Islands and Sustainability",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050349",
+   "officialUrl": "https://islandsmaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050789",
+   "title": "Sustainable Biomass and Bioproducts Engineering",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050789",
+   "officialUrl": "https://emjm-sbbe.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050466",
+   "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050466",
+   "officialUrl": "http://www.agrifoodmaster.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050809",
+   "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050809",
+   "officialUrl": "https://masterchemoinfo.u-strasbg.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050810",
+   "title": "Transnational German Studies Erasmus Mundus Joint Master",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050810",
+   "officialUrl": "https://transnationalgermanstudies.eu/en/programme/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050997",
+   "title": "QUAntum Research Master-level Education Network",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050997",
+   "officialUrl": "http://www.master-quarmen.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101051004",
+   "title": "Master Degree in Sustainable Design, Construction and Management of the Built Environment",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101051004",
+   "officialUrl": "http://www.mbuild.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101050044",
+   "title": "Master in Astrophysics and Space Science",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050044",
+   "officialUrl": "https://www.master-mass.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101049867",
+   "title": "Master Program in Advanced Materials Innovative Recycling AMIR EM",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049867",
+   "officialUrl": "https://www.amir-em-master.com/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101049847",
+   "title": "International Master in Sustainable Drug Discovery",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049847",
+   "officialUrl": "http://sustainabledrugdiscovery.eu",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101049712",
+   "title": "Erasmus Mundus Joint Master in Cybersecurity",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049712",
+   "officialUrl": "https://cyberus.univ-ubs.fr/en/index.html",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101049647",
+   "title": "European Master in Dynamics of Renewables-based Power Systems",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049647",
+   "officialUrl": "https://master-dream.ec-nantes.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101049277",
+   "title": "Erasmus Mundus Master Impact Entrepreneurship",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049277",
+   "officialUrl": "https://www.emmie.uliege.be/cms/c_7950389/en/emmie",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101049150",
+   "title": "International Masters in Environmental Technology and Engineering – Consolidation phase",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049150",
+   "officialUrl": "https://www.imete.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101048961",
+   "title": "European Master in Advanced Structural Analysis and Design using Composite Materials",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101048961",
+   "officialUrl": "https://msc-frp.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:610590",
+   "title": "International Master of Science in Rural Development",
+   "organization": "Erasmus Mundus consortium (\"> IMRD)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/610590",
+   "officialUrl": "http://www.imrd.ugent.be/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:612972",
+   "title": "JAPAN-EUROPE MASTER ON ADVANCED ROBOTICS",
+   "organization": "Erasmus Mundus consortium (\"> JEMARO)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/612972",
+   "officialUrl": "https://jemaro.ec-nantes.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:610556",
+   "title": "Infectious Diseases and One Health",
+   "organization": "Erasmus Mundus consortium (\"> IDOH+)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/610556",
+   "officialUrl": "http://infectious-diseases-one-health.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:619801",
+   "title": "Mediterranean Forestry and Natural Resources Management",
+   "organization": "Erasmus Mundus consortium (\"> MEDfOR)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/619801",
+   "officialUrl": "https://www.medfor.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:610564",
+   "title": "Erasmus Mundus Master’s Degree in Women’s and Gender Studies",
+   "organization": "Erasmus Mundus consortium (\"> GEMMA)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/610564",
+   "officialUrl": "https://gemmaerasmusmundus.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:619764",
+   "title": "Nanomedicine for Drug Delivery",
+   "organization": "Erasmus Mundus consortium (\"> NANOMED)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/619764",
+   "officialUrl": "http://master-nanomed.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:599253",
+   "title": "Models and Methods of Quantitative Economics",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/599253",
+   "officialUrl": "http://master-economics-qem.univ-paris1.fr/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:619804",
+   "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+   "organization": "Erasmus Mundus consortium (\"> EMMNano)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/619804",
+   "officialUrl": "http://www.emm-nano.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:610581",
+   "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/610581",
+   "officialUrl": "https://www.tropimundo.eu/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:599186",
+   "title": "Cultures Littéraires Européennes - CLE",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/599186",
+   "officialUrl": "https://www.cle.unibo.it/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:599172",
+   "title": "European Master in Building Information Modelling",
+   "organization": "Erasmus Mundus consortium",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/599172",
+   "officialUrl": "https://bimaplus.org/",
+   "published": null,
+   "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  }
+ ]
+}

@@ -37,7 +37,7 @@ export function counts(items, employers, scholarships = []) {
     current: cur.length, confirmed: cur.filter(o => o.eligibility?.status === 'confirmed').length,
     internship: cur.filter(o => o.type === 'internship').length, research: cur.filter(o => o.type === 'research').length,
     fellowship: cur.filter(o => o.type === 'fellowship').length, employers: employers.length,
-    scholarships: scholarships.length, scholarshipsVerified: scholarships.filter(s => s.verification?.status === 'verified').length,
+    scholarships: scholarships.length, scholarshipsVerified: scholarships.filter(s => s.verification?.lastVerified).length,
   };
 }
 

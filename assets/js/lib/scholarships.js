@@ -1,5 +1,5 @@
-// Scholarship helpers (pure, tested in Node). Data: data/scholarships.json, collected from the
-// community's Telegram channel and checked against official pages where noted.
+// Scholarship helpers (pure, tested in Node). Data: data/scholarships.json (schema 2, written by the
+// pipeline in scholarships/). toView() turns a schema-2 record into the flat shape this page displays.
 
 export const LEVELS = { 'high-school': 'High school', undergraduate: 'Undergraduate', masters: 'Master’s', phd: 'PhD' };
 export const KINDS = { scholarship: 'Named scholarships', aid: 'University financial aid', program: 'Fully funded programs' };
@@ -14,6 +14,38 @@ const utc = iso => Date.parse(`${iso}T00:00:00Z`);
 export const shortDate = iso => { const d = new Date(utc(iso)); return `${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`; };
 export const monthYear = iso => { const d = new Date(utc(iso)); return `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 
+export const COUNTRY_NAMES = { US: 'United States', GB: 'United Kingdom', CA: 'Canada', DE: 'Germany', FR: 'France', ZA: 'South Africa', KE: 'Kenya',
+  QA: 'Qatar', ET: 'Ethiopia', IT: 'Italy', NL: 'Netherlands', SE: 'Sweden', CH: 'Switzerland', HU: 'Hungary', TR: 'Türkiye', AU: 'Australia',
+  NZ: 'New Zealand', JP: 'Japan', KR: 'South Korea', CN: 'China', SG: 'Singapore', AE: 'United Arab Emirates', SA: 'Saudi Arabia' };
+
+const KIND_OF = { 'university-aid': 'aid', fellowship: 'program', exchange: 'program', 'funded-degree': 'program' };
+const COVER_OF = [['fully-funded', 'full'], ['full-tuition', 'tuition'], ['need-based', 'need'], ['partial-tuition', 'partial'], ['merit', 'partial']];
+
+// Schema-2 record -> the flat view used by the list. Unverified funding is shown as "Funding not verified".
+export function toView(r) {
+  const verified = !!r.verification?.lastVerified;
+  const fundingOk = ['verified', 'previously-verified'].includes(r.verification?.fields?.funding?.status);
+  const classes = r.funding?.classes || [];
+  const countries = r.destination?.countries || [];
+  const groups = [];
+  if (r.eligibility?.international !== false) groups.push('international');
+  if ((r.eligibility?.nationalities?.regions || []).includes('africa')) groups.push('africa');
+  if ((r.tags || []).includes('womens-college')) groups.push('women');
+  return {
+    id: r.id, name: r.title, provider: r.organization, kind: KIND_OF[r.category] || 'scholarship',
+    where: countries.includes('US') ? 'us' : 'other',
+    studyCountry: countries.length ? countries.map(c => COUNTRY_NAMES[c] || c).join(', ') : r.destination?.label,
+    levels: (r.eligibility?.levels || []).filter(l => LEVELS[l]),
+    openTo: { groups, text: verified ? r.eligibility?.summary : ((r.tags || []).includes('womens-college') ? 'Women’s college' : null) },
+    coverage: { kind: fundingOk ? (COVER_OF.find(([c]) => classes.includes(c)) || [])[1] || null : null,
+      text: fundingOk ? r.funding.summary : (r.summary || 'Funding not verified'), amounts: fundingOk ? r.funding.amountText : null },
+    deadline: { date: r.application?.deadline || null, note: r.application?.deadlineNote || null },
+    status: r.application?.status || 'unknown',
+    officialUrl: r.links?.official || null, telegram: r.sources?.telegram || [],
+    verification: { status: verified ? 'verified' : 'posted', checked: r.verification?.lastVerified || null },
+  };
+}
+
 export const isVerified = s => s.verification?.status === 'verified';
 
 // A deadline is shown as a date only when the official page states it (verified). Otherwise the
@@ -26,6 +58,7 @@ export function deadlineOf(s, today) {
     const when = left === 0 ? 'today' : left === 1 ? 'tomorrow' : `in ${left} days`;
     return { tone: left <= 7 ? 'urgent' : left <= 30 ? 'soon' : 'open', text: `Due ${shortDate(d.date)} (${when})`, sortKey: utc(d.date) };
   }
+  if (isVerified(s) && s.status === 'recurring') return { tone: 'muted', text: `Next cycle not announced${d?.note ? ` · last cycle: ${d.note}` : ''}`, sortKey: Infinity };
   if (isVerified(s) && d?.note) return { tone: 'muted', text: d.note, sortKey: Infinity };
   return { tone: 'muted', text: 'Deadline: see the official page', sortKey: Infinity };
 }
