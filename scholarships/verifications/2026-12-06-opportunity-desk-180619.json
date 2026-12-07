@@ -1,0 +1,139 @@
+{
+ "id": "phd-dphil-scholarship-in-global-governance-and-human-security-in-the-1990s",
+ "key": "opportunity-desk:180619",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+ "rejectReason": null,
+ "record": {
+  "title": "PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s",
+  "organization": "Nuffield College, University of Oxford",
+  "category": "university-aid",
+  "summary": "Nuffield College funds one Oxford History DPhil student researching 1990s global governance and human security, paying course fees and a UKRI-level living allowance.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "Oxford, United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "History",
+    "International Relations",
+    "Global Governance",
+    "Human Security"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Applicants to Oxford's DPhil in History with a master's and an undergraduate degree (history or a related field), each with at least 68% overall and 68% on the dissertation. The thesis must be on global governance and human security in the 1990s.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "fully-funded"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Covers course fees and living costs at the UKRI maintenance grant level for the whole fee-liability period. The 2026/27 maximum is £58,885.",
+   "amountText": "Up to £58,885 per year in 2026/27 (£37,080 fees at overseas rate + £21,805 living costs), to be uprated for later years",
+   "amount": 58885,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "open",
+   "recurring": null,
+   "opens": null,
+   "deadline": "2027-01-07",
+   "timezone": "Europe/London",
+   "deadlineType": "fixed",
+   "deadlineNote": "12 noon UK time, Thursday 7 January 2027 (Oxford DPhil in History January deadline)",
+   "cycle": "2027/28",
+   "duration": "Full fee-liability period of the DPhil",
+   "method": "Apply for the DPhil in History through Oxford's graduate admissions system by the January deadline; there is no separate scholarship application."
+  },
+  "links": {
+   "official": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "with effect from the 2027/28 academic year"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "is open to anyone applying for graduate research study (DPhil) in History"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "£37,080 (for the course fees, at overseas fee rate)"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "applying for graduate research study (DPhil) in History at the University of Oxford"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "will cover course fees and living costs (equivalent to the UKRI maintenance grant level)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "12 noon UK time on Thursday 7th January 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "quote": "12 noon UK time on Thursday 7th January 2027"
+   }
+  }
+ },
+ "notes": "I read the official Nuffield page directly; it was not blocked. The page has no explicit nationality rule. It says the scholarship is open to anyone applying for the History DPhil, and it funds fees at the overseas rate, so international applicants are eligible. Status is 'open' because the stated 2027/28 deadline (7 Jan 2027) is after today and the page invites applications, though it never says 'applications open'. Accommodation, travel and insurance are not mentioned. This appears to be a single award, but the page does not state the number of awards. It is not a duplicate: mastercard-oxford is a different programme. Check: The page does not say outright that applications are open. It says the scholarship starts in the 2027/28 academic year and that applicants must apply through the University's graduate admissions system by 12 noon UK time on Thursday 7 January 2027. That deadline is still ahead of today's date, so applications are very likely open, but this is an inference. Check: The deadline is a time as well as a date: 12 noon UK time on 7 January 2027, which is the University's DPhil History application deadline. There is no separate scholarship application. Check: Funding covers course fees and living costs only for the period of fee liability, not necessarily the whole time it takes to finish the DPhil. The stated value, at 2026/27 rates, is £37,080 for fees at the overseas rate plus £21,805 for living costs (UKRI level), £58,885 in total. Check: The scholarship is narrow. Applicants must apply for the DPhil in History at Oxford, with a research interest in humanitarian aid, international development, human rights, or peacekeeping and security, focused on the 1990s. The supervisor is Professor Andrew Thompson. Check: Entry requirements are stated as a minimum of 68% overall and 68% for the dissertation in a master's degree and an undergraduate degree, or the equivalent. The page also allows applicants without a history master's degree. Check: International eligibility is implied, not stated outright. The page says the scholarship is 'open to anyone applying' and that fees are covered at the overseas rate. Check: The holder is expected to take part in Oxford Centre for Global History activities and will be moved to Nuffield College.",
+ "applied": "2026-12-06"
+}

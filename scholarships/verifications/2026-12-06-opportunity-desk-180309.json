@@ -1,0 +1,135 @@
+{
+ "id": "healthy-futures-mastercard-scholarship",
+ "key": "opportunity-desk:180309",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+ "rejectReason": null,
+ "record": {
+  "title": "Healthy Futures Mastercard Scholarship 2027",
+  "organization": "University of Cape Town (Bertha Centre for Social Innovation and Entrepreneurship and Faculty of Health Sciences), funded by the Mastercard Foundation Healthy Futures Project",
+  "category": "named-scholarship",
+  "summary": "Mastercard Foundation-backed tuition support at UCT for African changemakers admitted to the 2027 MPhil in Inclusive Innovation who focus on health equity and social innovation.",
+  "destination": {
+   "countries": [
+    "ZA"
+   ],
+   "label": "University of Cape Town, South Africa"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "africa"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Inclusive Innovation",
+    "Social Innovation",
+    "Health Equity"
+   ],
+   "academic": "NQF Level 8 (Honours, PGDip, or a cognate four-year bachelor's), or NQF Level 7 through RPL; admission to the MPhil in Inclusive Innovation is required",
+   "language": "English",
+   "summary": "Emerging leaders across Africa who are admitted to the UCT GSB MPhil in Inclusive Innovation for 2027. They need an NQF Level 8 qualification, or a three-year degree through the RPL route, which has a fee. They also need relevant experience and English proficiency, and must be able to start in February 2027. Preference goes to women, refugees and displaced persons, persons with disabilities, and people from underrepresented communities.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": null,
+   "opens": null,
+   "deadline": "2026-12-10",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Email applications by 10 December 2026. Late applications are not considered. Studies start February 2027.",
+   "cycle": "2027 academic year",
+   "duration": null,
+   "method": "Email the application to ntombini.marrengane@uct.ac.za with: a CV (max 3 pages), proof of admission to the MPhil in Inclusive Innovation, a motivation letter (max 1,000 words) and supporting documents."
+  },
+  "links": {
+   "official": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/11/18/healthy-futures-mastercard-scholarship-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "quote": "invite applications for the Healthy Futures Mastercard Scholarship 2027, funded by the Mastercard Foundation Healthy Futures Project"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "quote": "for candidates admitted to the MPhil in Inclusive Innovation at the UCT Graduate School of Business (GSB) for the 2027 academic year"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "quote": "The scholarship supports emerging leaders across Africa who are working towards social innovation, health equity and systems change."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "quote": "admitted to the MPhil in Inclusive Innovation at the UCT Graduate School of Business"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "quote": "Application deadline: 10 December 2026"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "quote": "Email your application to ntombini.marrengane@uct.ac.za by 10 December 2026"
+   }
+  }
+ },
+ "notes": "This is not a duplicate of mastercard-uct. It is a separate award with its own application, run by the Bertha Centre with Health Sciences and funded by the Mastercard Foundation Healthy Futures Project. It covers only the GSB MPhil in Inclusive Innovation. International eligibility comes from the line \"emerging leaders across Africa\" and the guidance for qualifications obtained outside South Africa. The page has no explicit list of nationalities. Funding is pending: the page says \"financial support for tuition fees and related academic costs\" but does not say whether tuition is covered in full or give an amount, so no funding class was assigned. The deadline of 10 Dec 2026 is only 4 days away. Applicants must already be admitted to the MPhil, and RPL applicants pay a non-refundable fee. Check: Coverage is only 'tuition fees and related academic costs'. The page does not mention living costs or accommodation, so the 'not fully funded' claim (false) is correct. Check: Applicants who apply through Recognition of Prior Learning (holders of a three-year NQF Level 7 degree) must pay a non-refundable fee. Check: Being eligible as an international student is limited: the scholarship targets 'emerging leaders across Africa'. The page gives no nationality rule and no list of countries. It does say that qualifications from outside South Africa may need an equivalence check, which implies applicants from other African countries can apply. Nothing shows that applicants from outside Africa are eligible. Check: The scholarship is only for the MPhil in Inclusive Innovation at the UCT Graduate School of Business. Applicants must meet its admission requirements and be able to start in February 2027. Check: The deadline of 10 December 2026 is only 4 days after today (2026-12-06), and the page says late applications will not be considered.",
+ "applied": "2026-12-06"
+}

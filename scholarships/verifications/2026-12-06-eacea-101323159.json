@@ -1,0 +1,147 @@
+{
+ "id": "erasmus-mundus-joint-master-me3-4s-management-and-engineering-of-environment-and",
+ "key": "eacea:101323159",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+ "rejectReason": null,
+ "record": {
+  "title": "Erasmus Mundus Joint Master ME3-4S (Management and Engineering of Environment and Energy for a Sustainable Future) Scholarships",
+  "organization": "IMT Atlantique (ME3-4S consortium coordinator)",
+  "category": "funded-degree",
+  "summary": "A two-year English-taught environment and energy engineering master across six European universities, with Erasmus Mundus scholarships waiving fees and paying a monthly allowance.",
+  "destination": {
+   "countries": [
+    "FR",
+    "SE",
+    "IT",
+    "DE",
+    "HU"
+   ],
+   "label": "France, Sweden, Italy, Germany, Hungary"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Environmental engineering",
+    "Energy",
+    "Sustainability",
+    "Mechanical engineering",
+    "Chemical engineering",
+    "Civil engineering"
+   ],
+   "academic": "Bachelor's degree with at least second-class honours or equivalent",
+   "language": "English",
+   "summary": "Bachelor's (180 ECTS) in mechanical, chemical, civil, environmental engineering or related field with at least second-class honours or equivalent; English CEFR B2 minimum; must not have held a prior EMJM scholarship.",
+   "exclusions": "Previous Erasmus Mundus Joint Master scholarship holders"
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "Scholarship holders pay no participation costs (which include health insurance) and receive EUR 1,400 per month toward installation, travel, visa and subsistence.",
+   "amountText": "Full participation-cost waiver plus EUR 1,400/month allowance (24 months)",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-01-24",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Applications close 24 January 2027 at 11.59pm (timezone not stated).",
+   "cycle": "2027 intake (September 2027)",
+   "duration": "2 years (120 ECTS)",
+   "method": "Online application via the programme platform"
+  },
+  "links": {
+   "official": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+   "apply": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323159",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+    "quote": "Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future (ME3-4S)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/fees-scholarships",
+    "quote": "The scholarships for Erasmus Mundus Joint Master (EMJM) students are offered to students from all over the world."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/fees-scholarships",
+    "quote": "offered to students from all over the world"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+    "quote": "The ME3-4S programme is a full 2-year master, totally taught in English and accounts for 120 ECTS."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/fees-scholarships",
+    "quote": "contribution to installation, travel, visa and subsistence cost ... monthly unit allowance (1400 Euros/month)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s",
+    "quote": "will close on 24 January 2027 11.59pm"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s",
+    "quote": "Application process is now open"
+   }
+  }
+ },
+ "notes": "New EMJM (successor to ME3); first intake September 2027; 4 intakes 2027-2032 with ~68 EM scholarships total. Participation free for EMJM scholarship holders; participation costs include mandatory health insurance. Non-scholarship holders pay 18,000 EUR for two years; full waivers for 50 non-scholarship holders over four intakes. Some scholarships reserved for NDICI target regions. Applicants who already held an EMJM scholarship are ineligible. Deadline time 11.59pm; timezone not stated on page. No separate scholarship deadline listed; scholarships appear to be applied for through the same application. Partners: IMT Atlantique (FR), Univ. of Boras (SE), Univ. of Trento and Free Univ. of Bozen-Bolzano (IT), Leibniz Univ. Hannover (DE), BME (HU). Check: The given URL (programme overview page) does not state scholarship, deadline or cost details. These were confirmed on the official subpages of the same IMT Atlantique site: /me3-4s/fees-scholarships and /me3-4s/apply-me3-4s. Check: 'Fully funded' only applies to EMJM scholarship holders, and the scholarships are competitive: about 68 in total across 4 intakes (2027-2032). Scholarship holders get a full waiver of participation costs, which includes mandatory health insurance, plus 1400 EUR/month toward installation, travel, visa and subsistence. Non-scholarship holders pay 18,000 EUR for two years unless they receive one of up to 50 full waivers or a partial waiver. Check: Applicants are not eligible for the scholarship if they have already received an Erasmus Mundus Joint Master scholarship. Check: Deadline is 24 January 2027 at 11.59pm (time zone not stated). The first intake starts September 2027. The apply page says 'Application process is now open'. Check: International eligibility: scholarships are 'offered to students from all over the world', with some targeted at NDICI-region countries. Programme eligibility requires a 180-ECTS bachelor's in a relevant engineering field and English proficiency (B2 / IELTS 6.5).",
+ "applied": "2026-12-06"
+}

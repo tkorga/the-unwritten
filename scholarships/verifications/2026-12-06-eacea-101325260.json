@@ -1,0 +1,131 @@
+{
+ "id": "waves-acoustics-vibrations-engineering-and-sound-waves-erasmus-mundus-joint-mast",
+ "key": "eacea:101325260",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://master-waves.eu/",
+ "rejectReason": null,
+ "record": {
+  "title": "Waves, Acoustics, Vibrations, Engineering and Sound+ (WAVES+) Erasmus Mundus Joint Master",
+  "organization": "Aix-Marseille University (coordinator, WAVES consortium)",
+  "category": "funded-degree",
+  "summary": "Two-year joint master's in acoustics and vibration engineering across Portugal, Spain and France; Erasmus Mundus funding for a 2027 intake is not yet confirmed officially.",
+  "destination": {
+   "countries": [
+    "PT",
+    "ES",
+    "FR"
+   ],
+   "label": "Portugal, Spain, France"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Acoustics",
+    "Vibration engineering",
+    "Physics",
+    "Engineering"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Bachelor (180 ECTS) in acoustics or a related field (maths, physics, engineering, computer science); English at CEFR B2. Open to European and non-European applicants.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "UPV page lists Phase 0 pre-registration for non-EU students 'From November 16, 2026 to February 12, 2027' but marks it 'Not open in this phase'; the consortium site's application platform is disabled.",
+   "cycle": "2027/28 (unconfirmed)",
+   "duration": "2 years (120 ECTS)",
+   "method": null
+  },
+  "links": {
+   "official": "https://master-waves.eu/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325260",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://master-waves.eu/index.php/waves-about/waves-about-consortium",
+    "quote": "Aix-Marseille University (AMU), the Coordinating Institution"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://master-waves.eu/index.php/waves-applications-menu/waves-applications-2",
+    "quote": "Bachelor (First cycle, 180 ECTS) in Acoustics or related disciplines"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://master-waves.eu/index.php/waves-applications-menu/waves-applications-2",
+    "quote": "Non-European and European students are welcome to apply."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.upv.es/estudios/master/muemwaves/en/home",
+    "quote": "Two years, since september of 2026 by july 2028"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official WAVES site (master-waves.eu) says that on 1 October 2025 the consortium decided not to open recruitment for the 2026-2028 cohort, and its application platform is disabled. None of the official pages read (master-waves.eu home, applications, FAQ, consortium; UPV programme pages) mention Erasmus Mundus scholarships, a 2027 intake call, or a deadline with a year. The applications page lists only self-funded fees: about EUR 4,000 total for EU students and EUR 7,000 for non-EU students. The UPV home page lists Phase 0 (16 Nov 2026 to 12 Feb 2027, non-EU) as 'Not open in this phase'. The EACEA project page (101325260, apparently the new WAVES+ grant) returned 403. Aggregators (erasmusscholarship.com, advance-africa) claim 18 scholarships, EUR 1,400/month and a 15 Jan 2027 deadline, but no official page confirms this. Re-check master-waves.eu for a WAVES+ 2027 call before publishing."
+}

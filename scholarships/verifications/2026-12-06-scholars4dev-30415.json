@@ -1,0 +1,136 @@
+{
+ "id": "inspiring-the-outstanding-scholarship",
+ "key": "scholars4dev:30415",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "Inspiring the Outstanding Scholarship",
+  "organization": "KU Leuven",
+  "category": "university-aid",
+  "summary": "KU Leuven offers a highly competitive award for incoming master's students of any nationality, waiving tuition and paying a yearly living allowance for up to two years.",
+  "destination": {
+   "countries": [
+    "BE"
+   ],
+   "label": "Belgium (KU Leuven)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Open to all nationalities. Applicants must be starting a master's or advanced master's at KU Leuven, hold prior degrees from outside Flanders, and not already be enrolled at a Flemish institution. Applicants whose first language is not English need English proficiency.",
+   "exclusions": "Cannot be combined with another full scholarship from KU Leuven, the Belgian national or regional governments, or the European Commission. Students already enrolled at a Flemish higher education institution are not eligible, except in certain preparatory programmes."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Full tuition fee waiver (student still pays an administration fee of about €140 per year) plus €13,200 per academic year.",
+   "amountText": "Full tuition waiver (except about €140 annual administration fee) plus €13,200 per academic year, up to two years",
+   "amount": 13200,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-10-15",
+   "deadline": "2027-01-15",
+   "timezone": "CET",
+   "deadlineType": "fixed",
+   "deadlineNote": "15 January 2027, 23:59 CET. The language test must be taken before this date. Nominees are notified by 10 March 2027 and must submit a motivational video by 16 March 2027.",
+   "cycle": "2027-2028",
+   "duration": "1 year for 60 ECTS master's; 2 years for 120 ECTS master's",
+   "method": "Apply to an eligible KU Leuven master's programme before the deadline, attach the KU Leuven Scholarships & Master Mind Candidacy Form as an annex, and register the candidacy in the online scholarship registration tool"
+  },
+  "links": {
+   "official": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+   "apply": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/ku-leuven-inspiring-the-outstanding-scholarship/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "The scholarship is available for all master's and advanced master's progammes at KU Leuven."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "All nationalities are eligible."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "All nationalities are eligible."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "The scholarship is available for all master's and advanced master's progammes at KU Leuven."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "receive a full tuition fee waiver and only pay an annual administration fee of circa €140."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "Application deadline | 15 January 2027, 23.59 CET"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "quote": "Applications open | 15 October 2026"
+   }
+  }
+ },
+ "notes": "Checked against the official KU Leuven 2027-2028 page. The page lists 'Number of available scholarships | 1', so the award is extremely competitive. I did not classify it as fully-funded because students still pay an administration fee of about €140 a year, and the page does not mention insurance or travel. The list of eligible programmes is on a separate KU Leuven 2027-2028 page. Applying also puts the student in the running for the Master Mind, ASEAN, Africa, and Central and South America scholarships. It is not a duplicate of any existing listing. Check: Funding: the page lists a full tuition waiver and EUR 13,200 per academic year for living costs, but recipients still pay an annual administration fee of about EUR 140. So the scholarship is not fully funded under the given definition, and the claim 'false' holds. Check: The page does not mention insurance, visa or travel costs. Check: Only 1 scholarship is available. Check: Applications open 15 October 2026 and close 15 January 2027 at 23:59 CET. The page does not say outright that applications are open now; 'open' is inferred from today's date (2026-12-06) falling inside that window. Check: A separate online registration step has the same 15 January 2027 deadline. Check: Eligibility: all nationalities are eligible, but previous degrees must come from an institution outside Flanders. Students already enrolled at a Flemish institution are not eligible, except international students in a preparatory programme. Check: It cannot be combined with another full scholarship from KU Leuven, the Belgian government or the European Commission. Check: Non-native English speakers must take an English test before 15 January.",
+ "applied": "2026-12-06"
+}

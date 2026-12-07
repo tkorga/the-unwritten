@@ -1,0 +1,131 @@
+{
+ "id": "karsh-international-scholarship",
+ "key": "scholars4dev:28300",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+ "rejectReason": null,
+ "record": {
+  "title": "Karsh International Scholarship",
+  "organization": "Duke University",
+  "category": "university-aid",
+  "summary": "Need-based award at Duke for students from outside the US who are starting a first bachelor's degree, paying tuition, housing, meals, fees and funding for three summers.",
+  "destination": {
+   "countries": [
+    "US"
+   ],
+   "label": "Duke University, USA"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Citizens of any country outside the US who have demonstrated financial need and do not already hold a bachelor's degree. Dual US citizens cannot apply, and nominations are not accepted.",
+   "exclusions": "Dual US/other citizens; students who already hold a B.A. or B.S.; no nominations."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "need-based"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": true,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Covers tuition, room and board, and mandatory fees, plus any demonstrated need above those costs and funding for three summers of research or unpaid internships.",
+   "amountText": "Tuition, room and board, mandatory fees, demonstrated need beyond those costs, plus three summers of funding",
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "varies",
+   "deadlineNote": "There is no separate application. You apply to Duke and request financial aid. Duke's admissions page (2026-27 cycle) lists Early Decision as November 2 and Regular Decision as January 4, but it doesn't print years.",
+   "cycle": "2026-27 admission cycle",
+   "duration": null,
+   "method": "Apply to Duke University as an undergraduate and complete the financial aid forms; there is no separate scholarship application."
+  },
+  "links": {
+   "official": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+   "apply": "https://admissions.duke.edu/apply/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/karsh-international-scholarships-at-duke-university/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "quote": "the Karsh International Scholarship was founded in 2010 thanks to a generous donation from Martha L. and Bruce A. Karsh."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "quote": "International applicants must have demonstrated financial need to be eligible for this scholarship."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "quote": "Can a student who is a citizen of any country outside the U.S. be considered for this scholarship? Yes."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "quote": "Can a student who already has a B.A. or a B.S. degree be considered for this scholarship? No."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "quote": "Your tuition, room and board, mandatory fees, demonstrated need that exceeds those costs,"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The Karsh page was read directly. It never uses the word \"undergraduate\". The level comes from the rule that applicants cannot already hold a B.A./B.S. and the current-cohort class years. The page gives no deadline and no open or closed status. You get the scholarship by applying to Duke and requesting aid. admissions.duke.edu/apply lists the 2026-27 cycle as ED Nov 2 and RD Jan 4 with no years printed, so deadline is null. If Jan 4, 2027 is counted, status could be 'open'. Funding counts as fully funded because the page names tuition plus room and board, with demonstrated need beyond that also met. Not a duplicate of any existing listing. Check: Coverage per page FAQ: tuition, room and board, mandatory fees, plus demonstrated need beyond those costs, and three summers of funding. This supports the 'fully funded' claim, but the page does not mention travel costs. Check: The claim that applications are not open has no support on the page. The page gives no dates, deadlines or cycle status. There is no separate application: students are considered by applying to Duke University and requesting financial aid. So the scholarship is likely open whenever Duke undergraduate admission is open, and the 'not open' claim is probably wrong. Check Duke admissions for current dates. Check: The page lists no deadline. The real deadline is whatever Duke undergraduate admissions and financial aid set, which this page does not state. Check: Eligibility limits: non-U.S. citizens are eligible, but dual U.S./other citizens are not, and neither are people who already hold a bachelor's degree. International applicants must show financial need and must submit financial aid forms. Nominations are not accepted.",
+ "applied": "2026-12-06"
+}

@@ -1,0 +1,139 @@
+{
+ "id": "erasmus-mundus-joint-master-in-medical-image-analysis-maia-scholarship",
+ "key": "eacea:101325441",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://maiamaster.org/admission/fees-grants/",
+ "rejectReason": null,
+ "record": {
+  "title": "Erasmus Mundus Joint Master in Medical Image Analysis (MAIA) Scholarship",
+  "organization": "University of Girona (MAIA consortium coordinator)",
+  "category": "funded-degree",
+  "summary": "A two-year joint master's in medical image analysis across Spain, France and Italy, with Erasmus Mundus scholarships covering tuition, insurance and a monthly allowance.",
+  "destination": {
+   "countries": [
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "label": "Spain, France, Italy"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Medical imaging",
+    "Computer vision",
+    "Engineering",
+    "Computer science"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Engineering/science graduates with a first-cycle (EQF level 6) degree after at least 15 years of education and proof of English; previous EMJM scholarship holders are ineligible.",
+   "exclusions": "Previous Erasmus Mundus Joint Master scholarship holders cannot receive another; no more than 10% of scholarships to one nationality."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "Erasmus Mundus scholarship: full tuition and participation-cost waiver, full insurance, and €1,400/month for up to 24 months.",
+   "amountText": "Full tuition waiver, full insurance, and €1,400/month for up to 24 months",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-11-24",
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Admission page lists the Erasmus+ scholarship application deadline as 19 February (no year printed) for the September 2027 intake; award notification 12 April.",
+   "cycle": "2027-2029 intake (September 2027 start)",
+   "duration": "2 years (120 ECTS)",
+   "method": "Request the scholarship within the MAIA online application before the scholarship deadline."
+  },
+  "links": {
+   "official": "https://maiamaster.org/admission/fees-grants/",
+   "apply": "https://maiamaster.org/admission/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325441",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://maiamaster.org/",
+    "quote": "APPLICATIONS NOW OPEN"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://maiamaster.org/admission/fees-grants/",
+    "quote": "Open to applicants worldwide"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://maiamaster.org/admission/fees-grants/",
+    "quote": "Open to applicants worldwide"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://maiamaster.org/admission/fees-grants/",
+    "quote": "Full waiver of tuition fees and other mandatory participation costs throughout the two-year programme."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://maiamaster.org/admission/fees-grants/",
+    "quote": "€1,400/month for up to 24 months, contributing towards living, travel, visa and installation expenses."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://maiamaster.org/",
+    "quote": "APPLICATIONS NOW OPEN"
+   }
+  }
+ },
+ "notes": "Coordinator University of Girona (ES) with Université Bourgogne Europe (FR) and University of Cassino (IT). Fees page lists EM scholarships for intakes 2027-2029 through 2030-2032, about 17 per intake. Home page says applications open from Nov. 24th 2026. Scholarship deadline 19 February printed without a year, so deadline left null. Monthly allowance also contributes to travel/visa costs, so travel and accommodation left null rather than true. Check: Open status comes only from a generic site banner, 'APPLICATIONS NOW OPEN!'. The fees-grants page gives no cycle dates. Its next listed intake is 2027-2029, so 'open' is likely but not tied to a specific date. Check: The page refers to 'the scholarship deadline' but gives no date. The deadline has to be checked on the admission or deadlines page. Check: The scholarship is competitive. There are about 17 EMJM scholarships per intake, admission does not guarantee one, and at most 10% may go to students of one nationality. People who held an EMJM scholarship before cannot get one. Check: The full funding is the EMJM scholarship only. It waives tuition and participation costs, pays EUR 1,400 a month for up to 24 months, and includes insurance. The MAIA Consortium Grant, about 3 per intake, covers tuition only: the student still pays EUR 500 and covers their own living costs. Self-funded non-EU students pay EUR 13,000 in tuition.",
+ "applied": "2026-12-06"
+}

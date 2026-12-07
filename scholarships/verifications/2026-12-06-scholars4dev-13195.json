@@ -1,0 +1,121 @@
+{
+ "id": "oxford-pershing-square-graduate-scholarships",
+ "key": "scholars4dev:13195",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/oxford-pershing-square-graduate-scholarships",
+ "rejectReason": null,
+ "record": {
+  "title": "Oxford Pershing Square Graduate Scholarships",
+  "organization": "University of Oxford (Saïd Business School) and The Pershing Square Foundation",
+  "category": "named-scholarship",
+  "summary": "This award pays for both years of Oxford's 1+1 MBA, a one-year master's followed by the MBA, for applicants who want to tackle major social problems.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "University of Oxford, UK"
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Open to applicants to Oxford's 1+1 MBA. Nationality rules not confirmed on an official page.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "fully-funded"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "According to an Oxford page, the award covers full fees and a set living allowance for both the master's year and the MBA year.",
+   "amountText": null,
+   "amount": null,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": "Two years (one-year master's plus one-year MBA)",
+   "method": null
+  },
+  "links": {
+   "official": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/oxford-pershing-square-graduate-scholarships",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/oxford-perishing-square-graduate-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bsg.ox.ac.uk/node/9136",
+    "quote": "Applicants to the 1+1 MBA."
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bsg.ox.ac.uk/node/9136",
+    "quote": "both the master's degree and the MBA year"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bsg.ox.ac.uk/node/9136",
+    "quote": "Full fees and a set amount to cover living expenses"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official Saïd Business School page returned HTTP 403, so fetch is 'blocked' and the decision is 'review'. I made no attempt to get around the block. Coverage and level come from another official Oxford page, the Blavatnik School of Government page at bsg.ox.ac.uk/node/9136. It says the award covers full fees plus a set living allowance across both years of the 1+1 MBA. It also says the Foundation awards up to six scholarships a year, while aggregators say up to five, so the number is unconfirmed. That page states no nationality rules, deadlines or open status. Aggregators list a 2027/28 deadline of 6 or 8 January 2027 and stipends of about £20,870 or £21,805. None of these are verified. A human should check the SBS page for international eligibility, the 2027/28 deadline and the stipend amount. It is not a duplicate of any existing listing, including mastercard-oxford."
+}

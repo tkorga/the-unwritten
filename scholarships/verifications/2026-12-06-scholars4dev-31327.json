@@ -1,0 +1,137 @@
+{
+ "id": "lse-phd-studentships",
+ "key": "scholars4dev:31327",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+ "rejectReason": null,
+ "record": {
+  "title": "LSE PhD Studentships",
+  "organization": "London School of Economics and Political Science (LSE)",
+  "category": "university-aid",
+  "summary": "LSE gives four-year merit studentships covering full fees plus a yearly stipend to strong doctoral applicants of any nationality, considered automatically when they apply for admission.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "London, United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "Any LSE discipline (social sciences)"
+   ],
+   "academic": "Outstanding academic merit and research potential",
+   "language": "English",
+   "summary": "UK and international applicants to an LSE MPhil/PhD or MRes/PhD in any discipline. Awards are based on outstanding academic merit and research potential.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Pays full tuition fees and an annual stipend for four years. The official page does not give the stipend amount.",
+   "amountText": "Full fees plus an annual stipend (amount not stated on the official page)",
+   "amount": null,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "Europe/London",
+   "deadlineType": "varies",
+   "deadlineNote": "No separate application: you are considered for funding if you submit a complete admission application by your department's deadline. The research funding page lists an early deadline of 3 December 2026 (passed), a standard deadline of 13 January 2027, and a final admission deadline of 27 May 2027. Departments may set their own dates, so check the programme finder.",
+   "cycle": "2027/28 entry",
+   "duration": "4 years (renewed each year if academic progress is satisfactory)",
+   "method": "Automatic consideration: submit a complete LSE admission application by the department's funding deadline. Cross-School awards are decided by a central panel, usually in March."
+  },
+  "links": {
+   "official": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+   "apply": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/research-funding"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/lse-phd-studentships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "quote": "LSE PhD Studentships are tenable for four years and cover full fees and an annual stipend."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "quote": "They are available for UK and international students undertaking research in any LSE discipline,"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "quote": "They are available for UK and international students undertaking research in any LSE discipline,"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "quote": "LSE PhD Studentships are tenable for four years and cover full fees and an annual stipend."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "quote": "LSE PhD Studentships are tenable for four years and cover full fees and an annual stipend."
+   }
+  },
+  "deadline": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/research-funding",
+    "quote": "Standard application for admission deadline: 13 January 2027"
+   }
+  },
+  "status": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/research-funding",
+    "quote": "Standard application for admission deadline: 13 January 2027"
+   }
+  }
+ },
+ "notes": "The official pages give no stipend amount. They do not state the entry year for the listed deadlines either. The dates (3 Dec 2026, 13 Jan 2027, 27 May 2027) suggest 2027/28 entry. The 13 Jan 2027 standard deadline is the next one still ahead. Department deadlines can differ. Being considered for funding depends on applying for admission by the department's date. The final admission deadline of 27 May 2027 is probably too late for funding. Second check did not confirm applications are open. Deadline 2027-01-13 not confirmed by second check. Check: The page gives no deadline. It says there is 'no additional application process' and points readers to the general research funding page for the process and deadlines, so the official page does not confirm 2027-01-13. Check: The page gives no application window and does not say applications are open for the 2027/28 cycle. Check: The page does not state the stipend amount. It says only that studentships are 'tenable for four years and cover full fees and an annual stipend', with renewal 'subject to satisfactory academic performance'. Check: Studentships are merit-based and awarded through the normal PhD application. There is no separate application, so selection is competitive.",
+ "applied": "2026-12-06"
+}

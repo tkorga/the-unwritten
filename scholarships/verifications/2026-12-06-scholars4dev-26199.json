@@ -1,0 +1,131 @@
+{
+ "id": "danish-state-scholarships-master-s-at-aarhus-university",
+ "key": "scholars4dev:26199",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://masters.au.dk/scholarships-and-grants",
+ "rejectReason": null,
+ "record": {
+  "title": "Danish State Scholarships (Master's) at Aarhus University",
+  "organization": "Aarhus University",
+  "category": "university-aid",
+  "summary": "Aarhus University considers non-EU master's applicants for a small number of state-funded tuition waivers, sometimes paired with a monthly living grant, through the admission application.",
+  "destination": {
+   "countries": [
+    "DK"
+   ],
+   "label": "Denmark"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": "Academic excellence is prioritised.",
+   "language": "English",
+   "summary": "Non-EU/EEA/Swiss master's applicants who must pay tuition fees. Selection is based on academic excellence, and usually only one or two awards are made per programme.",
+   "exclusions": "EU/EEA/Swiss students cannot apply."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "partial-tuition",
+    "merit",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Tuition waiver (full or partial). Arts and Aarhus BSS can add a monthly grant towards living expenses. Students on a tuition-only award must still show they have enough funds for a residence permit.",
+   "amountText": "Full or partial tuition waiver. Arts and Aarhus BSS may also pay a monthly living grant, with no amount stated. Natural and Technical Sciences give tuition waivers only.",
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Apply for the master's programme by 15 January (summer intake) or 15 September (winter intake). The page gives no year. Natural and Technical Sciences may award waivers until 1 April or 1 November.",
+   "cycle": null,
+   "duration": null,
+   "method": "No separate application. Applicants are assessed automatically when they apply for admission to a master's programme."
+  },
+  "links": {
+   "official": "https://masters.au.dk/scholarships-and-grants",
+   "apply": "https://masters.au.dk/scholarships-and-grants"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/danish-state-scholarships-at-aarhaus-university/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://masters.au.dk/scholarships-and-grants",
+    "quote": "Aarhus University offers a limited number of Danish state scholarships for non-EU students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://masters.au.dk/scholarships-and-grants",
+    "quote": "Scholarships can only be awarded to applicants who are liable to pay tuition fees."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://masters.au.dk/scholarships-and-grants",
+    "quote": "EU/EEA/Swiss students cannot apply for scholarships at AU."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://masters.au.dk/scholarships-and-grants",
+    "quote": "Only applicants who have applied for a Master's degree programme no later than 15 January (summer admission) and 15 September (winter admission)"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://masters.au.dk/scholarships-and-grants",
+    "quote": "a monthly grant towards living expenses"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official AU masters page was read. Coverage depends on the faculty: Arts and Aarhus BSS offer a tuition waiver plus a monthly living grant (no amount given), while Natural and Technical Sciences offer tuition waivers only. That is why this is not classed as fully-funded. Deadlines are printed without a year. Offers arrive with the admission letter and must be accepted quickly. The award applies only to the programme it was given for. Quotes come from a summarised fetch of the page, so a spot-check is advised.",
+ "applied": "2026-12-06"
+}

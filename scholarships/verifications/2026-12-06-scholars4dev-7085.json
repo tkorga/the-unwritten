@@ -1,0 +1,137 @@
+{
+ "id": "au-emerging-global-leader-scholarship-au-egls",
+ "key": "scholars4dev:7085",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+ "rejectReason": null,
+ "record": {
+  "title": "AU Emerging Global Leader Scholarship (AU EGLS)",
+  "organization": "American University",
+  "category": "university-aid",
+  "summary": "American University in Washington, DC funds tuition, room and board for two incoming international first-year undergraduates who show leadership and community service, with some partial awards too.",
+  "destination": {
+   "countries": [
+    "US"
+   ],
+   "label": "Washington, DC, USA"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Non-U.S. citizens needing a student visa (F-1/J-1 preferred) applying as first-year undergraduates; must not have started university studies elsewhere; secondary school graduates before 2024 ineligible; preference for students graduating high school by June 2027 with leadership and community service records.",
+   "exclusions": "U.S. citizens, permanent residents, pending permanent residents, U.S. dual citizens; students who have begun post-secondary studies; those who finished secondary school before 2024."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": true,
+    "travel": false,
+    "insurance": false
+   },
+   "summary": "Two full awards cover full tuition, room and board; students still pay about US$4,000/year for mandatory health insurance, books, airfare and other non-billable costs. Partial awards up to US$40,000/year are also given.",
+   "amountText": "Full award: all billable AU expenses (full tuition, room and board); partial awards up to US$40,000 per year",
+   "amount": null,
+   "currency": "USD"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-01-15",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Common Application and all supporting documents, plus the AU EGLS application and essays via the applicant portal, must be in by January 15, 2027 (Regular Decision for Fall 2027 recommended). Finalists and winners notified by April 1, 2027. Late applications not considered.",
+   "cycle": "Fall 2027 entry",
+   "duration": "Up to four years of undergraduate study (renewable with satisfactory academic performance)",
+   "method": "Common Application to AU plus separate AU EGLS application and essays via the applicant portal; bank letter and Declaration of Finances showing at least US$4,000; official English test scores; interviews for finalists."
+  },
+  "links": {
+   "official": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+   "apply": "https://www.american.edu/admissions/international/au-egls-apply.cfm"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/american-university-scholarships-for-international-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "Submit the AU EGLS application and essays via your applicant portal by the required January 15, 2027 deadline."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "You are a U.S. citizen, U.S. permanent resident, U.S. pending permanent resident, or dual citizen of the U.S."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "You are a U.S. citizen, U.S. permanent resident, U.S. pending permanent resident, or dual citizen of the U.S."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "The AU EGLS is renewable for a total of four years of undergraduate study"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "The AU EGLS covers all billable AU expenses (full tuition, room, and board) for two international students"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "Submit the AU EGLS application and essays via your applicant portal by the required January 15, 2027 deadline."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "quote": "Submit the AU EGLS application and essays via your applicant portal by the required January 15, 2027 deadline."
+   }
+  }
+ },
+ "notes": "Not fully-funded under site rules: page explicitly says students must cover about US$4,000/year in non-billable costs (health insurance, books, airline tickets). Only two full awards; partial awards up to $40k/year with no separate application. Not a duplicate of any existing listing. Check: Claim 'fully funded: false' is correct (true): the page says the scholarship covers full tuition, room and board, but not non-billable costs (mandatory health insurance, books, airfare, taxes), about US $4,000 a year paid out of pocket. Partial awards are only up to US $40,000 a year. Check: Open status is inferred, not stated: the page is for the Fall 2027 cycle and gives a future deadline of January 15, 2027, but never says outright that applications are open. Check: Deadline January 15, 2027 applies to both the Common App with supporting documents (Step 1) and the AU EGLS application in the applicant portal (Step 2). Late applications are not considered. Notification by April 1, 2027. Check: Only 2 full awards. Not eligible: U.S. citizens, permanent residents (including pending), U.S. dual citizens, students who have begun post-secondary study elsewhere, or anyone who finished secondary school before 2024. Applicants need a non-immigrant visa (F-1 or J-1 preferred).",
+ "applied": "2026-12-06"
+}

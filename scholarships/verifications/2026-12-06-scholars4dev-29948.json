@@ -1,0 +1,108 @@
+{
+ "id": "la-trobe-vice-chancellor-scholarship-for-international-students",
+ "key": "scholars4dev:29948",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.latrobe.edu.au/study/scholarships/other/la-trobe-vice-chancellor-scholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "La Trobe Vice Chancellor Scholarship for International Students",
+  "organization": "La Trobe University",
+  "category": "university-aid",
+  "summary": "A La Trobe University award said to support international students; the details could not be checked because the university site blocked automated access.",
+  "destination": {
+   "countries": [
+    "AU"
+   ],
+   "label": "Australia"
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": null,
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": null,
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://www.latrobe.edu.au/study/scholarships/other/la-trobe-vice-chancellor-scholarship",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/la-trobe-vice-chancellor-scholarship-for-international-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "pending",
+   "evidence": null
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "pending",
+   "evidence": null
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official La Trobe page returned HTTP 403 Forbidden to the automated fetch, so I made no attempt to get around it. None of the fields were verified. A person needs to open the page in a browser and confirm whether the scholarship still exists (the URL is under 'other' and may be outdated), whether international students can apply, the study levels, the amount, and the 2027 deadline. The scholars4dev lead was not used as evidence. It does not duplicate any existing listing."
+}

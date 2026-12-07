@@ -321,3 +321,40 @@ class FailureIsolation(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class AgentImport(unittest.TestCase):
+    def item(self, **over):
+        F = lambda s='verified': {'status': s, 'evidence': {'url': 'https://u.edu/s', 'quote': 'q'}}
+        v = {'decision': 'publish', 'rejectReason': None, 'duplicateOf': None, 'fetch': 'ok', 'title': 'Global Award', 'organization': 'U',
+             'category': 'named-scholarship', 'summary': 'x', 'countries': ['se'], 'levels': ['masters'], 'international': True,
+             'fundingClasses': ['fully-funded'], 'covers': {'tuition': True, 'stipend': True, 'accommodation': None, 'travel': None, 'insurance': None},
+             'status': 'open', 'recurring': True, 'deadline': '2027-01-15', 'deadlineType': 'fixed', 'officialUrl': 'https://u.edu/s',
+             'verification': {k: F() for k in M.VERIFIED_FIELDS}, 'notes': None}
+        v.update(over)
+        return {'candidate': {'key': 's4d:1', 'title': 'Global Award', 'source': 'scholars4dev', 'sourceUrl': 'https://s/1'}, 'verification': v}
+
+    def test_confirmed_claims_publish(self):
+        from scholarships.pipeline.agent_import import to_verification
+        it = self.item(); it['check'] = {'fullyFundedConfirmed': True, 'openConfirmed': True, 'deadlineConfirmed': True, 'internationalConfirmed': True, 'problems': []}
+        ver = to_verification(it, TODAY, set())
+        self.assertEqual(ver['decision'], 'publish')
+        r, errs = P.apply_verification([], ver, TODAY)
+        self.assertEqual(errs, []); self.assertEqual(r['destination']['countries'], ['SE'])
+
+    def test_unconfirmed_claims_are_downgraded(self):
+        from scholarships.pipeline.agent_import import to_verification
+        it = self.item(); it['check'] = {'fullyFundedConfirmed': False, 'openConfirmed': None, 'deadlineConfirmed': False, 'correctedDeadline': '2027-02-01', 'internationalConfirmed': True, 'problems': []}
+        ver = to_verification(it, TODAY, set())
+        rec = ver['record']
+        self.assertNotIn('fully-funded', rec['funding']['classes'])
+        self.assertIsNone(rec['application']['deadline'])
+        self.assertEqual(ver['fields']['deadline']['status'], 'conflict')
+        self.assertEqual(rec['application']['status'], 'unknown')
+        _, errs = P.apply_verification([], ver, TODAY)
+        self.assertEqual(errs, [])
+
+    def test_duplicates_and_blocked(self):
+        from scholarships.pipeline.agent_import import to_verification
+        self.assertEqual(to_verification(self.item(duplicateOf='mastercard-cambridge', decision='reject'), TODAY, set())['decision'], 'reject')
+        self.assertEqual(to_verification(self.item(fetch='blocked'), TODAY, set())['decision'], 'review')

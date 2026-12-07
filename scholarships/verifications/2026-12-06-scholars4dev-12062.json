@@ -1,0 +1,140 @@
+{
+ "id": "barcelona-school-of-economics-masters-scholarships-and-tuition-waivers",
+ "key": "scholars4dev:12062",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://bse.eu/masters-degrees/admissions",
+ "rejectReason": null,
+ "record": {
+  "title": "Barcelona School of Economics Master’s Scholarships and Tuition Waivers",
+  "organization": "Barcelona School of Economics (BSE)",
+  "category": "university-aid",
+  "summary": "BSE gives admitted Master's students merit-based tuition waivers of 25% to 100%. It also gives a few full awards, some with a stipend. Every applicant is considered automatically.",
+  "destination": {
+   "countries": [
+    "ES"
+   ],
+   "label": "Barcelona, Spain"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Economics",
+    "Finance",
+    "Data Science"
+   ],
+   "academic": "Outstanding academic record required",
+   "language": "English",
+   "summary": "Applicants to BSE Master's programs with outstanding academic records; considered automatically at admission.",
+   "exclusions": "Reservation fee must still be paid even with financial support."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "partial-tuition",
+    "full-tuition"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Merit-based tuition waivers of 25%, 50%, 75% or 100%, plus a few full-fee scholarships with some stipend.",
+   "amountText": "Tuition waivers of 25–100% (tuition €18,500–€20,000 in 2027-28); a few full-fee awards with a stipend",
+   "amount": null,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-01-15",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "First-round deadline; applications after January 15, 2027 are considered only for funding that remains.",
+   "cycle": "2027-2028",
+   "duration": "Length of the Master's program (typically one year)",
+   "method": "Automatic consideration with the Master's application; no separate form."
+  },
+  "links": {
+   "official": "https://bse.eu/masters-degrees/admissions",
+   "apply": "https://bse.eu/masters-degrees/admissions"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/barcelona-gse-tuition-fee-waivers-for-masters-degree-programs/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "Financial aid at the BSE is awarded based on academic merit."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "There is no separate application for financial aid."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "Non-EU applicants should allow sufficient time for student visa processing."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "Waivers covering 25%, 50%, 75% or 100% of tuition fees"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "A limited number of fully-funded scholarships (100% of fees and some additional stipend, depending on the scholarship)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "First Round Application deadline: January 15, 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://bse.eu/masters-degrees/admissions",
+    "quote": "2027-2028 applications are open!"
+   }
+  }
+ },
+ "notes": "The official BSE admissions page was read. Aid is merit-based and given with the admission decision, with no separate application. Applicants who complete their application by January 15, 2027 are considered for all funding. Later applicants are considered only for funds that remain. Tuition for 2027-28 is €20,000 for Data Science programs and €18,500 for all other programs. Waivers cover 25%, 50%, 75% or 100% of tuition. A few 'fully-funded' awards cover 100% of fees plus 'some additional stipend, depending on the scholarship'. The page does not confirm full living costs, so this is not classed as fully-funded. Named awards: Ramón Areces Foundation (100% tuition, Economics/Finance) and one Unicredit Foundation full scholarship (Economics/Finance). Sponsored waivers come from Aena, Sabadell and Repsol Fundación. Students must still pay the reservation fee even with aid. The page names no nationality limits, and it addresses non-EU applicants (visa advice). BSE also gives about €550k per year in merit funding, and about 24% of students get full or partial funding. Check: The page supports 'not fully funded' (claim value false). Waivers are merit-based at 25%, 50%, 75% or 100% of tuition. Only a limited number of full scholarships add 'some additional stipend, depending on the scholarship', with no amount given, and living costs are not stated as covered. Check: Required costs apply even to funded students: a non-refundable application fee of EUR 100, plus a reservation fee to accept an offer 'even if financial support is awarded' (amount not stated). Check: 2027-01-15 is the First Round deadline and the cutoff for full funding consideration. It is not necessarily the final application deadline: later applications are considered only for remaining funds. Later round dates were not found in the part of the page that was read. Check: International eligibility is implied, not stated outright. The page lists student visa, NIE and Padró steps and English-proficiency requirements for non-native speakers, but it does not give a formal eligibility statement. Check: The page is long (about 167k characters) and only the first 100k characters were reviewed.",
+ "applied": "2026-12-06"
+}

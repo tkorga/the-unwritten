@@ -1707,30 +1707,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "eacea:101324024",
-   "source": "eacea-erasmus-mundus",
-   "candidate": {
-    "key": "eacea:101324024",
-    "title": "Joint European Master Programme in Advanced Materials Science and Engineering",
-    "organization": "Erasmus Mundus consortium (\"> AMASE)",
-    "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
-    "officialUrl": "https://www.eusmat.net/international-studies/master/amase/",
-    "published": null,
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": null,
-    "erasmusMundus": true
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "eacea:101323165",
    "source": "eacea-erasmus-mundus",
    "candidate": {
@@ -1739,30 +1715,6 @@
     "organization": "Erasmus Mundus consortium (\"> MUrCS_Plus)",
     "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323165",
     "officialUrl": "http://www.murcs.eu/",
-    "published": null,
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": null,
-    "erasmusMundus": true
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "eacea:101323159",
-   "source": "eacea-erasmus-mundus",
-   "candidate": {
-    "key": "eacea:101323159",
-    "title": "Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future",
-    "organization": "Erasmus Mundus consortium (\"> ME3-4S)",
-    "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323159",
-    "officialUrl": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
     "published": null,
     "seen": "2026-12-06",
     "levels": [
@@ -1798,8 +1750,10 @@
     "erasmusMundus": true
    },
    "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
+   "possibleDuplicates": [
+    "quantum-technologies-and-engineering-erasmus-mundus-master-quanteem"
+   ],
+   "reason": "possible duplicate",
    "queued": "2026-12-06"
   },
   {
@@ -6394,33 +6348,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "scholars4dev:31327",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:31327",
-    "title": "LSE PhD Studentships for International Students",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/lse-phd-studentships/",
-    "officialUrl": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
-    "published": "2026-11-30",
-    "seen": "2026-12-06",
-    "levels": [
-     "phd"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "full-tuition",
-     "merit",
-     "stipend"
-    ],
-    "deadlineHint": "2027-01-13"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "scholars4dev:31326",
    "source": "scholars4dev",
    "candidate": {
@@ -6477,34 +6404,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "scholars4dev:31324",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:31324",
-    "title": "Nanyang President’s Graduate Scholarship (NPGS) at NTU Singapore",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/nanyang-presidents-graduate-scholarship-ntu-singapore/",
-    "officialUrl": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
-    "published": "2026-11-23",
-    "seen": "2026-12-06",
-    "levels": [
-     "phd",
-     "undergraduate"
-    ],
-    "countries": [
-     "SG"
-    ],
-    "fundingHints": [
-     "stipend"
-    ],
-    "deadlineHint": "2026-12-31"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "scholars4dev:13349",
    "source": "scholars4dev",
    "candidate": {
@@ -6549,58 +6448,6 @@
      "merit"
     ],
     "deadlineHint": "2026-12-15"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:2053",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:2053",
-    "title": "University of Sydney International Stipend Scholarship (USYDIS)",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/international-scholarships-at-university-of-sydney/",
-    "officialUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
-    "published": "2026-11-16",
-    "seen": "2026-12-06",
-    "levels": [
-     "phd",
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "stipend"
-    ],
-    "deadlineHint": "2026-12-18"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:28300",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:28300",
-    "title": "Karsh International Scholarships at Duke University",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/karsh-international-scholarships-at-duke-university/",
-    "officialUrl": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
-    "published": "2026-11-16",
-    "seen": "2026-12-06",
-    "levels": [
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "need-based",
-     "merit"
-    ],
-    "deadlineHint": "2027-01-04"
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
@@ -6677,84 +6524,6 @@
     "countries": [],
     "fundingHints": [
      "partial-tuition"
-    ],
-    "deadlineHint": "2027-01-15"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:7085",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:7085",
-    "title": "American University Emerging Global Leader Scholarship",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/american-university-scholarships-for-international-students/",
-    "officialUrl": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
-    "published": "2026-11-16",
-    "seen": "2026-12-06",
-    "levels": [
-     "undergraduate",
-     "high-school"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "full-tuition",
-     "merit"
-    ],
-    "deadlineHint": "2027-01-15"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:30425",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:30425",
-    "title": "Aalto University Excellence Scholarships for Non-EU Students",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/aalto-university-excellence-scholarships-non-eu-students/",
-    "officialUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
-    "published": "2026-11-16",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters",
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "merit"
-    ],
-    "deadlineHint": "2027-01-05"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:30415",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:30415",
-    "title": "KU Leuven Inspiring the Outstanding Scholarship for International Students",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/ku-leuven-inspiring-the-outstanding-scholarship/",
-    "officialUrl": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
-    "published": "2026-11-16",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "full-tuition"
     ],
     "deadlineHint": "2027-01-15"
    },
@@ -7142,35 +6911,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "scholars4dev:12062",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:12062",
-    "title": "Barcelona School of Economics Master’s Scholarships and Tuition Waivers",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/barcelona-gse-tuition-fee-waivers-for-masters-degree-programs/",
-    "officialUrl": "https://bse.eu/masters-degrees/admissions",
-    "published": "2026-11-13",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters",
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "fully-funded",
-     "full-tuition",
-     "merit",
-     "stipend"
-    ],
-    "deadlineHint": "2027-01-15"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "scholars4dev:25844",
    "source": "scholars4dev",
    "candidate": {
@@ -7334,32 +7074,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "scholars4dev:17735",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:17735",
-    "title": "SDA Bocconi MBA Scholarships",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/sda-bocconi-mba-scholarships/",
-    "officialUrl": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
-    "published": "2026-11-13",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "full-tuition",
-     "merit"
-    ],
-    "deadlineHint": "2027-01-14"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "scholars4dev:2770",
    "source": "scholars4dev",
    "candidate": {
@@ -7378,36 +7092,6 @@
     "deadlineHint": null
    },
    "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:3265",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:3265",
-    "title": "Skoll MBA Scholarships at Said Business School",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/skoll-international-mba-scholarships-on-social-entrepreneurship/",
-    "officialUrl": "https://skollcentre.org/skoll-scholarship",
-    "published": "2026-11-13",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "stipend"
-    ],
-    "deadlineHint": "2027-01-08"
-   },
-   "alsoSeenIn": [
-    {
-     "source": "opportunity-desk",
-     "url": "https://opportunitydesk.org/2026/08/05/skoll-scholarship-2026-2027/"
-    }
-   ],
    "possibleDuplicates": [],
    "reason": "new",
    "queued": "2026-12-06"
@@ -7636,29 +7320,6 @@
     "countries": [],
     "fundingHints": [],
     "deadlineHint": null
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:26199",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:26199",
-    "title": "Danish State Scholarships at Aarhus University",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/danish-state-scholarships-at-aarhaus-university/",
-    "officialUrl": "https://masters.au.dk/scholarships-and-grants",
-    "published": "2026-11-13",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": "2027-01-15"
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
@@ -7979,29 +7640,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "scholars4dev:26290",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:26290",
-    "title": "BTH Scholarships",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/bth-scholarships/",
-    "officialUrl": "https://www.bth.se/english/education/application-and-admission/scholarships",
-    "published": "2026-11-12",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": "2027-01-15"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "scholars4dev:2876",
    "source": "scholars4dev",
    "candidate": {
@@ -8154,8 +7792,10 @@
     "deadlineHint": "2027-01-13"
    },
    "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
+   "possibleDuplicates": [
+    "warwick-global-excellence-scholarship-undergraduate"
+   ],
+   "reason": "possible duplicate",
    "queued": "2026-12-06"
   },
   {
@@ -8710,31 +8350,6 @@
     "countries": [],
     "fundingHints": [],
     "deadlineHint": null
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "scholars4dev:9316",
-   "source": "scholars4dev",
-   "candidate": {
-    "key": "scholars4dev:9316",
-    "title": "Warwick Chancellor’s International Scholarships",
-    "organization": null,
-    "sourceUrl": "https://www.scholars4dev.com/warwick-chancellors-international-scholarships/",
-    "officialUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
-    "published": "2026-11-08",
-    "seen": "2026-12-06",
-    "levels": [
-     "phd"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "stipend"
-    ],
-    "deadlineHint": "2026-12-10"
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
@@ -10207,29 +9822,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "opportunity-desk:180767",
-   "source": "opportunity-desk",
-   "candidate": {
-    "key": "opportunity-desk:180767",
-    "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
-    "organization": null,
-    "sourceUrl": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
-    "officialUrl": "https://nlngscholarships.smapply.io/prog/ugss/",
-    "published": "2026-12-04",
-    "seen": "2026-12-06",
-    "levels": [
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": "2026-12-31"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "opportunity-desk:180689",
    "source": "opportunity-desk",
    "candidate": {
@@ -10313,31 +9905,6 @@
    "queued": "2026-12-06"
   },
   {
-   "key": "opportunity-desk:180619",
-   "source": "opportunity-desk",
-   "candidate": {
-    "key": "opportunity-desk:180619",
-    "title": "Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028",
-    "organization": null,
-    "sourceUrl": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
-    "officialUrl": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
-    "published": "2026-12-01",
-    "seen": "2026-12-06",
-    "levels": [
-     "phd",
-     "masters",
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": "2027-01-07"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
    "key": "opportunity-desk:180458",
    "source": "opportunity-desk",
    "candidate": {
@@ -10363,33 +9930,6 @@
    "alsoSeenIn": [],
    "possibleDuplicates": [],
    "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "opportunity-desk:180418",
-   "source": "opportunity-desk",
-   "candidate": {
-    "key": "opportunity-desk:180418",
-    "title": "Mastercard Foundation Scholars Program at the University of Cambridge 2027/2028",
-    "organization": null,
-    "sourceUrl": "https://opportunitydesk.org/2026/11/21/mastercard-foundation-scholars-program-at-the-university-of-cambridge-2027-2028/",
-    "officialUrl": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
-    "published": "2026-11-21",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "full-tuition"
-    ],
-    "deadlineHint": "2026-12-31"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [
-    "mastercard-cambridge"
-   ],
-   "reason": "possible duplicate",
    "queued": "2026-12-06"
   },
   {
@@ -10477,29 +10017,6 @@
     "countries": [],
     "fundingHints": [],
     "deadlineHint": "2027-03-01"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "opportunity-desk:180309",
-   "source": "opportunity-desk",
-   "candidate": {
-    "key": "opportunity-desk:180309",
-    "title": "Healthy Futures Mastercard Scholarship 2027",
-    "organization": null,
-    "sourceUrl": "https://opportunitydesk.org/2026/11/18/healthy-futures-mastercard-scholarship-2027/",
-    "officialUrl": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
-    "published": "2026-11-18",
-    "seen": "2026-12-06",
-    "levels": [
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": "2026-12-10"
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
@@ -10787,32 +10304,6 @@
     "countries": [],
     "fundingHints": [],
     "deadlineHint": null
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "opportunity-desk:179778",
-   "source": "opportunity-desk",
-   "candidate": {
-    "key": "opportunity-desk:179778",
-    "title": "Mastercard Foundation Scholars Program at Sciences Po 2027 (Fully-funded)",
-    "organization": null,
-    "sourceUrl": "https://opportunitydesk.org/2026/10/31/mastercard-foundation-scholars-program-at-sciences-po-2027/",
-    "officialUrl": "https://apply.semantikmatch.com/sciences-po/dashboard/applications/create/e8885819-8dc5-4501-9920-5239ec637d44",
-    "published": "2026-10-31",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters",
-     "undergraduate"
-    ],
-    "countries": [],
-    "fundingHints": [
-     "fully-funded"
-    ],
-    "deadlineHint": "2026-12-14"
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],
@@ -11283,8 +10774,10 @@
     "deadlineHint": "2026-12-14"
    },
    "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
+   "possibleDuplicates": [
+    "ahrc-doctoral-landscape-award-at-the-university-of-sheffield-entry"
+   ],
+   "reason": "possible duplicate",
    "queued": "2026-12-06"
   },
   {
@@ -11998,29 +11491,6 @@
     "countries": [],
     "fundingHints": [],
     "deadlineHint": "2026-08-16"
-   },
-   "alsoSeenIn": [],
-   "possibleDuplicates": [],
-   "reason": "new",
-   "queued": "2026-12-06"
-  },
-  {
-   "key": "opportunity-desk:177360",
-   "source": "opportunity-desk",
-   "candidate": {
-    "key": "opportunity-desk:177360",
-    "title": "Mastercard Foundation AfOx Graduate Scholarships 2027-2028",
-    "organization": null,
-    "sourceUrl": "https://opportunitydesk.org/2026/08/11/mastercard-foundation-afox-graduate-scholarships-2027-2028/",
-    "officialUrl": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
-    "published": "2026-08-11",
-    "seen": "2026-12-06",
-    "levels": [
-     "masters"
-    ],
-    "countries": [],
-    "fundingHints": [],
-    "deadlineHint": "2027-01-06"
    },
    "alsoSeenIn": [],
    "possibleDuplicates": [],

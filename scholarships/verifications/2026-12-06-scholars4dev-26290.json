@@ -1,0 +1,129 @@
+{
+ "id": "bth-scholarship-for-prospective-students",
+ "key": "scholars4dev:26290",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.bth.se/english/education/application-and-admission/scholarships",
+ "rejectReason": null,
+ "record": {
+  "title": "BTH Scholarship for Prospective Students",
+  "organization": "Blekinge Institute of Technology (BTH)",
+  "category": "university-aid",
+  "summary": "Merit-based partial tuition reduction from Blekinge Institute of Technology for fee-paying non-EU/EEA applicants who rank BTH first for a campus master's programme in Sweden.",
+  "destination": {
+   "countries": [
+    "SE"
+   ],
+   "label": "Sweden"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": "Selection primarily on academic merit, ranked within each programme",
+   "language": "English",
+   "summary": "Citizens of non-EU/EEA countries required to pay Swedish tuition fees, applying to a BTH campus master's programme with BTH as first choice; distance education applicants and students who already started a programme are ineligible.",
+   "exclusions": "Distance education applicants; those who have already started the programme; EU/EEA citizens not liable for fees."
+  },
+  "funding": {
+   "classes": [
+    "partial-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": false,
+    "accommodation": false,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Covers part of the tuition fee only; does not cover living expenses.",
+   "amountText": "Partial tuition fee reduction (percentage not stated)",
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Apply for a BTH master's programme on universityadmissions.se with BTH as first choice by January 15 (year not printed); eligible applicants get a scholarship form link by email in early February.",
+   "cycle": "Autumn intake; annual",
+   "duration": null,
+   "method": "Apply to the programme on University Admissions by the deadline with BTH ranked first and fee paid, then complete the scholarship form emailed in early February."
+  },
+  "links": {
+   "official": "https://www.bth.se/english/education/application-and-admission/scholarships",
+   "apply": "https://www.universityadmissions.se"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/bth-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+    "quote": "BTH Scholarship for Prospective Students"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+    "quote": "available for citizens from non-EU/EEA countries who are required to pay tuition fees"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+    "quote": "available for citizens from non-EU/EEA countries who are required to pay tuition fees"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+    "quote": "BTH masterprogramme"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+    "quote": "covers only the tuition fee in part"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "Official BTH page read. Prospective-student scholarship is partial tuition only and does not cover living expenses; no percentage stated. Deadline Jan 15 printed without a year, so deadline left null. The same page also lists Swedish Institute 'Pioneering Women in STEM' scholarships (full tuition + SEK 12,000/month + SEK 15,000 travel) for women from 10 named countries in designated BTH programmes for autumn 2027, plus a separate partial-tuition scholarship for current BTH students; these could be separate listings. The page has some inconsistent dates in the SI section (mentions 2025/2026 alongside autumn 2027).",
+ "applied": "2026-12-06"
+}

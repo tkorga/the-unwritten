@@ -1,0 +1,145 @@
+{
+ "id": "ahrc-doctoral-landscape-award-at-the-university-of-sheffield-entry",
+ "key": "opportunity-desk:178902",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+ "rejectReason": null,
+ "record": {
+  "title": "AHRC Doctoral Landscape Award at the University of Sheffield (2027/28 entry)",
+  "organization": "University of Sheffield (AHRC / UKRI)",
+  "category": "funded-degree",
+  "summary": "Four funded arts and humanities PhD studentships at Sheffield each year, covering fees and a UKRI stipend, with at most one place for an outstanding international applicant.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "Sheffield, United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "Arts",
+    "Humanities",
+    "English",
+    "History",
+    "Philosophy",
+    "Digital Humanities",
+    "Languages",
+    "Law"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "For new PhD students starting in October 2027 in Sheffield's Faculty of Arts and Humanities. It is not open to anyone already enrolled on a Sheffield PhD before then. International applicants can apply, but at most one of the four studentships may go to an international candidate.",
+   "exclusions": "Not open to students already enrolled on a Sheffield PhD before October 2027. No more than one studentship may go to an international candidate."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "The award pays tuition fees at the Home or International rate, as applicable, plus a UKRI-rate maintenance stipend (£21,805 in 2026/27) for 3.5 years.",
+   "amountText": "UKRI-rate maintenance stipend (£21,805 in 2026/27) plus Home or International tuition fees",
+   "amount": 21805,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2026-12-14",
+   "timezone": "Europe/London",
+   "deadlineType": "fixed",
+   "deadlineNote": "Two-stage process. The PhD study application is due Monday 14 December 2026. The separate funding application is due Friday 19 February 2027 at 5 PM GMT.",
+   "cycle": "2027/28",
+   "duration": "3.5 years (pro rata for part-time)",
+   "method": "Submit a PhD study application through the University's online portal to get an application number, then submit a separate funding application form quoting that number."
+  },
+  "links": {
+   "official": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/10/01/ahrc-doctoral-landscape-award-2027-2028/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "Applications to the AHRC Doctoral Landscape Award at the University of Sheffield for 2027/28 entry are open."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "This scheme is only open to students who are commencing their PhD in October 2027."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "Up to one of these studentships may be allocated to an outstanding international candidate."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "will support four full PhD studentships per year"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "payment of tuition fees (Home or International fees, as applicable)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "The deadline to submit your study application is by Monday 14th December 2026."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "quote": "Applications to the AHRC Doctoral Landscape Award at the University of Sheffield for 2027/28 entry are open."
+   }
+  }
+ },
+ "notes": "The discovery link (sheffield.ac.uk/postgradapplication/) is only the general application portal login, so the official URL was replaced with the scheme's own page. There are two deadlines: the study application is due 14 Dec 2026 and the funding application is due 19 Feb 2027 at 5 PM GMT. The deadline field uses the earlier date, which is only 8 days away. International access is very limited: at most 1 of 4 studentships, and the page says competition for it will be particularly intense. The stipend figure is the 2026/27 rate; the 2027/28 UKRI rate is not yet stated. The page does not mention a research training support grant. Not the same scheme as Sheffield Hallam University's AHRC DLA (shu.ac.uk). Not a duplicate of any existing listing. Check: There are two deadlines. The study (PhD place) application is due Monday 14 December 2026. The separate funding application is due 5pm GMT, Friday 19 February 2027, and you can only submit it after you have a study application number. If you miss 14 December, you cannot apply for the funding. Check: International eligibility is very limited. At most one of the four studentships each year can go to an outstanding international candidate, and the page says competition for that place is particularly intense. Check: The stipend is quoted at the UKRI 2026/27 rate of £21,805. The 2027/28 rate is not stated yet. Funding lasts 3.5 years. Check: Only students starting their PhD in October 2027 are eligible. Anyone already enrolled at Sheffield before October 2027 cannot apply.",
+ "applied": "2026-12-06"
+}

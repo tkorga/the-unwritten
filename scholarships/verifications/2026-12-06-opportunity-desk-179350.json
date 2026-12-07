@@ -1,0 +1,121 @@
+{
+ "id": "weidenfeld-hoffmann-scholarships-and-leadership-programme",
+ "key": "opportunity-desk:179350",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+ "rejectReason": null,
+ "record": {
+  "title": "Weidenfeld-Hoffmann Scholarships and Leadership Programme",
+  "organization": "University of Oxford and the Weidenfeld-Hoffmann Trust",
+  "category": "named-scholarship",
+  "summary": "Oxford award for graduates and early-career professionals, mainly from low and middle income countries, that funds a one-year master's degree plus a leadership development programme.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "University of Oxford, UK"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "developing"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Graduates and early-career professionals mainly from low and middle income countries applying to eligible one-year Oxford master's courses. The exact country and course lists are on the Oxford page, which was blocked.",
+   "exclusions": "DPhil (doctoral) applications not supported."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Fully funded: 100% of course fees, a living stipend (GBP 21,805 in 2026-27) and the full Leadership Programme place.",
+   "amountText": "100% of course fees plus a living-cost stipend (GBP 21,805 in 2026-27; 2027-28 figure not published on pages read) and the full Leadership Programme cost",
+   "amount": null,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "varies",
+   "deadlineNote": "Apply through the Oxford graduate application by the relevant January (or earlier) deadline for your course. The pages read do not give a year.",
+   "cycle": "2027-28",
+   "duration": "9-12 months (one-year master's course)",
+   "method": "Tick the scholarship in the University of Oxford Scholarships section of the graduate application form, and submit the Weidenfeld-Hoffmann Trust application form at the same time."
+  },
+  "links": {
+   "official": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
+   "apply": "https://whtrust.org/scholarship-application/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/10/16/weidenfeld-hoffmann-scholarships-and-leadership-programme-2027-2028/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "pending",
+   "evidence": null
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://whtrust.org/scholarship-application/faqs/",
+    "quote": "supports graduates and early career professionals from mainly low and middle income countries"
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://whtrust.org/scholarship-application/faqs/",
+    "quote": "The Scholarships fund a limited number of 1-year master-level courses. The Scholarships do not support applications for Doctorates (DPhil)."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://whtrust.org/scholarship-application/faqs/",
+    "quote": "fully funded and covers 100% of course fees, a grant for living costs or 'stipend' (of £21,805 in 2026-27)"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The Oxford official page returned HTTP 403 to automated access, so it was not read and no workaround was tried. Funding, levels and general eligibility come from the co-awarding Weidenfeld-Hoffmann Trust's own FAQ (whtrust.org). The list of eligible countries and courses, the 2027-28 deadlines and whether applications are open are only on the blocked Oxford page. A human should confirm those on ox.ac.uk before publishing. The stipend figure is for 2026-27. This is not a duplicate of an existing listing; mastercard-oxford is a different Oxford scholarship."
+}

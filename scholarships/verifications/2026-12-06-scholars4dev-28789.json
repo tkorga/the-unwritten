@@ -1,0 +1,137 @@
+{
+ "id": "merit-based-international-scholarships-master-of-science",
+ "key": "scholars4dev:28789",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships/merit-based-scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Merit-Based International Scholarships (Master of Science)",
+  "organization": "Politecnico di Milano",
+  "category": "university-aid",
+  "summary": "Politecnico di Milano waives tuition for top international applicants to its English-taught master's programmes, and some award tiers add a cash allowance of up to €10,000 a year.",
+  "destination": {
+   "countries": [
+    "IT"
+   ],
+   "label": "Italy (Milan, Piacenza, Cremona, Lecco, Mantova)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Engineering",
+    "Architecture",
+    "Design"
+   ],
+   "academic": "Merit-based; renewal needs 1000 (Platinum) or 700 (other tiers) grade×ECTS points by 10 Aug 2028",
+   "language": "English",
+   "summary": "International students applying to the first year of an English-taught Master of Science at Politecnico di Milano, with the admission application fee paid between 1 Oct and 1 Dec 2026.",
+   "exclusions": "Cannot be combined with other scholarships, except international mobility grants"
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "merit",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Every tier gives a full tuition waiver. Platinum, Gold and Bronze tiers also pay a gross allowance (up to €10,000/year). Recipients pay an administrative fee of about €170.",
+   "amountText": "Full tuition waiver; some tiers add a gross allowance of up to €10,000/year",
+   "amount": 10000,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-10-01",
+   "deadline": "2026-12-15",
+   "timezone": "Europe/Rome",
+   "deadlineType": "fixed",
+   "deadlineNote": "Scholarship form due 15 Dec 2026, 12:00 noon Italian time. Only students who paid the MSc admission application fee between 1 Oct and 1 Dec 2026 can apply.",
+   "cycle": "2027/28",
+   "duration": "1 academic year, renewable for a second year based on grades",
+   "method": "Online form through Politecnico di Milano Online Services"
+  },
+  "links": {
+   "official": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships/merit-based-scholarships/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "CALL FOR APPLICATIONS FOR MERIT-BASED INTERNATIONAL SCHOLARSHIPS ACADEMIC YEAR 2027-2028"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "Only international students who have submitted their admission application to the first year of a Master of Science program taught in English"
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "All international students who apply to the first year of Master of Science programs taught in English"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships/merit-based-scholarships/",
+    "quote": "All scholarships include a full tuition-fee waiver, some of them will provide also an additional gross allowance up to 10,000€/year."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "from October 1st 2026 and until 12:00 noon (Italian time) on December 15th 2026 through Politecnico di Milano Online Services"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+    "quote": "until 12:00 noon (Italian time) on December 15th 2026"
+   }
+  }
+ },
+ "notes": "Applications for the 2027/28 call are still open until 15 Dec 2026, 12:00 noon Italian time. Only students who paid the MSc admission application fee between 1 Oct and 1 Dec 2026 (the Early bird window) can apply, so anyone who has not applied for admission yet cannot join this cycle. 64 awards: 10 Platinum and 18 Gold (Milan), 16 Gold and 10 Bronze (Piacenza), and 10 Silver (Cremona, Lecco, Mantova, Piacenza). Every tier waives tuition. Silver is a tuition waiver only and does not cover the administrative fee or insurance. Recipients still pay an administrative fee of about €170. The per-tier euro amounts could not be read from the PDF text. The official page gives only an allowance of 'up to 10,000€/year' for some tiers, and €10k Platinum / €8k Gold are aggregator figures that were not confirmed. That is why covers.stipend is null. The award can be renewed for 2028/29 with 1000 weighted points (Platinum) or 700 (Gold, Bronze and Silver) by 10 Aug 2028. It cannot be combined with other scholarships. Results are sent 3–4 months after the deadline. Priority goes to candidates from countries affected by military aggression or civil war. 'International' is not defined by nationality in the call. Only the Italian version of the call is legally binding. Check: The deadline is not on the HTML page. It comes from the official Call PDF linked there (Merit_Based_Call_For_Applications_a.y._2027-2028.pdf). Art. 2 says the scholarship application form is open 'from October 1st 2026 and until 12:00 noon (Italian time) on December 15th 2026' through Polimi Online Services. That matches 2026-12-15, but the cutoff is noon Italian time, not the end of the day. Check: The window is open only for people who have already applied. You qualify only if you submitted the MSc admission application and paid its fee between Oct 1 and Dec 1, 2026 (the Early bird period). That period closed on Dec 1, so anyone who has not applied yet can no longer qualify for this cycle (A.Y. 2027/28). Check: You must also submit a valid English proficiency certificate by March 4, 2027. Check: The 'not fully funded' claim is correct. Every scholarship waives tuition, but recipients still pay a non-refundable administrative fee of about EUR 170 (the Silver tier also excludes insurance). Only some tiers add an allowance of up to EUR 10,000 gross per year, and the page never says it covers living costs. Check: International students are eligible, but only for English-taught MSc programmes. Each tier is also tied to specific campuses or programmes: Platinum and Gold to Milano Leonardo or Bovisa; Gold Piacenza and Bronze Piacenza to named Piacenza programmes; Silver to Cremona, Lecco, Mantova and Piacenza.",
+ "applied": "2026-12-06"
+}

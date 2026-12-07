@@ -1,0 +1,126 @@
+{
+ "id": "warwick-global-excellence-scholarship-undergraduate",
+ "key": "scholars4dev:28496",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+ "rejectReason": null,
+ "record": {
+  "title": "Warwick Global Excellence Scholarship (Undergraduate)",
+  "organization": "University of Warwick",
+  "category": "university-aid",
+  "summary": "The University of Warwick runs a merit-based Global Excellence Scholarship for top international students. Details for 2027 entry are still being finalised.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Exceptional international undergraduate and postgraduate taught applicants for 2027 entry. Full criteria are not yet published.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No 2027-entry deadline has been published yet. Warwick says it is still finalising the scheme.",
+   "cycle": "2027 entry",
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/warwick-undergraduate-global-excellence-scholarship-for-international-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+    "quote": "open to exceptional international undergraduate and postgraduate taught students for 2027 entry"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+    "quote": "open to exceptional international undergraduate and postgraduate taught students for 2027 entry"
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+    "quote": "open to exceptional international undergraduate and postgraduate taught students for 2027 entry"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+    "quote": "currently finalising the details of our scheme"
+   }
+  }
+ },
+ "notes": "The discovery URL (/undergraduate-global-excellence/) now returns 404. The official URL is the 2027 page, which only announces an \"enhanced global scholarship offer\" for 2027 entry. It gives no amounts, deadline or opening date, and invites people to register for alerts. Funding is marked unverified. In past cycles (per a search snippet of Warwick's summaries page, not read directly) the awards were partial and full fee discounts, not living costs. Re-check once the 2027 details are published. Not a duplicate of any existing listing.",
+ "applied": "2026-12-06"
+}

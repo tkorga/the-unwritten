@@ -1,0 +1,141 @@
+{
+ "id": "quantum-technologies-and-engineering-erasmus-mundus-master-quanteem",
+ "key": "eacea:101325739",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.quanteem.eu/registration/",
+ "rejectReason": null,
+ "record": {
+  "title": "Quantum Technologies and Engineering Erasmus Mundus Master (QuanTEEM)",
+  "organization": "Université Bourgogne Europe (QuanTEEM consortium)",
+  "category": "funded-degree",
+  "summary": "Two-year joint master's in quantum technologies across France, Germany and Denmark, with about twenty Erasmus Mundus scholarships for applicants from any country.",
+  "destination": {
+   "countries": [
+    "FR",
+    "DE",
+    "DK"
+   ],
+   "label": "France, Germany, Denmark"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Physics",
+    "Quantum technologies",
+    "Engineering"
+   ],
+   "academic": "Bachelor's degree in science (180 ECTS) or equivalent, or final-year students; strong physics background required.",
+   "language": "English",
+   "summary": "Open to students of any nationality who hold a 180-ECTS science bachelor's degree or equivalent, or are in its final year. Applicants need a strong physics background and an official English language certificate.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "About 20 Erasmus Mundus scholarships, each paying EUR 1,400 a month for two years, with tuition and insurance fees waived. Self-funded students may also apply.",
+   "amountText": "EUR 1,400 per month (net) for two years, plus waived tuition and insurance fees",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "opening-soon",
+   "recurring": true,
+   "opens": "2027-01-25",
+   "deadline": "2027-04-04",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Applications for the 2027 intake open January 25, 2027 and close April 4, 2027.",
+   "cycle": "2027-2029 edition (2027 intake)",
+   "duration": "2 years",
+   "method": "Online application via the e-candidat platform (Université de Bourgogne)"
+  },
+  "links": {
+   "official": "https://www.quanteem.eu/registration/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325739",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/registration/",
+    "quote": "Applications for the 2027 intake of QuanTEEM will open on January 25th, 2027"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/registration/",
+    "quote": "Students from all over the world, without restriction of geographical origin, are welcome to apply."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/registration/",
+    "quote": "Students from all over the world, without restriction of geographical origin, are welcome to apply."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/",
+    "quote": "Erasmus Mundus Master in Quantum Technologies and Engineering"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/registration/",
+    "quote": "€1400 monthly scholarship over two years, in addition to waived tuition and insurance fees."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/registration/",
+    "quote": "will open on January 25th, 2027 and will close on April, 4th, 2027."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.quanteem.eu/registration/",
+    "quote": "Applications for the 2027 intake of QuanTEEM will open on January 25th, 2027"
+   }
+  }
+ },
+ "notes": "I read the official QuanTEEM pages (home and registration). The partners are Université Bourgogne Europe in Dijon (FR), RPTU Kaiserslautern-Landau (DE) and Aarhus University (DK). The site does not explicitly name a coordinator. I inferred Université Bourgogne Europe because the project lead is based at its ICB lab and applications go through its e-candidat platform. The site says about twenty EM scholarships of EUR 1,400 per month (net) are available. Travel and installation costs are not mentioned. No minimum English score is stated. The quotes came from a fetch summarizer, so spot-check their exact wording. Check: Full funding applies only to Erasmus Mundus scholarship holders: about 20 scholarships of EUR 1400/month net for two years, plus waived tuition and insurance fees. Self-funded admission is also possible, and the page does not state fees for self-funded students. Check: The page does not mention travel or installation allowances. Check: Applications are not open now (2026-12-06). The 2027 intake opens on 2027-01-25 and closes on 2027-04-04, so the claim that applications are not open is correct. Check: Mobility rule: students must complete at least two physical international mobilities relative to their declared country of residence.",
+ "applied": "2026-12-06"
+}

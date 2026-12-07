@@ -1,0 +1,137 @@
+{
+ "id": "sda-bocconi-full-time-mba-tuition-waivers-and-scholarships",
+ "key": "scholars4dev:17735",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "SDA Bocconi Full-Time MBA Tuition Waivers and Scholarships",
+  "organization": "SDA Bocconi School of Management",
+  "category": "university-aid",
+  "summary": "SDA Bocconi in Milan offers admitted Full-Time MBA candidates merit tuition waivers of 10–100% plus several targeted partial scholarships for the 2027-2028 class.",
+  "destination": {
+   "countries": [
+    "IT"
+   ],
+   "label": "Milan, Italy"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Business Administration"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Admitted candidates to the 2027-2028 Full-Time MBA are considered automatically for the merit waiver. Named scholarships require applying through the Application Portal and meeting the prerequisites in each notice of competition.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Tuition waivers only, ranging from 10% to 100% of program cost. Named awards (athletes, E-fellows, Nova talent, Reaching Out, Sailing/Ski Club, 30% Club for women) cover 30–50%. No stipend or housing is stated.",
+   "amountText": "Merit tuition waivers of 10% to 100% of the €86,000 tuition (total budget €1,500,000); named partial waivers of 30–50%",
+   "amount": null,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-01-14",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Four scholarship rounds for the 2027-2028 MBA: 15 Oct 2026 (passed), 14 Jan 2027, 11 Mar 2027, 28 Apr 2027. The merit-based tuition waiver is automatic on admission; the larger awards may come in the final admission rounds.",
+   "cycle": "2027-2028",
+   "duration": "Full-Time MBA program (2027-2028)",
+   "method": "Merit waiver: automatic on admission. Named scholarships: apply via the online Application Portal by the round deadlines."
+  },
+  "links": {
+   "official": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/sda-bocconi-mba-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "Tuition waivers Full-time MBA 2027-2028"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "All admitted candidates are automatically considered for the “Merit-Based Tuition Waiver”"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "All admitted candidates are automatically considered for the “Merit-Based Tuition Waiver”"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "Tuition waivers Full-time MBA 2027-2028"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "Grants ranging from 10% to 100% of the total program cost may be awarded upon admission to our MBA."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "2nd round 14 Jan 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "quote": "2nd round 14 Jan 2027"
+   }
+  }
+ },
+ "notes": "The official page was read. Tuition is €86,000, and the page says nothing about living-cost coverage, with personal expenses of about €2,000–2,500 noted. International eligibility is inferred: the merit waiver goes to all admitted candidates with no nationality limit, and the page has a \"Funding for international students\" section (loans through Lendwise/Italian banks). The page itself never says international students qualify for the waivers. Per-scholarship prerequisites are in separate notice-of-competition PDFs, which were not read. The round 1 deadline (15 Oct 2026) has passed, and the final round closes 28 Apr 2027. A GMAT/GRE/EA score of 615+ may help for awards of 70–100%. Not a duplicate of any existing listing. Check: The claim that this is not fully funded is correct. The awards are tuition waivers of 10% to 100% of the €86,000 tuition, paid from a €1.5M total budget. None of them covers living costs, which the page estimates at €2,000 to €2,500 per month, and the page says participants cannot work during the program. Check: The page does not say outright that applications are open. Today is 2026-12-06. The 2027-2028 intake has scholarship rounds due 15 Oct 2026 (passed), 14 Jan 2027, 11 Mar 2027 and 28 Apr 2027, so the later rounds suggest applications are still open. Check: 2027-01-14 is the 2nd of 4 rounds and is the next upcoming deadline, not the final one. The final round closes 2027-04-28. Check: Specific waivers, such as the athlete, Nova Talent, 30% Club and Reaching Out awards, are single partial awards of 30% to 50% with their own prerequisites. Only the merit waiver can reach 100%. Awards of 70% to 100% may favor candidates with a GMAT, GRE or Executive Assessment score of 615 or higher. Check: The page lists no nationality restriction, and it mentions funding options for international students, so international students appear eligible. It does not state their eligibility for the waivers explicitly.",
+ "applied": "2026-12-06"
+}

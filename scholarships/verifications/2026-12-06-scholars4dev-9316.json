@@ -1,0 +1,133 @@
+{
+ "id": "warwick-chancellor-s-phd-scholarships-warwick-pgr-scholarship-competitions",
+ "key": "scholars4dev:9316",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+ "rejectReason": null,
+ "record": {
+  "title": "Warwick Chancellor's PhD Scholarships (Warwick PGR Scholarship Competitions)",
+  "organization": "University of Warwick",
+  "category": "university-aid",
+  "summary": "The University of Warwick runs a doctoral funding competition, including Faculty and Interdisciplinary Chancellors' awards, that pays full fees and a living stipend for researchers of any nationality.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Applicants must be starting a PhD, MPhil/PhD, EngD or the PhD stage of a Masters+PhD at Warwick in 2027/28. The Chancellors' streams are open to any nationality or fee status.",
+   "exclusions": "The China Scholarship Council stream requires a PRC passport. Awards cannot be deferred to a later year."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Pays full UK or international tuition and a tax-free maintenance stipend at the UKRI rate, plus a £5,000 research training grant.",
+   "amountText": "Full UK or international fees, a tax-free stipend at the UKRI rate for 3.5 years, and a £5,000 Research Training and Support Grant",
+   "amount": null,
+   "currency": "GBP"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": "2026-10-05",
+   "deadline": "2026-12-10",
+   "timezone": "GMT",
+   "deadlineType": "fixed",
+   "deadlineNote": "For 2027/28 entry, all deadlines are at 16:59 GMT. Course applications are due 7 December 2026, scholarship applications 10 December 2026 and references 21 December 2026. Offers are released 5 March 2027.",
+   "cycle": "2027/28",
+   "duration": "3.5 years full-time (4 years for some streams); part-time is pro rata",
+   "method": "Apply for a Warwick research course first and receive an applicant ID, then submit the scholarship application through the ITS applicant account."
+  },
+  "links": {
+   "official": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+   "apply": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/warwick-chancellors-international-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "quote": "Warwick PGR Scholarship Competitions"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "quote": "Be starting in academic year 2027/28"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "quote": "Be of any nationality or fee status."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "quote": "PhD, MPhil/PhD, EngD and the PhD stage of a Masters+PhD course"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "quote": "Full payment of your academic fees (UK or international)."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "quote": "Scholarship Applications 10 December 2026"
+   }
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The official URL now shows a combined page titled \"Warwick PGR Scholarship Competitions\" and no longer mentions a \"Chancellor's International Scholarship\" by that name. The closest equivalents are the Faculty Chancellors and Interdisciplinary Chancellors streams, which are open to any fee status, so the listing title reflects the current naming. The course application deadline is 7 Dec 2026, one day after today, so time is very short. The page gives no cash stipend figure and links to the UKRI rate. Not a duplicate of any existing listing. The status is inferred from the published dates: the call opened 5 Oct 2026, the page was revised 4 Dec 2026 and the deadlines are still ahead, but the page does not say \"open\" explicitly. Check: There are two deadlines, not one. The course application for an eligible PGR programme is due 7 December 2026 at 16:59 GMT, which is 1 day from today (2026-12-06). The scholarship application is due 10 December 2026 at 16:59 GMT. Late submissions are not accepted. Check: Referees must submit references by 21 December 2026. Check: The page is now the combined 'Warwick PGR Scholarship Competitions' for Autumn 2027 entry. Chancellor's funding is split into Faculty Chancellors (up to 30 awards) and Interdisciplinary Chancellors (up to 12 awards), within up to 80 scholarships across 6 streams. It is very competitive. Check: The scholarship covers full tuition fees (UK or international) and a UKRI-rate stipend for 3.5 years, plus a GBP 5,000 research grant. UK visa and immigration costs, such as the Immigration Health Surcharge, are not automatically covered. Eligible international applicants can only apply for support towards them. Check: The page does not state a stipend amount. It says only 'UKRI rate'. Check: The scholarship must start in October 2027 and cannot be deferred. Current Warwick PGR students are not eligible. Check: The call opened on 5 October 2026. Today's date falls within the application window.",
+ "applied": "2026-12-06"
+}

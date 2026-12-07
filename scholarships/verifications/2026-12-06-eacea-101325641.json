@@ -1,0 +1,138 @@
+{
+ "id": "erasmus-mundus-joint-master-tpti-techniques-heritage-territories-of-industry-sch",
+ "key": "eacea:101325641",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.tpti.eu/en/",
+ "rejectReason": null,
+ "record": {
+  "title": "Erasmus Mundus Joint Master TPTI (Techniques, Heritage, Territories of Industry) Scholarships",
+  "organization": "Université Paris 1 Panthéon-Sorbonne (TPTI consortium with University of Padua and University of Évora)",
+  "category": "funded-degree",
+  "summary": "A two-year Erasmus Mundus master's in industrial heritage studied across Paris, Padua and Évora, with competitive EMJM scholarships awarded through the same admissions round.",
+  "destination": {
+   "countries": [
+    "FR",
+    "IT",
+    "PT"
+   ],
+   "label": "France, Italy, Portugal"
+  },
+  "eligibility": {
+   "international": null,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "History",
+    "Industrial heritage",
+    "Art history",
+    "Archaeology",
+    "Anthropology",
+    "Geography",
+    "Architecture"
+   ],
+   "academic": null,
+   "language": "French and English (French B2 and English B1 required)",
+   "summary": "Bachelor's in history, art history, archaeology, anthropology, geography/planning or equivalent (or completed engineering/architecture/landscape/heritage school); French B2 and English B1; prior EMJM scholarship holders cannot apply for the TPTI scholarship.",
+   "exclusions": "Students who have already received an Erasmus Mundus Joint Master scholarship are not eligible for the TPTI EMJM scholarship."
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-11-02",
+   "deadline": "2027-03-15",
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "2027-2029 campaign: applications opened 02 November 2026 and close 15 March 2027; scholarship and non-scholarship applicants use the same timeline. Results released in May (year not printed).",
+   "cycle": "2027-2029",
+   "duration": "2 years",
+   "method": "Online at https://application.tpti.eu/en/ (or PDF by email to tpti@univ-paris1.fr, or by post)"
+  },
+  "links": {
+   "official": "https://www.tpti.eu/en/",
+   "apply": "https://application.tpti.eu/en/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325641",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.tpti.eu/en/",
+    "quote": "coordinated by the Université Paris 1 Panthéon-Sorbonne (France)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.tpti.eu/en/apply/apply",
+    "quote": "Students who have already benefitted from an Erasmus Mundus Joint Master (EMJM) scholarship are not eligible"
+   }
+  },
+  "nationalities": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.tpti.eu/en/apply/f-a-q",
+    "quote": "European students selected as part of the EMJM TPTI scholarship receive a scholarship of 33,600 € for two years."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.tpti.eu/en/",
+    "quote": "a two year international graduate program"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.tpti.eu/en/apply/apply",
+    "quote": "Closing date for applications: 15 March 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.tpti.eu/en/apply/apply",
+    "quote": "Opening of applications: 02 November 2026"
+   }
+  }
+ },
+ "notes": "Official site read (tpti.eu). Apply page lists a 2027-2029 campaign (opens 02 Nov 2026, closes 15 Mar 2027) with a separate 'EMJM TPTI Scholarships' admission track, so EM scholarships appear to be offered for the 2027 intake. However, no page explicitly states that non-European/worldwide applicants are eligible for the scholarship: the FAQ says 'European students selected as part of the EMJM TPTI scholarship receive a scholarship of 33,600 € for two years', which conflicts with the standard Erasmus Mundus rule (open worldwide) and may be outdated wording. The homepage says students come from Europe, Latin America, Africa and Asia, but that refers to the programme, not the scholarship. Scholarship coverage (tuition/insurance/travel/monthly allowance) is not described on the site; Financial Aid page covers only generic Erasmus+/Crous grants. Non-scholarship fee: EUR 2,000/year, with possible 50-100% reductions. Needs human review to confirm worldwide scholarship eligibility and coverage (contact tpti@univ-paris1.fr) before publishing."
+}

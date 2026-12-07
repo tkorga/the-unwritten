@@ -1,0 +1,136 @@
+{
+ "id": "aalto-university-excellence-scholarships",
+ "key": "scholars4dev:30425",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+ "rejectReason": null,
+ "record": {
+  "title": "Aalto University Excellence Scholarships",
+  "organization": "Aalto University",
+  "category": "university-aid",
+  "summary": "Aalto University in Finland waives the full tuition fee for a small number of outstanding fee-paying (mostly non-EU/EEA) degree applicants, chosen during admission; living costs are not covered.",
+  "destination": {
+   "countries": [
+    "FI"
+   ],
+   "label": "Finland"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Outstanding applicants to English-taught bachelor's or master's programmes who are liable to tuition fees (most non-EU/EEA/Swiss citizens).",
+   "exclusions": "Living costs not covered; EU/EEA/Swiss citizens pay no fees and are not eligible."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": false,
+    "accommodation": false,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Full tuition fee waiver; does not cover living costs (university estimates at least EUR 800/month).",
+   "amountText": "Full tuition fee waiver (fees EUR 12,000-20,000 per year depending on level and field)",
+   "amount": null,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "opening-soon",
+   "recurring": true,
+   "opens": "2026-12-07",
+   "deadline": null,
+   "timezone": "UTC+2",
+   "deadlineType": "fixed",
+   "deadlineNote": "Master's autumn 2027 round: form open 7 Dec 2026 09:00 to 5 Jan 2027 23:59 (UTC+2); documents due 12 Jan 2027. Scholarship is requested on the admission form and cannot be applied for outside the application period. Some programmes and bachelor's admissions have different schedules.",
+   "cycle": "Autumn 2027 intake",
+   "duration": null,
+   "method": "Answer yes to the scholarship question on the degree admission application form during the application period"
+  },
+  "links": {
+   "official": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "apply": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/aalto-university-excellence-scholarships-non-eu-students/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University Excellence Scholarships are awarded as tuition fee waivers that cover the full tuition fee."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University offers a very limited number of scholarships to outstanding applicants who are liable to tuition fees."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Most non-EU/EEA citizens have to pay tuition fees for bachelor's and master's degree studies."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "In the master's admissions scholarships are allocated during the academic evaluation stage"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "quote": "Aalto University Excellence Scholarships do not cover living costs."
+   }
+  },
+  "deadline": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "5 January 2027 at 23:59 (11:59pm, UTC+2)"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+    "quote": "7 December 2026 at 9:00 (9am, UTC+2)"
+   }
+  }
+ },
+ "notes": "The application window opens 7 Dec 2026, the day after today, so the status will be 'open' tomorrow. The deadline is for the main master's round. Bachelor's eligibility comes only from the general fee-liable wording, and its dates were not checked. Some programmes have other periods (for example, the European Mining Course runs 11 Jan-26 Feb 2027). The search showed an older version of the page with a 15:00 close, but the current page says 23:59. The scholarships page was last updated 15.10.2026. Not a duplicate of any existing listing. Deadline 2027-01-05 not confirmed by second check. Check: The page supports the claim's 'false' for 'fully funded'. AES is a tuition fee waiver for the full tuition fee, and the page states that 'Aalto University Excellence Scholarships do not cover living costs'. It advises budgeting at least 800 EUR per month. Check: The page does not give any AES application dates or deadlines. It says only that the scholarship application is part of the admission application form and must be submitted within the admission application period. The 2027-01-05 deadline does not appear on the page. Check: The page does not say whether applications are open now (2026-12-06), so the claim that they are not open cannot be confirmed or refuted from it. An attempt to check the master's 'how to apply' page on aalto.fi timed out. Check: The 'international students eligible' claim needs a qualifier. Only students liable for tuition fees can apply, which in practice means non-EU/EEA citizens in English-taught bachelor's or master's programmes. EU/EEA citizens are explicitly not eligible. Check: Other conditions on the page: the award is merit-based and competitive, and programmes may award none. It covers the normative study period (3 years for a bachelor's, 2 years for a master's) only with full-time study and an approved study plan. Students admitted from the waiting list cannot receive it, and decisions cannot be appealed.",
+ "applied": "2026-12-06"
+}

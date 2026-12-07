@@ -1,0 +1,136 @@
+{
+ "id": "nanyang-president-s-graduate-scholarship-npgs",
+ "key": "scholars4dev:31324",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+ "rejectReason": null,
+ "record": {
+  "title": "Nanyang President's Graduate Scholarship (NPGS)",
+  "organization": "Nanyang Technological University (NTU Singapore)",
+  "category": "university-aid",
+  "summary": "NTU Singapore's top PhD award for outstanding graduates of any nationality, paying tuition plus a monthly stipend and research allowances for up to four years.",
+  "destination": {
+   "countries": [
+    "SG"
+   ],
+   "label": "Singapore"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "Open to all nationalities applying for a full-time PhD at NTU; requires Honours (Highest Distinction) or equivalent at Bachelor's level. Selection by nomination after applying via the graduate admissions portal; shortlisted candidates are interviewed.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": "S$4,300 per month stipend for international students (from Jan 2026), plus annual tuition, up to S$5,000/yr overseas conference allowance, S$500/yr books, S$1,500 one-time IT, S$600 thesis allowance",
+   "amount": 4300,
+   "currency": "SGD"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-11-01",
+   "deadline": "2026-12-31",
+   "timezone": "Asia/Singapore",
+   "deadlineType": "fixed",
+   "deadlineNote": "Application period for AY2027-2028 runs 1 November 2026 to 31 December 2026; NIE applicants 2 November 2026 to 30 December 2026.",
+   "cycle": "AY2027-2028",
+   "duration": "Up to 4 years (renewed annually subject to progress)",
+   "method": "Apply for PhD admission via gradadmissions.ntu.edu.sg/apply/ (NIE applicants via NIE application exercise); scholarship is by nomination; research proposal and two referee reports required."
+  },
+  "links": {
+   "official": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/nanyang-presidents-graduate-scholarship-ntu-singapore/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "All nationalities are eligible for the scholarship."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "All nationalities are eligible for the scholarship."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "All nationalities are eligible for the scholarship."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "studying for a full time PhD at NTU."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "This award also covers the annual tuition fee."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "The application period for Academic Year 2027–2028 will be from 1 November 2026 to 31 December 2026."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "quote": "The application period for Academic Year 2027–2028 will be from 1 November 2026 to 31 December 2026."
+   }
+  }
+ },
+ "notes": "International recipients must undertake teaching/lab duties under the Graduate Assistantship Programme. No bond. Priority for campus accommodation (not a housing benefit as such). Stipend tiers: SC S$5,300, PR S$4,800, international S$4,300. Conference allowance up to S$5,000 per financial year marked as travel coverage. Check: The page says the scholarship is by nomination only, and shortlisted candidates are interviewed. Applicants may not be able to apply directly, so they should confirm how nomination works with their school. Check: Applicants to the National Institute of Education (NIE) have a different window: 2 November to 30 December 2026. The 31 December 2026 deadline is for the general AY2027-2028 window, which runs 1 November to 31 December 2026. Check: The page does not say outright that applications are open. They are open only because today (2026-12-06) falls inside the listed window. Check: International students must do teaching or lab supervision work under the Graduate Assistantship Programme (GAP). This is a duty attached to the scholarship, not a cost. Check: Stipends depend on nationality. International students get S$4,300 a month, compared with S$5,300 for Singapore Citizens (plus CPF contributions) and S$4,800 for Permanent Residents. Check: Academic bar: an Honours (Highest Distinction) or equivalent Bachelor's degree is required.",
+ "applied": "2026-12-06"
+}

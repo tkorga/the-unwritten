@@ -1,0 +1,147 @@
+{
+ "id": "euroculture-european-politics-culture-and-society-in-a-global-context-erasmus-mu",
+ "key": "eacea:101325565",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "Euroculture: European Politics, Culture and Society in a Global Context (Erasmus Mundus Joint Master)",
+  "organization": "Euroculture Consortium (secretariat at University of Groningen)",
+  "category": "funded-degree",
+  "summary": "A two-year Erasmus Mundus joint master on European politics, culture and society, with scholarships waiving tuition and paying a monthly living allowance to students of most nationalities.",
+  "destination": {
+   "countries": [
+    "DE",
+    "NL",
+    "IT",
+    "FR",
+    "CZ",
+    "PL",
+    "SE"
+   ],
+   "label": "Europe (Germany, Netherlands, Italy, France, Czechia, Poland, Sweden)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "European studies",
+    "Politics",
+    "Cultural studies",
+    "Social sciences",
+    "Humanities"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Applicants of most nationalities are eligible; must be able to enter the EU and obtain a study visa.",
+   "exclusions": "\"With very few exceptions\" per official page; exceptions not listed."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "Erasmus Mundus scholarship waives all tuition fees, pays EUR 1,400 per month for living costs, and includes health insurance.",
+   "amountText": "Tuition fees waived, EUR 1,400 per month for living costs over 24 months, health insurance included",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": "2026-10-15",
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Erasmus Mundus scholarship applicants must submit complete applications by 15 January 2027 (2027-2029 intake). Applications opened 15 October 2026. Self-funded recommended deadlines: 1 May 2027 (non-EU/EEA), 1 June 2027 (EU/EEA).",
+   "cycle": "2027-2029 intake (starts September 2027)",
+   "duration": "24 months",
+   "method": "Online application via the programme's application tool"
+  },
+  "links": {
+   "official": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+   "apply": "https://www.euroculturemaster.eu/application-procedure"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325565",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+    "quote": "for the 2027-2029 intake onwards"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/application-procedure",
+    "quote": "Applicants of most nationalities are eligible."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+    "quote": "With very few exceptions, most nationalities are eligible to apply for this programme."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+    "quote": "EUR 1.400 each month for living costs"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+    "quote": "all tuition fees are waived"
+   }
+  },
+  "deadline": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/application-procedure",
+    "quote": "you must submit your complete application by 15 January 2027"
+   }
+  },
+  "status": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.euroculturemaster.eu/application-procedure",
+    "quote": "open on 15 October 2026"
+   }
+  }
+ },
+ "notes": "Official site does not explicitly name the coordinator; the Consortium Secretariat sits at the Faculty of Arts, Rijksuniversiteit Groningen. Travel allowance not stated, so left null. Countries list the seven European partner universities; non-EU partners (Hyderabad, Queen's, UNAM, Osaka) may host part of study but are not listed as countries. Levels evidence quote is weak (24-month master implied); programme is a Master. Second check did not confirm applications are open. Deadline 2027-01-15 not confirmed by second check. Check: The scholarship page gives no application deadline. It points readers to a separate 'How to Apply' section, so the 2027-01-15 deadline is not supported. I tried /how-to-apply on the same site and it returned 404. Check: The page does not say whether applications are open now. It only says scholarships are available from the 2027-2029 intake (starting September 2027). Check: Fully funded is supported: tuition is waived and the grant 'covers all participation costs', with EUR 1,400 per month for living costs over 24 months and health insurance included. The page lists no other required costs. A 'self-paying basis' appears only in the privacy section, without details. Check: On international students: the page says most nationalities are eligible with very few exceptions. Applicants who already hold an Erasmus Mundus or PhD-level scholarship are not eligible.",
+ "applied": "2026-12-06"
+}

@@ -1,0 +1,139 @@
+{
+ "id": "erasmus-mundus-joint-master-in-cyberspace-behaviour-and-e-therapy-cyber",
+ "key": "eacea:101324944",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://cyber-t.eu/erasmus-mundus-scholarship/",
+ "rejectReason": null,
+ "record": {
+  "title": "Erasmus Mundus Joint Master in Cyberspace Behaviour and e-Therapy (CYBER)",
+  "organization": "CYBER consortium (Universidade Lusófona, Universitat de Barcelona, Université Paris Cité)",
+  "category": "funded-degree",
+  "summary": "Two-year joint master's linking psychology and technology for digital mental health, with about 12 Erasmus Mundus scholarships per intake covering tuition, insurance and a monthly allowance.",
+  "destination": {
+   "countries": [
+    "PT",
+    "ES",
+    "FR"
+   ],
+   "label": "Portugal, Spain, France"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Psychology",
+    "Digital mental health",
+    "Computer science",
+    "Engineering"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Bachelor's or Master's degree in psychology/medicine-psychiatry (HBB track) or computer science/engineering/exact sciences (EEB track); certified English B2 or higher. No nationality restriction; non-EU applicants apply with a passport.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "Erasmus Mundus scholarship pays tuition and insurance, plus a €1,400 monthly allowance for living, travel and installation costs. About 12 scholarships for 26 places go to the top-ranked candidates.",
+   "amountText": "EUR 1,400 per month allowance plus tuition (EUR 18,000 programme fee) and insurance",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Key Dates page (no year printed): applications open 1 October; 31 January deadline for main selection including scholarship applicants; results by end of April; self-funded until 15 July. Dates marked indicative. Likely 31 January 2027 for the 2027-2029 intake, but the year is not printed.",
+   "cycle": "2027-2029 intake",
+   "duration": "2 years (2027-2029 intake)",
+   "method": "Online application via mundus.ulusofona.pt by the main-selection deadline; ranked selection"
+  },
+  "links": {
+   "official": "https://cyber-t.eu/erasmus-mundus-scholarship/",
+   "apply": "https://mundus.ulusofona.pt/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324944",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.cyber-t.eu/",
+    "quote": "Joint Master in Cyberspace Behavior and E-therapy"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cyber-t.eu/eligibility-requirements/",
+    "quote": "Applicants must hold a Bachelor's or Master's degree in an area relevant to one of the two CYBER backgrounds:"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cyber-t.eu/eligibility-requirements/",
+    "quote": "Non-EU citizens: valid passport covering the full duration of the master's programme."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.cyber-t.eu/",
+    "quote": "Joint Master in Cyberspace Behavior and E-therapy"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://cyber-t.eu/erasmus-mundus-scholarship/",
+    "quote": "a monthly allowance of €1,400, plus tuition and insurance coverage"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.cyber-t.eu/",
+    "quote": "Applications for the 2027-2029 intake are now open!"
+   }
+  }
+ },
+ "notes": "The programme site does not name a coordinator. Applications and contact (cyber-t@ulusofona.pt) go through Universidade Lusófona, which makes it the likely coordinator. The EACEA project page returned 403, so this could not be confirmed. Key Dates lists 1 Oct open, 31 Jan scholarship deadline and end-of-April results, all without a year and marked indicative, so deadline=null. Accommodation and travel are not listed separately; the allowance is meant to cover living, travel and installation costs. Students with special needs can get an Individual Needs Top-up. No duplicate among existing listings. Check: The scholarship page gives no deadline, but the official Key Dates page (https://cyber-t.eu/key-dates/) lists applications opening 1 October, a main/scholarship deadline of 31 January, and results on 30 April. It says these dates are indicative. Self-funded applications stay open until 15 July. Check: The scholarship page does not say whether applications are open. The homepage (https://cyber-t.eu/) says 'Applications for the 2027-2029 intake are now open!' Check: Funding: the scholarship page lists a €1,400 monthly allowance for living, travel and installation, plus tuition and insurance coverage. That supports 'fully funded', but only about 12 scholarships are offered for 26 places, they are competitive, and eligibility does not guarantee one. Check: International eligibility is not stated on the scholarship page. It is only implied on the Eligibility page (https://cyber-t.eu/eligibility-requirements/), which asks non-EU citizens for a valid passport. No page lists nationality restrictions or eligible countries. Check: No page names the intake year for the Key Dates. The 2027-2029 intake comes from the homepage.",
+ "applied": "2026-12-06"
+}

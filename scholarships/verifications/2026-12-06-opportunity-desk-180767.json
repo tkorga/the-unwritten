@@ -1,0 +1,131 @@
+{
+ "id": "nlng-undergraduate-scholarship-scheme-ugss",
+ "key": "opportunity-desk:180767",
+ "checked": "2026-12-06",
+ "decision": "reject",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://nlngscholarships.smapply.io/prog/ugss/",
+ "rejectReason": "Citizens-only: restricted to Nigerian citizens residing in Nigeria and studying at Nigerian federal/state universities; no international path.",
+ "record": {
+  "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
+  "organization": "Nigeria LNG Limited (NLNG)",
+  "category": "foundation",
+  "summary": "Nigeria LNG's scheme supports Nigerian first-year students at public universities in Nigeria; foreign or international students cannot apply.",
+  "destination": {
+   "countries": [
+    "NG"
+   ],
+   "label": null
+  },
+  "eligibility": {
+   "international": false,
+   "nationalities": {
+    "include": [
+     "NG"
+    ],
+    "exclude": null,
+    "regions": null
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": null,
+   "summary": "Nigerian citizens living in Nigeria, aged 16-25, who are full-time first-year students at federal or state universities in 2026/2027, with a UTME score of at least 200 and five O-Level credits.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": null,
+   "amountText": null,
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": null,
+   "opens": "2026-11-30",
+   "deadline": "2026-12-31",
+   "timezone": "WAT",
+   "deadlineType": "fixed",
+   "deadlineNote": "Opened 30 Nov 2026; closes 31 Dec 2026 11:59 PM WAT.",
+   "cycle": null,
+   "duration": null,
+   "method": null
+  },
+  "links": {
+   "official": "https://nlngscholarships.smapply.io/prog/ugss/",
+   "apply": null
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "opportunity-desk",
+     "url": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://nlngscholarships.smapply.io/prog/ugss/",
+    "quote": "NLNG Undergraduate Scholarship Scheme (UGSS)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://nlngscholarships.smapply.io/prog/ugss/",
+    "quote": "full-time first year undergraduate in the 2026/2027 academic session"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://nlngscholarships.smapply.io/prog/ugss/",
+    "quote": "Be a citizen of the Federal Republic of Nigeria and reside in Nigeria."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://nlngscholarships.smapply.io/prog/ugss/",
+    "quote": "full-time first year undergraduate in the 2026/2027 academic session"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://nlngscholarships.smapply.io/prog/ugss/",
+    "quote": "Deadline 31 Dec 2026 11:59 PM (WAT)"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://nlngscholarships.smapply.io/prog/ugss/",
+    "quote": "Opens 30 Nov 2026 12:00 AM (WAT)"
+   }
+  }
+ },
+ "notes": "The official SmApply page was read. Only Nigerian citizens who live in Nigeria can apply, so there is no route for international students. The page gives no award amount or list of what the scholarship covers. Rejected as citizens-only. Applications opened on 30 Nov 2026 and close on 31 Dec 2026.",
+ "applied": "2026-12-06"
+}

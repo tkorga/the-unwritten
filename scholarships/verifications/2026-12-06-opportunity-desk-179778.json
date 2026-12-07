@@ -1,0 +1,12 @@
+{
+ "id": "mastercard-sciencespo",
+ "key": "opportunity-desk:179778",
+ "checked": "2026-12-06",
+ "decision": "reject",
+ "duplicateOf": "mastercard-sciencespo",
+ "officialUrl": "https://apply.semantikmatch.com/sciences-po/dashboard/applications/create/e8885819-8dc5-4501-9920-5239ec637d44",
+ "source": "opportunity-desk",
+ "sourceUrl": "https://opportunitydesk.org/2026/10/31/mastercard-foundation-scholars-program-at-sciences-po-2027/",
+ "notes": "Duplicate of mastercard-sciencespo. Duplicate of existing listing mastercard-sciencespo. Newer facts for the 2027 intake from the official Sciences Po graduate-study page: round 1 deadline 23 Nov 2026 (passed), round 2 deadline 14 Dec 2026 (admission decision by 1 Apr 2027), and scholarship results in April 2027. Eligibility: African citizenship only, with non-African dual citizens excluded, and applicants must not already hold or be pursuing a master's. Funding: 'covers the full financial needs'. Search snippets also mention full tuition, living costs and reserved Paris housing, but I did not quote these directly, so covers.* are left null. The page does not say outright that applications are open. Status 'open' is inferred from the 14 Dec 2026 deadline being still ahead.",
+ "applied": "2026-12-06"
+}

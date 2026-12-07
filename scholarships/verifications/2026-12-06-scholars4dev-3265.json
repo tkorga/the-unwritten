@@ -1,0 +1,133 @@
+{
+ "id": "skoll-scholarship-for-the-oxford-mba",
+ "key": "scholars4dev:3265",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://skollcentre.org/skoll-scholarship",
+ "rejectReason": null,
+ "record": {
+  "title": "Skoll Scholarship for the Oxford MBA",
+  "organization": "Skoll Centre for Social Entrepreneurship, Saïd Business School, University of Oxford",
+  "category": "named-scholarship",
+  "summary": "Funds experienced social entrepreneurs from anywhere, with Global South applicants encouraged, to take Oxford's one-year MBA, paying full fees plus part of living costs.",
+  "destination": {
+   "countries": [
+    "GB"
+   ],
+   "label": "University of Oxford, United Kingdom"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Business",
+    "Social entrepreneurship"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Applicants need at least three years building and leading a social venture with significant impact, plus demonstrated need. They must hold an unconditional offer for the Oxford MBA.",
+   "exclusions": "Candidates whose MBA offer is still conditional at the shortlisting stage are not considered."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "stipend",
+    "need-based"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Pays the full Oxford MBA course fees and part of living expenses. Scholars also join the Skoll Scholar community.",
+   "amountText": "Full course fees plus partial living expenses",
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "varies",
+   "deadlineNote": "Apply through the Oxford MBA application in stages 1, 2, 3 or 4 and upload the Skoll essays with it. The Skoll page gives no dates. The Saïd Business School deadlines page returned 403, so it was not checked.",
+   "cycle": "Annual, tied to the Oxford MBA admissions stages",
+   "duration": "Length of the Oxford MBA",
+   "method": "Apply for the Oxford MBA at Saïd Business School and include the Skoll Scholarship essays. Shortlisted candidates fill in a Logistics and Reference Form, then have online interviews."
+  },
+  "links": {
+   "official": "https://skollcentre.org/skoll-scholarship",
+   "apply": "https://skollcentre.org/skoll-scholarship"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/skoll-international-mba-scholarships-on-social-entrepreneurship/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://skollcentre.org/skoll-scholarship",
+    "quote": "Apply directly to Saïd Business School for the Oxford MBA during stages 1, 2, 3, or 4 of the admissions process."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://skollcentre.org/skoll-scholarship",
+    "quote": "Minimum three years of experience building and leading a social venture, with demonstrated evidence of significant social impact."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://skollcentre.org/skoll-scholarship",
+    "quote": "All candidates, especially women, individuals from historically underrepresented groups, and those from the Global South, are encouraged to apply."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://skollcentre.org/skoll-scholarship",
+    "quote": "interested in undertaking an Oxford MBA to enhance and broaden their skills for more effective social change"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://skollcentre.org/skoll-scholarship",
+    "quote": "The scholarship covers full course fees and provides partial living expenses."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The Skoll Centre page loaded (HTTP 200) and was read in full. It lists the '2026-27 Skoll Scholars' but gives no dates for the next cycle, so status is set to 'recurring'. The Saïd Business School application-process page returned 403. It was not bypassed, so the MBA stage deadlines are unverified. Funding is classed as full-tuition plus stipend, not fully-funded, because living costs are covered only partly. This is not a duplicate of mastercard-oxford, which is a different programme.",
+ "applied": "2026-12-06"
+}

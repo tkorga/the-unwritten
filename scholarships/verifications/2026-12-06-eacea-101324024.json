@@ -1,0 +1,145 @@
+{
+ "id": "erasmus-mundus-scholarships-amase-joint-european-master-in-advanced-materials-sc",
+ "key": "eacea:101324024",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.eusmat.net/international-studies/master/amase/",
+ "rejectReason": null,
+ "record": {
+  "title": "Erasmus Mundus Scholarships – AMASE Joint European Master in Advanced Materials Science and Engineering",
+  "organization": "Saarland University (coordinator) / European School of Materials (EUSMAT) AMASE consortium",
+  "category": "funded-degree",
+  "summary": "Two-year materials science master's across six European universities, with Erasmus Mundus full scholarships (tuition, monthly allowance, insurance) and tuition-waiver partial scholarships open to applicants worldwide.",
+  "destination": {
+   "countries": [
+    "DE",
+    "SE",
+    "FR",
+    "ES",
+    "AT",
+    "IT"
+   ],
+   "label": "Germany, Sweden, France, Spain, Austria, Italy"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Materials Science",
+    "Materials Engineering",
+    "Physics",
+    "Chemistry",
+    "Mechanical Engineering",
+    "Chemical Engineering"
+   ],
+   "academic": null,
+   "language": "English (plus German/French/Spanish depending on entrance university)",
+   "summary": "BSc (min. 3 years) in materials science/engineering, physics, chemistry or related engineering; final-year students may apply. Language requirement depends on entrance university (English B2 for LTU/MUL/UNIPD; German, French or Spanish for UdS/UL/UPC). Open to EU and third-country candidates; previous EMJM scholarship holders are ineligible.",
+   "exclusions": "Previous EMJM scholarship holders not eligible; applicants from non-core fields are not entitled to scholarships; no allowance for mobility periods in country of origin/residence."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "Full EM scholarship covers participation costs for 4 semesters, €1,400/month for 24 months and basic EU health insurance; the allowance must cover visa, housing and travel. Partial scholarship is a tuition waiver only.",
+   "amountText": "Full scholarship: participation costs covered for 4 semesters + €1,400/month for 24 months (€33,600) + health insurance; partial scholarship: tuition waiver only",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Erasmus Mundus scholarship deadline: 15 January 2027 if entrance university is LTU (Luleå); 15 February 2027 if entrance university is UPC, UdS, UL, MUL or UNIPD. Self-financing third-country deadline 31 March 2027.",
+   "cycle": "2027/28 intake",
+   "duration": "2 years (4 semesters)",
+   "method": "Online application via EUSMAT; complete applications submitted before the deadline are automatically considered for the scholarship."
+  },
+  "links": {
+   "official": "https://www.eusmat.net/international-studies/master/amase/",
+   "apply": "https://www.eusmat.net/international-studies/master/amase/application/apply/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.eusmat.net/international-studies/master/amase/",
+    "quote": "Full and Partial Erasmus Mundus Scholarships are available for the intake 2027!"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+    "quote": "All applications completed and submitted before the mentioned deadlines will be automatically considered"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+    "quote": "A so-called Third country student is a national of a third country other than those from the current and new EU Member States"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.eusmat.net/international-studies/master/amase/application/application-requirements/",
+    "quote": "BSc.- or equivalent in the field of materials science and engineering, physics, chemistry"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.eusmat.net/international-studies/master/amase/application/fees-and-scholarships/",
+    "quote": "Students receive a monthly installment of 1.400 € for 24 months."
+   }
+  },
+  "deadline": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+    "quote": "Candidates from both, EU* and Third countries**: LTU 15 January 2027"
+   }
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The deadline field uses the earliest scholarship deadline (15 Jan 2027, LTU entrance); for the other five entrance universities it is 15 Feb 2027. The main page says intake 2027/28 applications are \"now open\", and the deadlines page says the period \"will open in October 2026\". The /about-amase/fees-and-scholarships/ link returned a 404, so funding details came from /application/fees-and-scholarships/. Students pay fees for any semesters beyond the regular 4 (€4,500 per semester for non-EU students). Registration fees are covered by the participation fee. The allowance is meant to cover visa, accommodation and travel, and there is no separate travel or housing grant, so those fields stay null. Deadline 2027-01-15 not confirmed by second check (it read 2027-02-15). Check: Deadline depends on the entrance university. For an Erasmus Mundus scholarship, 15 January 2027 applies only if Luleå (LTU) is the entrance university. Entering through UPC, UdS, UL, MUL or UNIPD, the scholarship deadline is 15 February 2027. Self-financing deadlines are later: 31 March 2027 for non-EU applicants, and 31 March (LTU) or 31 May 2027 for EU applicants. Check: Only the full Erasmus Mundus scholarship pays both tuition and a living allowance: participation costs for 4 semesters plus 1,400 EUR per month for 24 months, with basic health insurance. The partial scholarship waives tuition only and pays no allowance. Both are competitive, so a place on the program does not guarantee funding. Check: Visa, accommodation and travel are not funded separately; the 1,400 EUR monthly allowance has to cover them. No allowance is paid for time spent in your country of origin or residence, or in the country of your last degree. Without a scholarship, participation costs are 4,500 EUR per semester for non-EU students and 1,500 EUR for EU students. Check: The deadlines subpage says the application period for intake 2027/28 'will open in October 2026', while the main page says it 'is now open'. With today at 2026-12-06, both agree that it is open. Check: People who have already received an EMJM scholarship cannot apply for another. Anyone who spent more than 12 months in an eligible European country within the last 5 years is treated as an EU applicant. Opening date given as \"2026-10\".",
+ "applied": "2026-12-06"
+}

@@ -4,6 +4,451 @@
  "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them. Schema 2: see docs/data-schema.md.",
  "items": [
   {
+   "id": "aalto-university-excellence-scholarships",
+   "slug": "aalto-university-excellence-scholarships",
+   "title": "Aalto University Excellence Scholarships",
+   "organization": "Aalto University",
+   "category": "university-aid",
+   "summary": "Aalto University in Finland waives the full tuition fee for a small number of outstanding fee-paying (mostly non-EU/EEA) degree applicants, chosen during admission; living costs are not covered.",
+   "destination": {
+    "countries": [
+     "FI"
+    ],
+    "label": "Finland"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Outstanding applicants to English-taught bachelor's or master's programmes who are liable to tuition fees (most non-EU/EEA/Swiss citizens).",
+    "exclusions": "Living costs not covered; EU/EEA/Swiss citizens pay no fees and are not eligible."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "EUR",
+    "amountText": "Full tuition fee waiver (fees EUR 12,000-20,000 per year depending on level and field)",
+    "covers": {
+     "tuition": true,
+     "stipend": false,
+     "accommodation": false,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Full tuition fee waiver; does not cover living costs (university estimates at least EUR 800/month)."
+   },
+   "application": {
+    "status": "opening-soon",
+    "recurring": true,
+    "opens": "2026-12-07",
+    "deadline": null,
+    "timezone": "UTC+2",
+    "deadlineType": "fixed",
+    "deadlineNote": "Master's autumn 2027 round: form open 7 Dec 2026 09:00 to 5 Jan 2027 23:59 (UTC+2); documents due 12 Jan 2027. Scholarship is requested on the admission form and cannot be applied for outside the application period. Some programmes and bachelor's admissions have different schedules.",
+    "cycle": "Autumn 2027 intake",
+    "duration": null,
+    "requirements": null,
+    "method": "Answer yes to the scholarship question on the degree admission application form during the application period",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "apply": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/aalto-university-excellence-scholarships-non-eu-students/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+       "quote": "Aalto University Excellence Scholarships are awarded as tuition fee waivers that cover the full tuition fee."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+       "quote": "Aalto University offers a very limited number of scholarships to outstanding applicants who are liable to tuition fees."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+       "quote": "Most non-EU/EEA citizens have to pay tuition fees for bachelor's and master's degree studies."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+       "quote": "In the master's admissions scholarships are allocated during the academic evaluation stage"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+       "quote": "Aalto University Excellence Scholarships do not cover living costs."
+      }
+     },
+     "deadline": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+       "quote": "5 January 2027 at 23:59 (11:59pm, UTC+2)"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+       "quote": "7 December 2026 at 9:00 (9am, UTC+2)"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "adlerbert-study-scholarships",
+   "slug": "adlerbert-study-scholarships",
+   "title": "Adlerbert Study Scholarships",
+   "organization": "Chalmers University of Technology (funded by the Adlerbert Foundations)",
+   "category": "university-aid",
+   "summary": "A small number of full tuition waivers for new fee-paying master's students at Chalmers in Sweden who are citizens of 143 listed countries, awarded for academic excellence.",
+   "destination": {
+    "countries": [
+     "SE"
+    ],
+    "label": "Sweden"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "developing"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "All Chalmers master's programmes"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "First-year applicants to any Chalmers master's programme who must pay tuition fees and hold citizenship of one of 143 specified countries. Selection is based on academic excellence, mainly a weighted average grade of at least 80%, plus the standing of the home university and how the applicant ranked their Chalmers programmes.",
+    "exclusions": "Current Chalmers students are not eligible. Only citizens of the 143 listed countries can apply."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": "100% tuition fee waiver for a 2-year (4-semester) master's programme",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Waives the full tuition fee for the 2-year master's programme. The page says nothing about living costs."
+   },
+   "application": {
+    "status": "opening-soon",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-02-01",
+    "timezone": "Europe/Stockholm",
+    "deadlineType": "fixed",
+    "deadlineNote": "Chalmers scholarship portal opens mid December 2026 and closes 1 February 2027. Applicants must first apply to a Chalmers master's programme at universityadmissions.se, ranked as first choice, and need that application number.",
+    "cycle": "2027 admission round",
+    "duration": "2 years (4 semesters)",
+    "requirements": null,
+    "method": "Apply to a Chalmers master's programme through universityadmissions.se, then submit a separate application in the Chalmers scholarship portal.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "apply": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/how-to-apply-for-a-scholarship/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/adlerbert-study-scholarships-at-chalmers-university-of-technology/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "100% tuition fee waivers funded by the Adlerbert Foundations and administered by Chalmers"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "weighted average grade (at least 80%)"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "for students who are citizens of one of 143 specified countries"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "1st year Master's programme applicants"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "Covers 100% of the tuition fees (4 semesters/2 year programme)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "will be open from mid December 2026 until 1 February 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+       "quote": "The application period for scholarships administered by Chalmers for Master's programmes will be open from mid December 2026 until 1 February 2027."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "ahrc-doctoral-landscape-award-at-the-university-of-sheffield-entry",
+   "slug": "ahrc-doctoral-landscape-award-at-the-university-of-sheffield-entry",
+   "title": "AHRC Doctoral Landscape Award at the University of Sheffield (2027/28 entry)",
+   "organization": "University of Sheffield (AHRC / UKRI)",
+   "category": "funded-degree",
+   "summary": "Four funded arts and humanities PhD studentships at Sheffield each year, covering fees and a UKRI stipend, with at most one place for an outstanding international applicant.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "Sheffield, United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": [
+     "Arts",
+     "Humanities",
+     "English",
+     "History",
+     "Philosophy",
+     "Digital Humanities",
+     "Languages",
+     "Law"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "For new PhD students starting in October 2027 in Sheffield's Faculty of Arts and Humanities. It is not open to anyone already enrolled on a Sheffield PhD before then. International applicants can apply, but at most one of the four studentships may go to an international candidate.",
+    "exclusions": "Not open to students already enrolled on a Sheffield PhD before October 2027. No more than one studentship may go to an international candidate."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "stipend",
+     "merit"
+    ],
+    "amount": 21805,
+    "currency": "GBP",
+    "amountText": "UKRI-rate maintenance stipend (£21,805 in 2026/27) plus Home or International tuition fees",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "The award pays tuition fees at the Home or International rate, as applicable, plus a UKRI-rate maintenance stipend (£21,805 in 2026/27) for 3.5 years."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2026-12-14",
+    "timezone": "Europe/London",
+    "deadlineType": "fixed",
+    "deadlineNote": "Two-stage process. The PhD study application is due Monday 14 December 2026. The separate funding application is due Friday 19 February 2027 at 5 PM GMT.",
+    "cycle": "2027/28",
+    "duration": "3.5 years (pro rata for part-time)",
+    "requirements": null,
+    "method": "Submit a PhD study application through the University's online portal to get an application number, then submit a separate funding application form quoting that number.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/10/01/ahrc-doctoral-landscape-award-2027-2028/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "Applications to the AHRC Doctoral Landscape Award at the University of Sheffield for 2027/28 entry are open."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "This scheme is only open to students who are commencing their PhD in October 2027."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "Up to one of these studentships may be allocated to an outstanding international candidate."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "will support four full PhD studentships per year"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "payment of tuition fees (Home or International fees, as applicable)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "The deadline to submit your study application is by Monday 14th December 2026."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
+       "quote": "Applications to the AHRC Doctoral Landscape Award at the University of Sheffield for 2027/28 entry are open."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "ala",
    "slug": "ala",
    "title": "African Leadership Academy",
@@ -529,6 +974,301 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "Eligibility details from https://www.aspireleaders.org/faq/ ('18-29 years old'; 'Currently enrolled in or graduated from a university program')."
+   }
+  },
+  {
+   "id": "au-emerging-global-leader-scholarship-au-egls",
+   "slug": "au-emerging-global-leader-scholarship-au-egls",
+   "title": "AU Emerging Global Leader Scholarship (AU EGLS)",
+   "organization": "American University",
+   "category": "university-aid",
+   "summary": "American University in Washington, DC funds tuition, room and board for two incoming international first-year undergraduates who show leadership and community service, with some partial awards too.",
+   "destination": {
+    "countries": [
+     "US"
+    ],
+    "label": "Washington, DC, USA"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "US"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Non-U.S. citizens needing a student visa (F-1/J-1 preferred) applying as first-year undergraduates; must not have started university studies elsewhere; secondary school graduates before 2024 ineligible; preference for students graduating high school by June 2027 with leadership and community service records.",
+    "exclusions": "U.S. citizens, permanent residents, pending permanent residents, U.S. dual citizens; students who have begun post-secondary studies; those who finished secondary school before 2024."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "USD",
+    "amountText": "Full award: all billable AU expenses (full tuition, room and board); partial awards up to US$40,000 per year",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": true,
+     "travel": false,
+     "insurance": false
+    },
+    "summary": "Two full awards cover full tuition, room and board; students still pay about US$4,000/year for mandatory health insurance, books, airfare and other non-billable costs. Partial awards up to US$40,000/year are also given."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-01-15",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Common Application and all supporting documents, plus the AU EGLS application and essays via the applicant portal, must be in by January 15, 2027 (Regular Decision for Fall 2027 recommended). Finalists and winners notified by April 1, 2027. Late applications not considered.",
+    "cycle": "Fall 2027 entry",
+    "duration": "Up to four years of undergraduate study (renewable with satisfactory academic performance)",
+    "requirements": null,
+    "method": "Common Application to AU plus separate AU EGLS application and essays via the applicant portal; bank letter and Declaration of Finances showing at least US$4,000; official English test scores; interviews for finalists.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+    "apply": "https://www.american.edu/admissions/international/au-egls-apply.cfm"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/american-university-scholarships-for-international-students/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "Submit the AU EGLS application and essays via your applicant portal by the required January 15, 2027 deadline."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "You are a U.S. citizen, U.S. permanent resident, U.S. pending permanent resident, or dual citizen of the U.S."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "You are a U.S. citizen, U.S. permanent resident, U.S. pending permanent resident, or dual citizen of the U.S."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "The AU EGLS is renewable for a total of four years of undergraduate study"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "The AU EGLS covers all billable AU expenses (full tuition, room, and board) for two international students"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "Submit the AU EGLS application and essays via your applicant portal by the required January 15, 2027 deadline."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+       "quote": "Submit the AU EGLS application and essays via your applicant portal by the required January 15, 2027 deadline."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "barcelona-school-of-economics-masters-scholarships-and-tuition-waivers",
+   "slug": "barcelona-school-of-economics-masters-scholarships-and-tuition-waivers",
+   "title": "Barcelona School of Economics Master’s Scholarships and Tuition Waivers",
+   "organization": "Barcelona School of Economics (BSE)",
+   "category": "university-aid",
+   "summary": "BSE gives admitted Master's students merit-based tuition waivers of 25% to 100%. It also gives a few full awards, some with a stipend. Every applicant is considered automatically.",
+   "destination": {
+    "countries": [
+     "ES"
+    ],
+    "label": "Barcelona, Spain"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Economics",
+     "Finance",
+     "Data Science"
+    ],
+    "academic": "Outstanding academic record required",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants to BSE Master's programs with outstanding academic records; considered automatically at admission.",
+    "exclusions": "Reservation fee must still be paid even with financial support."
+   },
+   "funding": {
+    "classes": [
+     "merit",
+     "partial-tuition",
+     "full-tuition"
+    ],
+    "amount": null,
+    "currency": "EUR",
+    "amountText": "Tuition waivers of 25–100% (tuition €18,500–€20,000 in 2027-28); a few full-fee awards with a stipend",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Merit-based tuition waivers of 25%, 50%, 75% or 100%, plus a few full-fee scholarships with some stipend."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-01-15",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "First-round deadline; applications after January 15, 2027 are considered only for funding that remains.",
+    "cycle": "2027-2028",
+    "duration": "Length of the Master's program (typically one year)",
+    "requirements": null,
+    "method": "Automatic consideration with the Master's application; no separate form.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://bse.eu/masters-degrees/admissions",
+    "apply": "https://bse.eu/masters-degrees/admissions"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/barcelona-gse-tuition-fee-waivers-for-masters-degree-programs/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "Financial aid at the BSE is awarded based on academic merit."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "There is no separate application for financial aid."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "Non-EU applicants should allow sufficient time for student visa processing."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "Waivers covering 25%, 50%, 75% or 100% of tuition fees"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "A limited number of fully-funded scholarships (100% of fees and some additional stipend, depending on the scholarship)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "First Round Application deadline: January 15, 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://bse.eu/masters-degrees/admissions",
+       "quote": "2027-2028 applications are open!"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -1395,6 +2135,144 @@
    "tags": [
     "womens-college"
    ]
+  },
+  {
+   "id": "bth-scholarship-for-prospective-students",
+   "slug": "bth-scholarship-for-prospective-students",
+   "title": "BTH Scholarship for Prospective Students",
+   "organization": "Blekinge Institute of Technology (BTH)",
+   "category": "university-aid",
+   "summary": "Merit-based partial tuition reduction from Blekinge Institute of Technology for fee-paying non-EU/EEA applicants who rank BTH first for a campus master's programme in Sweden.",
+   "destination": {
+    "countries": [
+     "SE"
+    ],
+    "label": "Sweden"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": "Selection primarily on academic merit, ranked within each programme",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Citizens of non-EU/EEA countries required to pay Swedish tuition fees, applying to a BTH campus master's programme with BTH as first choice; distance education applicants and students who already started a programme are ineligible.",
+    "exclusions": "Distance education applicants; those who have already started the programme; EU/EEA citizens not liable for fees."
+   },
+   "funding": {
+    "classes": [
+     "partial-tuition",
+     "merit"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": "Partial tuition fee reduction (percentage not stated)",
+    "covers": {
+     "tuition": true,
+     "stipend": false,
+     "accommodation": false,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Covers part of the tuition fee only; does not cover living expenses."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Apply for a BTH master's programme on universityadmissions.se with BTH as first choice by January 15 (year not printed); eligible applicants get a scholarship form link by email in early February.",
+    "cycle": "Autumn intake; annual",
+    "duration": null,
+    "requirements": null,
+    "method": "Apply to the programme on University Admissions by the deadline with BTH ranked first and fee paid, then complete the scholarship form emailed in early February.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.bth.se/english/education/application-and-admission/scholarships",
+    "apply": "https://www.universityadmissions.se"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/bth-scholarships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+       "quote": "BTH Scholarship for Prospective Students"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+       "quote": "available for citizens from non-EU/EEA countries who are required to pay tuition fees"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+       "quote": "available for citizens from non-EU/EEA countries who are required to pay tuition fees"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+       "quote": "BTH masterprogramme"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.bth.se/english/education/application-and-admission/scholarships",
+       "quote": "covers only the tuition fee in part"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
   },
   {
    "id": "carleton-college-aid",
@@ -2638,6 +3516,284 @@
    }
   },
   {
+   "id": "danish-government-scholarships-at-the-university-of-copenhagen",
+   "slug": "danish-government-scholarships-at-the-university-of-copenhagen",
+   "title": "Danish Government Scholarships at the University of Copenhagen",
+   "organization": "University of Copenhagen (Danish Government)",
+   "category": "government",
+   "summary": "Competitive Danish government awards that waive tuition and provide a monthly living grant for outstanding non-EU/EEA students admitted to University of Copenhagen master's programmes.",
+   "destination": {
+    "countries": [
+     "DK"
+    ],
+    "label": "Copenhagen, Denmark"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "You must be a citizen of a country outside the EU, EEA or Switzerland, be admitted to a UCPH master's programme and hold a time-limited Danish study residence permit. People with Danish citizen rights or SU eligibility cannot get it. Awards are merit-based and highly competitive.",
+    "exclusions": "EU/EEA/Swiss citizens. Those with a legal claim to Danish citizens' rights. Those eligible for SU (State Educational Grant). Certain children of foreign residence-permit holders (Aliens Act §9c(1)/§9m)."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": 11225,
+    "currency": "DKK",
+    "amountText": "Full tuition fee waiver plus DKK 11,225 per month (2026 level) for basic living expenses, for 22 months",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Full tuition fee waiver plus a living-expenses grant of DKK 11,225 per month (2026 level) for 22 months."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": "CET",
+    "deadlineType": "fixed",
+    "deadlineNote": "No separate scholarship application. Consideration is automatic with the master's application. UCPH's dates page says fee-paying (non-EU/EEA) applicants for September start apply by 15 January at 23:59 CET. The portal opens 15 November, and replies come by 12 March. No year is printed.",
+    "cycle": null,
+    "duration": "22 months (two-year master's)",
+    "requirements": null,
+    "method": "Automatic consideration for non-EU/EEA applicants who are offered admission to an MA/MSc programme. Selected students are notified through the application portal.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+    "apply": "https://www.ku.dk/studies/admission/masters-important-dates-and-deadlines"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/danish-state-scholarships-at-university-of-copenhagen/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+       "quote": "All non-EU/EEA applicants to the University of Copenhagen's MA/MSc degree programmes will automatically be considered for the Danish Government Scholarship"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+       "quote": "a citizen of a country outside the EU, EEA (the European Economic Area) or Switzerland admitted to a master's degree programme at the University of Copenhagen"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+       "quote": "offered to highly talented students with outstanding academic records from non-EU/EEU countries"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+       "quote": "admitted to a master's degree programme at the University of Copenhagen"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+       "quote": "granted as full tuition fee waivers and to cover basic living expenses for 22 months (2026 level: DKK 11,225 per month)"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "danish-state-scholarships-master-s-at-aarhus-university",
+   "slug": "danish-state-scholarships-master-s-at-aarhus-university",
+   "title": "Danish State Scholarships (Master's) at Aarhus University",
+   "organization": "Aarhus University",
+   "category": "university-aid",
+   "summary": "Aarhus University considers non-EU master's applicants for a small number of state-funded tuition waivers, sometimes paired with a monthly living grant, through the admission application.",
+   "destination": {
+    "countries": [
+     "DK"
+    ],
+    "label": "Denmark"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": "Academic excellence is prioritised.",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Non-EU/EEA/Swiss master's applicants who must pay tuition fees. Selection is based on academic excellence, and usually only one or two awards are made per programme.",
+    "exclusions": "EU/EEA/Swiss students cannot apply."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "partial-tuition",
+     "merit",
+     "stipend"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": "Full or partial tuition waiver. Arts and Aarhus BSS may also pay a monthly living grant, with no amount stated. Natural and Technical Sciences give tuition waivers only.",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Tuition waiver (full or partial). Arts and Aarhus BSS can add a monthly grant towards living expenses. Students on a tuition-only award must still show they have enough funds for a residence permit."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Apply for the master's programme by 15 January (summer intake) or 15 September (winter intake). The page gives no year. Natural and Technical Sciences may award waivers until 1 April or 1 November.",
+    "cycle": null,
+    "duration": null,
+    "requirements": null,
+    "method": "No separate application. Applicants are assessed automatically when they apply for admission to a master's programme.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://masters.au.dk/scholarships-and-grants",
+    "apply": "https://masters.au.dk/scholarships-and-grants"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/danish-state-scholarships-at-aarhaus-university/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://masters.au.dk/scholarships-and-grants",
+       "quote": "Aarhus University offers a limited number of Danish state scholarships for non-EU students."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://masters.au.dk/scholarships-and-grants",
+       "quote": "Scholarships can only be awarded to applicants who are liable to pay tuition fees."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://masters.au.dk/scholarships-and-grants",
+       "quote": "EU/EEA/Swiss students cannot apply for scholarships at AU."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://masters.au.dk/scholarships-and-grants",
+       "quote": "Only applicants who have applied for a Master's degree programme no later than 15 January (summer admission) and 15 September (winter admission)"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://masters.au.dk/scholarships-and-grants",
+       "quote": "a monthly grant towards living expenses"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "dartmouth-college-aid",
    "slug": "dartmouth-college-aid",
    "title": "Financial aid for international students",
@@ -3748,6 +4904,1069 @@
    }
   },
   {
+   "id": "ens-psl-international-selection",
+   "slug": "ens-psl-international-selection",
+   "title": "ENS-PSL International Selection",
+   "organization": "École normale supérieure – PSL (ENS-PSL)",
+   "category": "university-aid",
+   "summary": "A competitive entrance route for students who studied at foreign universities to join ENS-PSL in Paris, giving a three-year grant and campus housing.",
+   "destination": {
+    "countries": [
+     "FR"
+    ],
+    "label": "Paris, France"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters"
+    ],
+    "fields": [
+     "Arts and Humanities",
+     "Sciences"
+    ],
+    "academic": null,
+    "language": "French (motivation letter in French; Arts & Humanities applicants are advised to be fluent in French)",
+    "financialNeed": null,
+    "summary": "For young graduates who studied at a foreign university, entering ENS at licence 3 or master 1. Arts & Humanities applicants must be 25 or younger and Sciences applicants under 26. Applicants must have spent only limited time in France (10 months for Arts & Humanities, 6 months in French higher education for Sciences) and must not have applied before.",
+    "exclusions": "Anyone who has applied to the International Selection before. Anyone over the age limit. Anyone who has spent more than the allowed time in France or in French higher education during the competition year or the year before."
+   },
+   "funding": {
+    "classes": [
+     "stipend",
+     "merit"
+    ],
+    "amount": 1000,
+    "currency": "EUR",
+    "amountText": "A 1,000 euro grant for 3 years (paid monthly according to the payment schedule) plus a room on an ENS-PSL campus",
+    "covers": {
+     "tuition": null,
+     "stipend": true,
+     "accommodation": true,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Admitted students get a 1,000 euro grant for three years, paid monthly, plus a room on an ENS-PSL campus. The page does not mention tuition fees."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-10-16",
+    "deadline": "2026-12-15",
+    "timezone": "Europe/Paris",
+    "deadlineType": "fixed",
+    "deadlineNote": "Applications run from 16 October 2026 to 15 December 2026, 14:00 Paris time, on the OnePSL30 platform (2027 session). Shortlist results come out from late January 2027, tests are in February and March 2027, and final results come out in March 2027.",
+    "cycle": "2027 session (entry September 2027)",
+    "duration": "3 years",
+    "requirements": null,
+    "method": "Online application on the OnePSL30 platform (concoursens.candidature.onepsl30.fr) with a CV, a motivation letter in French, transcripts, a high school diploma, and 2 to 4 recommendation letters. Arts & Humanities applicants also send a research project. Shortlisted candidates then take tests.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "apply": "https://concoursens.candidature.onepsl30.fr"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/ens-international-selection-scholarships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "The competitive examination of the International selection is intended to young graduates"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "Candidates must justify at least one year of undergraduate studies awarded by a foreign university"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "Candidates must justify at least one year of undergraduate studies awarded by a foreign university"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "enrolled in the 3rd year of bachelor (licence 3) or 1st year of master (master 1)"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "a 1000 euros grant for 3 years"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "Application : From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+       "quote": "Application : From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "erasmus-mundus-joint-master-in-cyberspace-behaviour-and-e-therapy-cyber",
+   "slug": "erasmus-mundus-joint-master-in-cyberspace-behaviour-and-e-therapy-cyber",
+   "title": "Erasmus Mundus Joint Master in Cyberspace Behaviour and e-Therapy (CYBER)",
+   "organization": "CYBER consortium (Universidade Lusófona, Universitat de Barcelona, Université Paris Cité)",
+   "category": "funded-degree",
+   "summary": "Two-year joint master's linking psychology and technology for digital mental health, with about 12 Erasmus Mundus scholarships per intake covering tuition, insurance and a monthly allowance.",
+   "destination": {
+    "countries": [
+     "PT",
+     "ES",
+     "FR"
+    ],
+    "label": "Portugal, Spain, France"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Psychology",
+     "Digital mental health",
+     "Computer science",
+     "Engineering"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Bachelor's or Master's degree in psychology/medicine-psychiatry (HBB track) or computer science/engineering/exact sciences (EEB track); certified English B2 or higher. No nationality restriction; non-EU applicants apply with a passport.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": 1400,
+    "currency": "EUR",
+    "amountText": "EUR 1,400 per month allowance plus tuition (EUR 18,000 programme fee) and insurance",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "Erasmus Mundus scholarship pays tuition and insurance, plus a €1,400 monthly allowance for living, travel and installation costs. About 12 scholarships for 26 places go to the top-ranked candidates."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Key Dates page (no year printed): applications open 1 October; 31 January deadline for main selection including scholarship applicants; results by end of April; self-funded until 15 July. Dates marked indicative. Likely 31 January 2027 for the 2027-2029 intake, but the year is not printed.",
+    "cycle": "2027-2029 intake",
+    "duration": "2 years (2027-2029 intake)",
+    "requirements": null,
+    "method": "Online application via mundus.ulusofona.pt by the main-selection deadline; ranked selection",
+    "fee": null
+   },
+   "links": {
+    "official": "https://cyber-t.eu/erasmus-mundus-scholarship/",
+    "apply": "https://mundus.ulusofona.pt/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324944",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.cyber-t.eu/",
+       "quote": "Joint Master in Cyberspace Behavior and E-therapy"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cyber-t.eu/eligibility-requirements/",
+       "quote": "Applicants must hold a Bachelor's or Master's degree in an area relevant to one of the two CYBER backgrounds:"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cyber-t.eu/eligibility-requirements/",
+       "quote": "Non-EU citizens: valid passport covering the full duration of the master's programme."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.cyber-t.eu/",
+       "quote": "Joint Master in Cyberspace Behavior and E-therapy"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://cyber-t.eu/erasmus-mundus-scholarship/",
+       "quote": "a monthly allowance of €1,400, plus tuition and insurance coverage"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.cyber-t.eu/",
+       "quote": "Applications for the 2027-2029 intake are now open!"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "erasmus-mundus-joint-master-in-medical-image-analysis-maia-scholarship",
+   "slug": "erasmus-mundus-joint-master-in-medical-image-analysis-maia-scholarship",
+   "title": "Erasmus Mundus Joint Master in Medical Image Analysis (MAIA) Scholarship",
+   "organization": "University of Girona (MAIA consortium coordinator)",
+   "category": "funded-degree",
+   "summary": "A two-year joint master's in medical image analysis across Spain, France and Italy, with Erasmus Mundus scholarships covering tuition, insurance and a monthly allowance.",
+   "destination": {
+    "countries": [
+     "ES",
+     "FR",
+     "IT"
+    ],
+    "label": "Spain, France, Italy"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Medical imaging",
+     "Computer vision",
+     "Engineering",
+     "Computer science"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Engineering/science graduates with a first-cycle (EQF level 6) degree after at least 15 years of education and proof of English; previous EMJM scholarship holders are ineligible.",
+    "exclusions": "Previous Erasmus Mundus Joint Master scholarship holders cannot receive another; no more than 10% of scholarships to one nationality."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": 1400,
+    "currency": "EUR",
+    "amountText": "Full tuition waiver, full insurance, and €1,400/month for up to 24 months",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "Erasmus Mundus scholarship: full tuition and participation-cost waiver, full insurance, and €1,400/month for up to 24 months."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-11-24",
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Admission page lists the Erasmus+ scholarship application deadline as 19 February (no year printed) for the September 2027 intake; award notification 12 April.",
+    "cycle": "2027-2029 intake (September 2027 start)",
+    "duration": "2 years (120 ECTS)",
+    "requirements": null,
+    "method": "Request the scholarship within the MAIA online application before the scholarship deadline.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://maiamaster.org/admission/fees-grants/",
+    "apply": "https://maiamaster.org/admission/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325441",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://maiamaster.org/",
+       "quote": "APPLICATIONS NOW OPEN"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://maiamaster.org/admission/fees-grants/",
+       "quote": "Open to applicants worldwide"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://maiamaster.org/admission/fees-grants/",
+       "quote": "Open to applicants worldwide"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://maiamaster.org/admission/fees-grants/",
+       "quote": "Full waiver of tuition fees and other mandatory participation costs throughout the two-year programme."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://maiamaster.org/admission/fees-grants/",
+       "quote": "€1,400/month for up to 24 months, contributing towards living, travel, visa and installation expenses."
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://maiamaster.org/",
+       "quote": "APPLICATIONS NOW OPEN"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "erasmus-mundus-joint-master-in-urban-climate-and-sustainability-murcs-scholarshi",
+   "slug": "erasmus-mundus-joint-master-in-urban-climate-and-sustainability-murcs-scholarshi",
+   "title": "Erasmus Mundus Joint Master in Urban Climate and Sustainability (MUrCS) Scholarships",
+   "organization": "Glasgow Caledonian University (MUrCS Erasmus Mundus consortium)",
+   "category": "funded-degree",
+   "summary": "A two-year joint master's on urban climate and sustainability across European partner universities, offering Erasmus Mundus scholarships that pay tuition and a monthly living grant to applicants from any country.",
+   "destination": {
+    "countries": [
+     "GB",
+     "FI",
+     "ES"
+    ],
+    "label": "United Kingdom (Glasgow), Finland, Spain"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Urban planning",
+     "Climate",
+     "Sustainability",
+     "Environmental science"
+    ],
+    "academic": "Bachelor's degree in a related field plus two years of full-time work experience after the degree",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants need a bachelor's degree or equivalent in a field related to urban climate or sustainability, two years of full-time work experience after the degree, and English proficiency (for example, IELTS 6.5 with at least 6.0 in every component). Anyone who has already held an EMJM scholarship cannot receive another one.",
+    "exclusions": "Students who have already held an EMJM scholarship are not eligible. Any one nationality is limited to no more than 10% of the scholarships across the project period."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "full-tuition",
+     "stipend",
+     "merit"
+    ],
+    "amount": 33600,
+    "currency": "EUR",
+    "amountText": "Full tuition (18,000 EUR) plus 33,600 EUR living-cost grant (24 x 1,400 EUR monthly)",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "The scholarship pays the full tuition fee (18,000 EUR) and a 33,600 EUR living-cost grant paid as 24 monthly payments of 1,400 EUR. Holders also have insurance cover. Students must pay for their own accommodation and visa costs themselves. The page gives about 17 scholarships per year as the average."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": "CET",
+    "deadlineType": "fixed",
+    "deadlineNote": "The homepage says MUrCS2027 applications are open until 15 January at 12:00 CET, but it gives no year. The application schedule says online applications open in mid-November and pre-qualification closes on January 15.",
+    "cycle": "2027 intake (MUrCS2027)",
+    "duration": "2 years (120 ECTS)",
+    "requirements": null,
+    "method": "Online application through the MUrCS application portal: pre-qualification, then final selection",
+    "fee": null
+   },
+   "links": {
+    "official": "https://murcs.eu/how-to-apply/scholarships/",
+    "apply": "https://application.murcs.eu/applicant_login.php"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323165",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "http://www.murcs.eu/",
+       "quote": "MUrCS2027 is open for application until 15 January @ 12:00 CET."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://murcs.eu/how-to-apply/eligibility/",
+       "quote": "Bachelor degree or equivalent in a field relating to Urban Climate/Sustainability"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://murcs.eu/how-to-apply/scholarships/",
+       "quote": "EMJM scholarships can be offered to students from all over the world."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "http://www.murcs.eu/",
+       "quote": "2-year Master in Urban Climate and Sustainability"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://murcs.eu/how-to-apply/scholarships/",
+       "quote": "33 600 € to support living costs"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://murcs.eu/how-to-apply/application/",
+       "quote": "Deadline for pre-qualification applications: January 15, 12:00 CET"
+      }
+     },
+     "status": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "http://www.murcs.eu/",
+       "quote": "MUrCS2027 is open for application until 15 January @ 12:00 CET."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "erasmus-mundus-joint-master-me3-4s-management-and-engineering-of-environment-and",
+   "slug": "erasmus-mundus-joint-master-me3-4s-management-and-engineering-of-environment-and",
+   "title": "Erasmus Mundus Joint Master ME3-4S (Management and Engineering of Environment and Energy for a Sustainable Future) Scholarships",
+   "organization": "IMT Atlantique (ME3-4S consortium coordinator)",
+   "category": "funded-degree",
+   "summary": "A two-year English-taught environment and energy engineering master across six European universities, with Erasmus Mundus scholarships waiving fees and paying a monthly allowance.",
+   "destination": {
+    "countries": [
+     "FR",
+     "SE",
+     "IT",
+     "DE",
+     "HU"
+    ],
+    "label": "France, Sweden, Italy, Germany, Hungary"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Environmental engineering",
+     "Energy",
+     "Sustainability",
+     "Mechanical engineering",
+     "Chemical engineering",
+     "Civil engineering"
+    ],
+    "academic": "Bachelor's degree with at least second-class honours or equivalent",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Bachelor's (180 ECTS) in mechanical, chemical, civil, environmental engineering or related field with at least second-class honours or equivalent; English CEFR B2 minimum; must not have held a prior EMJM scholarship.",
+    "exclusions": "Previous Erasmus Mundus Joint Master scholarship holders"
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit",
+     "stipend"
+    ],
+    "amount": 1400,
+    "currency": "EUR",
+    "amountText": "Full participation-cost waiver plus EUR 1,400/month allowance (24 months)",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": true
+    },
+    "summary": "Scholarship holders pay no participation costs (which include health insurance) and receive EUR 1,400 per month toward installation, travel, visa and subsistence."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-01-24",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Applications close 24 January 2027 at 11.59pm (timezone not stated).",
+    "cycle": "2027 intake (September 2027)",
+    "duration": "2 years (120 ECTS)",
+    "requirements": null,
+    "method": "Online application via the programme platform",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+    "apply": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323159",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+       "quote": "Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future (ME3-4S)"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/fees-scholarships",
+       "quote": "The scholarships for Erasmus Mundus Joint Master (EMJM) students are offered to students from all over the world."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/fees-scholarships",
+       "quote": "offered to students from all over the world"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
+       "quote": "The ME3-4S programme is a full 2-year master, totally taught in English and accounts for 120 ECTS."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/fees-scholarships",
+       "quote": "contribution to installation, travel, visa and subsistence cost ... monthly unit allowance (1400 Euros/month)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s",
+       "quote": "will close on 24 January 2027 11.59pm"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s",
+       "quote": "Application process is now open"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "erasmus-mundus-scholarships-amase-joint-european-master-in-advanced-materials-sc",
+   "slug": "erasmus-mundus-scholarships-amase-joint-european-master-in-advanced-materials-sc",
+   "title": "Erasmus Mundus Scholarships – AMASE Joint European Master in Advanced Materials Science and Engineering",
+   "organization": "Saarland University (coordinator) / European School of Materials (EUSMAT) AMASE consortium",
+   "category": "funded-degree",
+   "summary": "Two-year materials science master's across six European universities, with Erasmus Mundus full scholarships (tuition, monthly allowance, insurance) and tuition-waiver partial scholarships open to applicants worldwide.",
+   "destination": {
+    "countries": [
+     "DE",
+     "SE",
+     "FR",
+     "ES",
+     "AT",
+     "IT"
+    ],
+    "label": "Germany, Sweden, France, Spain, Austria, Italy"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Materials Science",
+     "Materials Engineering",
+     "Physics",
+     "Chemistry",
+     "Mechanical Engineering",
+     "Chemical Engineering"
+    ],
+    "academic": null,
+    "language": "English (plus German/French/Spanish depending on entrance university)",
+    "financialNeed": null,
+    "summary": "BSc (min. 3 years) in materials science/engineering, physics, chemistry or related engineering; final-year students may apply. Language requirement depends on entrance university (English B2 for LTU/MUL/UNIPD; German, French or Spanish for UdS/UL/UPC). Open to EU and third-country candidates; previous EMJM scholarship holders are ineligible.",
+    "exclusions": "Previous EMJM scholarship holders not eligible; applicants from non-core fields are not entitled to scholarships; no allowance for mobility periods in country of origin/residence."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "stipend",
+     "merit"
+    ],
+    "amount": 1400,
+    "currency": "EUR",
+    "amountText": "Full scholarship: participation costs covered for 4 semesters + €1,400/month for 24 months (€33,600) + health insurance; partial scholarship: tuition waiver only",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "Full EM scholarship covers participation costs for 4 semesters, €1,400/month for 24 months and basic EU health insurance; the allowance must cover visa, housing and travel. Partial scholarship is a tuition waiver only."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Erasmus Mundus scholarship deadline: 15 January 2027 if entrance university is LTU (Luleå); 15 February 2027 if entrance university is UPC, UdS, UL, MUL or UNIPD. Self-financing third-country deadline 31 March 2027.",
+    "cycle": "2027/28 intake",
+    "duration": "2 years (4 semesters)",
+    "requirements": null,
+    "method": "Online application via EUSMAT; complete applications submitted before the deadline are automatically considered for the scholarship.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.eusmat.net/international-studies/master/amase/",
+    "apply": "https://www.eusmat.net/international-studies/master/amase/application/apply/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.eusmat.net/international-studies/master/amase/",
+       "quote": "Full and Partial Erasmus Mundus Scholarships are available for the intake 2027!"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+       "quote": "All applications completed and submitted before the mentioned deadlines will be automatically considered"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+       "quote": "A so-called Third country student is a national of a third country other than those from the current and new EU Member States"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.eusmat.net/international-studies/master/amase/application/application-requirements/",
+       "quote": "BSc.- or equivalent in the field of materials science and engineering, physics, chemistry"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.eusmat.net/international-studies/master/amase/application/fees-and-scholarships/",
+       "quote": "Students receive a monthly installment of 1.400 € for 24 months."
+      }
+     },
+     "deadline": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+       "quote": "Candidates from both, EU* and Third countries**: LTU 15 January 2027"
+      }
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "euroculture-european-politics-culture-and-society-in-a-global-context-erasmus-mu",
+   "slug": "euroculture-european-politics-culture-and-society-in-a-global-context-erasmus-mu",
+   "title": "Euroculture: European Politics, Culture and Society in a Global Context (Erasmus Mundus Joint Master)",
+   "organization": "Euroculture Consortium (secretariat at University of Groningen)",
+   "category": "funded-degree",
+   "summary": "A two-year Erasmus Mundus joint master on European politics, culture and society, with scholarships waiving tuition and paying a monthly living allowance to students of most nationalities.",
+   "destination": {
+    "countries": [
+     "DE",
+     "NL",
+     "IT",
+     "FR",
+     "CZ",
+     "PL",
+     "SE"
+    ],
+    "label": "Europe (Germany, Netherlands, Italy, France, Czechia, Poland, Sweden)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "European studies",
+     "Politics",
+     "Cultural studies",
+     "Social sciences",
+     "Humanities"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants of most nationalities are eligible; must be able to enter the EU and obtain a study visa.",
+    "exclusions": "\"With very few exceptions\" per official page; exceptions not listed."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": 1400,
+    "currency": "EUR",
+    "amountText": "Tuition fees waived, EUR 1,400 per month for living costs over 24 months, health insurance included",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "Erasmus Mundus scholarship waives all tuition fees, pays EUR 1,400 per month for living costs, and includes health insurance."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": "2026-10-15",
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Erasmus Mundus scholarship applicants must submit complete applications by 15 January 2027 (2027-2029 intake). Applications opened 15 October 2026. Self-funded recommended deadlines: 1 May 2027 (non-EU/EEA), 1 June 2027 (EU/EEA).",
+    "cycle": "2027-2029 intake (starts September 2027)",
+    "duration": "24 months",
+    "requirements": null,
+    "method": "Online application via the programme's application tool",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+    "apply": "https://www.euroculturemaster.eu/application-procedure"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325565",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+       "quote": "for the 2027-2029 intake onwards"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/application-procedure",
+       "quote": "Applicants of most nationalities are eligible."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+       "quote": "With very few exceptions, most nationalities are eligible to apply for this programme."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+       "quote": "EUR 1.400 each month for living costs"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/erasmus-mundus-scholarship",
+       "quote": "all tuition fees are waived"
+      }
+     },
+     "deadline": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/application-procedure",
+       "quote": "you must submit your complete application by 15 January 2027"
+      }
+     },
+     "status": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.euroculturemaster.eu/application-procedure",
+       "quote": "open on 15 October 2026"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "exeter-business-funded",
    "slug": "exeter-business-funded",
    "title": "Exeter Business School funded Master’s and PhD scholarships",
@@ -4838,6 +7057,150 @@
    }
   },
   {
+   "id": "healthy-futures-mastercard-scholarship",
+   "slug": "healthy-futures-mastercard-scholarship",
+   "title": "Healthy Futures Mastercard Scholarship 2027",
+   "organization": "University of Cape Town (Bertha Centre for Social Innovation and Entrepreneurship and Faculty of Health Sciences), funded by the Mastercard Foundation Healthy Futures Project",
+   "category": "named-scholarship",
+   "summary": "Mastercard Foundation-backed tuition support at UCT for African changemakers admitted to the 2027 MPhil in Inclusive Innovation who focus on health equity and social innovation.",
+   "destination": {
+    "countries": [
+     "ZA"
+    ],
+    "label": "University of Cape Town, South Africa"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "africa"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Inclusive Innovation",
+     "Social Innovation",
+     "Health Equity"
+    ],
+    "academic": "NQF Level 8 (Honours, PGDip, or a cognate four-year bachelor's), or NQF Level 7 through RPL; admission to the MPhil in Inclusive Innovation is required",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Emerging leaders across Africa who are admitted to the UCT GSB MPhil in Inclusive Innovation for 2027. They need an NQF Level 8 qualification, or a three-year degree through the RPL route, which has a fee. They also need relevant experience and English proficiency, and must be able to start in February 2027. Preference goes to women, refugees and displaced persons, persons with disabilities, and people from underrepresented communities.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "unverified"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": null,
+    "covers": {
+     "tuition": null,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": null
+   },
+   "application": {
+    "status": "open",
+    "recurring": null,
+    "opens": null,
+    "deadline": "2026-12-10",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Email applications by 10 December 2026. Late applications are not considered. Studies start February 2027.",
+    "cycle": "2027 academic year",
+    "duration": null,
+    "requirements": null,
+    "method": "Email the application to ntombini.marrengane@uct.ac.za with: a CV (max 3 pages), proof of admission to the MPhil in Inclusive Innovation, a motivation letter (max 1,000 words) and supporting documents.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/11/18/healthy-futures-mastercard-scholarship-2027/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+       "quote": "invite applications for the Healthy Futures Mastercard Scholarship 2027, funded by the Mastercard Foundation Healthy Futures Project"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+       "quote": "for candidates admitted to the MPhil in Inclusive Innovation at the UCT Graduate School of Business (GSB) for the 2027 academic year"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+       "quote": "The scholarship supports emerging leaders across Africa who are working towards social innovation, health equity and systems change."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+       "quote": "admitted to the MPhil in Inclusive Innovation at the UCT Graduate School of Business"
+      }
+     },
+     "funding": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+       "quote": "Application deadline: 10 December 2026"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
+       "quote": "Email your application to ntombini.marrengane@uct.ac.za by 10 December 2026"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "indiana-tech-aid",
    "slug": "indiana-tech-aid",
    "title": "International undergraduate scholarships",
@@ -4977,6 +7340,151 @@
    }
   },
   {
+   "id": "inspiring-the-outstanding-scholarship",
+   "slug": "inspiring-the-outstanding-scholarship",
+   "title": "Inspiring the Outstanding Scholarship",
+   "organization": "KU Leuven",
+   "category": "university-aid",
+   "summary": "KU Leuven offers a highly competitive award for incoming master's students of any nationality, waiving tuition and paying a yearly living allowance for up to two years.",
+   "destination": {
+    "countries": [
+     "BE"
+    ],
+    "label": "Belgium (KU Leuven)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Open to all nationalities. Applicants must be starting a master's or advanced master's at KU Leuven, hold prior degrees from outside Flanders, and not already be enrolled at a Flemish institution. Applicants whose first language is not English need English proficiency.",
+    "exclusions": "Cannot be combined with another full scholarship from KU Leuven, the Belgian national or regional governments, or the European Commission. Students already enrolled at a Flemish higher education institution are not eligible, except in certain preparatory programmes."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "merit"
+    ],
+    "amount": 13200,
+    "currency": "EUR",
+    "amountText": "Full tuition waiver (except about €140 annual administration fee) plus €13,200 per academic year, up to two years",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Full tuition fee waiver (student still pays an administration fee of about €140 per year) plus €13,200 per academic year."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-10-15",
+    "deadline": "2027-01-15",
+    "timezone": "CET",
+    "deadlineType": "fixed",
+    "deadlineNote": "15 January 2027, 23:59 CET. The language test must be taken before this date. Nominees are notified by 10 March 2027 and must submit a motivational video by 16 March 2027.",
+    "cycle": "2027-2028",
+    "duration": "1 year for 60 ECTS master's; 2 years for 120 ECTS master's",
+    "requirements": null,
+    "method": "Apply to an eligible KU Leuven master's programme before the deadline, attach the KU Leuven Scholarships & Master Mind Candidacy Form as an annex, and register the candidacy in the online scholarship registration tool",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "apply": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/ku-leuven-inspiring-the-outstanding-scholarship/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "The scholarship is available for all master's and advanced master's progammes at KU Leuven."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "All nationalities are eligible."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "All nationalities are eligible."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "The scholarship is available for all master's and advanced master's progammes at KU Leuven."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "receive a full tuition fee waiver and only pay an annual administration fee of circa €140."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "Application deadline | 15 January 2027, 23.59 CET"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+       "quote": "Applications open | 15 October 2026"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "kalamazoo-college-aid",
    "slug": "kalamazoo-college-aid",
    "title": "Financial aid for international students",
@@ -5093,6 +7601,146 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "karsh-international-scholarship",
+   "slug": "karsh-international-scholarship",
+   "title": "Karsh International Scholarship",
+   "organization": "Duke University",
+   "category": "university-aid",
+   "summary": "Need-based award at Duke for students from outside the US who are starting a first bachelor's degree, paying tuition, housing, meals, fees and funding for three summers.",
+   "destination": {
+    "countries": [
+     "US"
+    ],
+    "label": "Duke University, USA"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": [
+      "US"
+     ],
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": null,
+    "financialNeed": null,
+    "summary": "Citizens of any country outside the US who have demonstrated financial need and do not already hold a bachelor's degree. Dual US citizens cannot apply, and nominations are not accepted.",
+    "exclusions": "Dual US/other citizens; students who already hold a B.A. or B.S.; no nominations."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "need-based"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": "Tuition, room and board, mandatory fees, demonstrated need beyond those costs, plus three summers of funding",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": true,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Covers tuition, room and board, and mandatory fees, plus any demonstrated need above those costs and funding for three summers of research or unpaid internships."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "varies",
+    "deadlineNote": "There is no separate application. You apply to Duke and request financial aid. Duke's admissions page (2026-27 cycle) lists Early Decision as November 2 and Regular Decision as January 4, but it doesn't print years.",
+    "cycle": "2026-27 admission cycle",
+    "duration": null,
+    "requirements": null,
+    "method": "Apply to Duke University as an undergraduate and complete the financial aid forms; there is no separate scholarship application.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "apply": "https://admissions.duke.edu/apply/"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/karsh-international-scholarships-at-duke-university/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+       "quote": "the Karsh International Scholarship was founded in 2010 thanks to a generous donation from Martha L. and Bruce A. Karsh."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+       "quote": "International applicants must have demonstrated financial need to be eligible for this scholarship."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+       "quote": "Can a student who is a citizen of any country outside the U.S. be considered for this scholarship? Yes."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+       "quote": "Can a student who already has a B.A. or a B.S. degree be considered for this scholarship? No."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+       "quote": "Your tuition, room and board, mandatory fees, demonstrated need that exceeds those costs,"
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -5480,6 +8128,152 @@
    }
   },
   {
+   "id": "lse-phd-studentships",
+   "slug": "lse-phd-studentships",
+   "title": "LSE PhD Studentships",
+   "organization": "London School of Economics and Political Science (LSE)",
+   "category": "university-aid",
+   "summary": "LSE gives four-year merit studentships covering full fees plus a yearly stipend to strong doctoral applicants of any nationality, considered automatically when they apply for admission.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "London, United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": [
+     "Any LSE discipline (social sciences)"
+    ],
+    "academic": "Outstanding academic merit and research potential",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "UK and international applicants to an LSE MPhil/PhD or MRes/PhD in any discipline. Awards are based on outstanding academic merit and research potential.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "GBP",
+    "amountText": "Full fees plus an annual stipend (amount not stated on the official page)",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Pays full tuition fees and an annual stipend for four years. The official page does not give the stipend amount."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": "Europe/London",
+    "deadlineType": "varies",
+    "deadlineNote": "No separate application: you are considered for funding if you submit a complete admission application by your department's deadline. The research funding page lists an early deadline of 3 December 2026 (passed), a standard deadline of 13 January 2027, and a final admission deadline of 27 May 2027. Departments may set their own dates, so check the programme finder.",
+    "cycle": "2027/28 entry",
+    "duration": "4 years (renewed each year if academic progress is satisfactory)",
+    "requirements": null,
+    "method": "Automatic consideration: submit a complete LSE admission application by the department's funding deadline. Cross-School awards are decided by a central panel, usually in March.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "apply": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/research-funding"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/lse-phd-studentships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+       "quote": "LSE PhD Studentships are tenable for four years and cover full fees and an annual stipend."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+       "quote": "They are available for UK and international students undertaking research in any LSE discipline,"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+       "quote": "They are available for UK and international students undertaking research in any LSE discipline,"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+       "quote": "LSE PhD Studentships are tenable for four years and cover full fees and an annual stipend."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+       "quote": "LSE PhD Studentships are tenable for four years and cover full fees and an annual stipend."
+      }
+     },
+     "deadline": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/research-funding",
+       "quote": "Standard application for admission deadline: 13 January 2027"
+      }
+     },
+     "status": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/research-funding",
+       "quote": "Standard application for admission deadline: 13 January 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "marietta-rickey",
    "slug": "marietta-rickey",
    "title": "Rickey Physics Scholarship",
@@ -5665,7 +8459,13 @@
     "apply": null
    },
    "sources": {
-    "discovery": [],
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/11/21/mastercard-foundation-scholars-program-at-the-university-of-cambridge-2027-2028/",
+      "seen": "2026-12-06"
+     }
+    ],
     "telegram": [
      {
       "post": 266,
@@ -5944,7 +8744,13 @@
     "apply": null
    },
    "sources": {
-    "discovery": [],
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/08/11/mastercard-foundation-afox-graduate-scholarships-2027-2028/",
+      "seen": "2026-12-06"
+     }
+    ],
     "telegram": [
      {
       "post": 266,
@@ -6065,7 +8871,13 @@
     "apply": null
    },
    "sources": {
-    "discovery": [],
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/10/31/mastercard-foundation-scholars-program-at-sciences-po-2027/",
+      "seen": "2026-12-06"
+     }
+    ],
     "telegram": [
      {
       "post": 266,
@@ -6545,6 +9357,152 @@
    ]
   },
   {
+   "id": "merit-based-international-scholarships-master-of-science",
+   "slug": "merit-based-international-scholarships-master-of-science",
+   "title": "Merit-Based International Scholarships (Master of Science)",
+   "organization": "Politecnico di Milano",
+   "category": "university-aid",
+   "summary": "Politecnico di Milano waives tuition for top international applicants to its English-taught master's programmes, and some award tiers add a cash allowance of up to €10,000 a year.",
+   "destination": {
+    "countries": [
+     "IT"
+    ],
+    "label": "Italy (Milan, Piacenza, Cremona, Lecco, Mantova)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Engineering",
+     "Architecture",
+     "Design"
+    ],
+    "academic": "Merit-based; renewal needs 1000 (Platinum) or 700 (other tiers) grade×ECTS points by 10 Aug 2028",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "International students applying to the first year of an English-taught Master of Science at Politecnico di Milano, with the admission application fee paid between 1 Oct and 1 Dec 2026.",
+    "exclusions": "Cannot be combined with other scholarships, except international mobility grants"
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "merit",
+     "stipend"
+    ],
+    "amount": 10000,
+    "currency": "EUR",
+    "amountText": "Full tuition waiver; some tiers add a gross allowance of up to €10,000/year",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Every tier gives a full tuition waiver. Platinum, Gold and Bronze tiers also pay a gross allowance (up to €10,000/year). Recipients pay an administrative fee of about €170."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-10-01",
+    "deadline": "2026-12-15",
+    "timezone": "Europe/Rome",
+    "deadlineType": "fixed",
+    "deadlineNote": "Scholarship form due 15 Dec 2026, 12:00 noon Italian time. Only students who paid the MSc admission application fee between 1 Oct and 1 Dec 2026 can apply.",
+    "cycle": "2027/28",
+    "duration": "1 academic year, renewable for a second year based on grades",
+    "requirements": null,
+    "method": "Online form through Politecnico di Milano Online Services",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships/merit-based-scholarships/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+       "quote": "CALL FOR APPLICATIONS FOR MERIT-BASED INTERNATIONAL SCHOLARSHIPS ACADEMIC YEAR 2027-2028"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+       "quote": "Only international students who have submitted their admission application to the first year of a Master of Science program taught in English"
+      }
+     },
+     "nationalities": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+       "quote": "All international students who apply to the first year of Master of Science programs taught in English"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships/merit-based-scholarships/",
+       "quote": "All scholarships include a full tuition-fee waiver, some of them will provide also an additional gross allowance up to 10,000€/year."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+       "quote": "from October 1st 2026 and until 12:00 noon (Italian time) on December 15th 2026 through Politecnico di Milano Online Services"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+       "quote": "until 12:00 noon (Italian time) on December 15th 2026"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "miami-stamps",
    "slug": "miami-stamps",
    "title": "Stamps and Singer Scholarships",
@@ -6926,6 +9884,151 @@
    "tags": [
     "womens-college"
    ]
+  },
+  {
+   "id": "nanyang-president-s-graduate-scholarship-npgs",
+   "slug": "nanyang-president-s-graduate-scholarship-npgs",
+   "title": "Nanyang President's Graduate Scholarship (NPGS)",
+   "organization": "Nanyang Technological University (NTU Singapore)",
+   "category": "university-aid",
+   "summary": "NTU Singapore's top PhD award for outstanding graduates of any nationality, paying tuition plus a monthly stipend and research allowances for up to four years.",
+   "destination": {
+    "countries": [
+     "SG"
+    ],
+    "label": "Singapore"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Open to all nationalities applying for a full-time PhD at NTU; requires Honours (Highest Distinction) or equivalent at Bachelor's level. Selection by nomination after applying via the graduate admissions portal; shortlisted candidates are interviewed.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit",
+     "stipend"
+    ],
+    "amount": 4300,
+    "currency": "SGD",
+    "amountText": "S$4,300 per month stipend for international students (from Jan 2026), plus annual tuition, up to S$5,000/yr overseas conference allowance, S$500/yr books, S$1,500 one-time IT, S$600 thesis allowance",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": true,
+     "insurance": null
+    },
+    "summary": null
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": "2026-11-01",
+    "deadline": "2026-12-31",
+    "timezone": "Asia/Singapore",
+    "deadlineType": "fixed",
+    "deadlineNote": "Application period for AY2027-2028 runs 1 November 2026 to 31 December 2026; NIE applicants 2 November 2026 to 30 December 2026.",
+    "cycle": "AY2027-2028",
+    "duration": "Up to 4 years (renewed annually subject to progress)",
+    "requirements": null,
+    "method": "Apply for PhD admission via gradadmissions.ntu.edu.sg/apply/ (NIE applicants via NIE application exercise); scholarship is by nomination; research proposal and two referee reports required.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/nanyang-presidents-graduate-scholarship-ntu-singapore/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "All nationalities are eligible for the scholarship."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "All nationalities are eligible for the scholarship."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "All nationalities are eligible for the scholarship."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "studying for a full time PhD at NTU."
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "This award also covers the annual tuition fee."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "The application period for Academic Year 2027–2028 will be from 1 November 2026 to 31 December 2026."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+       "quote": "The application period for Academic Year 2027–2028 will be from 1 November 2026 to 31 December 2026."
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
   },
   {
    "id": "new-seasons",
@@ -7412,6 +10515,154 @@
    }
   },
   {
+   "id": "phd-dphil-scholarship-in-global-governance-and-human-security-in-the-1990s",
+   "slug": "phd-dphil-scholarship-in-global-governance-and-human-security-in-the-1990s",
+   "title": "PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s",
+   "organization": "Nuffield College, University of Oxford",
+   "category": "university-aid",
+   "summary": "Nuffield College funds one Oxford History DPhil student researching 1990s global governance and human security, paying course fees and a UKRI-level living allowance.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "Oxford, United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": [
+     "History",
+     "International Relations",
+     "Global Governance",
+     "Human Security"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants to Oxford's DPhil in History with a master's and an undergraduate degree (history or a related field), each with at least 68% overall and 68% on the dissertation. The thesis must be on global governance and human security in the 1990s.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "fully-funded"
+    ],
+    "amount": 58885,
+    "currency": "GBP",
+    "amountText": "Up to £58,885 per year in 2026/27 (£37,080 fees at overseas rate + £21,805 living costs), to be uprated for later years",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Covers course fees and living costs at the UKRI maintenance grant level for the whole fee-liability period. The 2026/27 maximum is £58,885."
+   },
+   "application": {
+    "status": "open",
+    "recurring": null,
+    "opens": null,
+    "deadline": "2027-01-07",
+    "timezone": "Europe/London",
+    "deadlineType": "fixed",
+    "deadlineNote": "12 noon UK time, Thursday 7 January 2027 (Oxford DPhil in History January deadline)",
+    "cycle": "2027/28",
+    "duration": "Full fee-liability period of the DPhil",
+    "requirements": null,
+    "method": "Apply for the DPhil in History through Oxford's graduate admissions system by the January deadline; there is no separate scholarship application.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "with effect from the 2027/28 academic year"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "is open to anyone applying for graduate research study (DPhil) in History"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "£37,080 (for the course fees, at overseas fee rate)"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "applying for graduate research study (DPhil) in History at the University of Oxford"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "will cover course fees and living costs (equivalent to the UKRI maintenance grant level)"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "12 noon UK time on Thursday 7th January 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.nuffield.ox.ac.uk/study-here/funding-your-studies/phddphil-scholarship-in-global-governance-and-human-security-in-the-1990s/",
+       "quote": "12 noon UK time on Thursday 7th January 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "pomona-college-aid",
    "slug": "pomona-college-aid",
    "title": "Financial aid for international students",
@@ -7766,6 +11017,156 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "quantum-technologies-and-engineering-erasmus-mundus-master-quanteem",
+   "slug": "quantum-technologies-and-engineering-erasmus-mundus-master-quanteem",
+   "title": "Quantum Technologies and Engineering Erasmus Mundus Master (QuanTEEM)",
+   "organization": "Université Bourgogne Europe (QuanTEEM consortium)",
+   "category": "funded-degree",
+   "summary": "Two-year joint master's in quantum technologies across France, Germany and Denmark, with about twenty Erasmus Mundus scholarships for applicants from any country.",
+   "destination": {
+    "countries": [
+     "FR",
+     "DE",
+     "DK"
+    ],
+    "label": "France, Germany, Denmark"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Physics",
+     "Quantum technologies",
+     "Engineering"
+    ],
+    "academic": "Bachelor's degree in science (180 ECTS) or equivalent, or final-year students; strong physics background required.",
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Open to students of any nationality who hold a 180-ECTS science bachelor's degree or equivalent, or are in its final year. Applicants need a strong physics background and an official English language certificate.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "merit"
+    ],
+    "amount": 1400,
+    "currency": "EUR",
+    "amountText": "EUR 1,400 per month (net) for two years, plus waived tuition and insurance fees",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": true
+    },
+    "summary": "About 20 Erasmus Mundus scholarships, each paying EUR 1,400 a month for two years, with tuition and insurance fees waived. Self-funded students may also apply."
+   },
+   "application": {
+    "status": "opening-soon",
+    "recurring": true,
+    "opens": "2027-01-25",
+    "deadline": "2027-04-04",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Applications for the 2027 intake open January 25, 2027 and close April 4, 2027.",
+    "cycle": "2027-2029 edition (2027 intake)",
+    "duration": "2 years",
+    "requirements": null,
+    "method": "Online application via the e-candidat platform (Université de Bourgogne)",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.quanteem.eu/registration/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "eacea-erasmus-mundus",
+      "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325739",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/registration/",
+       "quote": "Applications for the 2027 intake of QuanTEEM will open on January 25th, 2027"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/registration/",
+       "quote": "Students from all over the world, without restriction of geographical origin, are welcome to apply."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/registration/",
+       "quote": "Students from all over the world, without restriction of geographical origin, are welcome to apply."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/",
+       "quote": "Erasmus Mundus Master in Quantum Technologies and Engineering"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/registration/",
+       "quote": "€1400 monthly scholarship over two years, in addition to waived tuition and insurance fees."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/registration/",
+       "quote": "will open on January 25th, 2027 and will close on April, 4th, 2027."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.quanteem.eu/registration/",
+       "quote": "Applications for the 2027 intake of QuanTEEM will open on January 25th, 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -8423,6 +11824,152 @@
    ]
   },
   {
+   "id": "sda-bocconi-full-time-mba-tuition-waivers-and-scholarships",
+   "slug": "sda-bocconi-full-time-mba-tuition-waivers-and-scholarships",
+   "title": "SDA Bocconi Full-Time MBA Tuition Waivers and Scholarships",
+   "organization": "SDA Bocconi School of Management",
+   "category": "university-aid",
+   "summary": "SDA Bocconi in Milan offers admitted Full-Time MBA candidates merit tuition waivers of 10–100% plus several targeted partial scholarships for the 2027-2028 class.",
+   "destination": {
+    "countries": [
+     "IT"
+    ],
+    "label": "Milan, Italy"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Business Administration"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Admitted candidates to the 2027-2028 Full-Time MBA are considered automatically for the merit waiver. Named scholarships require applying through the Application Portal and meeting the prerequisites in each notice of competition.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "merit",
+     "partial-tuition"
+    ],
+    "amount": null,
+    "currency": "EUR",
+    "amountText": "Merit tuition waivers of 10% to 100% of the €86,000 tuition (total budget €1,500,000); named partial waivers of 30–50%",
+    "covers": {
+     "tuition": true,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Tuition waivers only, ranging from 10% to 100% of program cost. Named awards (athletes, E-fellows, Nova talent, Reaching Out, Sailing/Ski Club, 30% Club for women) cover 30–50%. No stipend or housing is stated."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-01-14",
+    "timezone": null,
+    "deadlineType": "fixed",
+    "deadlineNote": "Four scholarship rounds for the 2027-2028 MBA: 15 Oct 2026 (passed), 14 Jan 2027, 11 Mar 2027, 28 Apr 2027. The merit-based tuition waiver is automatic on admission; the larger awards may come in the final admission rounds.",
+    "cycle": "2027-2028",
+    "duration": "Full-Time MBA program (2027-2028)",
+    "requirements": null,
+    "method": "Merit waiver: automatic on admission. Named scholarships: apply via the online Application Portal by the round deadlines.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/sda-bocconi-mba-scholarships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "Tuition waivers Full-time MBA 2027-2028"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "All admitted candidates are automatically considered for the “Merit-Based Tuition Waiver”"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "All admitted candidates are automatically considered for the “Merit-Based Tuition Waiver”"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "Tuition waivers Full-time MBA 2027-2028"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "Grants ranging from 10% to 100% of the total program cost may be awarded upon admission to our MBA."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "2nd round 14 Jan 2027"
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sdabocconi.it/en/mba-executive-mba/full-time-mba/fees-and-scholarships/",
+       "quote": "2nd round 14 Jan 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "sewanee-the-university-of-the-south-aid",
    "slug": "sewanee-the-university-of-the-south-aid",
    "title": "Financial aid for international students",
@@ -8916,6 +12463,153 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "skoll-scholarship-for-the-oxford-mba",
+   "slug": "skoll-scholarship-for-the-oxford-mba",
+   "title": "Skoll Scholarship for the Oxford MBA",
+   "organization": "Skoll Centre for Social Entrepreneurship, Saïd Business School, University of Oxford",
+   "category": "named-scholarship",
+   "summary": "Funds experienced social entrepreneurs from anywhere, with Global South applicants encouraged, to take Oxford's one-year MBA, paying full fees plus part of living costs.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "University of Oxford, United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": [
+     "Business",
+     "Social entrepreneurship"
+    ],
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Applicants need at least three years building and leading a social venture with significant impact, plus demonstrated need. They must hold an unconditional offer for the Oxford MBA.",
+    "exclusions": "Candidates whose MBA offer is still conditional at the shortlisting stage are not considered."
+   },
+   "funding": {
+    "classes": [
+     "full-tuition",
+     "stipend",
+     "need-based"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": "Full course fees plus partial living expenses",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Pays the full Oxford MBA course fees and part of living expenses. Scholars also join the Skoll Scholar community."
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "varies",
+    "deadlineNote": "Apply through the Oxford MBA application in stages 1, 2, 3 or 4 and upload the Skoll essays with it. The Skoll page gives no dates. The Saïd Business School deadlines page returned 403, so it was not checked.",
+    "cycle": "Annual, tied to the Oxford MBA admissions stages",
+    "duration": "Length of the Oxford MBA",
+    "requirements": null,
+    "method": "Apply for the Oxford MBA at Saïd Business School and include the Skoll Scholarship essays. Shortlisted candidates fill in a Logistics and Reference Form, then have online interviews.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://skollcentre.org/skoll-scholarship",
+    "apply": "https://skollcentre.org/skoll-scholarship"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/skoll-international-mba-scholarships-on-social-entrepreneurship/",
+      "seen": "2026-12-06"
+     },
+     {
+      "source": "opportunity-desk",
+      "url": "https://opportunitydesk.org/2026/08/05/skoll-scholarship-2026-2027/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://skollcentre.org/skoll-scholarship",
+       "quote": "Apply directly to Saïd Business School for the Oxford MBA during stages 1, 2, 3, or 4 of the admissions process."
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://skollcentre.org/skoll-scholarship",
+       "quote": "Minimum three years of experience building and leading a social venture, with demonstrated evidence of significant social impact."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://skollcentre.org/skoll-scholarship",
+       "quote": "All candidates, especially women, individuals from historically underrepresented groups, and those from the Global South, are encouraged to apply."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://skollcentre.org/skoll-scholarship",
+       "quote": "interested in undertaking an Oxford MBA to enhance and broaden their skills for more effective social change"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://skollcentre.org/skoll-scholarship",
+       "quote": "The scholarship covers full course fees and provides partial living expenses."
+      }
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
    }
   },
   {
@@ -10132,6 +13826,151 @@
    }
   },
   {
+   "id": "university-of-sydney-international-stipend-scholarship-usydis",
+   "slug": "university-of-sydney-international-stipend-scholarship-usydis",
+   "title": "University of Sydney International Stipend Scholarship (USYDIS)",
+   "organization": "University of Sydney",
+   "category": "university-aid",
+   "summary": "A competitive University of Sydney award for international research students that pays a yearly living stipend and automatically includes a full tuition fee scholarship.",
+   "destination": {
+    "countries": [
+     "AU"
+    ],
+    "label": "Australia (Sydney)"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd",
+     "masters"
+    ],
+    "fields": null,
+    "academic": "Competitive; research experience evidence required",
+    "language": null,
+    "financialNeed": null,
+    "summary": "International students commencing or enrolled in a higher degree by research at the University of Sydney; competitively awarded. Preference may go to those intending to enrol or enrolled in a PhD who have not previously held a government/university scholarship or completed an HDR at the same level.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "stipend",
+     "merit"
+    ],
+    "amount": 44293,
+    "currency": "AUD",
+    "amountText": "AUD 44,293 per year stipend (2027 rate) plus relocation and thesis allowance; paired University of Sydney Tuition Fee Scholarship covers 100% tuition for up to 14 research periods",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "AUD 44,293 p.a. stipend (2027 rate) plus relocation and thesis allowance; recipients automatically receive the University of Sydney Tuition Fee Scholarship covering 100% of tuition for up to 14 research periods."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2026-12-18",
+    "timezone": "Australia/Sydney",
+    "deadlineType": "fixed",
+    "deadlineNote": "18 December 2026 is the submission deadline for Research Periods 3 and 4, 2027. Next round (Research Periods 1 and 2, 2028) closes 10 September 2027. Applicants must also apply for HDR admission through Sydney Courses by the international admission deadlines.",
+    "cycle": "2027 intake (Research Periods 3 and 4)",
+    "duration": "Tuition covered for up to 14 research periods; stipend duration not stated on page",
+    "requirements": null,
+    "method": "Apply for HDR admission via Sydney Courses, then submit the RTP scholarship application form (one form covers RTP and equivalent University scholarships) by the round deadline.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "apply": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/international-scholarships-at-university-of-sydney/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "University of Sydney International Stipend Scholarship (USYDIS)"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "International students Commencing or enrolled in a higher degree by research Competitively awarded"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "provide financial support to international postgraduate research students"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "Preference may be given to applicants who: intending to enrol or currently enrolled in a PhD"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "$44,293 p.a. stipend (2027 rate) ... Those awarded with a USYDIS will automatically be awarded this scholarship 100% tuition fees"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "Research Period 3 and 4, 2027 18 December 2026"
+      }
+     },
+     "status": {
+      "status": "conflict",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+       "quote": "Research Period 3 and 4, 2027 18 December 2026 26 February 2027"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
    "id": "uwc-ethiopia",
    "slug": "uwc-ethiopia",
    "title": "UWC (United World Colleges) through the Ethiopia national committee",
@@ -10488,6 +14327,283 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "warwick-chancellor-s-phd-scholarships-warwick-pgr-scholarship-competitions",
+   "slug": "warwick-chancellor-s-phd-scholarships-warwick-pgr-scholarship-competitions",
+   "title": "Warwick Chancellor's PhD Scholarships (Warwick PGR Scholarship Competitions)",
+   "organization": "University of Warwick",
+   "category": "university-aid",
+   "summary": "The University of Warwick runs a doctoral funding competition, including Faculty and Interdisciplinary Chancellors' awards, that pays full fees and a living stipend for researchers of any nationality.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "phd"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": null,
+    "financialNeed": null,
+    "summary": "Applicants must be starting a PhD, MPhil/PhD, EngD or the PhD stage of a Masters+PhD at Warwick in 2027/28. The Chancellors' streams are open to any nationality or fee status.",
+    "exclusions": "The China Scholarship Council stream requires a PRC passport. Awards cannot be deferred to a later year."
+   },
+   "funding": {
+    "classes": [
+     "fully-funded",
+     "stipend",
+     "merit"
+    ],
+    "amount": null,
+    "currency": "GBP",
+    "amountText": "Full UK or international fees, a tax-free stipend at the UKRI rate for 3.5 years, and a £5,000 Research Training and Support Grant",
+    "covers": {
+     "tuition": true,
+     "stipend": true,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "Pays full UK or international tuition and a tax-free maintenance stipend at the UKRI rate, plus a £5,000 research training grant."
+   },
+   "application": {
+    "status": "unknown",
+    "recurring": true,
+    "opens": "2026-10-05",
+    "deadline": "2026-12-10",
+    "timezone": "GMT",
+    "deadlineType": "fixed",
+    "deadlineNote": "For 2027/28 entry, all deadlines are at 16:59 GMT. Course applications are due 7 December 2026, scholarship applications 10 December 2026 and references 21 December 2026. Offers are released 5 March 2027.",
+    "cycle": "2027/28",
+    "duration": "3.5 years full-time (4 years for some streams); part-time is pro rata",
+    "requirements": null,
+    "method": "Apply for a Warwick research course first and receive an applicant ID, then submit the scholarship application through the ITS applicant account.",
+    "fee": null
+   },
+   "links": {
+    "official": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+    "apply": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int"
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/warwick-chancellors-international-scholarships/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+       "quote": "Warwick PGR Scholarship Competitions"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+       "quote": "Be starting in academic year 2027/28"
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+       "quote": "Be of any nationality or fee status."
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+       "quote": "PhD, MPhil/PhD, EngD and the PhD stage of a Masters+PhD course"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+       "quote": "Full payment of your academic fees (UK or international)."
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int",
+       "quote": "Scholarship Applications 10 December 2026"
+      }
+     },
+     "status": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
+   }
+  },
+  {
+   "id": "warwick-global-excellence-scholarship-undergraduate",
+   "slug": "warwick-global-excellence-scholarship-undergraduate",
+   "title": "Warwick Global Excellence Scholarship (Undergraduate)",
+   "organization": "University of Warwick",
+   "category": "university-aid",
+   "summary": "The University of Warwick runs a merit-based Global Excellence Scholarship for top international students. Details for 2027 entry are still being finalised.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": null,
+     "exclude": null,
+     "regions": [
+      "worldwide"
+     ]
+    },
+    "levels": [
+     "undergraduate",
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": "English",
+    "financialNeed": null,
+    "summary": "Exceptional international undergraduate and postgraduate taught applicants for 2027 entry. Full criteria are not yet published.",
+    "exclusions": null
+   },
+   "funding": {
+    "classes": [
+     "unverified"
+    ],
+    "amount": null,
+    "currency": null,
+    "amountText": null,
+    "covers": {
+     "tuition": null,
+     "stipend": null,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": null
+   },
+   "application": {
+    "status": "recurring",
+    "recurring": true,
+    "opens": null,
+    "deadline": null,
+    "timezone": null,
+    "deadlineType": "unknown",
+    "deadlineNote": "No 2027-entry deadline has been published yet. Warwick says it is still finalising the scheme.",
+    "cycle": "2027 entry",
+    "duration": null,
+    "requirements": null,
+    "method": null,
+    "fee": null
+   },
+   "links": {
+    "official": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/warwick-undergraduate-global-excellence-scholarship-for-international-students/",
+      "seen": "2026-12-06"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+       "quote": "open to exceptional international undergraduate and postgraduate taught students for 2027 entry"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+       "quote": "open to exceptional international undergraduate and postgraduate taught students for 2027 entry"
+      }
+     },
+     "nationalities": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+       "quote": "open to exceptional international undergraduate and postgraduate taught students for 2027 entry"
+      }
+     },
+     "funding": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "deadline": {
+      "status": "pending",
+      "checked": "2026-12-06",
+      "evidence": null
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-06",
+      "evidence": {
+       "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/global-excellence-2027/",
+       "quote": "currently finalising the details of our scheme"
+      }
+     }
+    },
+    "lastVerified": "2026-12-06"
+   },
+   "created": "2026-12-06",
+   "modified": "2026-12-06",
+   "review": {
+    "notes": null
    }
   },
   {

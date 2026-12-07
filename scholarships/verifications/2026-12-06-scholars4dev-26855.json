@@ -1,0 +1,129 @@
+{
+ "id": "danish-government-scholarships-at-the-university-of-copenhagen",
+ "key": "scholars4dev:26855",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+ "rejectReason": null,
+ "record": {
+  "title": "Danish Government Scholarships at the University of Copenhagen",
+  "organization": "University of Copenhagen (Danish Government)",
+  "category": "government",
+  "summary": "Competitive Danish government awards that waive tuition and provide a monthly living grant for outstanding non-EU/EEA students admitted to University of Copenhagen master's programmes.",
+  "destination": {
+   "countries": [
+    "DK"
+   ],
+   "label": "Copenhagen, Denmark"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": null,
+   "language": "English",
+   "summary": "You must be a citizen of a country outside the EU, EEA or Switzerland, be admitted to a UCPH master's programme and hold a time-limited Danish study residence permit. People with Danish citizen rights or SU eligibility cannot get it. Awards are merit-based and highly competitive.",
+   "exclusions": "EU/EEA/Swiss citizens. Those with a legal claim to Danish citizens' rights. Those eligible for SU (State Educational Grant). Certain children of foreign residence-permit holders (Aliens Act §9c(1)/§9m)."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Full tuition fee waiver plus a living-expenses grant of DKK 11,225 per month (2026 level) for 22 months.",
+   "amountText": "Full tuition fee waiver plus DKK 11,225 per month (2026 level) for basic living expenses, for 22 months",
+   "amount": 11225,
+   "currency": "DKK"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "CET",
+   "deadlineType": "fixed",
+   "deadlineNote": "No separate scholarship application. Consideration is automatic with the master's application. UCPH's dates page says fee-paying (non-EU/EEA) applicants for September start apply by 15 January at 23:59 CET. The portal opens 15 November, and replies come by 12 March. No year is printed.",
+   "cycle": null,
+   "duration": "22 months (two-year master's)",
+   "method": "Automatic consideration for non-EU/EEA applicants who are offered admission to an MA/MSc programme. Selected students are notified through the application portal."
+  },
+  "links": {
+   "official": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+   "apply": "https://www.ku.dk/studies/admission/masters-important-dates-and-deadlines"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/danish-state-scholarships-at-university-of-copenhagen/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+    "quote": "All non-EU/EEA applicants to the University of Copenhagen's MA/MSc degree programmes will automatically be considered for the Danish Government Scholarship"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+    "quote": "a citizen of a country outside the EU, EEA (the European Economic Area) or Switzerland admitted to a master's degree programme at the University of Copenhagen"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+    "quote": "offered to highly talented students with outstanding academic records from non-EU/EEU countries"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+    "quote": "admitted to a master's degree programme at the University of Copenhagen"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
+    "quote": "granted as full tuition fee waivers and to cover basic living expenses for 22 months (2026 level: DKK 11,225 per month)"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The discovery link (tuition-fees-and-scholarships) only points elsewhere; the substantive page is /studies/admission/scholarships-for-full-degree-students. The official name is 'Danish Government Scholarships', not 'Danish State Scholarships', and it is distinct from the SU State Educational Grant. There is no separate scholarship application: it is tied to the master's admission. The non-EU fee-payer deadline (15 January, portal opens 15 November) appears without a year on /studies/admission/masters-important-dates-and-deadlines, so the deadline is left null. The page also says only a limited number are offered and does not state the number. Whether students must pay any other costs (e.g. the application fee) is not stated on the scholarship page. Check: Fully funded is supported. The page says the scholarship covers full tuition fee waivers and basic living expenses for 22 months, with a stipend of DKK 11,225 per month at the 2026 level. It lists no other required costs. Check: The page can't confirm the claim that applications are not open now. There is no separate scholarship application: all non-EU/EEA applicants offered admission to a KU master's programme are considered automatically. So the real timing is the master's admission cycle, and the page only links to the 'Important dates and deadlines' pages without listing any dates. KU's master's admission for the next intake may already be open in December 2026, so 'not open' could be wrong. Check the admission dates page. Check: The page gives no scholarship deadline. The only deadline it mentions is for accepting an offer ('within the specified deadline'), and the date itself isn't given. Check: International eligibility is supported, but narrowly. It applies only to citizens of countries outside the EU, EEA and Switzerland who are admitted to a KU master's programme (not bachelor's or PhD), hold a time-limited Danish study residence permit, and have no claim to Danish citizen rights or SU grants. Check: The scholarship is competitive and not guaranteed. University Management decides each year which programmes get scholarships, and selection follows each programme's criteria. Financial need isn't considered.",
+ "applied": "2026-12-06"
+}

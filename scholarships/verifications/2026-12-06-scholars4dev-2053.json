@@ -1,0 +1,136 @@
+{
+ "id": "university-of-sydney-international-stipend-scholarship-usydis",
+ "key": "scholars4dev:2053",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+ "rejectReason": null,
+ "record": {
+  "title": "University of Sydney International Stipend Scholarship (USYDIS)",
+  "organization": "University of Sydney",
+  "category": "university-aid",
+  "summary": "A competitive University of Sydney award for international research students that pays a yearly living stipend and automatically includes a full tuition fee scholarship.",
+  "destination": {
+   "countries": [
+    "AU"
+   ],
+   "label": "Australia (Sydney)"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd",
+    "masters"
+   ],
+   "fields": null,
+   "academic": "Competitive; research experience evidence required",
+   "language": null,
+   "summary": "International students commencing or enrolled in a higher degree by research at the University of Sydney; competitively awarded. Preference may go to those intending to enrol or enrolled in a PhD who have not previously held a government/university scholarship or completed an HDR at the same level.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "AUD 44,293 p.a. stipend (2027 rate) plus relocation and thesis allowance; recipients automatically receive the University of Sydney Tuition Fee Scholarship covering 100% of tuition for up to 14 research periods.",
+   "amountText": "AUD 44,293 per year stipend (2027 rate) plus relocation and thesis allowance; paired University of Sydney Tuition Fee Scholarship covers 100% tuition for up to 14 research periods",
+   "amount": 44293,
+   "currency": "AUD"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2026-12-18",
+   "timezone": "Australia/Sydney",
+   "deadlineType": "fixed",
+   "deadlineNote": "18 December 2026 is the submission deadline for Research Periods 3 and 4, 2027. Next round (Research Periods 1 and 2, 2028) closes 10 September 2027. Applicants must also apply for HDR admission through Sydney Courses by the international admission deadlines.",
+   "cycle": "2027 intake (Research Periods 3 and 4)",
+   "duration": "Tuition covered for up to 14 research periods; stipend duration not stated on page",
+   "method": "Apply for HDR admission via Sydney Courses, then submit the RTP scholarship application form (one form covers RTP and equivalent University scholarships) by the round deadline."
+  },
+  "links": {
+   "official": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "apply": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/international-scholarships-at-university-of-sydney/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "University of Sydney International Stipend Scholarship (USYDIS)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "International students Commencing or enrolled in a higher degree by research Competitively awarded"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "provide financial support to international postgraduate research students"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "Preference may be given to applicants who: intending to enrol or currently enrolled in a PhD"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "$44,293 p.a. stipend (2027 rate) ... Those awarded with a USYDIS will automatically be awarded this scholarship 100% tuition fees"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "Research Period 3 and 4, 2027 18 December 2026"
+   }
+  },
+  "status": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "quote": "Research Period 3 and 4, 2027 18 December 2026 26 February 2027"
+   }
+  }
+ },
+ "notes": "USYDIS shares one application form and timeline with the international RTP Stipend Scholarship on the same page. Recipients automatically get the University of Sydney Tuition Fee Scholarship. OSHC appears only under the RTP Fee Offset benefits, not the USYDIS/Tuition Fee Scholarship, so insurance is left null. Levels: the page says 'higher degree by research' (PhD and research master's/MPhil) and prefers PhD applicants. The open status rests on the 18 Dec 2026 deadline for the RP3/4 2027 round, which is 12 days away. The page has no explicit 'applications open' statement. HDR admission must also be submitted by the international admission deadlines. Not a duplicate of any existing listing. Second check did not confirm \"fully funded\"; class removed. Second check did not confirm applications are open. Check: Fully funded is only partly supported. USYDIS pays a stipend of $44,293 a year (2027 rate) plus a relocation and thesis allowance, and recipients automatically get the University of Sydney Tuition Fee Scholarship (100% of tuition for up to 14 research periods). But the page lists Overseas Student Health Cover (OSHC) only under the RTP Fee Offset, not under USYDIS or its tuition scholarship. International students must have OSHC, so they may have to pay for it themselves. Check: USYDIS is competitively awarded, so funding is not guaranteed. Check: The page never says applications are open. It lists upcoming deadlines and a 'Submit RTP form' link, which suggests they are, but it gives no opening date or status. Check: The 18 December 2026 deadline applies only to Research Periods 3 and 4 of 2027. Periods 1 and 2 of 2027 closed on 11 September 2026; the next deadline after this one is 10 September 2027, for Periods 1 and 2 of 2028. Check: New students must also apply for admission through Sydney Courses by the deadline, as well as submitting the scholarship form.",
+ "applied": "2026-12-06"
+}

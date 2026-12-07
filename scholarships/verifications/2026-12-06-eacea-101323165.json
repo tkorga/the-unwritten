@@ -1,0 +1,144 @@
+{
+ "id": "erasmus-mundus-joint-master-in-urban-climate-and-sustainability-murcs-scholarshi",
+ "key": "eacea:101323165",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://murcs.eu/how-to-apply/scholarships/",
+ "rejectReason": null,
+ "record": {
+  "title": "Erasmus Mundus Joint Master in Urban Climate and Sustainability (MUrCS) Scholarships",
+  "organization": "Glasgow Caledonian University (MUrCS Erasmus Mundus consortium)",
+  "category": "funded-degree",
+  "summary": "A two-year joint master's on urban climate and sustainability across European partner universities, offering Erasmus Mundus scholarships that pay tuition and a monthly living grant to applicants from any country.",
+  "destination": {
+   "countries": [
+    "GB",
+    "FI",
+    "ES"
+   ],
+   "label": "United Kingdom (Glasgow), Finland, Spain"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Urban planning",
+    "Climate",
+    "Sustainability",
+    "Environmental science"
+   ],
+   "academic": "Bachelor's degree in a related field plus two years of full-time work experience after the degree",
+   "language": "English",
+   "summary": "Applicants need a bachelor's degree or equivalent in a field related to urban climate or sustainability, two years of full-time work experience after the degree, and English proficiency (for example, IELTS 6.5 with at least 6.0 in every component). Anyone who has already held an EMJM scholarship cannot receive another one.",
+   "exclusions": "Students who have already held an EMJM scholarship are not eligible. Any one nationality is limited to no more than 10% of the scholarships across the project period."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "full-tuition",
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null,
+    "insurance": true
+   },
+   "summary": "The scholarship pays the full tuition fee (18,000 EUR) and a 33,600 EUR living-cost grant paid as 24 monthly payments of 1,400 EUR. Holders also have insurance cover. Students must pay for their own accommodation and visa costs themselves. The page gives about 17 scholarships per year as the average.",
+   "amountText": "Full tuition (18,000 EUR) plus 33,600 EUR living-cost grant (24 x 1,400 EUR monthly)",
+   "amount": 33600,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "CET",
+   "deadlineType": "fixed",
+   "deadlineNote": "The homepage says MUrCS2027 applications are open until 15 January at 12:00 CET, but it gives no year. The application schedule says online applications open in mid-November and pre-qualification closes on January 15.",
+   "cycle": "2027 intake (MUrCS2027)",
+   "duration": "2 years (120 ECTS)",
+   "method": "Online application through the MUrCS application portal: pre-qualification, then final selection"
+  },
+  "links": {
+   "official": "https://murcs.eu/how-to-apply/scholarships/",
+   "apply": "https://application.murcs.eu/applicant_login.php"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323165",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "http://www.murcs.eu/",
+    "quote": "MUrCS2027 is open for application until 15 January @ 12:00 CET."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://murcs.eu/how-to-apply/eligibility/",
+    "quote": "Bachelor degree or equivalent in a field relating to Urban Climate/Sustainability"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://murcs.eu/how-to-apply/scholarships/",
+    "quote": "EMJM scholarships can be offered to students from all over the world."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "http://www.murcs.eu/",
+    "quote": "2-year Master in Urban Climate and Sustainability"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://murcs.eu/how-to-apply/scholarships/",
+    "quote": "33 600 € to support living costs"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": {
+    "url": "https://murcs.eu/how-to-apply/application/",
+    "quote": "Deadline for pre-qualification applications: January 15, 12:00 CET"
+   }
+  },
+  "status": {
+   "status": "conflict",
+   "evidence": {
+    "url": "http://www.murcs.eu/",
+    "quote": "MUrCS2027 is open for application until 15 January @ 12:00 CET."
+   }
+  }
+ },
+ "notes": "The homepage says the European Commission renewed funding for MUrCS2026-2029 and that MUrCS2027 is open until 15 January at 12:00 CET. No year is printed with that date, so deadline is null. Because the homepage says applications are open now, status is open. GCU's own pages and news name Glasgow Caledonian University as the coordinator, while murcs.eu itself does not name one. The partner list (LAB in Finland, Huelva in Spain) should be rechecked, because the partners have changed over time. Accommodation and travel are left null: the page says tuition does not cover them, but the living grant is meant to support living costs. Second check did not confirm applications are open. Check: Scholarships page (last updated Oct 20, 2026) does not say whether applications are open, which intake/cycle is current, or when applications open, so 'open now' is not supported. Check: No deadline appears on the scholarships page. The parent How to Apply page gives an annual pre-qualification deadline of January 15 with no year. The linked Application Schedule page (/how-to-apply/application-schedule/) returned 404. Check: Fully funded is supported for the EMJM scholarship: full tuition (18,000 EUR) plus a 33,600 EUR living allowance (24 x 1,400 EUR) plus insurance. However, the page lists travel between institutions, visa/residence permit costs, accommodation, literature and computers as not included in tuition, so students pay for these out of the allowance. The page also says additional conditions apply. Check: The scholarship is competitive (about 17 per year). Previous EMJM holders are excluded, and no more than 10% of scholarships can go to a single nationality (except targeted regions). Applicants should not be expecting other scholarships or already have funding for the whole course. Check: International eligibility is supported: the page says students from anywhere in the world can apply.",
+ "applied": "2026-12-06"
+}

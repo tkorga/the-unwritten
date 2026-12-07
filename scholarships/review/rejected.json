@@ -1,0 +1,30 @@
+[
+ {
+  "key": "opportunity-desk:177360",
+  "id": "mastercard-oxford",
+  "officialUrl": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
+  "reason": "Duplicate of mastercard-oxford. The official SBS page and the afox.ox.ac.uk Mastercard Foundation Scholars Program page both returned HTTP 403 to automated fetching. I did not try to get around the block. This candidate is the Saïd Business School (Oxford MBA) entry point for the same Mastercard Foundation AfOx Scholarships at Oxford already listed as mastercard-oxford, so I rejected it as a duplicate. Aggregator claims, all unverified: up to 3 awards for the full-time Oxford MBA starting 2027-28, covering full course fees plus a living-cost grant of at least £21,805; open to African nationals ordinarily resident in Africa; no separate scholarship application, and MBA applicants who apply by the deadline are considered automatically; deadline reported as 6 January 2027 (one source says 8 January 2027). The mastercard-oxford listing could note that the MBA is a covered course, once someone confirms this by hand on the official page.",
+  "date": "2026-12-06"
+ },
+ {
+  "key": "opportunity-desk:179778",
+  "id": "mastercard-sciencespo",
+  "officialUrl": "https://apply.semantikmatch.com/sciences-po/dashboard/applications/create/e8885819-8dc5-4501-9920-5239ec637d44",
+  "reason": "Duplicate of mastercard-sciencespo. Duplicate of existing listing mastercard-sciencespo. Newer facts for the 2027 intake from the official Sciences Po graduate-study page: round 1 deadline 23 Nov 2026 (passed), round 2 deadline 14 Dec 2026 (admission decision by 1 Apr 2027), and scholarship results in April 2027. Eligibility: African citizenship only, with non-African dual citizens excluded, and applicants must not already hold or be pursuing a master's. Funding: 'covers the full financial needs'. Search snippets also mention full tuition, living costs and reserved Paris housing, but I did not quote these directly, so covers.* are left null. The page does not say outright that applications are open. Status 'open' is inferred from the 14 Dec 2026 deadline being still ahead.",
+  "date": "2026-12-06"
+ },
+ {
+  "key": "opportunity-desk:180418",
+  "id": "mastercard-cambridge",
+  "officialUrl": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
+  "reason": "Duplicate of mastercard-cambridge. This is the same programme as the existing listing mastercard-cambridge. Newer facts: the homepage has a news item dated 11 Sep 2026 that says \"Applications now open for 2027/2028\". The scholarship deadline depends on the course and is usually early December or January, earlier than the standard Cambridge deadline; no year is printed. The eligibility page says applicants must be from and live in an African country and that the award covers any full-time master's except the MACC, MBA, MCL and MFIN. The pages read did not list what the scholarship pays for (they point to a separate 'What we offer' page), so funding is still unverified.",
+  "date": "2026-12-06"
+ },
+ {
+  "key": "opportunity-desk:180767",
+  "id": "nlng-undergraduate-scholarship-scheme-ugss",
+  "officialUrl": "https://nlngscholarships.smapply.io/prog/ugss/",
+  "reason": "The official SmApply page was read. Only Nigerian citizens who live in Nigeria can apply, so there is no route for international students. The page gives no award amount or list of what the scholarship covers. Rejected as citizens-only. Applications opened on 30 Nov 2026 and close on 31 Dec 2026.",
+  "date": "2026-12-06"
+ }
+]

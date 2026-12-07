@@ -1,0 +1,137 @@
+{
+ "id": "adlerbert-study-scholarships",
+ "key": "scholars4dev:22715",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+ "rejectReason": null,
+ "record": {
+  "title": "Adlerbert Study Scholarships",
+  "organization": "Chalmers University of Technology (funded by the Adlerbert Foundations)",
+  "category": "university-aid",
+  "summary": "A small number of full tuition waivers for new fee-paying master's students at Chalmers in Sweden who are citizens of 143 listed countries, awarded for academic excellence.",
+  "destination": {
+   "countries": [
+    "SE"
+   ],
+   "label": "Sweden"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "developing"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "All Chalmers master's programmes"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "First-year applicants to any Chalmers master's programme who must pay tuition fees and hold citizenship of one of 143 specified countries. Selection is based on academic excellence, mainly a weighted average grade of at least 80%, plus the standing of the home university and how the applicant ranked their Chalmers programmes.",
+   "exclusions": "Current Chalmers students are not eligible. Only citizens of the 143 listed countries can apply."
+  },
+  "funding": {
+   "classes": [
+    "full-tuition",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Waives the full tuition fee for the 2-year master's programme. The page says nothing about living costs.",
+   "amountText": "100% tuition fee waiver for a 2-year (4-semester) master's programme",
+   "amount": null,
+   "currency": null
+  },
+  "application": {
+   "status": "opening-soon",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-02-01",
+   "timezone": "Europe/Stockholm",
+   "deadlineType": "fixed",
+   "deadlineNote": "Chalmers scholarship portal opens mid December 2026 and closes 1 February 2027. Applicants must first apply to a Chalmers master's programme at universityadmissions.se, ranked as first choice, and need that application number.",
+   "cycle": "2027 admission round",
+   "duration": "2 years (4 semesters)",
+   "method": "Apply to a Chalmers master's programme through universityadmissions.se, then submit a separate application in the Chalmers scholarship portal."
+  },
+  "links": {
+   "official": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+   "apply": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/how-to-apply-for-a-scholarship/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/adlerbert-study-scholarships-at-chalmers-university-of-technology/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "100% tuition fee waivers funded by the Adlerbert Foundations and administered by Chalmers"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "weighted average grade (at least 80%)"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "for students who are citizens of one of 143 specified countries"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "1st year Master's programme applicants"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "Covers 100% of the tuition fees (4 semesters/2 year programme)"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "will be open from mid December 2026 until 1 February 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "quote": "The application period for scholarships administered by Chalmers for Master's programmes will be open from mid December 2026 until 1 February 2027."
+   }
+  }
+ },
+ "notes": "The Adlerbert details sit in a collapsible section of the official scholarships page. They still say 'Four scholarships will be awarded in 2026', and the page says 2027 round information will be published when available. The application window (mid Dec 2026 to 1 Feb 2027) is already stated for the 2027 round. The 143-country list is a PDF on the official page (https://cms.www.chalmers.se/Media/wsahwwxh/countries-adlerbert-study-scholarships.pdf, dated 2023); it could not be fetched, so nationalitiesInclude is null. The 'developing' region is inferred, not stated. This is separate from the small Adlerbert Foreign Student Hospitality grant for enrolled students. It is not a duplicate of any existing listing. Check: The page lists 'The Adlerbert Study Scholarships' only as a heading. It gives no Adlerbert-specific details on coverage, eligibility or dates. Check: Fully funded: the page states no coverage amount and does not mention living costs being covered. It only says 'Scholarships can help cover tuition fees'. Nothing shows the award is fully funded, so the claim 'false' is consistent with the page. The page does not say outright that it is not fully funded. Check: Open now: the page says the application period 'will be open from mid December 2026 until 1 February 2027'. It also says information for the 2027 round 'will be published on this page when available'. As of 2026-12-06 the period is not yet open, so the claim 'false' holds. Check: Deadline: the date 1 February 2027 is given for Chalmers scholarships in general, and the page says it 'aligns with the programme application deadline'. The page does not state a deadline for Adlerbert by name. Check: International eligibility: the page covers scholarships for fee-paying students, meaning prospective Master's applicants who must pay tuition fees, which in practice means non-EU/EEA students. It does not state citizenship rules explicitly. Check: Applicants must first apply to a programme through universityadmissions.se. The scholarships are for prospective students only. The page was last updated 1 December 2026. Opening date given as \"2026-12 (mid December)\".",
+ "applied": "2026-12-06"
+}

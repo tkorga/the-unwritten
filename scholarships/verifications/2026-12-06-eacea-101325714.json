@@ -1,0 +1,139 @@
+{
+ "id": "re-anima-european-master-in-animation-erasmus-mundus-scholarships",
+ "key": "eacea:101325714",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.reanima.eu/application/scholarships",
+ "rejectReason": null,
+ "record": {
+  "title": "RE:ANIMA European Master in Animation (Erasmus Mundus scholarships)",
+  "organization": "RE:ANIMA consortium (Universidade Lusófona, IADT, LUCA School of Arts)",
+  "category": "funded-degree",
+  "summary": "A two-year joint animation master's across Portugal, Ireland and Belgium, with 15 to 18 Erasmus Mundus scholarships per intake that pay tuition plus a monthly allowance.",
+  "destination": {
+   "countries": [
+    "PT",
+    "IE",
+    "BE"
+   ],
+   "label": "Portugal, Ireland, Belgium"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": [
+    "Animation",
+    "Film production"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "European and non-European applicants with a BA (EQF level 6) related to animation/film, or another field plus relevant animation experience; English at B2 (e.g. IELTS 6.0, TOEFL iBT 79).",
+   "exclusions": "Previous Erasmus Mundus/EMJM scholarship holders are not eligible; Erasmus+ holders cannot receive another EU scholarship for the same course."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "merit"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "EM scholarship covers the full tuition fee and pays EUR 1,400 monthly toward installation, travel and subsistence for up to 24 months.",
+   "amountText": "Full tuition (EUR 15,000 programme fee) plus EUR 1,400 per month for up to 24 months",
+   "amount": 1400,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "WET",
+   "deadlineType": "fixed",
+   "deadlineNote": "Call deadline 27 January 2027 at 23:59 WET; language test results must arrive by end of January. Applications open each October.",
+   "cycle": "2027 intake",
+   "duration": "4 semesters (24 months)",
+   "method": "Online application through the programme website"
+  },
+  "links": {
+   "official": "https://www.reanima.eu/application/scholarships",
+   "apply": "https://www.reanima.eu/application"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "eacea-erasmus-mundus",
+     "url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325714",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.reanima.eu/",
+    "quote": "a new erasmus mundus joint master degree (emjmd)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.reanima.eu/application/application-requirements",
+    "quote": "RE:ANIMA is open to European and non-European students with a BA degree related with animation and film production."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.reanima.eu/application/application-requirements",
+    "quote": "open to European and non-European students"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.reanima.eu/application/tuition-fees",
+    "quote": "The participation costs/tuition fees for the whole study period of four semesters is 15 000 Euro"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.reanima.eu/application/scholarships",
+    "quote": "will cover the total tuition fee"
+   }
+  },
+  "deadline": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.reanima.eu/",
+    "quote": "RE:Anima call is open. Deadline for submission is 27th January 2027 at 23:59 (WET)."
+   }
+  },
+  "status": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.reanima.eu/",
+    "quote": "RE:Anima call is open."
+   }
+  }
+ },
+ "notes": "The homepage says the call is open with a 27 Jan 2027 deadline. It does not name the intake year, but because applications open each October this is taken to be the 2027 intake. The scholarships page says each intake gets 15 to 18 scholarships and does not name an edition. The site does not mention insurance or label a coordinator; Universidade Lusófona (COFAC) runs the site and is the likely coordinator. The amount field is the monthly allowance. Second check did not confirm applications are open. Deadline 2027-01-27 not confirmed by second check. Second check did not confirm international eligibility. Check: The scholarships page gives no application deadline, so 2027-01-27 cannot be checked against it. Check: The page says nothing about whether applications are open now or which intake is being recruited. Check: The page does not say that international or non-EU students are eligible. The only requirement it lists is a first higher-education degree or a recognised equivalent. Erasmus Mundus is usually open to all nationalities, but this page does not say so. Check: Funding: the page says the scholarship covers the full tuition fee plus 1,400 EUR a month for up to 24 months, for installation, travel and living costs. That supports 'fully funded'. Only 15 to 18 scholarships are given per intake, awarded on excellence, so not every admitted student gets one. Check: Students who already received an EMJM or Erasmus Mundus scholarship cannot apply, and holders cannot combine it with another EU-funded scholarship. Check: The page footer says 2023, so the content may be out of date."
+}

@@ -1,0 +1,139 @@
+{
+ "id": "ens-psl-international-selection",
+ "key": "scholars4dev:10324",
+ "checked": "2026-12-06",
+ "decision": "publish",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+ "rejectReason": null,
+ "record": {
+  "title": "ENS-PSL International Selection",
+  "organization": "École normale supérieure – PSL (ENS-PSL)",
+  "category": "university-aid",
+  "summary": "A competitive entrance route for students who studied at foreign universities to join ENS-PSL in Paris, giving a three-year grant and campus housing.",
+  "destination": {
+   "countries": [
+    "FR"
+   ],
+   "label": "Paris, France"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate",
+    "masters"
+   ],
+   "fields": [
+    "Arts and Humanities",
+    "Sciences"
+   ],
+   "academic": null,
+   "language": "French (motivation letter in French; Arts & Humanities applicants are advised to be fluent in French)",
+   "summary": "For young graduates who studied at a foreign university, entering ENS at licence 3 or master 1. Arts & Humanities applicants must be 25 or younger and Sciences applicants under 26. Applicants must have spent only limited time in France (10 months for Arts & Humanities, 6 months in French higher education for Sciences) and must not have applied before.",
+   "exclusions": "Anyone who has applied to the International Selection before. Anyone over the age limit. Anyone who has spent more than the allowed time in France or in French higher education during the competition year or the year before."
+  },
+  "funding": {
+   "classes": [
+    "stipend",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": true,
+    "accommodation": true,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Admitted students get a 1,000 euro grant for three years, paid monthly, plus a room on an ENS-PSL campus. The page does not mention tuition fees.",
+   "amountText": "A 1,000 euro grant for 3 years (paid monthly according to the payment schedule) plus a room on an ENS-PSL campus",
+   "amount": 1000,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": "2026-10-16",
+   "deadline": "2026-12-15",
+   "timezone": "Europe/Paris",
+   "deadlineType": "fixed",
+   "deadlineNote": "Applications run from 16 October 2026 to 15 December 2026, 14:00 Paris time, on the OnePSL30 platform (2027 session). Shortlist results come out from late January 2027, tests are in February and March 2027, and final results come out in March 2027.",
+   "cycle": "2027 session (entry September 2027)",
+   "duration": "3 years",
+   "method": "Online application on the OnePSL30 platform (concoursens.candidature.onepsl30.fr) with a CV, a motivation letter in French, transcripts, a high school diploma, and 2 to 4 recommendation letters. Arts & Humanities applicants also send a research project. Shortlisted candidates then take tests."
+  },
+  "links": {
+   "official": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+   "apply": "https://concoursens.candidature.onepsl30.fr"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/ens-international-selection-scholarships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "The competitive examination of the International selection is intended to young graduates"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "Candidates must justify at least one year of undergraduate studies awarded by a foreign university"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "Candidates must justify at least one year of undergraduate studies awarded by a foreign university"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "enrolled in the 3rd year of bachelor (licence 3) or 1st year of master (master 1)"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "a 1000 euros grant for 3 years"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "Application : From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "quote": "Application : From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+   }
+  }
+ },
+ "notes": "The old ens.fr link now redirects to ens.psl.eu. The grant text (\"1000 euros grant for 3 years\") does not say whether 1,000 euros is a monthly amount, though payments are monthly. The page says nothing about tuition, so this is not marked fully funded. One part of the page labels the application window 2027 while the key-dates section prints 16 Oct–15 Dec 2026. The 2026 dates fit the rest of the timeline (results in January–March 2027), so 2026 is used, but the label mismatch should be rechecked. The Sciences section also mentions a first form at formulaires.ens.psl.eu. No nationality restriction is stated; the route is defined by foreign-university study and limited time spent in France. Check: The page's schedule tables give the application window as 16 October 2027 to 15 December 2027, but the text below them gives 16 October 2026 to 15 December 2026 (14:00 Paris time) for the 2027 intake. The 2026 dates look correct, but the inconsistency should be noted. Check: Deadline 15 December 2026 is at 14:00 Paris time, not end of day; same deadline for Arts & Humanities and Sciences tracks. Check: Funding: page mentions a 1000 euro grant (per month, for 3 years) and a room on an ENS-PSL campus, but tuition is not explicitly stated as waived and admitted students must arrange health and liability insurance themselves, so 'fully funded' is not clearly supported; the claim value false is consistent. Check: Eligibility has notable restrictions: age limit (25 or younger for Arts & Humanities, under 26 for Sciences), limits on prior residence/enrollment in France, prior foreign university study requirements, and no prior International Selection application. No nationality restriction stated.",
+ "applied": "2026-12-06"
+}

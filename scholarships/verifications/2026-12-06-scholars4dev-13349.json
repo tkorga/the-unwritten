@@ -1,0 +1,134 @@
+{
+ "id": "epfl-master-excellence-fellowships",
+ "key": "scholars4dev:13349",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+ "rejectReason": null,
+ "record": {
+  "title": "EPFL Master Excellence Fellowships",
+  "organization": "EPFL (École polytechnique fédérale de Lausanne)",
+  "category": "university-aid",
+  "summary": "EPFL gives a small number of high-achieving Master's entrants, including students from other universities, a renewable CHF 10,000 per semester award plus guaranteed housing in Lausanne.",
+  "destination": {
+   "countries": [
+    "CH"
+   ],
+   "label": "Lausanne, Switzerland"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "fields": null,
+   "academic": "Excellent academic record; research and other achievements also considered",
+   "language": "English",
+   "summary": "Excellent applicants admitted to an EPFL Master's, whether they did their Bachelor's at EPFL or started university at another institution. The selection looks at academic record, research and other achievements.",
+   "exclusions": "The Bachelor Excellence Fellowship is limited to holders of a Swiss maturity or Swiss vocational maturity diploma, so it is not listed here."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": true,
+    "accommodation": true,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "CHF 10,000 per semester plus guaranteed housing. Renewable for year two with at least 50 ECTS and a 5.0/6 average. Tuition coverage isn't stated.",
+   "amountText": "CHF 10,000 per semester, renewable for the second year of the Master's",
+   "amount": 10000,
+   "currency": "CHF"
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "opens": null,
+   "deadline": null,
+   "timezone": "Europe/Zurich",
+   "deadlineType": "fixed",
+   "deadlineNote": "Under a heading for the 2027 EPFL Master Excellence Fellowship, the page gives December 15 for IS-Academia applications and January 31 for EPFL students applying for a consecutive Master's. It doesn't print a year next to either date. Late applicants are considered for admission only, not for the fellowship.",
+   "cycle": "2027",
+   "duration": "Up to 2 years (renewable after year one)",
+   "method": "Tick the fellowship box on the EPFL Master's application form, submitted online by the December deadline."
+  },
+  "links": {
+   "official": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "apply": "https://www.epfl.ch/education/master/application/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "EPFL offers a limited number of excellence fellowships, along with guaranteed housing,"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "those who have begun their university studies at another institution."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/admission/master/",
+    "quote": "People who need a visa are strongly advised to apply by the December deadline."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "interested students must check the corresponding box on their Master's application form"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "These fellowships, worth CHF 10,000 per semester,"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "December 15 for applications submitted via IS-Academia."
+   }
+  },
+  "status": {
+   "status": "pending",
+   "evidence": {
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "quote": "Important: New deadline for the 2027 EPFL Master Excellence Fellowship"
+   }
+  }
+ },
+ "notes": "The candidate combined two EPFL programmes. This listing keeps only the Master's fellowship. The Bachelor fellowship page (https://www.epfl.ch/education/bachelor/bachelor-excellence-fellowships/) offers CHF 10,000 over three years plus housing and the McCall MacBain leadership programme, but only to Swiss maturity diploma holders, so it has no international path. The Master fellowship page doesn't use the word 'international'. International eligibility comes from two points: the fellowship is open to students who began at 'another institution', and EPFL's Master admission page lets anyone with a university Bachelor's apply and advises visa-holders to use the December deadline. Status is 'open' because the 2027 fellowship cycle is announced and the December 15 window, which on the admission page runs mid-November to December 15, has not yet passed on 2026-12-06. Neither date is printed with a year, so deadline is null; the inferred date would be 2026-12-15. Tuition coverage isn't stated, so this is not marked fully funded. Second check did not confirm international eligibility. Check: Funding: the page says the fellowship is worth CHF 10,000 per semester plus guaranteed housing. It does not say tuition is covered, so the claim that it is not fully funded holds. Check: Open now: the page does not say applications are open. It gives a 'New deadline for the 2027 EPFL Master Excellence Fellowship' of December 15, which is still ahead as of 2026-12-06, so the claim is plausible but inferred. The years for the deadlines are not stated explicitly. Check: Deadline: the claim gave none, but the page lists December 15 (applications through IS-Academia) and January 31 (current EPFL students applying for a consecutive Master's). Late applicants cannot get the fellowship. Check: International eligibility: the page does not mention nationality or international or foreign applicants. It says only that applicants with a Bachelor's from EPFL or from another institution can apply. 'International' appears only in a phrase about strategic alliances with international academic partners. The claim is not clearly supported, so it is marked false. Check: Renewal for the second year requires at least 50 ECTS credits and an overall average of 5.0/6."
+}

@@ -1,0 +1,12 @@
+{
+ "id": "mastercard-oxford",
+ "key": "opportunity-desk:177360",
+ "checked": "2026-12-06",
+ "decision": "reject",
+ "duplicateOf": "mastercard-oxford",
+ "officialUrl": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
+ "source": "opportunity-desk",
+ "sourceUrl": "https://opportunitydesk.org/2026/08/11/mastercard-foundation-afox-graduate-scholarships-2027-2028/",
+ "notes": "Duplicate of mastercard-oxford. The official SBS page and the afox.ox.ac.uk Mastercard Foundation Scholars Program page both returned HTTP 403 to automated fetching. I did not try to get around the block. This candidate is the Saïd Business School (Oxford MBA) entry point for the same Mastercard Foundation AfOx Scholarships at Oxford already listed as mastercard-oxford, so I rejected it as a duplicate. Aggregator claims, all unverified: up to 3 awards for the full-time Oxford MBA starting 2027-28, covering full course fees plus a living-cost grant of at least £21,805; open to African nationals ordinarily resident in Africa; no separate scholarship application, and MBA applicants who apply by the deadline are considered automatically; deadline reported as 6 January 2027 (one source says 8 January 2027). The mastercard-oxford listing could note that the MBA is a covered course, once someone confirms this by hand on the official page.",
+ "applied": "2026-12-06"
+}

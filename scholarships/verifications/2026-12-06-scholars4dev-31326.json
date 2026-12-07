@@ -1,0 +1,143 @@
+{
+ "id": "ista-phd-program-fully-funded",
+ "key": "scholars4dev:31326",
+ "checked": "2026-12-06",
+ "decision": "review",
+ "by": "agent batch, second check on risky claims",
+ "officialUrl": "https://phd.pages.ista.ac.at/phd-application-admission/",
+ "rejectReason": null,
+ "record": {
+  "title": "ISTA PhD Program (fully funded)",
+  "organization": "Institute of Science and Technology Austria (ISTA)",
+  "category": "funded-degree",
+  "summary": "ISTA's interdisciplinary science PhD near Vienna hires students as salaried employees with social insurance and no tuition, and treats local and international applicants alike.",
+  "destination": {
+   "countries": [
+    "AT"
+   ],
+   "label": "Klosterneuburg (near Vienna), Austria"
+  },
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": null,
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "Biology",
+    "Chemistry",
+    "Neuroscience",
+    "Mathematics",
+    "Computer Science",
+    "Physics",
+    "Data Science and Scientific Computing",
+    "Astronomy",
+    "Earth Science"
+   ],
+   "academic": null,
+   "language": "English",
+   "summary": "Holders of (or students completing) a bachelor's or master's degree in a science field such as biology, chemistry, neuroscience, mathematics, computer science, physics, data science, astronomy or earth science. Local and international applicants are treated the same; no application fee.",
+   "exclusions": "ISTA does not fund visa or relocation expenses. On-campus housing is available, subject to availability, but is not stated to be free."
+  },
+  "funding": {
+   "classes": [
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": false,
+    "insurance": true
+   },
+   "summary": "PhD students are employed by ISTA on a gross salary of EUR 3,053–3,673 per month (2026), paid 14 times a year, with full social security including health insurance. There are no tuition fees and there is support for conference travel. Visa and relocation costs are not covered.",
+   "amountText": "Gross salary EUR 3,053–3,673 per month (2026 rates), paid 14 times a year; no tuition fees; full social security incl. health insurance",
+   "amount": 3053,
+   "currency": "EUR"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "opens": null,
+   "deadline": "2027-01-08",
+   "timezone": "CET",
+   "deadlineType": "fixed",
+   "deadlineNote": "Applications due January 8, 2027, 3:00 PM CET; referee letters due January 12, 2027, 11:59 PM CET. Interviews late Feb/early March; program starts 15 September 2027.",
+   "cycle": "2027 intake (start 15 September 2027)",
+   "duration": "Typically 5 years",
+   "method": "Online application portal only; English documents and referee letters required; shortlisted candidates interviewed (mostly remotely)"
+  },
+  "links": {
+   "official": "https://phd.pages.ista.ac.at/phd-application-admission/",
+   "apply": "https://phd.pages.ista.ac.at/phd-application-admission/"
+  },
+  "sources": {
+   "discovery": [
+    {
+     "source": "scholars4dev",
+     "url": "https://www.scholars4dev.com/ista-fully-funded-phd-program-austria/",
+     "seen": "2026-12-06"
+    }
+   ],
+   "telegram": []
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/",
+    "quote": "Join ISTA's fully funded PhD program"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/phd-program-faq-2/",
+    "quote": "If you want to do a PhD program at ISTA, you need to have a bachelor's or a master's degree in science."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/phd-program-faq-2/",
+    "quote": "we do not differentiate between local or international applicants."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/phd-program-faq-2/",
+    "quote": "The PhD program is typically 5 years in length, depending on the student's individual progress"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/funding-and-awards/",
+    "quote": "ISTA does not charge any tuition fees."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/phd-application-admission/",
+    "quote": "The deadline to submit applications is January 8, 2027, 3:00 PM CET."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://phd.pages.ista.ac.at/phd-application-admission/",
+    "quote": "PhD Call 2027 NOW OPEN"
+   }
+  }
+ },
+ "notes": "Not a duplicate of any existing listing. Sources were the official ISTA pages: admissions, FAQ, and Funding & Awards. Salary quote from Funding & Awards: \"Gross salaries in the year 2026 for PhD students range\" from EUR 3,053 to 3,673/month, paid 14 times a year. The FAQ says full social security, including health insurance, is provided. The FAQ also says \"ISTA cannot provide funding for visa and relocation expenses\", so covers.travel is false, although conference travel is supported. On-campus housing is available, with international students prioritized, but it is not stated to be free, so accommodation is null. The amount field uses the minimum monthly gross salary. Second check did not confirm \"fully funded\"; class removed. Second check did not confirm international eligibility. Check: Fully funded: the application/admission page never mentions funding. It says nothing about tuition, salary, stipend or living costs, so it does not support the claim that tuition and living costs are covered. The claim may appear on a separate 'Funding & Awards' page, but that page was not given as the source. Check: International eligibility: the page never says that international or non-EU applicants are eligible. It only hints at this indirectly: transcripts must be provided in English and in the original language, and 'previous mobility and international experiences' is listed as a selection criterion. That is not a clear statement of eligibility. Check: Deadline nuance: the deadline is January 8, 2027 at 3:00 PM CET, not the end of that day. Referees have until January 12, 2027, 11:59 PM CET to submit letters. Check: Open status confirmed: the page says 'PhD Call 2027 NOW OPEN' and 'The application portal for the 2027 PhD intake of PhD students is now OPEN'. The portal runs from the second half of October until the deadline, which fits today's date of 2026-12-06. The program starts September 15."
+}
