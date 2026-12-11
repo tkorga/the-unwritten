@@ -1,6 +1,6 @@
 {
  "source": "opportunity-desk",
- "lastRun": "2026-12-06",
+ "lastRun": "2026-12-11",
  "items": [
   {
    "key": "opportunity-desk:180767",
@@ -1919,6 +1919,34 @@
     "stipend"
    ],
    "deadlineHint": null
+  },
+  {
+   "key": "opportunity-desk:180916",
+   "title": "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
+   "organization": null,
+   "sourceUrl": "https://opportunitydesk.org/2026/12/10/just-a-few-hours-left-to-apply-for-the-od-impact-challenge-2026-for-young-changemakers/",
+   "officialUrl": "https://www.cognitoforms.com/opportunitydesk2/ODIC2026",
+   "published": "2026-12-10",
+   "seen": "2026-12-11",
+   "levels": [],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": "2026-12-10"
+  },
+  {
+   "key": "opportunity-desk:180845",
+   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+   "organization": null,
+   "sourceUrl": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+   "officialUrl": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx",
+   "published": "2026-12-08",
+   "seen": "2026-12-11",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": "2027-04-14"
   }
  ]
 }

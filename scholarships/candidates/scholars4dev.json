@@ -1,6 +1,6 @@
 {
  "source": "scholars4dev",
- "lastRun": "2026-12-06",
+ "lastRun": "2026-12-11",
  "items": [
   {
    "key": "scholars4dev:31328",
@@ -2827,6 +2827,58 @@
    "countries": [],
    "fundingHints": [],
    "deadlineHint": "2027-03-01"
+  },
+  {
+   "key": "scholars4dev:31434",
+   "title": "Africa Scholarship Programme at Wageningen University",
+   "organization": null,
+   "sourceUrl": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university/",
+   "officialUrl": "https://www.wur.nl/en/education-programmes/master/practical-information-masters/scholarships/africa-scholarship-programme.htm",
+   "published": "2026-12-08",
+   "seen": "2026-12-11",
+   "levels": [
+    "masters",
+    "undergraduate"
+   ],
+   "countries": [],
+   "fundingHints": [
+    "stipend"
+   ],
+   "deadlineHint": "2026-12-01"
+  },
+  {
+   "key": "scholars4dev:31432",
+   "title": "Anne van den Ban Fund Scholarships at Wageningen University",
+   "organization": null,
+   "sourceUrl": "https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university/",
+   "officialUrl": "https://www.wur.nl/en/about-wur/university-fund/information-applicants/applications-anne-van-den-ban-fund",
+   "published": "2026-12-08",
+   "seen": "2026-12-11",
+   "levels": [
+    "masters",
+    "undergraduate"
+   ],
+   "countries": [],
+   "fundingHints": [
+    "stipend"
+   ],
+   "deadlineHint": "2026-12-01"
+  },
+  {
+   "key": "scholars4dev:31418",
+   "title": "DTU Tuition Fee Waivers for Non-EU/EEA Master’s Students",
+   "organization": null,
+   "sourceUrl": "https://www.scholars4dev.com/dtu-tuition-fee-waivers-for-non-eu-students/",
+   "officialUrl": "https://www.dtu.dk/english/education/graduate/fees-and-funding/tuition_fee_waivers",
+   "published": "2026-12-07",
+   "seen": "2026-12-11",
+   "levels": [
+    "masters",
+    "undergraduate"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": "2027-01-15"
   }
  ]
 }

@@ -1,14 +1,14 @@
-# Scholarship pipeline report, 2026-12-07
+# Scholarship pipeline report, 2026-12-11
 
 ## Published data
 
 - published: 140
 - verified (any field): 74
 - international eligibility verified: 74
-- open: 30
-- opening soon: 4
-- recurring, next cycle unannounced: 22
-- closed: 2
+- open: 29
+- opening soon: 3
+- recurring, next cycle unannounced: 23
+- closed: 3
 - archived: 0
 - status unknown: 82
 - fully funded (verified): 33
@@ -19,11 +19,11 @@
 
 | Source | Access | Last run | Found | New | Candidates kept | Last error |
 |---|---|---|---|---|---|---|
-| The Unwritten community Telegram channel | adapter | 2026-12-06 | 86 | 86 | 86 |  |
+| The Unwritten community Telegram channel | adapter | 2026-12-11 | 0 | 0 | 86 |  |
 | Editorial research (official awarding bodies) | manual | — | — | — | 0 |  |
 | Erasmus Mundus catalogue (EACEA) | adapter | 2026-12-06 | 198 | 198 | 198 |  |
-| Scholars4Dev | adapter | 2026-12-06 | 158 | 158 | 158 |  |
-| Opportunity Desk | adapter | 2026-12-06 | 109 | 109 | 109 |  |
+| Scholars4Dev | adapter | 2026-12-11 | 5 | 3 | 161 |  |
+| Opportunity Desk | adapter | 2026-12-11 | 2 | 2 | 111 |  |
 | ScholarshipPortal (Studyportals) | manual | — | — | — | 0 |  |
 | International Education Financial Aid (IEFA) | manual | — | — | — | 0 |  |
 | DAAD scholarship database | manual | — | — | — | 0 |  |
@@ -36,7 +36,7 @@
 
 ## Review
 
-- In the review queue: 485
+- In the review queue: 490
 - Possible duplicates in the queue: 19
 - Rejected so far: 4
 - Possible duplicate pairs among published records: 0

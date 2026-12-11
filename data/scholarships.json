@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them. Schema 2: see docs/data-schema.md.",
  "items": [
   {
@@ -54,7 +54,7 @@
     "summary": "Full tuition fee waiver; does not cover living costs (university estimates at least EUR 800/month)."
    },
    "application": {
-    "status": "opening-soon",
+    "status": "open",
     "recurring": true,
     "opens": "2026-12-07",
     "deadline": null,
@@ -143,7 +143,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-11",
    "review": {
     "notes": null
    }
@@ -4143,7 +4143,7 @@
     "summary": "Covers full tuition fees, an approved return airfare, and a monthly stipend of £1,712 (£2,000 in the London area). It also includes a thesis grant, a study travel grant, a TB test contribution and child allowances for eligible single parents."
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": "2026-11-10",
     "deadline": "2026-12-08",
@@ -4213,7 +4213,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
@@ -4221,7 +4221,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
@@ -4232,7 +4232,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-07",
+   "modified": "2026-12-11",
    "review": {
     "notes": null
    }
@@ -8526,7 +8526,7 @@
     "summary": null
    },
    "application": {
-    "status": "open",
+    "status": "closed",
     "recurring": null,
     "opens": null,
     "deadline": "2026-12-10",
@@ -8593,7 +8593,7 @@
       "evidence": null
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
@@ -8601,7 +8601,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
@@ -8612,7 +8612,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-11",
    "review": {
     "notes": null
    }

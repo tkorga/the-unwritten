@@ -1,10 +1,10 @@
 {
  "sources": {
   "telegram": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-11",
    "lastError": null,
-   "found": 86,
-   "new": 86,
+   "found": 0,
+   "new": 0,
    "lastPost": 344
   },
   "eacea-erasmus-mundus": {
@@ -14,16 +14,16 @@
    "new": 198
   },
   "scholars4dev": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-11",
    "lastError": null,
-   "found": 158,
-   "new": 158
+   "found": 5,
+   "new": 3
   },
   "opportunity-desk": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-11",
    "lastError": null,
-   "found": 109,
-   "new": 109
+   "found": 2,
+   "new": 2
   }
  }
 }
