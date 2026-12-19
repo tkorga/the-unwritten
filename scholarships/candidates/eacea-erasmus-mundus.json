@@ -1,6 +1,6 @@
 {
  "source": "eacea-erasmus-mundus",
- "lastRun": "2026-12-06",
+ "lastRun": "2026-12-19",
  "items": [
   {
    "key": "eacea:101325714",
@@ -3162,6 +3162,54 @@
    "officialUrl": "https://bimaplus.org/",
    "published": null,
    "seen": "2026-12-06",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325621",
+   "title": "European Master's in Sexology",
+   "organization": "Erasmus Mundus consortium (\"> EMSEX)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325621",
+   "officialUrl": "https://www.emsex.eu/",
+   "published": null,
+   "seen": "2026-12-19",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101325330",
+   "title": "Erasmus Mundus Master of Science in HVDC and Converter-based Power Systems Engineering",
+   "organization": "Erasmus Mundus consortium (\"> DCMAPS)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325330",
+   "officialUrl": "https://www.dcmaps.eu/",
+   "published": null,
+   "seen": "2026-12-19",
+   "levels": [
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null,
+   "erasmusMundus": true
+  },
+  {
+   "key": "eacea:101324227",
+   "title": "Economic policies for new global cooperation and alliances",
+   "organization": "Erasmus Mundus consortium (\"> GLOBAL COOP)",
+   "sourceUrl": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324227",
+   "officialUrl": "https://www.global-coop.eu/",
+   "published": null,
+   "seen": "2026-12-19",
    "levels": [
     "masters"
    ],

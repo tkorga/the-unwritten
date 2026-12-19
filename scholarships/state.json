@@ -1,29 +1,30 @@
 {
  "sources": {
   "telegram": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-19",
    "lastError": null,
-   "found": 86,
-   "new": 86,
+   "found": 0,
+   "new": 0,
    "lastPost": 344
   },
   "eacea-erasmus-mundus": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-19",
    "lastError": null,
-   "found": 198,
-   "new": 198
+   "found": 200,
+   "new": 3
   },
   "scholars4dev": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-19",
    "lastError": null,
-   "found": 158,
-   "new": 158
+   "found": 9,
+   "new": 4
   },
   "opportunity-desk": {
    "lastRun": "2026-12-06",
-   "lastError": null,
+   "lastError": "TimeoutError: The read operation timed out",
    "found": 109,
-   "new": 109
+   "new": 109,
+   "lastErrorAt": "2026-12-19"
   }
  }
 }

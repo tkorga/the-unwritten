@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-07",
+ "updated": "2026-12-19",
  "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them. Schema 2: see docs/data-schema.md.",
  "items": [
   {
@@ -54,7 +54,7 @@
     "summary": "Full tuition fee waiver; does not cover living costs (university estimates at least EUR 800/month)."
    },
    "application": {
-    "status": "opening-soon",
+    "status": "open",
     "recurring": true,
     "opens": "2026-12-07",
     "deadline": null,
@@ -143,7 +143,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-19",
    "review": {
     "notes": null
    }
@@ -354,7 +354,7 @@
     "summary": "The award pays tuition fees at the Home or International rate, as applicable, plus a UKRI-rate maintenance stipend (£21,805 in 2026/27) for 3.5 years."
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": null,
     "deadline": "2026-12-14",
@@ -424,7 +424,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
@@ -432,7 +432,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla",
@@ -443,7 +443,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-19",
    "review": {
     "notes": null
    }
@@ -4143,7 +4143,7 @@
     "summary": "Covers full tuition fees, an approved return airfare, and a monthly stipend of £1,712 (£2,000 in the London area). It also includes a thesis grant, a study travel grant, a TB test contribution and child allowances for eligible single parents."
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": "2026-11-10",
     "deadline": "2026-12-08",
@@ -4213,7 +4213,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
@@ -4221,7 +4221,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
@@ -4232,7 +4232,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-07",
+   "modified": "2026-12-19",
    "review": {
     "notes": null
    }
@@ -6087,7 +6087,7 @@
     "summary": "Admitted students get a 1,000 euro grant for three years, paid monthly, plus a room on an ENS-PSL campus. The page does not mention tuition fees."
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": "2026-10-16",
     "deadline": "2026-12-15",
@@ -6157,7 +6157,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
@@ -6165,7 +6165,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
@@ -6176,7 +6176,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-19",
    "review": {
     "notes": null
    }
@@ -8526,7 +8526,7 @@
     "summary": null
    },
    "application": {
-    "status": "open",
+    "status": "closed",
     "recurring": null,
     "opens": null,
     "deadline": "2026-12-10",
@@ -8593,7 +8593,7 @@
       "evidence": null
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
@@ -8601,7 +8601,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://uct.ac.za/berthacentre/articles/2026-11-13-healthy-futures-mastercard-scholarship-2027",
@@ -8612,7 +8612,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-19",
    "review": {
     "notes": null
    }
@@ -11002,7 +11002,7 @@
     "summary": "Full financial needs of selected Scholars for the two-year master's"
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": null,
     "deadline": "2026-12-14",
@@ -11077,7 +11077,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
@@ -11085,7 +11085,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
@@ -11096,7 +11096,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2023-10-11",
-   "modified": "2026-12-06",
+   "modified": "2026-12-19",
    "review": {
     "notes": "Quote is from fetch summary and may be paraphrased; verify wording. Requires eligibility request on Mastercard platform plus Sciences Po admissions application. Must hold bachelor's from a listed institution, bridge programme, or UNHCR refugee status. Page contained an embedded instruction aimed at automated readers; ignored."
    }
@@ -11560,7 +11560,7 @@
     "summary": "Every tier gives a full tuition waiver. Platinum, Gold and Bronze tiers also pay a gross allowance (up to €10,000/year). Recipients pay an administrative fee of about €170."
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": "2026-10-01",
     "deadline": "2026-12-15",
@@ -11627,7 +11627,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
@@ -11635,7 +11635,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
@@ -11646,7 +11646,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2026-12-19",
    "review": {
     "notes": null
    }
