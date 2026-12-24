@@ -1,29 +1,29 @@
 {
  "sources": {
   "telegram": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-24",
    "lastError": null,
-   "found": 86,
-   "new": 86,
+   "found": 0,
+   "new": 0,
    "lastPost": 344
   },
   "eacea-erasmus-mundus": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-24",
    "lastError": null,
-   "found": 198,
-   "new": 198
+   "found": 200,
+   "new": 3
   },
   "scholars4dev": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-24",
    "lastError": null,
-   "found": 158,
-   "new": 158
+   "found": 13,
+   "new": 5
   },
   "opportunity-desk": {
-   "lastRun": "2026-12-06",
+   "lastRun": "2026-12-24",
    "lastError": null,
-   "found": 109,
-   "new": 109
+   "found": 4,
+   "new": 4
   }
  }
 }
