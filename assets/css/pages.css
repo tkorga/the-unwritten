@@ -158,6 +158,8 @@
 .faq summary::after { content: "+"; font-family: var(--font-mono); color: var(--visa); font-size: 1.2rem; line-height: 1; }
 .faq details[open] summary::after { content: "−"; }
 .faq details p { padding-bottom: 16px; color: var(--ink-soft); }
+.faq details ul { margin: -4px 0 0; padding: 0 0 16px 1.2em; color: var(--ink-soft); display: grid; gap: 4px; }
+.faq details p + p { margin-top: -6px; }
 .legend summary { list-style: none; }
 .legend summary::after { content: " +"; } .legend[open] summary::after { content: " −"; }
 
