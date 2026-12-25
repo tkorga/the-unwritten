@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them. Schema 2: see docs/data-schema.md.",
  "items": [
   {
@@ -384,6 +384,11 @@
      {
       "source": "editorial",
       "url": null,
+      "seen": "2026-12-06"
+     },
+     {
+      "source": "scholars4dev",
+      "url": "https://www.scholars4dev.com/aga-khan-international-scholarships-for-developing-countrie/",
       "seen": "2026-12-06"
      }
     ],
@@ -17821,6 +17826,163 @@
    "modified": "2026-12-06",
    "review": {
     "notes": "As shared on Telegram: Need-based aid (as shared). Not yet checked on the official page."
+   }
+  },
+  {
+   "id": "university-of-sheffield-international-postgraduate-scholarship-2027",
+   "slug": "university-of-sheffield-international-postgraduate-scholarship-2027",
+   "title": "International Postgraduate Scholarship 2027 (selected regions)",
+   "organization": "University of Sheffield",
+   "category": "university-aid",
+   "summary": "An automatic £7,000 tuition fee reduction for self-funded taught Master's students from 11 countries starting at Sheffield in September 2027.",
+   "destination": {
+    "countries": [
+     "GB"
+    ],
+    "label": "United Kingdom"
+   },
+   "eligibility": {
+    "international": true,
+    "nationalities": {
+     "include": [
+      "IN",
+      "ID",
+      "JP",
+      "KE",
+      "NG",
+      "KR",
+      "TW",
+      "TH",
+      "TR",
+      "VN",
+      "US"
+     ],
+     "exclude": null,
+     "regions": [
+      "africa",
+      "asia",
+      "north-america"
+     ]
+    },
+    "levels": [
+     "masters"
+    ],
+    "fields": null,
+    "academic": null,
+    "language": null,
+    "financialNeed": null,
+    "summary": "Self-funded, full-time postgraduate taught offer holders starting in September 2027 who are nationals or permanent residents of, or have lived for the last three years in, India, Indonesia, Japan, Kenya, Nigeria, South Korea, Taiwan, Thailand, Türkiye, Vietnam or the USA, and are classified as overseas for fees.",
+    "exclusions": "Not for PGDip/PGCert, online or distance study, programmes split with a partner institution, Crossways or Erasmus Mundus courses, or courses with the higher clinical fee. Cannot be combined with external sponsor funding (loans excepted) or other University scholarships unless stated."
+   },
+   "funding": {
+    "classes": [
+     "partial-tuition"
+    ],
+    "amount": 7000,
+    "currency": "GBP",
+    "amountText": "£7,000 tuition fee reduction",
+    "covers": {
+     "tuition": true,
+     "stipend": false,
+     "accommodation": null,
+     "travel": null,
+     "insurance": null
+    },
+    "summary": "A £7,000 reduction in tuition fees. It does not cover living costs. On a 2-year master's it is applied in the second year after successful completion of year 1."
+   },
+   "application": {
+    "status": "open",
+    "recurring": true,
+    "opens": null,
+    "deadline": "2027-07-06",
+    "timezone": "Europe/London",
+    "deadlineType": "fixed",
+    "deadlineNote": "No separate scholarship application: it is awarded automatically. You must accept your Sheffield offer before 4pm (UK time) on Tuesday 6 July 2027.",
+    "cycle": "September 2027 entry",
+    "duration": "One year of fees (for 2-year master's, applied in year 2)",
+    "requirements": null,
+    "method": "Automatic for eligible offer holders; apply for a taught Master's and accept the offer by the deadline",
+    "fee": null
+   },
+   "links": {
+    "official": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+    "apply": null
+   },
+   "sources": {
+    "discovery": [
+     {
+      "source": "editorial",
+      "url": null,
+      "seen": "2026-12-25"
+     }
+    ],
+    "telegram": []
+   },
+   "verification": {
+    "fields": {
+     "officialUrl": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "International Postgraduate Scholarship 2027 (selected regions)"
+      }
+     },
+     "eligibility": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "You must commence your studies of a postgraduate taught degree at the University of Sheffield in September 2027."
+      }
+     },
+     "nationalities": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "India, Indonesia, Japan, Kenya, Nigeria, South Korea, Taiwan, Thailand, Türkiye, Vietnam and USA"
+      }
+     },
+     "levels": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "available to all postgraduate taught offer holders"
+      }
+     },
+     "funding": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "Value: £7,000 tuition fee reduction"
+      }
+     },
+     "deadline": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "You must accept your offer from the University before 4pm (UK time) on Tuesday 6 July 2027."
+      }
+     },
+     "status": {
+      "status": "verified",
+      "checked": "2026-12-25",
+      "evidence": {
+       "url": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027",
+       "quote": "This scholarship is awarded automatically to eligible offer holders, with no additional application required."
+      }
+     }
+    },
+    "lastVerified": "2026-12-25"
+   },
+   "created": "2026-12-25",
+   "modified": "2026-12-25",
+   "review": {
+    "notes": null
    }
   },
   {

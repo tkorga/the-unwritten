@@ -33,5 +33,12 @@
   "officialUrl": "https://master-waves.eu/",
   "reason": "The official WAVES site (master-waves.eu) says that on 1 October 2025 the consortium decided not to open recruitment for the 2026-2028 cohort, and its application platform is disabled. None of the official pages read (master-waves.eu home, applications, FAQ, consortium; UPV programme pages) mention Erasmus Mundus scholarships, a 2027 intake call, or a deadline with a year. The applications page lists only self-funded fees: about EUR 4,000 total for EU students and EUR 7,000 for non-EU students. The UPV home page lists Phase 0 (16 Nov 2026 to 12 Feb 2027, non-EU) as 'Not open in this phase'. The EACEA project page (101325260, apparently the new WAVES+ grant) returned 403. Aggregators (erasmusscholarship.com, advance-africa) claim 18 scholarships, EUR 1,400/month and a 15 Jan 2027 deadline, but no official page confirms this. Re-check master-waves.eu for a WAVES+ 2027 call before publishing. | Dec 25: owner approved rejecting.",
   "date": "2026-12-25"
+ },
+ {
+  "key": "telegram:148",
+  "id": "university-of-sheffield-africa-scholarship",
+  "officialUrl": "https://www.sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/usas",
+  "reason": "Discontinued: the official page returns 404 and the University of Sheffield scholarships list for 2027 no longer includes an Africa scholarship. Replaced by the International Postgraduate Scholarship 2027 (selected regions), published separately.",
+  "date": "2026-12-25"
  }
 ]
