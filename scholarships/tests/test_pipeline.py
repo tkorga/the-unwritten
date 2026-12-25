@@ -358,3 +358,14 @@ class AgentImport(unittest.TestCase):
         from scholarships.pipeline.agent_import import to_verification
         self.assertEqual(to_verification(self.item(duplicateOf='mastercard-cambridge', decision='reject'), TODAY, set())['decision'], 'reject')
         self.assertEqual(to_verification(self.item(fetch='blocked'), TODAY, set())['decision'], 'review')
+
+
+class LinkReport(unittest.TestCase):
+    def test_only_404_and_410_count_as_broken(self):
+        from scholarships.pipeline.__main__ import link_problems
+        recs = [{'id': i, 'checks': {'link': l}} for i, l in
+                [('a', 'ok'), ('b', 'http-404'), ('c', 'blocked'), ('d', 'http-406'), ('e', 'http-410'), ('f', 'error')]]
+        recs.append({'id': 'g'})  # never checked
+        broken, browser = link_problems(recs)
+        self.assertEqual([i for i, _ in broken], ['b', 'e'])
+        self.assertEqual([i for i, _ in browser], ['c', 'd', 'f'])

@@ -147,6 +147,22 @@ def cmd_validate(args, today):
     if bad: sys.exit(1)
 
 
+BROKEN_LINK = ('http-404', 'http-410')  # the site says the page does not exist
+
+
+def link_problems(items):
+    """Split failed link checks into pages that are gone and pages a person must open in a browser.
+    Many sites refuse automated visitors (403, challenge pages, odd codes such as 202/405/406), so those
+    are not counted as broken."""
+    broken, browser = [], []
+    for r in items:
+        link = r.get('checks', {}).get('link')
+        if link in (None, 'ok'):
+            continue
+        (broken if link in BROKEN_LINK else browser).append((r['id'], link))
+    return broken, browser
+
+
 def stats(items, today):
     st = lambda k: sum(1 for r in items if r['application']['status'] == k)
     fully = sum(1 for r in items if 'fully-funded' in r['funding']['classes'])
@@ -157,7 +173,8 @@ def stats(items, today):
         'open': st('open'), 'opening soon': st('opening-soon'), 'recurring, next cycle unannounced': st('recurring'),
         'closed': st('closed'), 'archived': st('archived'), 'status unknown': st('unknown'), 'fully funded (verified)': fully,
         're-verification due': len(reverify_due(items, today)),
-        'broken or blocked links': sum(1 for r in items if r.get('checks', {}).get('link') not in (None, 'ok')),
+        'broken links (page not found)': len(link_problems(items)[0]),
+        'links to check in a browser (site refused the checker)': len(link_problems(items)[1]),
     }
 
 
@@ -168,6 +185,14 @@ def cmd_report(args, today):
     rejected = store.read_json(os.path.join(store.BASE, 'review', 'rejected.json'), [])
     lines = [f'# Scholarship pipeline report, {today}', '', '## Published data', '']
     lines += [f'- {k}: {v}' for k, v in stats(items, today).items()]
+    broken, browser = link_problems(items)
+    if broken or browser:
+        lines += ['', '## Links', '']
+        if broken:
+            lines += ['Broken (fix or archive):', ''] + [f'- {i} ({why})' for i, why in broken] + ['']
+        if browser:
+            lines += ['Check in a browser (usually fine; the site blocks automated visitors):', '']
+            lines += [f'- {i} ({why})' for i, why in browser]
     lines += ['', '## Sources', '', '| Source | Access | Last run | Found | New | Candidates kept | Last error |', '|---|---|---|---|---|---|---|']
     for s in store.sources():
         ss = st['sources'].get(s['id'], {})
