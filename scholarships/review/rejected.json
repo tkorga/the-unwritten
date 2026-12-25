@@ -26,5 +26,12 @@
   "officialUrl": "https://nlngscholarships.smapply.io/prog/ugss/",
   "reason": "The official SmApply page was read. Only Nigerian citizens who live in Nigeria can apply, so there is no route for international students. The page gives no award amount or list of what the scholarship covers. Rejected as citizens-only. Applications opened on 30 Nov 2026 and close on 31 Dec 2026.",
   "date": "2026-12-06"
+ },
+ {
+  "key": "eacea:101325260",
+  "id": "waves-acoustics-vibrations-engineering-and-sound-waves-erasmus-mundus-joint-mast",
+  "officialUrl": "https://master-waves.eu/",
+  "reason": "The official WAVES site (master-waves.eu) says that on 1 October 2025 the consortium decided not to open recruitment for the 2026-2028 cohort, and its application platform is disabled. None of the official pages read (master-waves.eu home, applications, FAQ, consortium; UPV programme pages) mention Erasmus Mundus scholarships, a 2027 intake call, or a deadline with a year. The applications page lists only self-funded fees: about EUR 4,000 total for EU students and EUR 7,000 for non-EU students. The UPV home page lists Phase 0 (16 Nov 2026 to 12 Feb 2027, non-EU) as 'Not open in this phase'. The EACEA project page (101325260, apparently the new WAVES+ grant) returned 403. Aggregators (erasmusscholarship.com, advance-africa) claim 18 scholarships, EUR 1,400/month and a 15 Jan 2027 deadline, but no official page confirms this. Re-check master-waves.eu for a WAVES+ 2027 call before publishing. | Dec 25: owner approved rejecting.",
+  "date": "2026-12-25"
  }
 ]
