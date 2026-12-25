@@ -1,0 +1,108 @@
+{
+ "id": "university-of-rochester-aid",
+ "key": "recheck:university-of-rochester-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+ "rejectReason": null,
+ "record": {
+  "summary": "The University of Rochester offers need-based financial aid to international undergraduate students, assessed through the CSS Profile.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International undergraduate applicants (first-year and transfer) can apply for need-based University grants via the CSS Profile.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Need-based University of Rochester grant funding determined from the CSS Profile. The page does not say whether full need is met or whether admission is need-blind for internationals.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-05",
+   "deadlineType": "fixed",
+   "deadlineNote": "For fall 2027: Early Decision CSS Profile by November 1 (passed); Early Decision II and Regular Decision by January 5; transfer students by March 15. Spring 2027 entry: December 1.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (no FAFSA for internationals); IDOC documents if requested."
+  },
+  "links": {
+   "official": "https://www.rochester.edu/financial-aid/international-undergraduates/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "The University of Rochester offers need-based financial aid to international undergraduate students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "The University of Rochester offers need-based financial aid to international undergraduate students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "More than 100 countries are represented in the University’s international community"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "The University of Rochester offers need-based financial aid to international undergraduate students."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "The CSS Profile is used to determine your eligibility for need-based University of Rochester grant funding."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "Early Decision II and Regular decision students (applying for fall 2027) International Students Submit the CSS Profile by January 5"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/",
+    "quote": "Early Decision II and Regular decision students (applying for fall 2027) International Students Submit the CSS Profile by January 5"
+   }
+  }
+ },
+ "notes": "Deadline year inferred from the section heading 'applying for fall 2027' (January 5 = 2027-01-05). Need-blind/need-aware and meeting full need not stated. Nationalities evidence is indirect (no restriction stated). People born in the US who now hold another citizenship must follow US-citizen deadlines.",
+ "applied": "2026-12-25"
+}

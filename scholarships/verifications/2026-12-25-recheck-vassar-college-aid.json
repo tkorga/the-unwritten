@@ -1,0 +1,105 @@
+{
+ "id": "vassar-college-aid",
+ "key": "recheck:vassar-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.vassar.edu/admission/apply/international/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Vassar College meets the full demonstrated need of admitted international students who apply for aid with their admission application; admission is need-aware for internationals.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Non-US citizens/non-permanent residents can receive need-based aid if they apply when applying for admission; Vassar is need-aware for international applicants.",
+   "exclusions": "International transfer applicants are not eligible. Students admitted without aid in the first year cannot receive Vassar funding later."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for admitted students who applied for aid at admission (not fully funded).",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No dated deadline on this page.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (no waiver codes; ISFAA not accepted)."
+  },
+  "links": {
+   "official": "https://www.vassar.edu/admission/apply/international/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.vassar.edu/admission/apply/international/",
+    "quote": "Vassar meets the full demonstrated need of all admitted students who apply for financial aid at the time of their admission application."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.vassar.edu/admission/apply/international/",
+    "quote": "We are need aware when reviewing applications from international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.vassar.edu/admission/apply/international/",
+    "quote": "anyone who is not a citizen or a permanent resident of the United States is considered an international student."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.vassar.edu/admission/apply/international/",
+    "quote": "Financial aid is not available for international transfer applicants."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.vassar.edu/admission/apply/international/",
+    "quote": "Vassar meets the full demonstrated need of all admitted students who apply for financial aid at the time of their admission application."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.vassar.edu/admission/apply/international/",
+    "quote": "Students admitted without financial aid in the first year are not eligible to receive Vassar funding during their years at the College."
+   }
+  }
+ },
+ "notes": "Listed link (offices.vassar.edu/international-programs/financing/financial-aid/) is about using aid for study abroad, not international admission aid; replaced with vassar.edu/admission/apply/international/. Levels = undergraduate first-year (transfers excluded).",
+ "applied": "2026-12-25"
+}

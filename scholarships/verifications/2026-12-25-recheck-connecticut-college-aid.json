@@ -1,0 +1,108 @@
+{
+ "id": "connecticut-college-aid",
+ "key": "recheck:connecticut-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Connecticut College gives need-based grant aid to international students and meets full demonstrated need for those who apply for aid at the time of admission, regardless of citizenship.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Open to international applicants who apply for aid during the admission process.",
+   "exclusions": "Internationals who do not apply for aid at admission should not expect need-based aid in later years."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need, typically as a grant; depending on need, packages may cover tuition, fees, housing, food, books, supplies and health insurance.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-15",
+   "deadlineType": "fixed",
+   "deadlineNote": "Early Action and Early Decision 1: November 16, 2026 (passed). Early Decision 2 and Regular Decision: January 15, 2027. The page says deadlines have been extended because of the College Board CSS Profile/IDOC outage, without giving new dates.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (code 3284; no fee waivers from the college) plus parent tax returns or income statements."
+  },
+  "links": {
+   "official": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+    "quote": "As an international student, you should not expect to receive need-based financial aid during your years at Connecticut College"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
+    "quote": "Connecticut College meets the full demonstrated financial aid need of all applicants who apply for financial aid at the time of admission, regardless of citizenship."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
+    "quote": "Connecticut College meets the full demonstrated financial aid need of all applicants who apply for financial aid at the time of admission, regardless of citizenship."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+    "quote": "Early Decision 1 Applicants November 16, 2026"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/admission/international-applicants/international-student-costs/",
+    "quote": "Typically, financial aid is in the form of a grant. The amount of the grant is dependent upon demonstrated financial need."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+    "quote": "Regular Decision Applicants January 15, 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+    "quote": "Regular Decision Applicants January 15, 2027"
+   }
+  }
+ },
+ "notes": "Read the conncoll.edu international financial aid page (2027-2028 deadlines) and the international student costs page. Level inferred from admission-program deadlines (first-year EA/ED/RD; site nav also lists transfer students) — evidence for levels is indirect. Need-blind vs need-aware not stated on pages read. Deadlines extended due to College Board outage but new dates not given.",
+ "applied": "2026-12-25"
+}

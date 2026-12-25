@@ -1,0 +1,105 @@
+{
+ "id": "franklin-marshall-college-aid",
+ "key": "recheck:franklin-marshall-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.fandm.edu/financial-aid/index.html",
+ "rejectReason": null,
+ "record": {
+  "summary": "Franklin & Marshall College offers need-based financial aid to international students and meets 100% of institutionally determined need for four years. Aid is limited, so international aid applicants face more competitive admission.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International students are eligible for need-based aid; aid is limited and applicants needing high aid face a more competitive process (need-aware in effect).",
+   "exclusions": "Students admitted without first-year aid cannot receive aid in later years."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets 100% of institutionally determined financial need for all four years on campus.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "The apply page's international section lists (no year): ED I November 15, ED II January 15, RD January 15; fall transfer priority April 15, final July 1. A banner says the CSS Profile requirement is temporarily replaced by an institutional form due by January 15.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (for Fall 2027/Spring 2028) or the F&M International Aid Form; see apply page."
+  },
+  "links": {
+   "official": "https://www.fandm.edu/financial-aid/index.html"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.fandm.edu/financial-aid/index.html",
+    "quote": "we are proud to offer need-based financial aid to international students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.fandm.edu/financial-aid/index.html",
+    "quote": "Our need-based aid supports 65% of all enrolled F&M students, including international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.fandm.edu/financial-aid/index.html",
+    "quote": "we are proud to offer need-based financial aid to international students."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.fandm.edu/financial-aid/index.html",
+    "quote": "we will meet your institutionally determined financial need for all four years on campus."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.fandm.edu/financial-aid/index.html",
+    "quote": "100% of demonstrated financial need met for all enrolled students"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.fandm.edu/financial-aid/index.html",
+    "quote": "Our need-based aid supports 65% of all enrolled F&M students, including international students."
+   }
+  }
+ },
+ "notes": "The listed URL (fandm.edu/financial-aid/financial-aid-resources/international-students) is a 404. Found the current pages via the homepage: financial-aid/index.html (used as official) and financial-aid/apply.html, whose international section has forms and deadlines (no year shown). Level inferred from 'four years on campus' at an undergraduate college.",
+ "applied": "2026-12-25"
+}

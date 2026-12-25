@@ -1,0 +1,105 @@
+{
+ "id": "lafayette-college-aid",
+ "key": "recheck:lafayette-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://admissions.lafayette.edu/apply/international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Lafayette College guarantees to meet the full demonstrated financial need of all admitted students, including international students. Admission is need-aware for internationals.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year applicants may apply for need-based aid with the CSS Profile; admission is need-aware.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for admitted internationals; meeting need does not mean all expenses (e.g. summer/interim) are covered.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Early Decision I applications due November 15; Regular Decision and Early Decision II due January 15 (no year printed).",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (alternative available if the fee is a hardship, per the international FAQ)."
+  },
+  "links": {
+   "official": "https://admissions.lafayette.edu/apply/international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.lafayette.edu/apply/international-students/",
+    "quote": "If you are applying for need-based financial aid please submit the CSS Profile form online."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.lafayette.edu/apply/international-students/",
+    "quote": "Lafayette College is need aware and considers a student’s financial situation when making admission decisions."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.lafayette.edu/apply/international-students/",
+    "quote": "Lafayette College welcomes students from around the world!"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.lafayette.edu/apply/international-students/",
+    "quote": "You need to submit the following for your first-year admissions application to be complete:"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.lafayette.edu/apply/international-students/",
+    "quote": "Meeting demonstrated need does not mean that all expenses will be covered by financial aid"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.lafayette.edu/apply/international-students/",
+    "quote": "guarantee to meet full demonstrated financial need of all admitted students, both domestic and international."
+   }
+  }
+ },
+ "notes": "Read the international applicant page. Deadlines (Nov 15, Jan 15) are given without a year, so deadline pending. Page mentions fall 2027 matriculation in the testing section. Transfer aid eligibility not addressed on this page.",
+ "applied": "2026-12-25"
+}

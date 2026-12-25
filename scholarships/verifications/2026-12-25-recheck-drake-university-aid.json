@@ -1,0 +1,107 @@
+{
+ "id": "drake-university-aid",
+ "key": "recheck:drake-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.drake.edu/admission-aid/international-students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Drake University offers international first-year and transfer undergraduates merit scholarships and a renewable, need-based International Student Grant. Combined aid for internationals is capped at 40% of the total cost of attendance.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "First-year and new transfer international students of any major can apply for the International Student Grant; some country-specific scholarships (Bahamas, Hebei Province) also exist.",
+   "exclusions": "Total combined aid will not exceed 40% of the total cost of attendance; the grant will not provide full funding."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Renewable International Student Grant toward financial need (up to 40% of cost of attendance per year), may be combined with merit scholarships such as the Presidential Scholarship; not full funding.",
+   "amountText": "Up to 40% of the total cost of attendance per year"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Early Action priority deadline December 1; Regular Decision March 1 (rolling review between); international transfer priority June 1 for fall. No year printed.",
+   "cycle": "Fall 2027 entry",
+   "method": "Grant application link provided within the Drake admission application."
+  },
+  "links": {
+   "official": "https://www.drake.edu/admission-aid/international-students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.drake.edu/admission-aid/international-students",
+    "quote": "The renewable International Student Grant may offer a partial award toward financial need. This grant, however, will not provide full funding."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.drake.edu/admission-aid/financial-aid/scholarships",
+    "quote": "Open to first-year or new transfer international students of any major"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.drake.edu/admission-aid/financial-aid/scholarships",
+    "quote": "Open to first-year or new transfer international students of any major"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.drake.edu/admission-aid/financial-aid/scholarships",
+    "quote": "Open to first-year or new transfer international students of any major"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.drake.edu/admission-aid/international-students",
+    "quote": "Although it may be awarded along with other scholarships, the total combined aid will not exceed 40% of the total cost of attendance."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.drake.edu/admission-aid/international-students",
+    "quote": "The renewable International Student Grant may offer a partial award toward financial need."
+   }
+  }
+ },
+ "notes": "Listed link was the Drake homepage; replaced with the International Admission page found via site navigation. Scholarships page lists the International Student Grant ('Up to 40% of the total cost of attendance per year', application required). Deadlines (Dec 1 / Mar 1) shown without a year, so deadline left pending. 'Recurring' status is based on the grant being described as renewable and standing; no explicit 'each year' statement.",
+ "applied": "2026-12-25"
+}

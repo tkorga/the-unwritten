@@ -1,0 +1,106 @@
+{
+ "id": "bryn-mawr-college-aid",
+ "key": "recheck:bryn-mawr-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Bryn Mawr College awards need-based and merit aid to international undergraduates and meets 100% of calculated need for admitted students; admission is need-aware.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Non-US citizens/non-permanent residents are international applicants and can receive need-based aid and merit scholarships. Need-aware admission.",
+   "exclusions": "International students must apply for aid at admission (answer \"Yes\" to the Common App financial aid question); those who do not are never eligible for need-based aid later."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated (calculated) need via Bryn Mawr Grant, an international loan and campus employment; limited merit scholarships with automatic consideration. Family contribution fixed for four years.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Aid materials due with the admission plan: Early Decision I November 15, Early Decision II January 1 (extended to January 15), Regular Decision January 15. No year printed next to these dates; the page mentions the Bryn Mawr Financial Aid Profile opening January 4, 2027.",
+   "cycle": "Fall 2027 entry",
+   "method": "Common Application plus the no-fee Bryn Mawr Financial Aid Profile in the Applicant Status Portal."
+  },
+  "links": {
+   "official": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+    "quote": "Prospective international students interested in financial aid must apply during the admissions process"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid",
+    "quote": "Bryn Mawr is need-aware, which means the amount of aid a student requests of the College may affect the admission decision."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+    "quote": "Applicants who are not U.S. citizens or U.S. permanent residents are considered international applicants at Bryn Mawr College."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+    "quote": "Institutional need-based grant aid for eligible full-time international undergraduate students for up to eight terms."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+    "quote": "Bryn Mawr College awards need-based and merit financial aid to international students which may consist of grants, scholarships, loans, and campus employment."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid",
+    "quote": "The College meets 100% of calculated need for admitted students."
+   }
+  }
+ },
+ "notes": "Listing linked only to the homepage; navigated to Admissions & Aid > Tuition & Financial Aid > Apply for Financial Aid. Deadlines lack a year so deadline left pending. Aid packages for internationals can include loans.",
+ "applied": "2026-12-25"
+}

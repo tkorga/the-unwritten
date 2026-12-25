@@ -1,0 +1,108 @@
+{
+ "id": "colorado-college-aid",
+ "key": "recheck:colorado-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.coloradocollege.edu/admission/apply/international-students.html",
+ "rejectReason": null,
+ "record": {
+  "summary": "Colorado College offers need-based financial aid to international undergraduate applicants who apply for aid at the time of admission; it is highly competitive.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International applicants can apply for need-based aid when applying for admission, using the CSS Profile (required for UWC students) or the Colorado College ISFAA.",
+   "exclusions": "International students who do not apply for aid by the published deadlines at admission cannot receive aid later and must show resources for eight semesters."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Need-based aid; the college says it can fully fund only a handful of international students out of thousands of applicants.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "2027-28 aid timeline (deadlines mirror admission rounds): Early Decision I and Early Action Nov 1; Early Decision II and Regular Action Feb 1. A College Board outage notice says the CSS Profile deadline is extended to Feb 1, 2027 for ED II/RD, with other documents due Jan 15, 2027. The international admission page lists the ED II/Regular Action application deadline as January 15.",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate aid on the admission application; submit the CSS Profile (UWC students) or CC ISFAA via the applicant portal."
+  },
+  "links": {
+   "official": "https://www.coloradocollege.edu/admission/apply/international-students.html"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/admission/apply/international-students.html",
+    "quote": "International applicants seeking financial aid comprise our most competitive group of applicants each year."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/admission/apply/international-students.html",
+    "quote": "International applicants seeking financial aid comprise our most competitive group of applicants each year."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/offices/sfs/prospective-student-deadlines/index.html",
+    "quote": "For international applicants not associated with United World Colleges (UWC), Colorado College will no longer provide CSS Profile fee waiver codes."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/offices/sfs/prospective-student-deadlines/index.html",
+    "quote": "If during any of your four years at Colorado College your family may need additional funding options"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/admission/apply/international-students.html",
+    "quote": "We are only able to fully fund a handful of students out of thousands of applicants."
+   }
+  },
+  "deadline": {
+   "status": "conflict",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/offices/sfs/prospective-student-deadlines/index.html",
+    "quote": "Colorado College has extended its CSS Profile deadline to February 1, 2027 for Early Decision II and Regular Decision applicants."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.coloradocollege.edu/offices/sfs/prospective-student-deadlines/index.html",
+    "quote": "Colorado College has extended its CSS Profile deadline to February 1, 2027 for Early Decision II and Regular Decision applicants."
+   }
+  }
+ },
+ "notes": "Listed link was the homepage; official link set to the international applicants admission page; SFS deadlines page also read. Deadline conflict: aid timeline table says Regular Action aid deadline Feb 1; outage notice says CSS Profile Feb 1, 2027 but other forms by Jan 15, 2027; admission page lists Regular Action Jan 15. Human should pick the date; deadline left null. Need-aware not stated in those words, but aid applicants are called the most competitive group.",
+ "applied": "2026-12-25"
+}

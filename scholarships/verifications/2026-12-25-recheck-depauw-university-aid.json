@@ -1,0 +1,106 @@
+{
+ "id": "depauw-university-aid",
+ "key": "recheck:depauw-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "DePauw University offers merit scholarships and need-based financial aid grants to international undergraduate applicants.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year and transfer applicants are automatically considered for merit scholarships; need-based aid requires the DePauw University Student Certification of Finances.",
+   "exclusions": "CSS Profile and ISFAA are not accepted. Some awards (Bonner, Prindle, Music) have their own requirements."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Renewable merit scholarships and need-based grants; the Rector Scholarship provides full tuition for the top applicants (typically top five percent).",
+   "amountText": "Rector Scholarship: full tuition (top applicants only)"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Aid deadlines correspond with admission deadlines: Early Decision I / Early Action I Nov. 1; Early Decision II / Early Action II Dec. 15; Regular Decision Feb. 1 (no year printed).",
+   "cycle": "Fall 2027 entry",
+   "method": "Admission application (automatic merit consideration) plus the DePauw University Student Certification of Finances for need-based aid."
+  },
+  "links": {
+   "official": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+    "quote": "DePauw provides generous merit scholarships and financial aid grants to international students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+    "quote": "DePauw provides generous merit scholarships and financial aid grants to international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+    "quote": "DePauw provides generous merit scholarships and financial aid grants to international students."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/application-checklist/",
+    "quote": "Test scores are optional for all first-year and transfer applicants enrolled in a public, private or charter school."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+    "quote": "All students who submit admission applications are considered for merit-based scholarships, which are based on past academic performance and test scores."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+    "quote": "Financial aid application deadlines correspond with the admission deadlines. Financial aid packages are awarded at the time of admission."
+   }
+  }
+ },
+ "notes": "Read DePauw's international scholarships/aid page and the international application checklist (deadlines). Deadline table has no year, so deadline left pending. Need-blind/aware not stated.",
+ "applied": "2026-12-25"
+}

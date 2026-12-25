@@ -1,0 +1,122 @@
+{
+ "id": "yali-east-africa",
+ "key": "recheck:yali-east-africa",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.rlceastafrica.org/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Regional Leadership Center East Africa (successor to the YALI RLC at Kenyatta University, Nairobi) runs a free 4-week residential leadership program for young leaders aged 18-35 from 14 East and Central African countries, including Ethiopia.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "BI",
+     "CF",
+     "CG",
+     "CD",
+     "DJ",
+     "ER",
+     "ET",
+     "KE",
+     "RW",
+     "SO",
+     "SS",
+     "SD",
+     "TZ",
+     "UG"
+    ],
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "africa"
+    ]
+   },
+   "levels": [
+    "short-program"
+   ],
+   "summary": "Citizens and residents of the 14 listed countries, aged 18-35, proficient in English, able to get a Kenyan visa; not US citizens or permanent residents.",
+   "exclusions": "Applicants living outside the 14 coverage countries are not eligible; travel is only covered for those residing in those countries."
+  },
+  "funding": {
+   "classes": [
+    "fully-funded",
+    "stipend",
+    "travel"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true,
+    "insurance": true
+   },
+   "summary": "Program covers visa, round-trip travel to Nairobi, airport transfers, the course, accident and sickness plan, housing and meals, and a stipend. No application or program fees.",
+   "amountText": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Admissions page says new cohort dates will be announced soon; no current deadline.",
+   "cycle": "Next cohort (dates not announced)",
+   "method": "Online application through the RLC EA admissions portal."
+  },
+  "links": {
+   "official": "https://www.rlceastafrica.org/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rlceastafrica.org/",
+    "quote": "The Regional Leadership Center East Africa (RLC EA) at Kenyatta University in Nairobi is a legacy of the Young African Leaders Initiative"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rlceastafrica.org/",
+    "quote": "Are 18 to 35 years of age at the time of application submission"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rlceastafrica.org/",
+    "quote": "The center serves youth aged 18-35 from fourteen countries: Burundi, Central African Republic, Republic of the Congo, Democratic Republic of Congo, Djibouti, Eritrea, Ethiopia,"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rlceastafrica.org/",
+    "quote": "This is done in a 4-week residential format"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rlceastafrica.org/public/faqs.php",
+    "quote": "If you are selected to participate in the Regional Leadership Center East Africa program, all of the following expenses will be covered by the program:"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.rlceastafrica.org/public/admissions.php",
+    "quote": "New cohort dates will be announced soon. Stay tuned!"
+   }
+  }
+ },
+ "notes": "Site now brands itself RLC EA, described as a legacy of YALI RLC EA (formerly USAID-supported); title may need updating. Funding details from the FAQ page. No cohort currently open; status unknown until dates are announced. Site also mentions blended and fully online cohorts.",
+ "applied": "2026-12-25"
+}

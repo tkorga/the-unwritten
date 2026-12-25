@@ -1,0 +1,106 @@
+{
+ "id": "harvard-university-aid",
+ "key": "recheck:harvard-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://college.harvard.edu/financial-aid/how-aid-works/types-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Harvard College uses the same need-based financial aid policies for all applicants regardless of nationality, admits need-blind, and meets 100% of demonstrated need, mostly with grants.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Admissions and financial aid processes are the same for all applicants regardless of nationality or citizenship; admission is need-blind, including for foreign citizens.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "travel"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Scholarships are designed to cover 100% of demonstrated financial need (meets full demonstrated need); loans are never required. Aid recipients, including international students, get a travel allowance.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No dated financial-aid deadline checked; international applicants follow the same timetables as all applicants.",
+   "cycle": "Fall 2027 entry",
+   "method": "Same aid application process as all applicants."
+  },
+  "links": {
+   "official": "https://college.harvard.edu/financial-aid/how-aid-works/types-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://college.harvard.edu/financial-aid/how-aid-works/types-aid",
+    "quote": "Because Harvard is committed to affordability, our scholarships are designed to cover 100% of your demonstrated financial need."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "quote": "admissions decisions are made without regard to whether an applicant has applied for financial aid, even if the applicant is a foreign citizen."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "quote": "Our admissions and financial aid processes are the same for all applicants - regardless of nationality or citizenship."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "quote": "The application requirements are the same for all applicants whether a student attends high school inside or outside the U.S."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "quote": "All students, American and international, who are on financial aid have a travel allowance included in their financial aid award"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "quote": "All aid is based on financial need, and admissions decisions are made without regard to whether an applicant has applied for financial assistance."
+   }
+  }
+ },
+ "notes": "Read the listed Types of Aid page plus Harvard College's International Applicants page (same site). Need-blind for all, including foreign citizens. 'Meets demonstrated need' only, so not classed fully-funded. Harvard Loan available to aid recipients regardless of citizenship; loans are never required. Deadlines not checked.",
+ "applied": "2026-12-25"
+}

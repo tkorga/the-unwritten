@@ -1,0 +1,107 @@
+{
+ "id": "columbia-chicago-grad",
+ "key": "recheck:columbia-chicago-grad",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.colum.edu/academics/graduate-studies/graduate-opportunities",
+ "rejectReason": null,
+ "record": {
+  "summary": "Columbia College Chicago considers incoming full-time master's students for the merit-based Graduate Award (partial tuition) and offers graduate assistantships with a $6,000 stipend. International applicants may be considered for the Graduate Award.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "masters"
+   ],
+   "summary": "Incoming full-time, full-residency graduate (master's) students who apply by their program's priority deadline; international applicants may be considered for the Graduate Award.",
+   "exclusions": "Graduate certificate programs are not eligible for the Graduate Award. The pages do not say whether international students can hold assistantships."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "partial-tuition",
+    "stipend"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Graduate Award: merit-based tuition scholarship of varying amount, renewable, does not cover fees or expenses. Assistantships: $6,000 stipend split across fall and spring.",
+   "amountText": "Graduate Award varies; assistantship $6,000 stipend"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "varies",
+   "deadlineNote": "Must apply as a full-time graduate student by the program's priority deadline; no dates given on these pages.",
+   "cycle": "Fall 2027 entry",
+   "method": "Automatic consideration through the graduate admission application; no separate application."
+  },
+  "links": {
+   "official": "https://www.colum.edu/academics/graduate-studies/graduate-opportunities"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colum.edu/academics/graduate-studies/graduate-opportunities",
+    "quote": "Columbia College Chicago's incoming graduate student scholarship program is designed to assist in defraying tuition costs for incoming graduate students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colum.edu/student-financial-services/scholarships/graduate-award",
+    "quote": "International applicants may be considered"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colum.edu/student-financial-services/scholarships/graduate-award",
+    "quote": "International applicants may be considered"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colum.edu/student-financial-services/scholarships/graduate-award",
+    "quote": "The award is only applicable to required graduate level courses that count toward the completion of the recipient's master's degree."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colum.edu/academics/graduate-studies/graduate-opportunities",
+    "quote": "Students in the Assistantship program receive a $6,000 stipend, split evenly between the Fall and Spring semesters."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colum.edu/student-financial-services/scholarships/graduate-award",
+    "quote": "All incoming students who are applying for a full-residency program are considered for the award through their completed Graduate Admissions application"
+   }
+  }
+ },
+ "notes": "Read the Graduate Opportunities page and the Graduate Award page. International eligibility is stated only for the Graduate Award ('may be considered'); assistantship text does not mention international students. Award amount varies; the award does not cover fees or expenses. The international graduate admissions page requires proof of funds equal to the cost of attendance budget.",
+ "applied": "2026-12-25"
+}

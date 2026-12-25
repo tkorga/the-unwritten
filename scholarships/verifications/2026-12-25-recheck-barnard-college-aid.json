@@ -1,0 +1,105 @@
+{
+ "id": "barnard-college-aid",
+ "key": "recheck:barnard-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://barnard.edu/costs-and-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Barnard College awards need-based financial aid only (no merit awards) and meets 100% of demonstrated need; international first-year applicants can apply, but admission is need-aware for them.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year applicants may apply for need-based aid; Barnard is need-aware for international applicants because funding is limited.",
+   "exclusions": "Need-aware for international first-years; aid must be requested at the same time as the admission application. No merit awards."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets 100% of demonstrated need with grants, loans and job opportunities (meets full demonstrated need; not a full scholarship for everyone). Need-based only; no merit awards.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No dated financial-aid deadline on this page; aid materials must arrive by the financial aid deadline listed on Barnard's Apply for Aid page.",
+   "cycle": "Fall 2027 entry",
+   "method": "Apply for aid at the same time as admission; documents submitted through the Barnard applicant portal."
+  },
+  "links": {
+   "official": "https://barnard.edu/costs-and-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://barnard.edu/costs-and-aid",
+    "quote": "We are committed to offering a Barnard education to all students, regardless of financial circumstances."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://barnard.edu/costs-and-aid",
+    "quote": "Barnard has limited funding for International first-year applicants and Fall domestic transfer applicants and students admitted off of the waiting list."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://barnard.edu/costs-and-aid",
+    "quote": "Barnard has limited funding for International first-year applicants"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://barnard.edu/costs-and-aid",
+    "quote": "Barnard has limited funding for International first-year applicants"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://barnard.edu/costs-and-aid",
+    "quote": "Barnard meets 100% of a family's demonstrated need in the form of grants, loans, and job opportunities."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://barnard.edu/costs-and-aid",
+    "quote": "Students who wish to apply for aid must do so at the same time they apply for admission"
+   }
+  }
+ },
+ "notes": "Read barnard.edu/costs-and-aid. Page states Barnard is need-aware for international first-year applicants and 'We do not offer any merit awards.' Aid includes loans, so 'meets full demonstrated need', not fully funded. Deadline is on a separate Apply for Aid page that was not checked. Nationalities: page refers to international applicants generally; no country limits stated.",
+ "applied": "2026-12-25"
+}

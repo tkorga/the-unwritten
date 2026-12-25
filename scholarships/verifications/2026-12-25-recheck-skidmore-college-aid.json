@@ -1,0 +1,105 @@
+{
+ "id": "skidmore-college-aid",
+ "key": "recheck:skidmore-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.skidmore.edu/financial-aid/faq.php",
+ "rejectReason": null,
+ "record": {
+  "summary": "Skidmore College offers a very limited number of need-based aid awards to students who are not U.S. citizens or permanent residents, and commits to meeting full demonstrated need of admitted students.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Prospective international students must indicate on the admission application that they intend to apply for aid; awards for non-citizens are very limited.",
+   "exclusions": "International students admitted and enrolled without aid cannot apply for aid later."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Commits to meeting the full demonstrated financial need of admitted students; very limited number of awards for non-citizens.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "The deadlines page (2027-28) lists first-year CSS Profile deadlines ED 1 Nov. 8, 2026 and ED 2 & RD Jan. 15, 2027 (extended to Jan. 22, 2027 for ED II and Jan. 27, 2027 for RD), but it is not explicit that these apply to prospective international applicants; its only international row is for current students (March 3, 2027).",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate intent to apply for aid on the admission application; CSS Profile (required for returning internationals)."
+  },
+  "links": {
+   "official": "https://www.skidmore.edu/financial-aid/faq.php"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.skidmore.edu/financial-aid/faq.php",
+    "quote": "a very limited number of financial aid awards to students who are not citizens or permanent residents"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.skidmore.edu/financial-aid/faq.php",
+    "quote": "Prospective international students who indicate on their admission application they intend to apply for financial aid"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.skidmore.edu/financial-aid/faq.php",
+    "quote": "a very limited number of financial aid awards to students who are not citizens or permanent residents"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.skidmore.edu/financial-aid/faq.php",
+    "quote": "All admission applicants are eligible to be considered for need-based aid."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.skidmore.edu/financial-aid/faq.php",
+    "quote": "Skidmore commits to meeting the full demonstrated financial need of our admitted students"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.skidmore.edu/financial-aid/faq.php",
+    "quote": "Returning international students who are re-applying for financial aid must complete the CSS Profile."
+   }
+  }
+ },
+ "notes": "The listed URL is a deadlines page with a 2027-28 table but little international-specific content; switched official link to the financial aid FAQ, which addresses international aid. Deadline left pending because it is unclear whether the first-year CSS deadlines apply to international applicants. Level evidence is weak (general admission applicants at an undergraduate college); a human may want to confirm.",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "brandeis-university-aid",
+ "key": "recheck:brandeis-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+ "rejectReason": null,
+ "record": {
+  "summary": "Brandeis offers need-based financial aid and scholarships to international undergraduate applicants, who apply through the CSS Profile. Aid must be requested at admission; it is not available later to internationals who did not receive it on entry.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year and transfer applicants can apply for need-based aid with the CSS Profile; scholarships for internationals are awarded through the admissions process.",
+   "exclusions": "International students who do not receive aid upon admission cannot get it later; must reapply for aid each year."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Need-based aid based on family financial circumstances, plus scholarships awarded at admission. The page does not say it meets full need for internationals.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-02-01",
+   "deadlineType": "fixed",
+   "deadlineNote": "International/undocumented applicants, CSS Profile deadlines: Early Decision I and Early Action Fall 2027 Nov. 2 (passed); Early Decision II and Regular Decision Fall 2027 February 1; Transfers Fall 2027 March 15.",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate intent to apply for aid on the admission application; submit CSS Profile (code 3092) plus documentation on request."
+  },
+  "links": {
+   "official": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+    "quote": "Brandeis is recognized for its competitive program of scholarship and financial aid for international students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+    "quote": "We require all international students seeking financial aid to complete the CSS Profile by the stated priority filing dates."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+    "quote": "Brandeis is recognized for its competitive program of scholarship and financial aid for international students."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/filing.html",
+    "quote": "Transfers — Fall 2027"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+    "quote": "Please note that scholarship funds are awarded to international students via the admissions process"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/filing.html",
+    "quote": "Regular Decision — Fall 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+    "quote": "International students must reapply for financial aid each year."
+   }
+  }
+ },
+ "notes": "Read the international-students aid page and the Undergraduate Application Requirements and Deadlines page (filing.html). The deadline table under 'Undocumented and International Applicants' lists 'Early Decision II — Fall 2027 / Regular Decision — Fall 2027 ... February 1st' (no year printed next to the date; 2027-02-01 inferred from the Fall 2027 row label). Levels inferred from the undergraduate deadlines table (first-year and transfer rows). Need-aware vs need-blind for internationals is not stated. The linked international scholarships page returned 'This page is unavailable.'",
+ "applied": "2026-12-25"
+}

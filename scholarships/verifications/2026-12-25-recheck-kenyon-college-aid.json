@@ -1,0 +1,108 @@
+{
+ "id": "kenyon-college-aid",
+ "key": "recheck:kenyon-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Kenyon College offers need-based financial aid to international undergraduate applicants, applied for through the CSS Profile or Kenyon's international aid application.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International applicants can apply for need-based aid using the CSS Profile or Kenyon's Online International Financial Aid Application; internationals living in the US or Canada must use the CSS Profile.",
+   "exclusions": "Students admitted without financial aid cannot be considered for aid during their four years."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Need-based packages of grants, scholarships, loans and campus employment. For admitted internationals the family contribution stays constant in future years.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-15",
+   "deadlineType": "fixed",
+   "deadlineNote": "Aid deadlines: Early Decision 1 Nov 15 (CSS Profile) / Jan 15; Early Decision 2 and Regular Decision Jan 15; Transfer Mar 15. Because of the College Board outage (CSS Profile expected Jan 15, 2027), Kenyon says it will be flexible with the Jan 15 deadline.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (code 1370) or Kenyon Online International Financial Aid Application in the admission portal."
+  },
+  "links": {
+   "official": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "International students* applying for need-based financial aid are required to complete either the"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "International students* applying for need-based financial aid are required to complete either the"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "International students* applying for need-based financial aid are required to complete either the"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "you are not eligible to be considered for financial aid during your four years at Kenyon"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "Aid awards usually consist of \"packages,\" which include institutional grants, scholarships, loans, and campus employment."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "Given the ongoing College Board disruptions, Kenyon will remain flexible with the January 15 financial aid deadline."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+    "quote": "The family contribution for admitted international students remains constant in future years and will not change, regardless of circumstances."
+   }
+  }
+ },
+ "notes": "Listed page (scholarships-grants) does not mention international students; official link changed to the Apply for Financial Aid page, which has the international section. Jan 15 treated as 2027 because the page refers to the 2027-2028 FAFSA, the 2027-28 award year and CSS Profile availability on January 15, 2027; the deadline table is general, not international-specific. Merit scholarships ($20,000-$35,000) exist but the pages do not say whether internationals qualify. Need-blind/aware not stated.",
+ "applied": "2026-12-25"
+}

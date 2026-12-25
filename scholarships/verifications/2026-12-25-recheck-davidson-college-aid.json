@@ -1,0 +1,106 @@
+{
+ "id": "davidson-college-aid",
+ "key": "recheck:davidson-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Davidson College meets 100% of calculated financial need for admitted international students who apply for aid when applying for admission; aid is limited and competitive, and all international aid applicants are considered for the Alvarez Scholarship.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year (early and regular decision) applicants may apply for need-based aid and are eligible for Davidson scholarships; admission is need-aware for internationals.",
+   "exclusions": "International transfer applicants are not eligible for Davidson scholarships. Aid requests after admission are never accepted. Recruited athletes receive dedicated athletic funding instead."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets 100 percent of calculated financial need for those admitted (meets full demonstrated need). International applicants are also eligible for Davidson scholarships, including the Alvarez Scholars Program.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Must meet published admission deadlines; no dated deadline on this page.",
+   "cycle": "Fall 2027 entry",
+   "method": "Financial Verification Form (all internationals), then CSS Profile ($25, no fee waivers) or an alternative portal form if family contribution is under $5,000/year."
+  },
+  "links": {
+   "official": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "quote": "Please be aware that financial aid for international students is limited and competitive"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "quote": "While we are aware of financial circumstances during the admission process for international students, Davidson is committed to meeting 100 percent"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "quote": "International applicants, with the exception of international transfer applicants, are eligible for all of our scholarships"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "quote": "Financial aid is available for early- and regular-decision admission applicants."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "quote": "Davidson is committed to meeting 100 percent of the calculated financial need for those admitted, with the exception of recruited athletes"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "quote": "All international students who apply for financial aid are considered for this prestigious scholarship. No additional application is required."
+   }
+  }
+ },
+ "notes": "Need-aware ('we are aware of financial circumstances during the admission process for international students'). Levels inferred as undergraduate from the early/regular-decision first-year context (page does not use the word 'undergraduate'). Status 'recurring' evidence is the Alvarez consideration of all international aid applicants; no explicit 'each year' wording.",
+ "applied": "2026-12-25"
+}

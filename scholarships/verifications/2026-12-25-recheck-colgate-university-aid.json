@@ -1,0 +1,105 @@
+{
+ "id": "colgate-university-aid",
+ "key": "recheck:colgate-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+ "rejectReason": null,
+ "record": {
+  "summary": "Colgate University meets 100% of demonstrated financial need for every admitted international (non-U.S. citizen) student. Admission considers financial need for all applicants.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Non-U.S. citizens apply as international students; need is considered in admission review (need-aware), though the most competitive applicants are admitted regardless of aid request.",
+   "exclusions": "U.S. dual citizens, permanent residents and U.S. citizens abroad are not treated as international applicants."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for every admitted student, including international students. The page does not list specific costs covered.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Page lists without a year: ED I application and aid Nov. 1; ED II application Jan. 15, aid Feb. 1; RD application Jan. 15, aid Feb. 1. The page notes CSS Profile fees are waived for the 2027-28 application cycle.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (digital only) by the application deadline; international application is fee-free."
+  },
+  "links": {
+   "official": "https://www.colgate.edu/admission-aid/apply/international-applicants"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "quote": "To be considered for financial aid, international applicants must submit the CSS Profile by the application deadline."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "quote": "We consider financial need during the review process for all applicants."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "quote": "For admission purposes, Colgate defines international students as non-U.S. citizens."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "quote": "All required materials for first-year applicants are detailed on the first-year applicant checklists."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "quote": "meeting 100% of every international student’s demonstrated financial need."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "quote": "Colgate meets 100% of demonstrated financial need for every admitted student"
+   }
+  }
+ },
+ "notes": "Read the international applicants page. Deadlines have no year printed, so deadline left pending. Transfer applicants are not addressed on this page.",
+ "applied": "2026-12-25"
+}

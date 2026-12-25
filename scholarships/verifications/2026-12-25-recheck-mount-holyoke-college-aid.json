@@ -1,0 +1,109 @@
+{
+ "id": "mount-holyoke-college-aid",
+ "key": "recheck:mount-holyoke-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Mount Holyoke College offers need-based financial aid (grants, loans, campus work) and merit scholarships to international undergraduate applicants, and says it meets full demonstrated need.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year, transfer and Frances Perkins applicants can apply for need-based aid by indicating it on the admission application and filing the CSS Profile and parental tax returns.",
+   "exclusions": "Internationals who do not apply for aid as incoming students are never eligible for need-based aid later. Second-bachelor's students are not eligible. Mount Holyoke is a women's college that is gender diverse."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for eligible students with need-based grants, loans and campus employment; all applicants are automatically considered for merit scholarships. The tuition-free MHC Commitment is for U.S. families only.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-15",
+   "deadlineType": "fixed",
+   "deadlineNote": "International aid deadlines (CSS Profile online only + parental tax return): Early Decision I November 15; Early Decision II January 5; Regular Decision January 15; fall transfers March 17; spring transfers November 4. Page says the 2027-2028 CSS Profile is now available. Late applicants considered on a funds-available basis.",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate aid on admission application; CSS Profile (online) and translated parental tax returns."
+  },
+  "links": {
+   "official": "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid",
+    "quote": "Both U.S. and international students are eligible to apply for financial aid."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid",
+    "quote": "Both U.S. and international students are eligible to apply for financial aid."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid",
+    "quote": "Both U.S. and international students are eligible to apply for financial aid."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/financial-aid/applying-aid/financial-aid-deadlines",
+    "quote": "Financial aid deadlines for international applicants (first-year and transfer, including Frances Perkins)"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid",
+    "quote": "Only 3% of four-year colleges meet their students’ full demonstrated financial need, and Mount Holyoke is among them."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/financial-aid/applying-aid/financial-aid-deadlines",
+    "quote": "The 2027-2028 Free Application for Federal Student Aid (FAFSA) and the 2027-2028 CSS Profile are now available."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/financial-aid/applying-aid/financial-aid-deadlines",
+    "quote": "If you are applying for need-based aid, you should submit the FAFSA and CSS Profile before the application deadlines as listed below."
+   }
+  }
+ },
+ "notes": "Listed /sfs/international redirects to the general Student Financial Services directory page; official link set to the admission financial aid page. Deadline year inferred from the deadlines page text referencing the 2027-2028 CSS Profile; table dates have no year. MHC says the CSS Profile is 'now available' while other colleges report a College Board outage until Jan 15, 2027. Need-blind/aware not stated.",
+ "applied": "2026-12-25"
+}

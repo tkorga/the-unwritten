@@ -1,0 +1,106 @@
+{
+ "id": "university-of-richmond-aid",
+ "key": "recheck:university-of-richmond-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+ "rejectReason": null,
+ "record": {
+  "summary": "The University of Richmond meets the full demonstrated need of all admitted students, including internationals (need-aware admission), and international students are eligible for its merit scholarships. The 2026-27 average aid offer for internationals was $78,340.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International students and non-US citizens can apply for need-based aid and are eligible for all merit scholarships except Army ROTC; admission is need-aware.",
+   "exclusions": "Internationals who do not receive aid as entering students generally are not eligible later; aid limited to eight semesters, not summer."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for students who apply by the deadlines; merit scholarships also open to internationals.",
+   "amountText": "Average international aid offer $78,340 (2026-27)"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Financial aid deadlines (no year in table): Early Decision I and Early Action November 15; Early Decision II and Regular Decision February 1. Submit admission application by December 1 for full merit consideration. Late aid applications get reduced need-based grants.",
+   "cycle": "Fall 2027 entry (2027-28 aid year)",
+   "method": "2027-28 CSS Profile (code 5569) and the Certification of Financial Responsibility."
+  },
+  "links": {
+   "official": "https://financialaid.richmond.edu/undergraduate/apply/international.html"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+    "quote": "International students may be considered for both need-based aid and merit-based scholarships."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+    "quote": "For international applicants, admission is need-aware, meaning an applicant's ability to finance four years at Richmond is considered during the review process."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+    "quote": "International students and non-U.S. citizens interested in applying for need-based financial aid for the 2027-28 academic year"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+    "quote": "Institutional grants and scholarships are available for up to eight semesters of full-time enrollment"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+    "quote": "The University of Richmond is committed to meeting the full demonstrated financial need of all admitted students."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
+    "quote": "In 2026-27, the average financial aid offer for international students is $78,340."
+   }
+  }
+ },
+ "notes": "Listed URL redirected to financialaid.richmond.edu/undergraduate/apply/international.html (used as official). Page references the 2027-28 aid year, but the deadline table shows month/day only (Nov 15, Feb 1), so deadline left pending.",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "uwc-ethiopia",
+ "key": "recheck:uwc-ethiopia",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://et.uwc.org/how-to-apply/",
+ "rejectReason": null,
+ "record": {
+  "summary": "UWC Ethiopia national committee selects Ethiopian students aged 16-19 for places at UWC schools worldwide (final two years of secondary school), with full or partial funding based on need.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": [
+     "ET"
+    ],
+    "exclude": null,
+    "regions": [
+     "africa"
+    ]
+   },
+   "levels": [
+    "high-school"
+   ],
+   "summary": "Ethiopian citizens or permanent residents, 16-19 at enrolment, enrolled in or having completed grades 10-11; must apply only through the Ethiopian national committee.",
+   "exclusions": "Applying through more than one national committee leads to disqualification."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "UWC placements may be fully or partially funded depending on demonstrated need.",
+   "amountText": null
+  },
+  "application": {
+   "status": "closed",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Applications generally open early to mid-December and close mid to late January; selection late February/early March; decisions mid-March. No years given. Site said applications were closed when checked on 2026-12-25.",
+   "cycle": "UWC entry 2027",
+   "method": "Online application with essays, references, transcripts and parent permission, then tests, group activities and interviews."
+  },
+  "links": {
+   "official": "https://et.uwc.org/how-to-apply/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://et.uwc.org/how-to-apply/",
+    "quote": "UWC Ethiopia follows a thorough and well-rounded selection process to identify motivated and talented young individuals who align with UWC's values and mission."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://et.uwc.org/eligibility-criteria/",
+    "quote": "Applicants must be between 16 and 19 years old at the time of enrolment."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://et.uwc.org/eligibility-criteria/",
+    "quote": "Be Ethiopian citizens or permanent residents."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://et.uwc.org/eligibility-criteria/",
+    "quote": "Applicants should generally be enrolled in or have completed grades 10 – 11 at the time of application."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://et.uwc.org/how-to-apply/",
+    "quote": "Receive an offer for a UWC placement, which may be fully or partially funded depending on demonstrated need"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://et.uwc.org/",
+    "quote": "Applications are currently closed. Register your interest and get notified once applications open."
+   }
+  }
+ },
+ "notes": "Listing pointed at the committee homepage; official link set to the How to Apply page. Status is closed per the homepage banner on 2026-12-25, although the page says applications generally open early to mid-December, so the 2027 round may open soon; recheck. Homepage also states over 80% of IBDP students selected by a national committee get full or partial support.",
+ "applied": "2026-12-25"
+}

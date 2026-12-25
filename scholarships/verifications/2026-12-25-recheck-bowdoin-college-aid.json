@@ -1,0 +1,105 @@
+{
+ "id": "bowdoin-college-aid",
+ "key": "recheck:bowdoin-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+ "rejectReason": null,
+ "record": {
+  "summary": "Bowdoin College meets the full demonstrated need of all admitted international undergraduate students, with scholarships and a small on-campus work expectation.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Open to international first-year applicants (Class of 2031). Non-Canadian international applicants submit aid materials only after being admitted; Canadians follow a separate CSS Profile process.",
+   "exclusions": "QuestBridge Match applicants follow separate instructions. The page does not state need-blind or need-aware admission for internationals."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need with scholarships plus a small on-campus work expectation. Not described as fully funded.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "varies",
+   "deadlineNote": "No fixed date: admitted international students should submit all aid materials within seven days of the admission offer; Bowdoin sends the aid decision within seven days of a complete application. Canadian applicants use the 2027-2028 CSS Profile (code 3089).",
+   "cycle": "Fall 2027 entry",
+   "method": "After admission, follow the Student Aid Office instructions (the page names the CSS Profile, code 3089, or the ISFAA if the CSS fee is a burden)."
+  },
+  "links": {
+   "official": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "quote": "Bowdoin meets all admitted international students' full demonstrated need with a small on-campus work expectation and scholarships."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "quote": "If you are an international applicant (excluding Canadians), you only need to submit student aid application materials if you are admitted to Bowdoin."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "quote": "Bowdoin meets all admitted international students' full demonstrated need"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "quote": "International applicants for the Class of 2031 are not required to submit student aid application materials until they are admitted to Bowdoin."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "quote": "Bowdoin meets all admitted international students' full demonstrated need with a small on-campus work expectation and scholarships."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html",
+    "quote": "Bowdoin meets all admitted international students' full demonstrated need"
+   }
+  }
+ },
+ "notes": "Read Bowdoin's Student Aid international page. Aid deadline is relative to the admission offer (within seven days), so no calendar deadline. Need-blind/need-aware status for internationals not stated on this page.",
+ "applied": "2026-12-25"
+}

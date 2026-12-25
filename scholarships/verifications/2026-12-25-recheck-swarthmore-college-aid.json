@@ -1,0 +1,108 @@
+{
+ "id": "swarthmore-college-aid",
+ "key": "recheck:swarthmore-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.swarthmore.edu/admissions-aid/international-students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Swarthmore meets 100% of institutionally determined need for admitted first-year international students, up to full cost, with no loans; admission is need-aware for international citizens.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "First-year international applicants who indicate intent to apply for aid on the admission application. Need-aware admission for international citizens.",
+   "exclusions": "International transfer students are not eligible to apply for financial aid. Aid cannot be requested later if not requested at admission."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need, up to full tuition, fees, housing, food, an $800 book allowance and some personal expenses; no loans for international students.",
+   "amountText": "Average aid for internationals admitted to the Class of 2030 was over $93,000 USD"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "varies",
+   "deadlineNote": "Newly admitted international students must submit all aid materials within 7 days of their admission offer. CSS Profile expected to reopen January 15, 2027 after a College Board disruption; IDOC unavailable this cycle.",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate aid intent on the admission application; after admission, CSS Profile (fee waived) plus documents in the applicant portal."
+  },
+  "links": {
+   "official": "https://www.swarthmore.edu/admissions-aid/international-students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "quote": "If you are applying as a first-year international student, need-based financial aid (also referred to as Swarthmore Scholarship grant aid) is available."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "quote": "Admission to Swarthmore is need-aware for international citizens"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "quote": "Regardless of your citizenship, if Swarthmore admits you and you applied for financial aid, the College meets 100% of your institutionally-determined financial need"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/financial-aid/international-students",
+    "quote": "International transfer students are not eligible to apply for financial aid."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "quote": "Swarthmore is one of a small number of U.S. institutions that meets 100% of institutionally-determined financial need and does not include loans"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/financial-aid/international-students",
+    "quote": "Submit all financial aid materials within 7 days of your admission offer."
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "quote": "Our approach to financial aid and our commitment to providing financial aid to admitted international students is very rare among colleges and universities."
+   }
+  }
+ },
+ "notes": "Read the admissions international students page and the financial aid international students page. Deadline is relative (7 days after admission), so no fixed date. Not marked fully-funded: aid is need-based and can reach full cost only for those whose need is that high.",
+ "applied": "2026-12-25"
+}

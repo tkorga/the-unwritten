@@ -1,0 +1,110 @@
+{
+ "id": "scripps-college-aid",
+ "key": "recheck:scripps-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Scripps College, a women's college, offers limited need-based financial aid to international students (need-aware admission) and automatically considers all international first-year applicants for merit scholarships of $15,000-$30,000 a year.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year (and transfer, for need-based aid) applicants; need-aware admission. Merit scholarships are only for first-year applicants.",
+   "exclusions": "Scripps describes itself as a women's college. Need-based aid only at the time of admission; those who do not apply in the first year cannot apply later. Merit scholarships only for first-year applicants."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Limited need-based aid awarded at admission and renewable up to 8 semesters; plus automatic merit scholarships of $15,000-$30,000 per year, renewable for four years.",
+   "amountText": "Merit scholarships $15,000-$30,000 per year"
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-02-05",
+   "deadlineType": "fixed",
+   "deadlineNote": "Fall 2027 Early Decision I: November 15, 2026 (passed). Early Decision II and Regular Decision: February 5, 2027 (extended due to the CSS Profile outage). Fall 2027 international transfers: March 14, 2027.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (code 4693) and documents via IDOC; merit scholarships need no extra forms."
+  },
+  "links": {
+   "official": "https://www.scrippscollege.edu/financialaid/information-for-international-students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+    "quote": "International student admissions applicants who need financial assistance are encouraged to apply for financial aid."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+    "quote": "Scripps College is need aware in our admission process."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+    "quote": "International student admissions applicants who need financial assistance are encouraged to apply for financial aid."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/admission/apply/international-applicants",
+    "quote": "All international first-year applicants are automatically considered for scholarships ranging from $15,000 to $30,000 annually, regardless of their application round."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/admission/apply/international-applicants",
+    "quote": "All international first-year applicants are automatically considered for scholarships ranging from $15,000 to $30,000 annually, regardless of their application round."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+    "quote": "Fall 2027 Regular Decision All Applications and Supporting Documents must be submitted to IDOC by February 5, 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+    "quote": "Fall 2027 Regular Decision All Applications and Supporting Documents must be submitted to IDOC by February 5, 2027"
+   }
+  }
+ },
+ "notes": "Listed link was the homepage; set official link to scrippscollege.edu/financialaid/information-for-international-students. Homepage title: 'A Women's Liberal Arts College' — readers should know it is a women's college (gender admission policy not checked). Need-based aid is 'limited'; the page does not say it meets full need. Merit info from the international applicants admission page.",
+ "applied": "2026-12-25"
+}

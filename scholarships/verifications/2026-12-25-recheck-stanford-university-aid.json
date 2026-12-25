@@ -1,0 +1,105 @@
+{
+ "id": "stanford-university-aid",
+ "key": "recheck:stanford-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://financialaid.stanford.edu/undergrad/how/international.html",
+ "rejectReason": null,
+ "record": {
+  "summary": "Stanford has a limited amount of need-based financial aid for international undergraduates. Applicants must request aid on the admission application; those admitted with aid eligibility receive institutional aid based on family finances.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International undergraduate applicants who indicate they need aid on the admission application.",
+   "exclusions": "International students who do not request aid when applying cannot apply for aid during their undergraduate years (unless citizenship status changes)."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Institutional need-based aid based on family financial circumstances; amount of aid for internationals is limited.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No deadlines on this page (page last updated September 29, 2022).",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate need on the admission application (CSS Profile process linked but not verified)."
+  },
+  "links": {
+   "official": "https://financialaid.stanford.edu/undergrad/how/international.html"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+    "quote": "Stanford has a limited amount of financial aid for international students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+    "quote": "International students needing assistance must make that indication on the admission application."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+    "quote": "Stanford has a limited amount of financial aid for international students."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+    "quote": "will not be eligible to apply for aid at Stanford throughout their undergraduate years."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+    "quote": "Applicants who are admitted with eligibility for aid will be awarded assistance from institutional funds based on their family financial circumstances."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+    "quote": "Applicants who are admitted with eligibility for aid will be awarded assistance from institutional funds based on their family financial circumstances."
+   }
+  }
+ },
+ "notes": "Short page, last updated September 29, 2022. Does not state need-blind/need-aware or whether full need is met for internationals. No deadline on the page. International recipients must obtain an SSN or ITIN to receive scholarship funds.",
+ "applied": "2026-12-25"
+}

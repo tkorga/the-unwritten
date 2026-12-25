@@ -1,0 +1,106 @@
+{
+ "id": "occidental-college-aid",
+ "key": "recheck:occidental-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.oxy.edu/financial-aid/apply/international",
+ "rejectReason": null,
+ "record": {
+  "summary": "Occidental College automatically considers all international applicants for merit scholarships; need-based aid for international students is extremely limited, typically a handful each year.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "All international applicants (first-year or transfer) are automatically considered for merit scholarships; need-based aid goes to only a small number of internationals.",
+   "exclusions": "Need-based aid packages for non-U.S. citizens are not guaranteed to meet full demonstrated need."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Merit scholarships (automatic consideration) plus very limited need-based aid, not guaranteed to meet full need.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "International first-year financial aid deadlines: Early Decision I and Early Action November 1; Early Decision II and Regular Decision January 10 (no year printed). Fall transfer applications close March 1.",
+   "cycle": "Fall 2027 entry",
+   "method": "Occidental International Student Financial Form in the applicant portal (CSS Profile not required for international citizens)."
+  },
+  "links": {
+   "official": "https://www.oxy.edu/financial-aid/apply/international"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oxy.edu/financial-aid/apply/international",
+    "quote": "Occidental College offers both merit-based scholarships and limited need-based financial aid for international students."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oxy.edu/financial-aid/apply/international",
+    "quote": "All international applicants will be automatically considered for merit-based scholarships."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oxy.edu/financial-aid/apply/international",
+    "quote": "All international applicants will be automatically considered for merit-based scholarships."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oxy.edu/admission-aid/international-students",
+    "quote": "International students can apply to Occidental as either first-year or transfer applicants, depending on your academic history."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oxy.edu/financial-aid/apply/international",
+    "quote": "Aid packages for non-U.S. citizens are not guaranteed to meet full demonstrated need."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oxy.edu/admission-aid/international-students",
+    "quote": "Each year, Occidental typically offers need-based aid to only a small number of international applicants."
+   }
+  }
+ },
+ "notes": "Listed URL redirects to https://www.oxy.edu/financial-aid/apply/international (used as official). Also read oxy.edu/admission-aid/international-students for levels and deadlines. Deadlines listed without a year.",
+ "applied": "2026-12-25"
+}

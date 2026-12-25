@@ -1,0 +1,105 @@
+{
+ "id": "middlebury-college-aid",
+ "key": "recheck:middlebury-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.middlebury.edu/college/admissions/financial-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Middlebury College meets all admitted students' demonstrated financial need, mostly with grants. Admission is need-aware for international students, who must apply for aid when applying for admission.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International students can receive need-based aid; Middlebury is need-aware in admitting international students.",
+   "exclusions": "Aid must be requested at the time of application for admission."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need, almost entirely with grants and scholarships; aid includes books and supplies.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Application calendar (no year): ED I application Nov 2, aid Nov 15; ED II application Jan 4, aid Feb 1 (extended); RD application Jan 4, aid Feb 1; transfer fall Mar 1.",
+   "cycle": "Fall 2027 entry",
+   "method": "Apply for financial aid together with the admission application by the posted deadlines (CSS Profile per Student Financial Services)."
+  },
+  "links": {
+   "official": "https://www.middlebury.edu/college/admissions/financial-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.middlebury.edu/college/admissions/financial-aid",
+    "quote": "We meet all admitted students’ demonstrated financial need."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+    "quote": "We are need aware in our admission of international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+    "quote": "We are need aware in our admission of international students."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+    "quote": "Early Decision I | November 2 | November 15 | mid-December"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.middlebury.edu/college/admissions/financial-aid",
+    "quote": "Almost all of our financial aid is institutional grants and scholarships which do not have to be repaid."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.middlebury.edu/college/admissions/financial-aid",
+    "quote": "We meet all admitted students’ demonstrated financial need."
+   }
+  }
+ },
+ "notes": "Listed link was the homepage; replaced with the Middlebury College admissions financial-aid page. International statements are on the application instructions and deadlines page. A Sept 2026 announcement says Middlebury will be tuition-free for families earning up to $175,000; not checked whether that applies to international students. Level is the undergraduate college (ED/RD calendar); deadlines have no year.",
+ "applied": "2026-12-25"
+}

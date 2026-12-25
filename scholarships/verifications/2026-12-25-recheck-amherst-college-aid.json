@@ -1,0 +1,108 @@
+{
+ "id": "amherst-college-aid",
+ "key": "recheck:amherst-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.amherst.edu/offices/financialaid/international_students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Amherst College is need-blind for all applicants, including international students, and meets 100% of calculated financial need for admitted students with no initially packaged loans.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year and transfer applicants can apply for need-based aid; admission is need-blind.",
+   "exclusions": "Aid application materials are only required from international applicants who have been notified of admission."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated (calculated) need with scholarships/grants and student employment; no initially packaged student loans.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-15",
+   "deadlineType": "fixed",
+   "deadlineNote": "Financial aid submission dates for 2027-28: Early Decision November 13, 2026 (passed); Regular Decision January 15, 2027; Fall Transfer March 1 or 2, 2027 (page lists both). CSS Profile expected to reopen by January 15 after a College Board disruption.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (code 3003) or ISFAA if the CSS fee is a hardship, plus income documentation uploaded to the Financial Aid Portal."
+  },
+  "links": {
+   "official": "https://www.amherst.edu/offices/financialaid/international_students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students",
+    "quote": "provides assistance in the form of scholarships and grants, student employment and loans for international and domestic students"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students",
+    "quote": "is \"need blind\" with respect to admission"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students",
+    "quote": "Amherst meets the full calculated financial need of all admitted students."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+    "quote": "Transfer applicants who demonstrate financial need are eligible for financial aid at Amherst."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students",
+    "quote": "will meet 100% of your calculated financial need"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+    "quote": "Regular Decision January 15, 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+    "quote": "Financial Aid Application 2027-28"
+   }
+  }
+ },
+ "notes": "Read the Amherst international students aid page and its Applying for Financial Aid subpage (appleton). Need-blind statement appears on the international students page. Amherst is an undergraduate-only college; levels inferred from first-year/transfer framing. Fall Transfer date shown as March 2, 2027 in one table and March 1, 2027 in another on the same page. Early Decision date (Nov 13, 2026) has passed; deadline set to Regular Decision.",
+ "applied": "2026-12-25"
+}

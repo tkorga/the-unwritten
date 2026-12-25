@@ -1,0 +1,108 @@
+{
+ "id": "hamilton-college-aid",
+ "key": "recheck:hamilton-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.hamilton.edu/admission/finaid/international",
+ "rejectReason": null,
+ "record": {
+  "summary": "Hamilton College meets the full demonstrated need of international students who apply for aid and show need at the time of admission. Admission is need-aware (not need-blind) for non-U.S. citizens.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International students who apply for aid at the time of admission and demonstrate need; admission is not need-blind for non-U.S. citizens.",
+   "exclusions": "Must apply for aid when applying for admission; the no-loan / tuition-for-families-under-$150,000 promise applies to U.S. citizens and permanent residents only."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for four years; awards are mostly a Hamilton College Scholarship plus campus employment, with a budget that includes books and travel.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-02-01",
+   "deadlineType": "fixed",
+   "deadlineNote": "Early Decision I: 11/19/2026 (passed). Regular Decision and Early Decision II financial aid deadline: 2/1/2027 (extended because of the College Board CSS Profile outage). Fall transfer: 4/1/2027.",
+   "cycle": "Fall 2027 entry",
+   "method": "Certification of Finances (applicant portal, required of all internationals) and CSS Profile if applying for aid."
+  },
+  "links": {
+   "official": "https://www.hamilton.edu/admission/finaid/international"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/international",
+    "quote": "This policy includes international students who applied for aid and demonstrated financial need at the time of admission."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/international",
+    "quote": "the College is not need-blind in admission for non-U.S. citizens."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/international",
+    "quote": "This policy includes international students who applied for aid and demonstrated financial need at the time of admission."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/international",
+    "quote": "Hamilton’s generous financial aid commitment includes a promise to meet the full-demonstrated need of its students for all four years."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/international",
+    "quote": "Most of our need-based financial aid awards consist of a Hamilton College Scholarship and campus employment"
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/prospective-timeline-before-applying",
+    "quote": "2/1/2027 Regular Decision Financial Aid Application Deadline"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hamilton.edu/admission/finaid/prospective-timeline-before-applying",
+    "quote": "2/1/2027 Regular Decision Financial Aid Application Deadline"
+   }
+  }
+ },
+ "notes": "Read Hamilton's international financial aid page and the prospective timeline page (dated 2026-27 deadlines). Deadline table is general (not international-specific). Level is undergraduate (four-year aid; 'First-Year Applicants' in nav). Need-aware for internationals.",
+ "applied": "2026-12-25"
+}

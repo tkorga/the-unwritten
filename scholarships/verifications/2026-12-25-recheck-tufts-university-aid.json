@@ -1,0 +1,105 @@
+{
+ "id": "tufts-university-aid",
+ "key": "recheck:tufts-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Tufts University meets 100% of demonstrated financial need for every admitted undergraduate regardless of citizenship; international students must request aid when they apply.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International applicants who request aid at the time of application are eligible for need-based aid; Tufts meets full need regardless of citizenship.",
+   "exclusions": "Aid is not available to international students who do not request it at the time of application. No merit scholarships for undergraduates."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets 100% of demonstrated need (meets full demonstrated need). No merit scholarships. UWC graduates may get a Davis UWC grant of up to $10,000 per year.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No dated deadline on this page. Admitted internationals submit the CSS Profile within 5-7 days of their admission decision (fee waiver provided).",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate aid on the application; submit the free ISFAA or the CSS Profile; admitted students submit the CSS Profile."
+  },
+  "links": {
+   "official": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "quote": "Tufts proudly meets 100% of the demonstrated financial need of every admitted student, regardless of citizenship."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "quote": "Financial aid is not available to international students who do not request aid at the time of application."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "quote": "Tufts proudly meets 100% of the demonstrated financial need of every admitted student, regardless of citizenship."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "quote": "receive a need-based grant of up to $10,000 per year toward the costs of undergraduate study at Tufts"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "quote": "The university does not offer any merit-based scholarships to undergraduate students."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "quote": "Tufts proudly meets 100% of the demonstrated financial need of every admitted student, regardless of citizenship."
+   }
+  }
+ },
+ "notes": "Page does not state need-blind vs need-aware for internationals. Application fee waived for international citizens seeking need-based aid. Deadlines not on this page.",
+ "applied": "2026-12-25"
+}

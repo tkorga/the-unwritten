@@ -1,0 +1,102 @@
+{
+ "id": "meredith-college-aid",
+ "key": "recheck:meredith-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.meredith.edu/financial-assistance/financial-assistance-international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Meredith College awards a limited number of scholarships to international students each year; families should expect to cover most costs themselves.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International students may apply for Meredith-funded scholarships through the Application for Institutional Aid; resources for internationals are limited in type and amount.",
+   "exclusions": "Aid for internationals is limited; the student and family are expected to take primary responsibility for costs."
+  },
+  "funding": {
+   "classes": [
+    "unverified"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "A limited number of Meredith-funded scholarships for international students each year; private loans may be possible. Amounts and coverage not stated.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "International first-year financial assistance priority deadlines: Early Action November 15; Regular Decision January 15 (priority 1) or February 28 (priority 2); spring entry November 1. No year printed.",
+   "cycle": "Fall 2027 entry",
+   "method": "Meredith's Application for Institutional Aid."
+  },
+  "links": {
+   "official": "https://www.meredith.edu/financial-assistance/financial-assistance-international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.meredith.edu/financial-assistance/financial-assistance-international-students/",
+    "quote": "Financial aid resources for international students are limited in both type and amount at Meredith."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.meredith.edu/financial-assistance/financial-assistance-international-students/",
+    "quote": "Each year the College awards a limited number of scholarships to international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.meredith.edu/financial-assistance/financial-assistance-international-students/",
+    "quote": "Financial aid resources for international students are limited in both type and amount at Meredith."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.meredith.edu/international-students/international-students-admission-deadlines/",
+    "quote": "Meredith offers two First Year application plans:"
+   }
+  },
+  "funding": {
+   "status": "pending",
+   "evidence": null
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.meredith.edu/financial-assistance/financial-assistance-international-students/",
+    "quote": "Each year the College awards a limited number of scholarships to international students."
+   }
+  }
+ },
+ "notes": "Listed link was the homepage; replaced with the international financial assistance page on meredith.edu. Scholarships exist but type/amount/coverage aren't stated, so funding left pending. Deadlines from the international admission deadlines page give month/day only (the page also shows 'May 1, 2026' from the prior cycle), so deadline pending. A women's college is implied ('the student and her family') but not confirmed on an admissions-eligibility page.",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "dartmouth-college-aid",
+ "key": "recheck:dartmouth-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Dartmouth is need-blind for all international applicants and meets the demonstrated need of all admitted undergraduates, including students from other countries.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Need-blind admission for all international citizens; aid meets full demonstrated need for admitted undergraduates.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need with scholarships and loans, including a travel allowance; internationals have a $1,500 student work contribution after the first year.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "How-to-apply page lists CSS Profile deadlines: Early Decision November 1, Regular Decision February 1, Transfer March 1, with no year printed. International-specific document page not read.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile and other documents per the international application path."
+  },
+  "links": {
+   "official": "https://financialaid.dartmouth.edu/apply-aid/international-students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "quote": "Dartmouth College has scholarships and loans available to international students, which includes an allowance for travel to the U.S."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "quote": "Dartmouth has expanded its longstanding need-blind admissions policy to include all international citizens, beginning with the Class of 2026."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "quote": "Dartmouth College meets the demonstrated need of all admitted undergraduates, including those from other countries."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "quote": "Dartmouth College meets the demonstrated need of all admitted undergraduates, including those from other countries."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "quote": "Dartmouth College has scholarships and loans available to international students, which includes an allowance for travel to the U.S."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "quote": "Dartmouth has expanded its longstanding need-blind admissions policy to include all international citizens, beginning with the Class of 2026."
+   }
+  }
+ },
+ "notes": "Read the international students aid page and the prospective students How to Apply page. Deadlines there have no year, so deadline is pending. Canadian students have the same summer earnings expectation as US students.",
+ "applied": "2026-12-25"
+}

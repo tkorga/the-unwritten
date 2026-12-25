@@ -1,0 +1,107 @@
+{
+ "id": "kalamazoo-college-aid",
+ "key": "recheck:kalamazoo-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Kalamazoo College gives every international student a merit scholarship of $44,000-$52,000 a year, with minimal need-based aid and a few full-tuition Global Leadership Scholarships.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "All international applicants (first-year and transfer) are considered for merit scholarships automatically; need-based aid is minimal and must be requested at admission.",
+   "exclusions": "International students who do not submit a need-based aid form at admission should not expect need-based aid for four years. Global Leadership Scholarship recipients cannot get additional merit scholarships."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "partial-tuition",
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Merit scholarship of $44,000-$52,000 per year for all internationals; minimal need-based aid; a select number of full-tuition Global Leadership Scholarships. Families are generally expected to pay $25,000-$35,000 per year.",
+   "amountText": "$44,000-$52,000 per year merit scholarship"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Admission deadlines (no year): Early Decision November 15; Early Action December 1; Regular Decision February 1; fall transfer June 15. Global Leadership Scholarship text still cites a 2025 date (November 1 / December 18, 2025), so it looks out of date.",
+   "cycle": "Fall 2027 entry",
+   "method": "No separate application for merit; for need-based aid submit the ISFAA or the College's international aid form with the admission application."
+  },
+  "links": {
+   "official": "https://admission.kzoo.edu/how-to-apply-2/international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+    "quote": "All international students are eligible to receive a merit-based scholarship worth between $44,000-$52,000 annually."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+    "quote": "Kalamazoo offers minimal need-based aid, but this form must be submitted online or to admission@kzoo.edu to be considered."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+    "quote": "All international students are eligible to receive a merit-based scholarship worth between $44,000-$52,000 annually."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+    "quote": "first-year and transfer, domestic and international"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+    "quote": "In general, families must be able to pay $25,000–$35,000 per year to attend Kalamazoo College."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/",
+    "quote": "No additional application is required."
+   }
+  }
+ },
+ "notes": "Read the international students admission page. It cites 2025-26 costs and a 2025 Global Leadership Scholarship deadline, so some content may not be updated for fall 2027; deadline left pending. Not fully funded: families are expected to contribute $25k-$35k/year.",
+ "applied": "2026-12-25"
+}

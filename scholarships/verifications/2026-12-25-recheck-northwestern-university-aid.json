@@ -1,0 +1,105 @@
+{
+ "id": "northwestern-university-aid",
+ "key": "recheck:northwestern-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://undergradaid.northwestern.edu/help-support/international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Northwestern University gives need-based aid to a small group of first-year international students each year, meeting 100% of demonstrated need with grants and scholarships. Admission is need-aware for internationals.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year applicants who request aid on the admission application; reviewed need-aware.",
+   "exclusions": "Need-based aid is not available to international transfer students. Students who do not apply for aid as first-years cannot apply later."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets 100% of demonstrated need using grants and scholarships only, considering the full cost of attendance (tuition, room and board, fees, health insurance, books, personal expenses, visa renewal and a travel allowance). Limited number of awards.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Deadlines shown without a year: Early Decision CSS Profile/ISAFA December 1 (tax documents December 5); Regular Decision CSS Profile/ISAFA February 2 (tax documents February 5). ISAFA accepted as an alternative during the College Board CSS Profile outage.",
+   "cycle": "Fall 2027 entry",
+   "method": "Check 'yes' for financial aid on the admission application; submit CSS Profile (code 1565) or ISAFA and parents' tax/earnings documents."
+  },
+  "links": {
+   "official": "https://undergradaid.northwestern.edu/help-support/international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+    "quote": "While international students are not eligible for federal financial aid or federal loans, Northwestern has a variety of other options for financial assistance."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+    "quote": "We have a need-aware admission review for international students, meaning that a request for financial aid and the amount of financial aid you require"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+    "quote": "International students who apply for financial aid will be considered for need-based aid"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+    "quote": "Each year, a small group of first-year international students receive need-based aid."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+    "quote": "Meet 100% of a student's demonstrated financial need"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+    "quote": "Each year, a small group of first-year international students receive need-based aid."
+   }
+  }
+ },
+ "notes": "Listed link admissions.northwestern.edu/tuition-aid/international-student-aid/ redirects to undergradaid.northwestern.edu/help-support/international-students/ (same institution); official link updated. Deadlines page (apply-for-aid/prospective-international-undocumented-students) gives month/day without year, so deadline pending. International transfers excluded from need-based aid.",
+ "applied": "2026-12-25"
+}

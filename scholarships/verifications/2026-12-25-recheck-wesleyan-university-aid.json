@@ -1,0 +1,108 @@
+{
+ "id": "wesleyan-university-aid",
+ "key": "recheck:wesleyan-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Wesleyan meets 100% of demonstrated need for admitted students, and international applicants from all countries are considered for need-based aid, though admission for aid-seeking internationals is extremely selective. Aid applicants from Africa's 54 countries are also considered for the full-scholarship Wesleyan African Scholars Program.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Non-US citizens/non-permanent residents applying as first-year or transfer students; must apply for aid at the time of admission. Aid for internationals is limited and admission is extremely selective.",
+   "exclusions": "International students must apply for aid when applying for admission to receive aid in later years."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need. Separate programs (Wesleyan African Scholars, Freeman Asian Scholarship) give full scholarships for four years to selected aid applicants from eligible countries.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-15",
+   "deadlineType": "fixed",
+   "deadlineNote": "2027-28 financial aid deadlines: Early Decision I November 15, 2026 (passed); Early Decision II January 15, 2027; Regular Decision January 15, 2027. Fall transfer applications due March 15.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile, or the International Student Financial Aid Application (ISFAA) if the Profile is unaffordable or unavailable."
+  },
+  "links": {
+   "official": "https://www.wesleyan.edu/admission/undergraduate-admission/international/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "Wesleyan offers need-based financial aid, meeting 100% of every admitted student's demonstrated need."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "international students MUST apply for financial aid and be eligible at the time that they apply for admission."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "candidates from all countries will be considered for need-based financial aid."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "The following programs provide awardees with full scholarships for four years of undergraduate study:"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "Wesleyan offers need-based financial aid, meeting 100% of every admitted student's demonstrated need."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "Regular Decision – January 15, 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "quote": "Financial Aid Application deadlines for the 2027-28 academic year are:"
+   }
+  }
+ },
+ "notes": "Listed URL redirected to wesleyan.edu/admission/undergraduate-admission/international/ (used as official). Explicit 2027-28 deadlines with years. Of note for Ethiopian readers: 'Financial aid applicants who are citizens or permanent residents of any of Africa’s 54 countries will be considered for the Wesleyan African Scholars Program.'",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "oberlin-college-aid",
+ "key": "recheck:oberlin-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+ "rejectReason": null,
+ "record": {
+  "summary": "Oberlin College gives every enrolling student, including international students, a renewable $10,000 Commitment Scholarship and considers internationals for merit awards, with extra scholarships for African and Japanese students.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "All admitted students are reviewed for merit scholarships automatically. Mondlane Scholarship (sub-Saharan African citizens) and Yakubu Saaka Memorial Fund (African citizens) are for College of Arts and Sciences applicants; Reischauer is for Japanese nationals.",
+   "exclusions": "International-specific scholarships are for the College of Arts and Sciences applicants."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Renewable $10,000 Commitment Scholarship for all enrolling students; Mondlane and Reischauer up to $10,000; Saaka $10,000 for four years. Oberlin says it meets 100% of demonstrated need overall.",
+   "amountText": "$10,000 per year Commitment Scholarship; up to $10,000 international merit scholarships"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "none",
+   "deadlineNote": "No separate application; merit review is automatic. No aid deadline on this page.",
+   "cycle": "Fall 2027 entry",
+   "method": "Automatic consideration with the admission application."
+  },
+  "links": {
+   "official": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+    "quote": "In addition to the standard merit awards, Oberlin College has three merit-based scholarships for which eligible international students may be considered."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+    "quote": "All students — domestic, international, transfer — will benefit from this scholarship, which is renewable each year at Oberlin."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+    "quote": "Any citizen from Africa who is applying to the College of Arts and Sciences is eligible."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+    "quote": "to all students who enroll in the College of Arts and Sciences and/or Conservatory of Music."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+    "quote": "Oberlin will award a renewable $10,000 Oberlin Commitment Scholarship to all students who enroll in the College of Arts and Sciences and/or Conservatory of Music."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.oberlin.edu/financial-aid/basics/scholarships-offered",
+    "quote": "We review all admitted students for merit scholarships automatically; no separate application is required."
+   }
+  }
+ },
+ "notes": "Listed URL redirects to /financial-aid/basics/scholarships-offered#international; official link updated. Page says Oberlin meets 100% of demonstrated need, but does not say whether need-based aid applies to internationals or whether admission is need-aware, so need-based was not added.",
+ "applied": "2026-12-25"
+}

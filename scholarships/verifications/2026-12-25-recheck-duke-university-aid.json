@@ -1,0 +1,102 @@
+{
+ "id": "duke-university-aid",
+ "key": "recheck:duke-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://admissions.duke.edu/financial-support/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Duke University offers need-based financial aid to international undergraduates; international aid applicants are reviewed in a separate (need-aware) admission pool. Duke also has merit scholarships, including the Karsh International Scholarship for international students.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year applicants can apply for need-based aid if they mark financial aid interest on the admission application. Internationals seeking aid are considered in a separate admission pool (need-aware).",
+   "exclusions": "Internationals admitted with 'no financial aid interest' can never apply for aid later."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Need-based grant aid; Duke issues four-year aid awards to international students. Merit scholarships (no separate application except Robertson) are also available.",
+   "amountText": null
+  },
+  "application": {
+   "status": "unknown",
+   "recurring": null,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Duke's financial support page lists Nov 3 (Early Decision) and Feb 1 (Regular Decision) for CSS Profile/FAFSA, without a year; the international section still refers to the '2026-27 CSS Profile', so it may not yet be updated for fall 2027 entry.",
+   "cycle": "Fall 2027 entry",
+   "method": "Mark 'yes' for financial aid interest on the admission application; submit CSS Profile."
+  },
+  "links": {
+   "official": "https://admissions.duke.edu/financial-support/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.duke.edu/financial-support/",
+    "quote": "International applicants who indicate interest in financial aid are considered in a separate admission pool"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.duke.edu/financial-support/",
+    "quote": "International applicants who indicate interest in financial aid are considered in a separate admission pool"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.duke.edu/financial-support/",
+    "quote": "International applicants who indicate interest in financial aid are considered in a separate admission pool"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.duke.edu/financial-support/",
+    "quote": "ineligible to apply for financial aid for any year of undergraduate study."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.duke.edu/financial-support/",
+    "quote": "If you qualified for need-based grant aid and the cost of attendance for 2026-2027 is higher than the current year, we’ll increase your grant aid"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "pending",
+   "evidence": null
+  }
+ },
+ "notes": "The listed link (ousf.duke.edu/merit-scholarships/) is Duke's merit scholarship page, not international financial aid; changed official link to admissions.duke.edu/financial-support/ (Karsh Office of Undergraduate Financial Support), found via Duke site navigation. Merit page lists the Karsh International Scholarship ('recognizes the outstanding potential for academic and global impact of international students'); Duke merit scholarships cover tuition, fees, room and board, with no separate application. Pages read do not say Duke meets full need for internationals. Deadlines shown without year and international text references the 2026-27 CSS Profile, so deadline/status left pending.",
+ "applied": "2026-12-25"
+}

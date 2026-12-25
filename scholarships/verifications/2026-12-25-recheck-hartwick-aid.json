@@ -1,0 +1,104 @@
+{
+ "id": "hartwick-aid",
+ "key": "recheck:hartwick-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.hartwick.edu/admissions/ways-to-apply/international-students/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Hartwick College (New York) gives institutional aid, including merit scholarships of up to $10K a year decided at admission, and limited need-based aid; its international admissions page says this aid is available to international applicants.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "First-year and transfer applicants are considered for merit scholarships at acceptance; limited need-based aid available.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "need-based",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Merit scholarships up to $10K per year, automatic at acceptance; limited need-based aid.",
+   "amountText": "Up to $10,000 per year in merit scholarships"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No aid deadline found on the pages read. No application fee.",
+   "cycle": "Fall 2027 entry",
+   "method": "No separate scholarship application; international applicants submit a bank statement and Financial Affidavit with the admission application."
+  },
+  "links": {
+   "official": "https://www.hartwick.edu/admissions/ways-to-apply/international-students/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hartwick.edu/admissions/ways-to-apply/international-students/",
+    "quote": "We offer our students $32 million in institutional aid to help make this personalized education affordable."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hartwick.edu/admissions/ways-to-apply/international-students/",
+    "quote": "Awards are based on a variety of factors, and limited amounts of need-based financial aid are also available every year."
+   }
+  },
+  "nationalities": {
+   "status": "pending",
+   "evidence": null
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hartwick.edu/admissions/cost-aid/scholarships/",
+    "quote": "Both first-year and transfer merit scholarships will be determined at the time of acceptance to the College."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hartwick.edu/admissions/cost-aid/scholarships/",
+    "quote": "You will be considered for up to $10K in merit scholarships every year!"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.hartwick.edu/admissions/ways-to-apply/international-students/",
+    "quote": "Awards are based on a variety of factors, and limited amounts of need-based financial aid are also available every year."
+   }
+  }
+ },
+ "notes": "Listed scholarships page does not mention international students and tells applicants to file the FAFSA (US-only), so official link switched to the international admissions page, which states the aid. The $10K merit figure is from the general scholarships page; not explicitly confirmed for internationals. No nationality restriction stated (nationalities left pending). Hometown HartLand Promise Scholarship is local only.",
+ "applied": "2026-12-25"
+}

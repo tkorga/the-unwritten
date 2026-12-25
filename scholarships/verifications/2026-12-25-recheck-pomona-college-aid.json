@@ -1,0 +1,105 @@
+{
+ "id": "pomona-college-aid",
+ "key": "recheck:pomona-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Pomona College offers need-based aid to international students and meets the full demonstrated need of eligible students with grants and a modest work allotment. Admission is need-aware for internationals.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International first-year and transfer applicants may apply for need-based aid at the time of admission; admission is need-aware for internationals (undocumented, DACA, refugee and asylee students are treated as domestic).",
+   "exclusions": "Aid status cannot be changed after the admission application is submitted; admitted students who did not apply cannot appeal later."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need with grant aid and a modest student employment allotment; Pomona does not use loans to meet need.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Application materials and deadlines page (no year): ED I November 15; ED II January 15; RD January 15; transfer March 1. Linked forms were labeled 2025-26, so dates may not be updated for fall 2027.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (school code 4607) or the Pomona College International Financial Aid Application if the CSS fee is a burden; plus translated tax documents."
+  },
+  "links": {
+   "official": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+    "quote": "The financial aid provided by Pomona College is need based."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+    "quote": "The Admissions Committee takes financial need into consideration at the time of admission,"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+    "quote": "The financial aid provided by Pomona College is need based."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+    "quote": "International students who intend to transfer to Pomona College may apply for need based financial aid"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.pomona.edu/financial-aid",
+    "quote": "committed to meeting the full demonstrated need of all students who are eligible for need-based financial aid."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+    "quote": "Returning International students on financial aid are not required to complete an application for financial aid"
+   }
+  }
+ },
+ "notes": "Read the international aid page, the financial aid home page and the application materials/deadlines page. Nationalities evidence is general (page covers all international students). A link to the International Financial Aid Application pointed to a Microsoft domain per the fetch; verify before linking.",
+ "applied": "2026-12-25"
+}

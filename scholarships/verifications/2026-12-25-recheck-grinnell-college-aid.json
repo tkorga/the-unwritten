@@ -1,0 +1,106 @@
+{
+ "id": "grinnell-college-aid",
+ "key": "recheck:grinnell-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.grinnell.edu/admission/apply/international",
+ "rejectReason": null,
+ "record": {
+  "summary": "Grinnell College offers need-based aid to international undergraduate applicants and meets full demonstrated (institutionally determined) need for admitted internationals who apply by the deadline. Admission is need-aware for internationals; merit scholarships are also possible.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Applicants without US citizenship or permanent residency apply as internationals; need-aware admission.",
+   "exclusions": "If you do not apply for aid for your first year, you cannot request it in future years."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need (100% of institutionally determined need) for admitted internationals who apply on time; outstanding internationals may be considered for merit scholarships.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Application and financial aid deadlines: ED1 Nov. 15, ED2 Jan. 5, RD Jan. 15 (no year printed in the table; the page refers to fall 2027 entry and the 2027-28 CSS Profile).",
+   "cycle": "Fall 2027 entry",
+   "method": "2027-28 CSS Profile or Grinnell's International Student Application for Financial Assistance, via the Grinnell application portal."
+  },
+  "links": {
+   "official": "https://www.grinnell.edu/admission/apply/international"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.grinnell.edu/admission/apply/international",
+    "quote": "Grinnell is committed to meeting 100% of institutionally determined need for all admitted international students who complete a financial aid application by the deadline"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.grinnell.edu/admission/apply/international",
+    "quote": "Grinnell employs a need-aware admission policy for international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.grinnell.edu/admission/apply/international",
+    "quote": "if you do not hold U.S. citizenship, permanent residency, or your asylee/refugee status is pending, you must apply as an international student."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.grinnell.edu/admission/apply/international",
+    "quote": "Note: If you do not apply for financial aid for your first year, you cannot request it in future years."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.grinnell.edu/admission/apply/international",
+    "quote": "Outstanding international applicants may be considered for merit scholarships, regardless of their financial need profile."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.grinnell.edu/admission/apply/international",
+    "quote": "Grinnell is committed to meeting 100% of institutionally determined need for all admitted international students who complete a financial aid application by the deadline"
+   }
+  }
+ },
+ "notes": "Read the international applicant page. Deadline table (ED1 Nov. 15, ED2 Jan. 5, RD Jan. 15) has no year, so deadline left pending, though the page refers to 'fall 2027 entry' and the '2027–28 CSS Profile'. Need-aware for internationals. Grinnell does not offer CSS Profile fee waivers.",
+ "applied": "2026-12-25"
+}

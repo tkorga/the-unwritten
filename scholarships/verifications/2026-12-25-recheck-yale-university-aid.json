@@ -1,0 +1,108 @@
+{
+ "id": "yale-university-aid",
+ "key": "recheck:yale-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://admissions.yale.edu/international",
+ "rejectReason": null,
+ "record": {
+  "summary": "Yale admits all applicants, including international students, need-blind and meets 100% of every family's demonstrated financial need; internationals get the same need-based aid as U.S. applicants.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "All applicants regardless of nationality or citizenship; need-blind admission and need-based aid for all admitted students.",
+   "exclusions": null
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": true,
+    "travel": true,
+    "insurance": null
+   },
+   "summary": "Need-based aid meeting 100% of demonstrated need; international aid offers include allowances for housing, meals and travel to and from campus twice a year.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-02-15",
+   "deadlineType": "fixed",
+   "deadlineNote": "Priority deadlines for 2027-28: Early Action (international citizens) December 1, 2026 (passed); Regular Decision February 15, 2027; transfer students April 1, 2027. Late aid applications are still considered.",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate aid interest on the admission application; CSS Profile (code 3987) and documents via IDOC."
+  },
+  "links": {
+   "official": "https://admissions.yale.edu/international"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.yale.edu/international",
+    "quote": "International students are eligible for the same need-based financial aid as domestic applicants."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.yale.edu/international",
+    "quote": "All applicants are evaluated without regard to their ability to pay and all admitted students and are eligible for need-based financial aid."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.yale.edu/international",
+    "quote": "All applicants, regardless of nationality, citizenship, or country of origin, are considered through the same whole-person admissions process."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://finaid.yale.edu/apply",
+    "quote": "First-year and transfer applicants and admitted students"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admissions.yale.edu/international",
+    "quote": "Yale’s financial aid offers for international students include allowances for housing, meals, and travel to and from campus twice each year."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://finaid.yale.edu/apply/prospective",
+    "quote": "Regular Decision: February 15, 2027"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://finaid.yale.edu/apply/prospective",
+    "quote": "Regular Decision: February 15, 2027"
+   }
+  }
+ },
+ "notes": "Listed link was yale.edu homepage; set official link to admissions.yale.edu/international (deadlines from finaid.yale.edu/apply/prospective, 'Priority Deadlines, 2027-28 Academic Year'). Deadlines are priority deadlines; late applicants remain eligible. Not tagged fully-funded: aid is need-based (meets 100% of need).",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "wellesley-college-aid",
+ "key": "recheck:wellesley-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+ "rejectReason": null,
+ "record": {
+  "summary": "Wellesley College meets 100% of calculated need for admitted international undergraduate students who applied for aid during admission; aid is limited and competitive.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Non-U.S. citizens/permanent residents can apply for aid when applying for admission, under any decision plan, via a Financial Aid Intent Form in the Applicant Portal.",
+   "exclusions": "International students admitted without financial aid are not eligible for aid in future years. Travel is not in the international cost of attendance."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": false,
+    "insurance": null
+   },
+   "summary": "Meets 100% of calculated need for admitted international aid applicants; cost of attendance covers tuition, fees, room, board, books and supplies but not travel.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Aid page points to admission deadlines. Admission page: Early Decision I November 1; Early Decision II January 5; Regular Decision January 8 (no year next to dates; page refers to entry in fall 2027).",
+   "cycle": "Fall 2027 entry",
+   "method": "Indicate aid on the admission application, then complete the Financial Aid Intent Form and requested documents in the Applicant Portal."
+  },
+  "links": {
+   "official": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+    "quote": "Wellesley is committed to meeting 100% of calculated need for all admitted international citizens who have applied for financial aid during the admission process."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+    "quote": "Wellesley is committed to meeting 100% of calculated need for all admitted international citizens who have applied for financial aid during the admission process."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wellesley.edu/admission-aid/apply",
+    "quote": "If you are not a U.S. citizen or permanent resident."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wellesley.edu/admission-aid/apply",
+    "quote": "approximately 45% of our enrolling first-year students chose to apply"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+    "quote": "Please note that travel is not included in international students' cost of attendance."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+    "quote": "Financial assistance is available for a limited number of international citizens."
+   }
+  }
+ },
+ "notes": "Read the SFS international page and the admission apply page. Aid available to a limited number of internationals (effectively need-aware, though the term is not used). Deadlines lack a year next to the dates, so deadline left pending.",
+ "applied": "2026-12-25"
+}

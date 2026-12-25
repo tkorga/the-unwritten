@@ -1,0 +1,107 @@
+{
+ "id": "providence-college-aid",
+ "key": "recheck:providence-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Providence College offers limited need-based aid and academic merit scholarships to international undergraduate applicants, capped at the cost of tuition.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International applicants are automatically considered for academic scholarships; need-based aid requires the CSS Profile and International Student Certification of Finances at application. Financial need is part of the admission review (need-aware).",
+   "exclusions": "Aid never exceeds tuition; students must show they can cover at least housing and food (about $22,000). ISFAA not accepted; no CSS Profile fee waivers."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": true,
+    "stipend": null,
+    "accommodation": false,
+    "travel": false,
+    "insurance": null
+   },
+   "summary": "Merit and need-based aid combined is capped at the cost of tuition; usually closer to half the cost of attendance. Housing, food, travel, books and fees are the student's responsibility.",
+   "amountText": "Up to full tuition (rare); capped at tuition"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Aid forms are due at the time of application for admission; no dates on this page.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile and International Student Certification of Finances, emailed at the time of application."
+  },
+  "links": {
+   "official": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+    "quote": "Providence College is able to provide a limited amount of need-based aid to international students (non-US citizens)."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+    "quote": "International students are considered for admission based upon a review of the academic qualifications, financial need, and availability of student aid resources."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+    "quote": "Providence College is able to provide a limited amount of need-based aid to international students (non-US citizens)."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+    "quote": "students are level-funded for all four years"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+    "quote": "Other expenses, including housing, food, travel, books, and other costs and fees, are the responsibility of the student."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://admission.providence.edu/international-applicants-2/cost-financial-aid/",
+    "quote": "All applicants (domestic and international) are automatically considered for Providence College’s academic scholarships."
+   }
+  }
+ },
+ "notes": "Listed URL redirects to /international-applicants-2/cost-financial-aid/; official link updated. Need-aware admission (financial need considered in admission review). No deadline on page.",
+ "applied": "2026-12-25"
+}

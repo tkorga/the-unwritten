@@ -1,0 +1,105 @@
+{
+ "id": "carleton-college-aid",
+ "key": "recheck:carleton-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.carleton.edu/admissions/apply/steps/international/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Carleton College meets 100% of demonstrated financial need without loans, and international undergraduate applicants can apply for this aid, though funding for them is limited.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Students without US citizenship, permanent residency or DACA status count as international and may apply for need-based aid; funding for internationals is limited.",
+   "exclusions": "Aid must be requested when applying; Carleton will not consider a new or revised aid application after admission."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets 100% of demonstrated financial need without loans (meets full demonstrated need; not automatically full tuition). 2026-27 cost of attendance is $104,746.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "Financial aid applicants considered in all rounds (Early Decision and Regular Decision). Page names the 2027-28 CSS Profile but gives no dated deadline; see Carleton's Materials and Deadlines page.",
+   "cycle": "Fall 2027 entry",
+   "method": "Certification of Finances (required for all internationals) plus either the free International Student Application for Financial Assistance or the 2027-28 CSS Profile."
+  },
+  "links": {
+   "official": "https://www.carleton.edu/admissions/apply/steps/international/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "quote": "If you cannot cover the entire cost of all four years at Carleton, you should apply for financial aid."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "quote": "We have limited funding available to international students."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "quote": "do not have US citizenship, nor permanent residency, nor DACA status regardless of where they or their parents live, or where they go to school."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "quote": "Our exceptional faculty only teaches undergraduates"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "quote": "Carleton meets 100% of your demonstrated financial need, without loans."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "quote": "We consider applicants for financial aid in all rounds."
+   }
+  }
+ },
+ "notes": "Read Carleton international applicants page. Limited funding for internationals (need-aware in effect, though the term isn't used); will not consider a new/revised aid application after admission. Mentions the 2027-28 CSS/Profile, confirming the current cycle, but no dated deadline on this page.",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "gettysburg-college-aid",
+ "key": "recheck:gettysburg-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Gettysburg College offers need-based financial aid to international undergraduate applicants; it aims to meet demonstrated need but funds are limited and competitive.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International applicants who want aid must submit the International Student Financial Statement and the Financial Aid Application for International Students by their admission deadline. CSS Profile not required.",
+   "exclusions": "Aid generally only at admission: internationals who do not apply for and receive aid when admitted cannot apply in later years."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Need-based grants plus loans and work; a grant equal to full tuition is possible but not usual. Aid does not cover housing or food during winter or summer breaks.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Aid forms due by the admission deadline: Early Decision I November 15; Early Decision II January 15; Regular Decision January 15 (no year printed).",
+   "cycle": "Fall 2027 entry",
+   "method": "International Student Financial Statement and Financial Aid Application for International Students via the applicant portal."
+  },
+  "links": {
+   "official": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+    "quote": "We strive to meet the demonstrated financial need for all admitted international students; however, the financial aid process is highly competitive and funds are limited."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+    "quote": "Gettysburg College requires two forms from international students who wish to apply for financial aid."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+    "quote": "We strive to meet the demonstrated financial need for all admitted international students"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+    "quote": "four-year financial aid notification upon admission"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+    "quote": "International students have the potential to receive a grant amount equal to full tuition but that is not ordinarily the case."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.gettysburg.edu/admissions-aid/admissions/international/accepted-steps/financial-aid",
+    "quote": "Gettysburg College offers financial aid based on financial need."
+   }
+  }
+ },
+ "notes": "Listed URL redirects to /admissions-aid/admissions/international/accepted-steps/financial-aid; official link updated. Deadlines given without year, left pending. Page also notes mandatory health insurance ($2,784) for international students.",
+ "applied": "2026-12-25"
+}

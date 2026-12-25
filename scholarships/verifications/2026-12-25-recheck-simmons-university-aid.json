@@ -1,0 +1,106 @@
+{
+ "id": "simmons-university-aid",
+ "key": "recheck:simmons-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.simmons.edu/admission-aid/application-process/international-applicants",
+ "rejectReason": null,
+ "record": {
+  "summary": "Simmons University automatically considers first-year international undergraduates for merit scholarships that do not cover full costs; need-based aid is not available to international students.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "First-year international undergraduates are automatically considered for merit scholarships. The undergraduate program is women-centered.",
+   "exclusions": "No need-based aid for international students. Undergraduate program is women-centered. International graduate students get only some merit scholarships (no full-tuition awards except a select number of PhD awards)."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Merit scholarships that do not cover full costs.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No dated deadline checked.",
+   "cycle": "Fall 2027 entry",
+   "method": "Automatic merit consideration with the admission application."
+  },
+  "links": {
+   "official": "https://www.simmons.edu/admission-aid/application-process/international-applicants"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.simmons.edu/admission-aid/application-process/international-applicants",
+    "quote": "First-year international undergraduates are automatically considered for merit scholarships, which do not cover full costs. Need-based aid is not available."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.simmons.edu/admission-aid/application-process/international-applicants",
+    "quote": "International undergraduates can apply to our women-centered program."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.simmons.edu/admission-aid/financial-aid",
+    "quote": "If you are an international undergraduate student, you are not eligible for need-based aid, but you can receive merit scholarships."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.simmons.edu/admission-aid/application-process/international-applicants",
+    "quote": "First-year international undergraduates are automatically considered for merit scholarships"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.simmons.edu/admission-aid/application-process/international-applicants",
+    "quote": "First-year international undergraduates are automatically considered for merit scholarships, which do not cover full costs. Need-based aid is not available."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.simmons.edu/admission-aid/financial-aid",
+    "quote": "A variety of merit scholarships are offered as part of the admission process."
+   }
+  }
+ },
+ "notes": "Listed link was the homepage; replaced with the Simmons international applicants page. Merit only, partial. Women-centered undergraduate program (applicants assigned female at birth, who identify as women, or don't fit the gender binary). Graduate internationals: some merit scholarships; no full-tuition except a select number of PhD awards.",
+ "applied": "2026-12-25"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "wartburg-college-aid",
+ "key": "recheck:wartburg-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.wartburg.edu/international-aid/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Wartburg College awards international undergraduates scholarships of $13,000-$20,500 per year based on academics, activities, service and financial need.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International and overseas American undergraduates; a TOEFL score of at least 480 is expected (exceptions possible) and students should live on campus to keep full eligibility.",
+   "exclusions": "Renewal requires a 2.0 cumulative GPA; awards limited to the time needed for the degree (max four academic years, prorated for transfers)."
+  },
+  "funding": {
+   "classes": [
+    "merit",
+    "need-based",
+    "partial-tuition"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Wartburg International Scholarship of $13,000-$20,500 per academic year, renewable; other smaller awards (High Performance up to $1,500, Legacy Grant $1,000, music up to $5,000).",
+   "amountText": "$13,000-$20,500 per academic year"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "No deadline dates on this page; it refers to a separate deadlines section.",
+   "cycle": "Fall 2027 entry",
+   "method": "Submit the free ISAFA form (or CSS Profile) before receiving aid."
+  },
+  "links": {
+   "official": "https://www.wartburg.edu/international-aid/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wartburg.edu/international-aid/",
+    "quote": "international students may be awarded scholarships from $13,000-$20,500 per academic year."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wartburg.edu/international-aid/",
+    "quote": "Prior to receiving any financial assistance, all international students must submit an"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wartburg.edu/international-aid/",
+    "quote": "international students may be awarded scholarships from $13,000-$20,500 per academic year."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wartburg.edu/international-aid/",
+    "quote": "Undergraduate Scholarships for International and Overseas American Students"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wartburg.edu/international-aid/",
+    "quote": "international students may be awarded scholarships from $13,000-$20,500 per academic year."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.wartburg.edu/international-aid/",
+    "quote": "Scholarships are renewable each academic year if students maintain a cumulative grade point average of 2.0."
+   }
+  }
+ },
+ "notes": "Read the international aid page. Status 'recurring' rests on the standing scholarship program; the renewal quote shows awards renew yearly rather than that new awards open each year. No deadline found.",
+ "applied": "2026-12-25"
+}

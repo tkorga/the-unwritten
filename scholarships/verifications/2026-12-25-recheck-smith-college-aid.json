@@ -1,0 +1,108 @@
+{
+ "id": "smith-college-aid",
+ "key": "recheck:smith-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+ "rejectReason": null,
+ "record": {
+  "summary": "Smith College awards need-based, loan-free financial aid to international first-year and transfer applicants and meets full documented need for admitted students who apply by the deadlines.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Non-U.S. citizen first-year and transfer applicants can apply for need-based aid; the international pool is highly competitive. Apply for aid before admission.",
+   "exclusions": "International students who do not apply for aid prior to admission are not eligible for institutional aid at Smith. Ada Comstock Scholars have separate forms and deadlines."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full documented need (as determined by college policy) with grants and a work expectation, no loans. Family contribution for non-U.S. citizens stays the same each year.",
+   "amountText": null
+  },
+  "application": {
+   "status": "open",
+   "recurring": true,
+   "deadline": "2027-01-25",
+   "deadlineType": "fixed",
+   "deadlineNote": "International aid deadlines: Early Decision I November 15; Early Decision II January 22 (extended due to College Board incident); Regular Decision January 25; Transfer (September 2027 entrance) March 11. Table is for the 2027-28 CSS Profile.",
+   "cycle": "Fall 2027 entry",
+   "method": "2027-28 CSS Profile (code 3762) plus translated 2025 parent tax return, via Net Partner."
+  },
+  "links": {
+   "official": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "Smith College awards need-based aid to non-U.S. citizens, both first-year and transfer applicants."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "Smith College awards need-based aid to non-U.S. citizens, both first-year and transfer applicants."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "Smith College awards need-based aid to non-U.S. citizens, both first-year and transfer applicants."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "Smith College awards need-based aid to non-U.S. citizens, both first-year and transfer applicants."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "The college will meet the full documented need, as determined by college policy, of all admitted students who apply for aid by the published deadlines."
+   }
+  },
+  "deadline": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "Transfer Students (September 2027 Entrance)"
+   }
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "quote": "2027–28 CSS Profile opens on October 1"
+   }
+  }
+ },
+ "notes": "Listed URL redirects to the general apply page; official link set to the International Applicants aid page. Regular Decision Jan 25 has no printed year next to it, but the table is for the 2027-28 CSS Profile and the transfer row says September 2027 entrance. Smith is a women's college (not stated on the page read). Need-aware status not stated explicitly.",
+ "applied": "2026-12-25"
+}

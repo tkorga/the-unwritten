@@ -1,0 +1,105 @@
+{
+ "id": "bates-college-aid",
+ "key": "recheck:bates-college-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Bates College meets the full demonstrated financial need of all admitted students, including non-U.S. citizens, with grants and campus jobs instead of loans. Admission is need-aware for internationals.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "Open to non-U.S. citizen applicants; Bates is not need-blind for non-U.S. citizens. Aid must be requested at the time of admission.",
+   "exclusions": "Aid requests made after a student has been admitted are not considered."
+  },
+  "funding": {
+   "classes": [
+    "need-based"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need for four years with grant aid plus on-campus employment; no loans for non-U.S. citizens.",
+   "amountText": null
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "unknown",
+   "deadlineNote": "The international aid page gives no dates. The general deadlines page (bates.edu/financial-services/financial-aid/deadlines/) lists ED I January 4, ED II January 10, RD January 10 (FAFSA) / February 1 (CSS Profile) with no year and no international-specific dates; confirm with Bates.",
+   "cycle": "Fall 2027 entry",
+   "method": "Bates International Student Application for Financial Aid (BISAFA), submitted through the Bates application portal with the admission application."
+  },
+  "links": {
+   "official": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+    "quote": "requesting financial aid must submit the Bates International Student Application for Financial Aid (BISAFA)"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+    "quote": "Although Bates is not need-blind for non-U.S. citizens, the college offers one of the most generous and inclusive"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+    "quote": "Bates meets the full demonstrated financial need for all admitted students, regardless of citizenship status"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+    "quote": "Students who qualify can receive financial aid for up to eight semesters, in the form of a grant"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+    "quote": "Bates does not include loans in the aid awards for non-U.S. citizens."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://www.bates.edu/financial-services/financial-aid/international-undergraduates/",
+    "quote": "The BISAFA is used by Bates to determine financial need for the four years the student will be at Bates"
+   }
+  }
+ },
+ "notes": "Read the international undergraduates page and the general deadlines page. Level is inferred from the page URL (international-undergraduates) and the eight-semester grant language; Bates is an undergraduate college. Deadline dates on the deadlines page look unusual (possibly extended due to the CSS Profile disruption) and have no year, so left pending.",
+ "applied": "2026-12-25"
+}

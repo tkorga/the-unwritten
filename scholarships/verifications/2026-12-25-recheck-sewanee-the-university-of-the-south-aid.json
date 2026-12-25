@@ -1,0 +1,106 @@
+{
+ "id": "sewanee-the-university-of-the-south-aid",
+ "key": "recheck:sewanee-the-university-of-the-south-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+ "rejectReason": null,
+ "record": {
+  "summary": "Sewanee gives admitted international students need-based aid packages (scholarships, grants, work-study, no loans), merit scholarships, and 7 Global Scholarships a year covering tuition, room, board and fees.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International (non-US citizen) applicants who apply for need-based aid at admission; all applicants considered for merit scholarships. Klein Family Scholarship is for students from Hungary.",
+   "exclusions": "Internationals who do not apply for aid are ineligible for need-based aid later. Global Scholarships give priority to first-years (fall transfers considered)."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": false,
+    "insurance": false
+   },
+   "summary": "Need-based packages with no loans; 7 Global Scholarships per year cover direct costs of tuition, room, board and fees for four years. Students must budget about $5,000 for indirect costs (books, insurance, travel, visa).",
+   "amountText": "7 Global Scholarships per year covering tuition, room, board and fees"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Supporting documents (incl. financial) deadlines: Early Decision I Nov. 19, Early Action Dec. 6, Early Decision II Jan. 21, Regular Decision Feb. 8 (Common App: Nov. 15, Dec. 1, Jan. 15, Feb. 1). No year printed.",
+   "cycle": "Fall 2027 entry",
+   "method": "CSS Profile (code 1842; no fee waivers, no substitutes)."
+  },
+  "links": {
+   "official": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+    "quote": "All international applicants applying to Sewanee are required to submit financial documents to be considered for aid."
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+    "quote": "Admitted international students are presented financial aid packages that include scholarships, grant aid, and/or a work-study stipend."
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+    "quote": "Sewanee awards 7 Global Scholarships to admitted international applicants (non-US Citizens) each year."
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+    "quote": "Priority is given to first-year applicants, however fall transfers are considered."
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+    "quote": "Global Scholars are awarded the direct costs of tuition, room, board, and fees for four consecutive years of study at Sewanee."
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+    "quote": "Sewanee awards 7 Global Scholarships to admitted international applicants (non-US Citizens) each year."
+   }
+  }
+ },
+ "notes": "Read the international aid page and the international applicant page (timeline). Deadlines have no year. Travel and insurance marked not covered per \"The University does not cover costs beyond tuition, room, board, and university fees.\" Need-blind/need-aware not stated.",
+ "applied": "2026-12-25"
+}

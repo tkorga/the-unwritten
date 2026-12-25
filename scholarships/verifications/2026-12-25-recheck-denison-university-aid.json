@@ -1,0 +1,106 @@
+{
+ "id": "denison-university-aid",
+ "key": "recheck:denison-university-aid",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "agent batch (Telegram listings re-check), reviewed by Claude for the site owner",
+ "officialUrl": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+ "rejectReason": null,
+ "record": {
+  "summary": "Denison University offers international students the same need-based aid and merit scholarships as domestic students and meets 100% of demonstrated need. Admission is need-aware.",
+  "eligibility": {
+   "international": true,
+   "nationalities": {
+    "include": null,
+    "exclude": [
+     "US"
+    ],
+    "regions": [
+     "worldwide"
+    ]
+   },
+   "levels": [
+    "undergraduate"
+   ],
+   "summary": "International applicants are eligible for institutional need-based aid and merit scholarships; Denison is need-aware in admission.",
+   "exclusions": "Students who do not apply for need-based aid at the time of admission cannot apply later."
+  },
+  "funding": {
+   "classes": [
+    "need-based",
+    "merit"
+   ],
+   "covers": {
+    "tuition": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null,
+    "insurance": null
+   },
+   "summary": "Meets full demonstrated need through grants (plus campus work); all applicants are considered for merit scholarships ranging from $5,000 per year to full tuition.",
+   "amountText": "Merit scholarships from $5,000 per year to full tuition"
+  },
+  "application": {
+   "status": "recurring",
+   "recurring": true,
+   "deadline": null,
+   "deadlineType": "fixed",
+   "deadlineNote": "Page lists without a year: Early Decision 1 November 15; Early Decision 2 January 15; Regular Decision January 15.",
+   "cycle": "Fall 2027 entry",
+   "method": "Check the financial aid box on the admission application and upload the Certification of Finances (COF) to the student portal; CSS Profile not required or accepted for internationals."
+  },
+  "links": {
+   "official": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+  }
+ },
+ "fields": {
+  "officialUrl": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+    "quote": "same institutional need-based financial aid and merit-based scholarships as domestic students"
+   }
+  },
+  "eligibility": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+    "quote": "Denison is need-aware in the application process"
+   }
+  },
+  "nationalities": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+    "quote": "same institutional need-based financial aid and merit-based scholarships as domestic students"
+   }
+  },
+  "levels": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+    "quote": "All students who submit an application for admission are considered for merit-based scholarships"
+   }
+  },
+  "funding": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+    "quote": "Denison meets 100% of demonstrated financial need!"
+   }
+  },
+  "deadline": {
+   "status": "pending",
+   "evidence": null
+  },
+  "status": {
+   "status": "verified",
+   "evidence": {
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
+    "quote": "We meet 100% of all demonstrated need"
+   }
+  }
+ },
+ "notes": "Read the international applicant financial aid page. The page does not use the word 'undergraduate'; level is inferred from first-year admission context (ED/RD rounds) at an undergraduate college. Deadlines have no year.",
+ "applied": "2026-12-25"
+}
