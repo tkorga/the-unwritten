@@ -118,8 +118,9 @@ test('featured and closing soon: verified, open, never past, no repeats', () => 
 
 test('counts are derived from the data', () => {
   const c = counts(data.items, TODAY);
-  assert.equal(c.total, data.items.length);
-  assert.equal(c.verified, data.items.filter(r => verificationOf(r).key !== 'pending').length);
+  const active = data.items.filter(r => r.application?.status !== 'archived');
+  assert.equal(c.total, active.length);
+  assert.equal(c.verified, active.filter(r => verificationOf(r).key !== 'pending').length);
   assert.ok(c.countries.length >= 10);
   const page = readFileSync(new URL('../scholarships/index.html', import.meta.url), 'utf8');
   assert.ok(page.includes(`<b>${c.total}</b> scholarships`));
@@ -149,4 +150,13 @@ test('a verified deadline shows even when open status is not confirmed, without 
   assert.equal(s.when, 'Deadline Dec 10, 2026 · 4 days left · confirm it is open');
   assert.equal(closingSoon([r], TODAY).length, 0, 'not listed as closing soon: not confirmed open');
   assert.equal(statusInfo(r, Date.parse('2026-12-20T00:00:00Z')).when, 'Deadline Dec 10, 2026 has passed');
+});
+
+test('archived scholarships are hidden unless the Archived status is chosen, and not counted', () => {
+  const live = rec({ id: 'live' }), gone = rec({ id: 'gone', application: { status: 'archived', deadline: null } });
+  assert.equal(matches(gone, SCHOLARSHIP_FILTERS, TODAY), false);
+  assert.equal(matches(gone, { ...SCHOLARSHIP_FILTERS, q: 'x award' }, TODAY), false, 'search does not bring it back');
+  assert.equal(matches(gone, { ...SCHOLARSHIP_FILTERS, status: 'archived' }, TODAY), true);
+  assert.equal(matches(live, { ...SCHOLARSHIP_FILTERS, status: 'archived' }, TODAY), false);
+  assert.equal(counts([live, gone], TODAY).total, 1);
 });

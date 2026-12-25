@@ -72,7 +72,7 @@ export function scholarshipContent(r, all, asOf) {
   return `  <article class="opp-detail sch-detail" id="scholarship-page">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="{{root}}scholarships/" data-back>Scholarships</a><span aria-hidden="true">/</span><a href="{{root}}scholarships/?category=${esc(r.category)}#directory">${esc(CATEGORIES[r.category] || 'Scholarships')}</a></nav>
-${st.key === 'archived' ? `      <p class="notice">This scholarship is archived and kept for reference.</p>\n` : ''}      <header class="detail-head">
+${st.key === 'archived' ? `      <p class="notice">This listing is archived and kept for reference.${r.application?.deadlineNote ? ' ' + esc(r.application.deadlineNote) : ''}</p>\n` : ''}      <header class="detail-head">
         <span class="omark omark-lg" data-len="${monogram(r.organization).length}" aria-hidden="true">${esc(monogram(r.organization))}</span>
         <div class="detail-title">
           <p class="detail-org">${esc(r.organization)}</p>

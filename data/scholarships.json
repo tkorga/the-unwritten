@@ -6399,13 +6399,13 @@
     "summary": null
    },
    "application": {
-    "status": "unknown",
+    "status": "archived",
     "recurring": null,
     "opens": null,
     "deadline": null,
     "timezone": null,
     "deadlineType": "unknown",
-    "deadlineNote": null,
+    "deadlineNote": "Moved to Resources (Applying to U.S. colleges) on 2026-12-25: free college-application coaching with no funding, not a scholarship.",
     "cycle": null,
     "duration": null,
     "requirements": null,
@@ -6466,7 +6466,7 @@
     "lastVerified": null
    },
    "created": "2023-03-11",
-   "modified": "2026-12-06",
+   "modified": "2026-12-25",
    "review": {
     "notes": "As shared on Telegram: Full cost or full ride (as shared). Not yet checked on the official page."
    }
@@ -13514,13 +13514,13 @@
     "summary": null
    },
    "application": {
-    "status": "unknown",
+    "status": "archived",
     "recurring": null,
     "opens": null,
     "deadline": null,
     "timezone": null,
     "deadlineType": "unknown",
-    "deadlineNote": null,
+    "deadlineNote": "Moved to Resources (Applying to U.S. colleges) on 2026-12-25: a recruiting program that covers travel and fees, not a scholarship.",
     "cycle": null,
     "duration": null,
     "requirements": null,
@@ -13589,7 +13589,7 @@
     "lastVerified": null
    },
    "created": "2023-04-24",
-   "modified": "2026-12-06",
+   "modified": "2026-12-25",
    "review": {
     "notes": "As shared on Telegram: Partial or merit award (as shared). Not yet checked on the official page."
    }

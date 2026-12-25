@@ -87,7 +87,7 @@ export function init(items) {
     b.addEventListener('click', () => { state.level = key; state.shown = PAGE; save(); render(); });
     return b;
   };
-  levelRow.appendChild(chip('all', 'All levels', items.length));
+  levelRow.appendChild(chip('all', 'All levels', c.total));
   c.levels.forEach(([k, n]) => levelRow.appendChild(chip(k, LEVELS[k], n)));
 
   for (const [key, sel] of Object.entries(selects)) {

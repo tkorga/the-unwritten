@@ -1,0 +1,19 @@
+{
+ "id": "new-seasons",
+ "key": "recheck:new-seasons",
+ "checked": "2026-12-25",
+ "decision": "publish",
+ "by": "editor review (Claude, decision approved by site owner)",
+ "officialUrl": "https://newseasonsyouthprogram.com/student-application/",
+ "rejectReason": null,
+ "record": {
+  "application": {
+   "status": "archived",
+   "deadline": null,
+   "deadlineNote": "Moved to Resources (Applying to U.S. colleges) on 2026-12-25: a recruiting program that covers travel and fees, not a scholarship."
+  }
+ },
+ "fields": {},
+ "notes": "Owner decided to move this from Scholarships to the Resources directory because it is a recruiting program that covers travel and fees, not a scholarship.",
+ "applied": "2026-12-25"
+}

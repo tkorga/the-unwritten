@@ -1,7 +1,7 @@
 // Resource directory (job boards, tools, official sources).
 import { icon } from './lib/icons.js';
 export function init() {
-const cats = { all: "All", tech: "Tech internships", finance: "Finance & business", research: "Research", boards: "Job boards & tools", sponsor: "Sponsorship research", official: "Official guidance" };
+const cats = { all: "All", tech: "Tech internships", finance: "Finance & business", research: "Research", boards: "Job boards & tools", sponsor: "Sponsorship research", official: "Official guidance", apply: "Applying to U.S. colleges" };
 const items = [
   { c: "tech", name: "Software engineering & STEP internships", org: "Google", note: "STEP is for first- and second-year undergraduates; SWE internships for later years.", url: "https://careers.google.com", kw: "software engineering students" },
   { c: "tech", name: "Explore & software engineering internships", org: "Microsoft", note: "Explore is a rotational program for early undergraduates.", url: "https://careers.microsoft.com", kw: "software program manager" },
@@ -24,7 +24,9 @@ const items = [
   { c: "sponsor", name: "Cap-exempt employers", org: "Universities & research institutes", note: "Universities and affiliated research organizations can sponsor H-1B outside the lottery.", url: "", kw: "university research lottery cap exempt" },
   { c: "official", name: "Study in the States", org: "U.S. Department of Homeland Security", note: "Official guidance on F-1 status, CPT, OPT and STEM OPT.", url: "https://studyinthestates.dhs.gov", kw: "official sevp f1 rules" },
   { c: "official", name: "OPT for F-1 students", org: "USCIS", note: "Eligibility, filing windows and Form I-765 instructions.", url: "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students", kw: "official opt i-765 ead" },
-  { c: "official", name: "Your international student office", org: "Your DSO", note: "The only person who can authorize CPT and recommend OPT. Visit before you accept an offer.", url: "", kw: "dso cpt opt advice" }
+  { c: "official", name: "Your international student office", org: "Your DSO", note: "The only person who can authorize CPT and recommend OPT. Visit before you accept an offer.", url: "", kw: "dso cpt opt advice" },
+  { c: "apply", name: "EducationUSA Scholars Program (ESP)", org: "EducationUSA · U.S. Embassy Addis Ababa", note: "Free coaching for high-achieving Ethiopian students applying to U.S. colleges: test prep, essays and counseling. Not a scholarship. The 2026 group has closed; watch for the next call.", url: "https://sites.google.com/amspaceseth.net/educationusaesp2026/home", kw: "ethiopia ethiopian college application coaching sat essays counseling undergraduate" },
+  { c: "apply", name: "New Seasons Youth Program", org: "New Seasons Youth Program", note: "Recruiting program that connects financially disadvantaged high school graduates from Africa and the Caribbean with U.S. colleges. Covers travel, visa and application fees and a small stipend, not tuition. Church affiliation required; no current dates are posted.", url: "https://newseasonsyouthprogram.com/student-application/", kw: "africa caribbean college recruiting high school graduates church undergraduate" }
 ];
 const chipsEl = document.getElementById('chips'), gridEl = document.getElementById('grid'), qEl = document.getElementById('q'), countEl = document.getElementById('count');
 let cat = 'all';

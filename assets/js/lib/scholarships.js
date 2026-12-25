@@ -147,6 +147,8 @@ export function matches(r, f, today) {
   if (f.funding && f.funding !== 'all') {
     if (f.funding === 'unverified' ? fundingVerified(r) : !(fundingVerified(r) && r.funding.classes.includes(f.funding))) return false;
   }
+  // Archived records are kept for reference and only show when asked for.
+  if ((f.status || 'all') !== 'archived' && r.application?.status === 'archived') return false;
   if (f.status && f.status !== 'all') {
     const s = statusInfo(r, today).key;
     if (f.status === 'available' ? !['open', 'opening-soon'].includes(s) : s !== f.status) return false;
@@ -201,7 +203,8 @@ export function recentlyAdded(list, n = 4) {
   return list.filter(r => verificationOf(r).key !== 'pending').sort((a, b) => (b.created || '').localeCompare(a.created || '') || a.title.localeCompare(b.title)).slice(0, n);
 }
 
-export function counts(list, today) {
+export function counts(all, today) {
+  const list = all.filter(r => r.application?.status !== 'archived');
   const tally = {};
   for (const r of list) for (const c of new Set(r.destination?.countries || [])) tally[c] = (tally[c] || 0) + 1;
   return {
