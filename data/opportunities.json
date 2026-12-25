@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-24",
  "items": [
   {
    "id": "tiktok-access-assurance-intern-data-protection-access-assurance",
@@ -3697,8 +3697,8 @@
     "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://med.stanford.edu/cvi/education/cvi-summer-research-program.html",
-   "status": "recurring",
-   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
+   "status": "closed",
+   "statusNote": "The confirmed deadline (Dec 18, 2026) has passed for this cycle.",
    "eligibility": {
     "status": "confirmed",
     "evidence": "Undergraduate foreign nationals on student visas such as F-1 are eligible if they are entering at least their third year after the program.",
@@ -4703,8 +4703,8 @@
     "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://school.wakehealth.edu/research/institutes-and-centers/wake-forest-institute-for-regenerative-medicine/education-and-training/summer-scholars-program",
-   "status": "recurring",
-   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
+   "status": "closed",
+   "statusNote": "The confirmed deadline (Dec 15, 2026) has passed for this cycle.",
    "eligibility": {
     "status": "confirmed",
     "evidence": "The page says citizens, permanent residents, and international students on F-1 or J-1 visas already attending U.S. schools may apply.",
@@ -6492,8 +6492,8 @@
     "note": "Stated on the official page for Summer 2027, checked Dec 4, 2026."
    },
    "applicationUrl": "https://www.novartis.com/careers/early-careers/us-biomedical-research-internship-programs",
-   "status": "recurring",
-   "statusNote": "Recurring program. The official page was checked Dec 4, 2026, and the deadline above is stated there.",
+   "status": "closed",
+   "statusNote": "The confirmed deadline (Dec 7, 2026) has passed for this cycle.",
    "eligibility": {
     "status": "previously-eligible",
     "evidence": "The official page (checked Dec 4, 2026) doesn’t mention international students. Listed as open to F-1 students by F-1 Internships. The separate PRISM postbac track is for U.S. citizens and green card holders only.",
