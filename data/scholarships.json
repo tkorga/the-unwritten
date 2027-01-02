@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "about": "Scholarships, university financial aid and funded programs shared in The Unwritten community Telegram channel (https://t.me/joinunwritten, formerly Infinite Scholars), 2023 to 2026. \"verified\" items were read on the official page on the checked date; \"posted\" items are as shared in the channel and not yet checked. Amounts are kept only when the official page states them. Schema 2: see docs/data-schema.md.",
  "items": [
   {
@@ -13373,7 +13373,7 @@
     "summary": null
    },
    "application": {
-    "status": "open",
+    "status": "recurring",
     "recurring": true,
     "opens": "2026-11-01",
     "deadline": "2026-12-31",
@@ -13443,7 +13443,7 @@
       }
      },
      "deadline": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
@@ -13451,7 +13451,7 @@
       }
      },
      "status": {
-      "status": "verified",
+      "status": "previously-verified",
       "checked": "2026-12-06",
       "evidence": {
        "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
@@ -13462,7 +13462,7 @@
     "lastVerified": "2026-12-06"
    },
    "created": "2026-12-06",
-   "modified": "2026-12-06",
+   "modified": "2027-01-02",
    "review": {
     "notes": null
    }

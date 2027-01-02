@@ -1,6 +1,6 @@
 {
  "source": "opportunity-desk",
- "lastRun": "2026-12-24",
+ "lastRun": "2027-01-02",
  "items": [
   {
    "key": "opportunity-desk:180767",
@@ -1978,6 +1978,40 @@
    "countries": [],
    "fundingHints": [],
    "deadlineHint": "2027-04-14"
+  },
+  {
+   "key": "opportunity-desk:181572",
+   "title": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
+   "organization": null,
+   "sourceUrl": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
+   "officialUrl": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+   "published": "2026-12-31",
+   "seen": "2027-01-02",
+   "levels": [
+    "undergraduate"
+   ],
+   "countries": [],
+   "fundingHints": [],
+   "deadlineHint": null
+  },
+  {
+   "key": "opportunity-desk:181497",
+   "title": "Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London",
+   "organization": null,
+   "sourceUrl": "https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
+   "officialUrl": "https://www.soas.ac.uk/admissions/pg/howtoapply/",
+   "published": "2026-12-30",
+   "seen": "2027-01-02",
+   "levels": [
+    "phd",
+    "masters"
+   ],
+   "countries": [],
+   "fundingHints": [
+    "merit",
+    "stipend"
+   ],
+   "deadlineHint": "2027-03-05"
   }
  ]
 }
